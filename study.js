@@ -39,5 +39,41 @@ function run(){const q=norm(search.value),terms=q.split(" ").filter(Boolean),f=f
  else{let active=!!q||showSaved||f!=="전체 빈도";results.hidden=!active;results.replaceChildren();count.textContent=entries.length?"전체 "+entries.length+"문제":"";if(active){results.append(el("h2","검색 결과 "+found.length+"문제"));for(const e of found){let a=el("a",e.chapter+" · "+e.title);a.href=e.key;let sm=el("small","기출 빈도: "+e.freq);a.append(sm);results.append(a)}if(!found.length)results.append(el("p","일치하는 문제가 없습니다."))}}
 }
 search.addEventListener("input",run);freq.addEventListener("change",run);run();
+
+/* Original-page cross-reference and cautious formatting */
+const isConstants=path==="constants.html";
+const sourceType=isConstants?"constants":"part1";
+function sourceLink(first,last,back,label){
+ const a=el("a",label,"source-link");
+ const p=new URLSearchParams({doc:sourceType,p:String(first),end:String(last),back});
+ a.href="original.html?"+p.toString();return a;
+}
+if(isChapter||isConstants){
+ for(const a of d.querySelectorAll("article")){
+  const nums=[...a.querySelectorAll(".page")].map(p=>Number(p.textContent.match(/(\d+)쪽/)?.[1])).filter(Boolean);
+  if(!nums.length)continue;
+  const row=el("div","","source-row");
+  row.append(sourceLink(nums[0],nums[nums.length-1],path+"#"+a.id,"원본 보기 · "+nums[0]+(nums.length>1?"–"+nums[nums.length-1]:"")+"쪽"));
+  const small=el("span","PDF 기준 수식·도식·강조 확인","note");row.append(small);a.querySelector("h2").after(row);
+  for(const p of a.querySelectorAll(".page")){const n=Number(p.textContent.match(/(\d+)쪽/)?.[1]);if(n)p.append(sourceLink(n,n,path+"#"+a.id,"이 쪽 원본"))}
+  for(const table of a.querySelectorAll("table")){
+   const rows=[...table.rows];if(rows.length<2)continue;
+   const cols=rows[0].cells.length;
+   if(rows.some(r=>r.cells.length!==cols)){
+    table.classList.add("needs-review");
+    const warning=el("p","표의 열 수가 원본과 다를 수 있습니다. 위 원본 보기에서 확인하세요.","table-review");
+    table.closest(".table-wrap")?.before(warning);
+   }
+  }
+  const seen=new Set();for(const pre of a.querySelectorAll("pre")){
+   let t=pre.textContent.trim();if(/^제1편 CH\d+\./.test(t)||/^Question \d+\./.test(t)){pre.classList.add("duplicate-heading")}
+   if(/^기출 빈도:/.test(t)&&!seen.has("frequency")){seen.add("frequency");pre.classList.add("first-frequency")}
+  }
+ }
+}else{
+ const panel=el("div","","panel original-entry");const h=el("h2","원본 자료 대조");panel.append(h,el("p","원본 PDF의 공식, 도식, 표, 하이라이트를 그대로 확인할 수 있습니다.","note"),sourceLink(1,501,"index.html","제1편 원본 보기"));
+ const a=el("a","계산 암기노트 원본 보기","source-link");a.href="original.html?doc=constants&p=1&end=8&back=index.html";panel.append(a);main.querySelector("footer")?.before(panel);
+}
+
 const top=el("a","↑ 위로","study-top");top.href="#";top.setAttribute("aria-label","맨 위로 이동");d.body.append(top);
 })();
