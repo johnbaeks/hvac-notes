@@ -1,0 +1,488 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>냉동설비Ⅰ</title><link rel="stylesheet" href="notes.css"></head><body><main><nav><a href="index.html">전체 목차</a> <a href="constants.html">계산 암기노트</a></nav><h1>CH08 · 냉동설비Ⅰ</h1><p class="note">5차 개정본 · 원본 374–399쪽 · 텍스트 기반 웹판. 이미지로 삽입된 수식·도식, 일부 첨자와 강조 색상은 추출되지 않을 수 있으므로 계산에는 원본 대조 필요.</p><input id="search" type="search" placeholder="이 Chapter에서 검색"><div class="panel toc"><a href="#intro">Chapter 목차</a><a href="#q01">Q01. 히트펌프 시스템에 대하여 설명하시오.</a><a href="#q02">Q02. 지열 히트펌프 시스템에 대하여 설명하시오.</a><a href="#q03">Q03. 가스엔진 구동 히트펌프(GHP)에 대하여 설명하시</a><a href="#q04">Q04. 압축식 냉동기에 대하여 설명하시오.</a><a href="#q05">Q05. 흡수식 냉동기에 대하여 설명하시오.</a><a href="#q06">Q06. 축열 시스템에 대하여 설명하시오.</a><a href="#q07">Q07. 냉동기 성적계수(COP)를 정의하고 COP 향상방안</a><a href="#q08">Q08. 냉매의 특징과 필수 구비조건에 대하여 설명하시오.</a><a href="#q09">Q09. 표준 냉동 사이클을 설명하고 몰리에르 선도를 그려</a><a href="#q10">Q10. Heat Pipe의 기본구조 및 작동원리를 설명하시오.</a><a href="#q11">Q11. 흡수식 냉온수기의 시운전을 위한 흐름도를 작성하</a></div><article id="intro"><h2>Chapter 목차</h2><div class="page">원본 374쪽</div><pre>공조냉동기계기술사 · 제1편 · REV. 05</pre>
+<pre>CH08. 냉동설비Ⅰ (11문제)</pre>
+<pre>문제별 목차</pre>
+<div class="table-wrap"><table><tr><td>문제</td><td>주제</td><td>쪽</td></tr><tr><td>Q01</td><td>히트펌프 시스템</td><td>375</td></tr><tr><td>Q02</td><td>지열 히트펌프</td><td>377</td></tr><tr><td>Q03</td><td>가스엔진 구동 히트펌프(GHP)</td><td>379</td></tr><tr><td>Q04</td><td>압축식 냉동기</td><td>381</td></tr><tr><td>Q05</td><td>흡수식 냉동기</td><td>383</td></tr><tr><td>Q06</td><td>축열 시스템</td><td>386</td></tr><tr><td>Q07</td><td>냉동기 성적계수(COP)</td><td>389</td></tr><tr><td>Q08</td><td>냉매의 특징과 필수 구비조건</td><td>391</td></tr><tr><td>Q09</td><td>표준 냉동 사이클</td><td>393</td></tr><tr><td>Q10</td><td>Heat Pipe</td><td>396</td></tr><tr><td>Q11</td><td>흡수식 냉온수기 시운전</td><td>398</td></tr></table></div></article><article id="q01"><h2>Q01. 히트펌프 시스템에 대하여 설명하시오.</h2><div class="page">원본 375쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 01. 히트펌프 시스템에 대하여 설명하시오.</pre>
+<pre>기출 빈도: 최상</pre>
+<pre>교재 p.524~527</pre>
+<pre>※ 부분 중복: 제1편 CH08 Q07 성적계수, Q09 표준 냉동사이클. 제3편 CH01 Q01 흡수식 히트펌프(연계).</pre>
+<h3>1. 개요</h3>
+<pre>히트펌프(Heat Pump)는 외부 에너지를 이용해 저온 열원의 열을 고온 측으로 이동시키는 장치임. 냉방은 저온 측</pre>
+<pre>흡열, 난방은 고온 측 방열을 이용함.</pre>
+<h3>2. 구성 및 원리</h3>
+<div class="table-wrap"><table><tr><td>냉방 운전</td><td>난방 운전</td></tr><tr><td>압축기</td><td>압축기</td></tr><tr><td>4방밸브</td><td>4방밸브</td></tr><tr><td>실외기</td><td>실내기</td><td>실외기</td><td>실내기</td></tr><tr><td>응축</td><td>증발</td><td>증발</td><td>응축</td></tr><tr><td>팽창장치</td><td>팽창장치</td></tr></table></div>
+<pre>• 압축기 → 응축기 → 팽창장치 → 증발기. 4방밸브로 압축기 토출·흡입의 연결 열교환기를 전환하여 냉난방을 전</pre>
+<pre>환함.</pre>
+<div class="table-wrap"><table><tr><td>구분</td><td>실내 열교환기</td><td>실외 열교환기</td></tr><tr><td>냉방</td><td>증발기(흡열)</td><td>응축기(방열)</td></tr><tr><td>난방</td><td>응축기(방열)</td><td>증발기(흡열)</td></tr></table></div>
+<h3>3. 성적계수(COP)</h3>
+<pre>qL, qH: 증발·응축 열량, w: 압축일(모두 kJ/kg 또는 동일한 열량률 단위). 같은 사이클·경계 조건에서 성립함.</pre>
+<pre>TH, TL: 절대온도(K). 열원과 공급온도의 차가 작을수록 이상 COP 증가.</pre>
+<h3>4. 열원에 따른 분류</h3>
+<div class="table-wrap"><table><tr><td>방식</td><td>특징</td></tr><tr><td>공기-공기</td><td>직접팽창식, 설치 간편, 저외기 난방능력 감소·제상</td></tr><tr><td>물-물</td><td>수열원에서 열을 취해 냉온수 공급, 수질·동결 관리</td></tr><tr><td>물-공기</td><td>수열원 열교환 후 실내공기 직접 처리</td></tr></table></div><div class="page">원본 376쪽</div><pre>지열                        지중·지하수 열원, 안정적 온도, 천공비·열수지</pre>
+<div class="table-wrap"><table><tr><td>태양열</td><td>집열 열원을 활용, 일사 변동 및 축열·보조열원 검토</td></tr></table></div>
+<h3>5. 선정·운전 고려</h3>
+<pre>• 난방 설계외기에서 가용능력과 제상 손실, 균형점 온도 및 보조열원 검토.</pre>
+<pre>• 직접팽창식: 냉매 직접 공급. 간접팽창식: 냉온수 등 2차 유체 공급.</pre>
+<pre>• 교재의 장점: 높은 성적계수, 냉난방 겸용, 연소 없는 전기식의 현장 배출 저감. 전력·가스 공급과 LCC, 냉매 안</pre>
+<pre>전, 소음, 정비성 검토. [A,B]</pre>
+<h3>6. 기술사 차별점 포인트</h3>
+<pre>난방 설계온도에서 제상과 보조열원 소비를 포함한 계절성능으로 용량 및 경제성을 검증함.</pre>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 최상 (직접 관련 공조 10개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>129회</td><td>ASHP 동절기 저온운전 및 대책</td></tr><tr><td>133회</td><td>P-h선도 사이클 및 냉난방 COP 차이</td></tr><tr><td>135회</td><td>압축식 히트펌프 P-h선도·열역학 제1법칙·COP 관계</td></tr><tr><td>134회</td><td>4교시 3번: 히트펌프 개념·특징, 냉난방 COP, 4방밸브 및 실내·실외기 포함 냉난방 구성도(공개 전재</td></tr></table></div>
+<pre>요지)</pre>
+<div class="table-wrap"><table><tr><td>87회</td><td>히트펌프 적용 가능 분야</td></tr><tr><td>95회</td><td>사계절 냉난방 동시 건물의 열회수용 냉동기</td></tr><tr><td>98회</td><td>히트펌프별 회로전환 및 난방 COP</td></tr><tr><td>102회</td><td>공기 대 공기 히트펌프 구성·제상</td></tr><tr><td>105회</td><td>열원별 히트펌프 분류</td></tr><tr><td>120회</td><td>열원에 따른 히트펌프 분류</td></tr></table></div>
+<pre>타 종목·연계 기출: 90회 히트펌프 기본원리·몰리에르 선도(건축 종목) / 108회 4-way Valve의 작동방법(건축 종목) / 133회 가정용</pre>
+<pre>전기구동 히트펌프 보급 장애·대응, 119회 열기관·냉동기·열펌프 성적계수(연계). 138회 3교시 3번 EHP/GHP 및 직접·간접팽창(연계)</pre>
+<pre>.</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: 열원 분류·COP / 25점: 냉난방 계통도와 4방밸브, 제상·선정.</pre>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>정의·그림</td><td>4방밸브, 냉/난방 시 실내외 코일 역할과 냉매 흐름</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>QH=QL+W, COPH=COPR+1, Carnot COP</td><td>필수 암기</td></tr><tr><td>표 암기</td><td>공기-공기/물-물/물-공기/지열/태양열</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>온도 리프트·제상·보조열원 및 열회수</td><td>이해</td></tr><tr><td>참고</td><td>개별 열원별 경제성 수치는 현장 의존</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 개요 → 4방밸브 계통도 → COP → 열원별 분류 → 선정</pre></article><article id="q02"><h2>Q02. 지열 히트펌프 시스템에 대하여 설명하시오.</h2><div class="page">원본 377쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 02. 지열 히트펌프 시스템에 대하여 설명하시오.</pre>
+<pre>기출 빈도: 중</pre>
+<pre>교재 p.528~533</pre>
+<pre>※ 중복 문제: 제1편 CH10 Q12 지열 히트펌프 시스템(동일 주제). 부분 중복: CH08 Q01 히트펌프.</pre>
+<h3>1. 개요</h3>
+<pre>지열 히트펌프는 외기보다 온도 변화가 작은 지중 또는 지하수와 열교환하여 건물의 냉난방에 필요한 열을 공급하</pre>
+<pre>거나 방출하는 시스템임.</pre>
+<h3>2. 구성 및 작동원리</h3>
+<div class="table-wrap"><table><tr><td>지중 열교환기</td><td>히트펌프 (HP)</td><td>건물 부하</td></tr><tr><td>열원측 유량·EWT/LWT</td><td>부하측 유량·온도차</td></tr></table></div>
+<pre>난방: 지중 → 건물 / 냉방: 건물 → 지중</pre>
+<pre>• 히트펌프(압축기·응축기·팽창장치·증발기), 지중열교환기, 순환펌프·열매체, 부하 측 공조·냉온수계통.</pre>
+<pre>• 난방: 지중에서 흡열→부하 측 방열. 냉방: 건물 열을 지중으로 방출.</pre>
+<pre>• 그라우트: 열전도성·보어홀 밀봉. 지중열교환기는 HDPE 등 내구성·내압·열저항 고려.</pre>
+<h3>3. 지중 열교환기 분류</h3>
+<div class="table-wrap"><table><tr><td>방식</td><td>특징</td></tr><tr><td>수직 밀폐형</td><td>보어홀 U-tube, 부지 작음·천공비 증가</td></tr><tr><td>수평 밀폐형</td><td>얕은 매설, 넓은 부지·계절 온도 영향</td></tr><tr><td>개방형(지하수)</td><td>취수·방류/재주입, 수질·수량·허가 및 막힘 검토</td></tr><tr><td>축열형</td><td>지중에 계절 냉·온열 저장, 열수지 관리</td></tr></table></div>
+<pre>직접/간접 열교환은 냉매 또는 순환 열매체의 사용방식으로 구분함. 개방/밀폐 분류와 동일 개념이 아님.</pre>
+<h3>4. 장단점</h3>
+<pre>• 장점: 안정적 열원온도, 계절 효율 개선 가능, 실외기 소음·제상 부담 저감.</pre>
+<pre>• 단점: 천공·부지·초기비, 지질 불확실성, 열적 간섭·장기 지중온도 변화, 순환동력.</pre>
+<h3>5. 설계 및 성능평가</h3>
+<pre>• 부하 산정 → 지질·열응답시험(TRT) 및 지하수 검토 → 지중열교환기 길이·간격 → 히트펌프·순환계통 선정 →</pre>
+<pre>연간 열수지·경제성 → 시공/성능평가.</pre>
+<pre>m: kg/s, cp: kJ/(kg·K), Q 와 W: kW, 온도차: K.</pre><div class="page">원본 378쪽</div><pre>• EWT/LWT: 히트펌프 입구/출구 수온(열원·부하 측 명시). Desuperheater: 토출 과열가스 폐열을 이용한 급탕</pre>
+<pre>예열.</pre>
+<pre>• 계측: 외기·실내 온습도, 냉온수·지중수 입출구온도, 유량, 전력, 가동시간. 정격 COP와 시스템 계절성능 구분.</pre>
+<pre>[B]</pre>
+<h3>6. 기술사 차별점 포인트</h3>
+<pre>지중에서 열을 지속적으로 취득하거나 방출하면 장기 지중온도가 변해 성능이 저하될 수 있으므로, 연간 열수지와</pre>
+<pre>보어홀 간격을 함께 검토함.</pre>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 중 (직접 관련 공조 2개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>92회</td><td>수축열 지열 히트펌프의 흐름도·축열탱크·장단점</td></tr><tr><td>122회</td><td>Desuperheater, EWT, LWT</td></tr></table></div>
+<pre>타 종목·연계 기출: 87회 지중 열교환 방식 종류와 히트펌프 원리(건축 종목) / 92회 지열 히트펌프 냉난방 원리(건축 종목) / 106회 지</pre>
+<pre>열 히트펌프 원리와 특징(건축 종목) / 94회 수직밀폐형 냉난방 및 지중열교환기 시공(건축 종목) / 111회 지열 시스템 흐름도·설계·시</pre>
+<pre>공 고려(건축 종목) / 123회 지열 냉난방 폐쇄회로 및 개방회로(건축 종목) / CH08 Q01 일반 히트펌프의 COP 및 제3편 열원 이용 냉</pre>
+<pre>난방 문제.</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: EWT·LWT·구성 / 25점: 지중열교환 방식·설계·성능평가.</pre>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>그림 암기</td><td>지중↔열원측 HX↔HP↔부하, 냉난방 열흐름</td><td>필수 암기</td></tr><tr><td>표 암기</td><td>수직/수평 밀폐, 개방, 축열</td><td>필수 암기</td></tr><tr><td>키워드</td><td>TRT·간격·그라우트·열수지·EWT/LWT</td><td>필수 암기</td></tr><tr><td>식·원리</td><td>mcpΔT, 시스템 COP, 지중 장기온도</td><td>이해</td></tr><tr><td>참고</td><td>지중온도·천공깊이 예시는 현장별</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 정의 → 구성도 → 방식 비교 → 장단점 → 설계·성능</pre></article><article id="q03"><h2>Q03. 가스엔진 구동 히트펌프(GHP)에 대하여 설명하시</h2><div class="page">원본 379쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 03. 가스엔진 구동 히트펌프(GHP)에 대하여 설명하시</pre>
+<pre>오.</pre>
+<pre>기출 빈도: 상</pre>
+<pre>교재 p.534~536</pre>
+<pre>※ 부분 중복: 제1편 CH08 Q01 히트펌프, Q04 압축식 냉동기.</pre>
+<h3>1. 개요</h3>
+<pre>GHP(Gas Engine Heat Pump)는 가스엔진의 축동력으로 냉매압축기를 구동하는 히트펌프임. 엔진 냉각수 및 배</pre>
+<pre>기가스 폐열을 회수할 수 있음.</pre>
+<h3>2. 구성 및 작동원리</h3>
+<pre>연료 에너지 → 기계적 일 + 회수 가능 열 + 손실</pre>
+<pre>축동력</pre>
+<div class="table-wrap"><table><tr><td>가스엔진</td><td>압축기</td><td>냉매 회로</td></tr><tr><td>엔진 폐열</td><td>열교환기</td><td>난방·급탕</td></tr></table></div>
+<pre>• 냉매사이클: 압축→응축→팽창→증발. 냉난방 전환밸브 적용.</pre>
+<pre>• 엔진 폐열은 난방·제상 및 급탕 예열에 활용 가능. 냉방 시에는 필요에 따라 방열 또는 회수.</pre>
+<pre>• 운전 구성: ① 히트펌프 단독 ② 온수열교환기 병용 ③ 엔진 폐열·급탕 등의 열회수 병용.</pre>
+<h3>3. EHP와 GHP 비교</h3>
+<div class="table-wrap"><table><tr><td>항목</td><td>EHP</td><td>GHP</td></tr><tr><td>압축기 구동</td><td>전동기</td><td>가스엔진</td></tr><tr><td>에너지</td><td>전기(2차)</td><td>가스(연료)+보조</td></tr></table></div>
+<pre>전력</pre>
+<div class="table-wrap"><table><tr><td>동절기</td><td>저외기 능력·제상 검토</td><td>엔진 폐열로 보완</td></tr></table></div>
+<pre>가능</pre>
+<div class="table-wrap"><table><tr><td>전력 피크</td><td>전력 사용 증가</td><td>전력 피크 저감 가</td></tr></table></div>
+<pre>능</pre>
+<div class="table-wrap"><table><tr><td>관리</td><td>모터·전장·냉매</td><td>엔진 오일·점화·배</td></tr></table></div>
+<pre>기 추가</pre>
+<div class="table-wrap"><table><tr><td>경제성</td><td>전력요금·계약전력</td><td>가스요금·엔진 정</td></tr></table></div>
+<pre>비비</pre>
+<pre>COP는 에너지 경계(전기·연료 열량·1차에너지)를 일치시켜 비교하며 무조건 우열을 단정하지 않음.</pre>
+<h3>4. 배출허용기준 [L]</h3>
+<pre>대기환경보전법 시행규칙 별표 8(2026.11.4 개정본), 가스열펌프:</pre><div class="page">원본 380쪽</div><pre>오염물질                      기준(ppm), 표준산소농도</pre>
+<div class="table-wrap"><table><tr><td>질소산화물 NOx</td><td>50(0) 이하</td></tr><tr><td>일산화탄소 CO</td><td>300(0) 이하</td></tr><tr><td>탄화수소 THC</td><td>300(0) 이하</td></tr></table></div>
+<pre>배출시설 적용대상·면제 및 저감장치 기준은 별표 3과 관련 고시를 별도 확인.</pre>
+<h3>5. 선정·유지관리</h3>
+<pre>• 가스공급·배기 위치·연소 안전·소음진동, 냉매배관 길이, 설치공간.</pre>
+<pre>• 정기점검(오일·필터·점화계통), 배출저감장치 유지 및 제조사 운전조건.</pre>
+<pre>• LCC: 초기비+연료·전력+정비비; 계절 부하, 요금 및 탄소배출계수 반영.</pre>
+<h3>6. 기술사 차별점 포인트</h3>
+<pre>전력피크 절감뿐 아니라 가스연료·엔진정비·배출저감 비용까지 동일 에너지 경계의 LCC로 비교함.</pre>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 상 (직접 관련 공조 4개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>98회</td><td>GHP 특징 및 적용 공기조화 시스템 종류</td></tr><tr><td>137회</td><td>GHP 선정·사용 시 안전대책 및 유지관리</td></tr><tr><td>138회</td><td>3교시 3번: EHP와 GHP 시스템 방식 및 직접팽창·간접팽창 특징(공개 전재 요지)</td></tr><tr><td>128회</td><td>가스식 히트펌프 개념 및 특징</td></tr></table></div>
+<pre>타 종목·연계 기출: 109회 EHP 겨울철 난방 개념도 및 문제점(건축 종목) / 108회 GHP와 EHP 구조·특성 비교(건축 종목) / 96회 겨</pre>
+<pre>울철 전력피크 및 설비 대책(건축 종목) / 136회 GHP 냉난방 운전방식·EHP 차이·배출오염물질(건축 종목) / 99회 EHP와 GHP 비교(</pre>
+<pre>건축 종목) / CH08 Q01 열원별 히트펌프 및 134회 냉난방 COP.</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: 정의·장단점·배출수치 / 25점: EHP 비교·계통도·안전.</pre>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>그림 암기</td><td>가스엔진→압축기, 냉각수·배기가스 열회수</td><td>필수 암기</td></tr><tr><td>표 암기</td><td>EHP/GHP 구동·난방·피크·정비·경제성</td><td>필수 암기</td></tr><tr><td>법규 암기</td><td>NOx 50, CO·THC 300 ppm, 표준산소 0%</td><td>필수 암기</td></tr><tr><td>이해</td><td>1차에너지 경계 및 엔진 폐열회수</td><td>이해</td></tr><tr><td>참고</td><td>장비별 정비·가격</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 정의 → 계통도 → EHP 비교 → 법규 → 안전·정비</pre></article><article id="q04"><h2>Q04. 압축식 냉동기에 대하여 설명하시오.</h2><div class="page">원본 381쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 04. 압축식 냉동기에 대하여 설명하시오.</pre>
+<pre>기출 빈도: 중</pre>
+<pre>교재 p.537~538</pre>
+<pre>※ 부분 중복: 제1편 CH08 Q07 COP·Q09 표준 냉동사이클, 제3편 CH01 Q04 냉동시스템 이상현상·Q22 냉매압축기.</pre>
+<h3>1. 개요</h3>
+<pre>증기압축식 냉동기는 압축기의 외부 일을 이용하여 증발기에서 냉매가 열을 흡수하고 응축기에서 이를 방출하는 장</pre>
+<pre>치임.</pre>
+<h3>2. 냉동사이클 구성 및 원리</h3>
+<div class="table-wrap"><table><tr><td>② 흡입</td><td>③ 토출</td></tr></table></div>
+<pre>압축기</pre>
+<div class="table-wrap"><table><tr><td>증발기</td><td>응축기</td></tr><tr><td>① 습증기</td><td>④액</td></tr></table></div>
+<pre>팽창장치</pre>
+<div class="table-wrap"><table><tr><td>기기</td><td>기능</td></tr><tr><td>압축기</td><td>저압 증기→고압 과열증기, 축동력 공급</td></tr><tr><td>응축기</td><td>과열 제거→응축→과냉각(해당 시)</td></tr><tr><td>팽창장치</td><td>고압액 교축→저압 습증기, 등엔탈피 근사</td></tr><tr><td>증발기</td><td>저압 냉매 증발로 냉각대상의 열 흡수</td></tr></table></div>
+<pre>교재 번호: 1 팽창후, 2 증발후(흡입), 3 압축후(토출), 4 응축/과냉후. h: kJ/kg, q,w: kJ/kg. 냉동능력은 냉매 질량</pre>
+<pre>유량을 곱해 산정.</pre>
+<h3>3. 압축식 냉동기 종류</h3>
+<div class="table-wrap"><table><tr><td>형식</td><td>특징·적용</td></tr><tr><td>왕복동</td><td>용적형, 중소 용량·높은 압축비, 진동·맥동</td></tr><tr><td>스크류</td><td>용적형, 중대형·연속압축, 오일분리 및 부분부하 검토</td></tr><tr><td>원심(터보)</td><td>속도형, 대용량·연속유동, 저부하 서징 관리</td></tr><tr><td>스크롤·로터리</td><td>소형·중소형, 저소음·소형화, 운전범위 검토</td></tr></table></div>
+<pre>교재 회전수·냉매 종류는 기종별 예시이며 선정 고정값이 아님.</pre>
+<h3>4. 운전·성능 고려</h3>
+<pre>응축압력·증발압력, 과열도·과냉도, 냉매량·오일회수, 열교환기 오염, 전력 및 보호제어. 실제 냉매의 안전등급과 운</pre>
+<pre>전범위에 맞게 선정. [A]</pre><div class="page">원본 382쪽</div><h3>5. 기술사 차별점 포인트</h3>
+<pre>정격 COP뿐 아니라 실제 부하율, 응축·증발 온도 및 최소 안정 운전범위로 압축기 형식을 선정함.</pre>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 중 (직접 관련 공조 2개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>123회</td><td>증기압축 냉동사이클의 냉동효율</td></tr><tr><td>138회</td><td>1교시 8번: 증기압축식 냉동사이클의 팽창밸브에 대하여 열역학 제1법칙의 측면으로 설명하시오(공개</td></tr></table></div>
+<pre>전재 확인)</pre>
+<pre>타 종목·연계 기출: 101회 증기압축 사이클 및 COP 증대 사례(건축 종목) / 111회 증기압축식 열펌프의 냉난방 COP 관계(건축 종목)</pre>
+<pre>/ 123회 T-s 선도에서 Carnot 냉동사이클 및 COP(연계) / 제3편 Q22 압축기, Q23 2단 압축, Q39 2원 냉동사이클. CH08 Q09 표</pre>
+<pre>준 사이클 출제는 해당 문제에도 표시.</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: 기기 기능·압축기 특징 / 25점: 사이클·COP·종류 비교.</pre>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>그림·목차</td><td>압축→응축→팽창→증발, 상태점 번호</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>qL·w·qH·COP 및 h1=h4</td><td>필수 암기</td></tr><tr><td>표 암기</td><td>왕복동/스크류/원심/스크롤 차이</td><td>필수 암기</td></tr><tr><td>이해</td><td>과열·과냉·압축비·서징</td><td>이해</td></tr><tr><td>참고</td><td>기종별 회전수·용량 수치</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 정의 → 계통도 → 4기기 기능 → 형식 → 성능</pre></article><article id="q05"><h2>Q05. 흡수식 냉동기에 대하여 설명하시오.</h2><div class="page">원본 383쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 05. 흡수식 냉동기에 대하여 설명하시오.</pre>
+<pre>기출 빈도: 최상</pre>
+<pre>교재 p.539~544</pre>
+<pre>※ 부분 중복: 제1편 CH08 Q11 흡수식 냉온수기 시운전, 제3편 CH01 Q06 듀링선도·Q42 가스버너 이상(심화 연계).</pre>
+<h3>1. 개요</h3>
+<pre>흡수식 냉동기는 냉매 증기를 흡수제에 흡수시킨 뒤 용액펌프로 압력을 높이고 외부 열로 냉매를 분리함으로써 기</pre>
+<pre>계식 압축기를 대신하는 냉동기임.</pre>
+<h3>2. 냉매·흡수제 및 원리</h3>
+<div class="table-wrap"><table><tr><td>Qg(열입력)</td><td>Qc</td></tr></table></div>
+<pre>냉매증기</pre>
+<div class="table-wrap"><table><tr><td>재생기 G (고압)</td><td>응축기 C (고압)</td></tr></table></div>
+<pre>희용액 ↑</pre>
+<div class="table-wrap"><table><tr><td>용액 HX</td><td>농용액 ↓</td><td>팽창</td></tr></table></div>
+<pre>P</pre>
+<pre>냉매증기</pre>
+<div class="table-wrap"><table><tr><td>흡수기 A (저압)</td><td>증발기 E (저압)</td></tr><tr><td>Qa</td><td>Qe</td></tr></table></div>
+<pre>• LiBr-H₂O: 물 냉매·LiBr 수용액 흡수제, 고진공, 0℃ 이하 냉각에 부적합.</pre>
+<pre>• NH₃-H₂O: 암모니아 냉매·물 흡수제, 저온냉동 가능, 정류기 등 필요.</pre>
+<div class="table-wrap"><table><tr><td>기기</td><td>기능</td></tr><tr><td>증발기</td><td>저압 냉매 증발, 냉수로부터 흡열</td></tr><tr><td>흡수기</td><td>냉매 증기를 농용액에 흡수, 흡수열을 냉각수로 방출</td></tr><tr><td>재생기(발생기)</td><td>희용액 가열→냉매 증기 분리, 농용액 재생</td></tr><tr><td>응축기</td><td>냉매 증기 응축, 냉각수로 방열</td></tr><tr><td>용액펌프·열교환기</td><td>희용액 승압 및 농·희용액 열회수, 교축으로 압력 저감</td></tr></table></div>
+<pre>LiBr 농용액=흡수제 농도 높음. NH₃ 시스템의 강·약용액은 냉매 농도 기준일 수 있어 명칭 주의.</pre>
+<pre>Qe : 냉동능력 [kW]</pre>
+<pre>Qg : 재생기 열입력 [kW]</pre>
+<pre>Qc / Qa : 응축기 / 흡수기 방열량률 [kW]</pre>
+<pre>• 모든 열량률의 단위는 일치시킴.</pre><div class="page">원본 384쪽</div><pre>Wp             펌프동력(kW). 통상 펌프동력이 작아 Qe/Qg로 표시.             —</pre>
+<h3>3. 효용수 비교</h3>
+<div class="table-wrap"><table><tr><td>구분</td><td>원리 및 특징</td></tr><tr><td>1중효용</td><td>재생기 1단, 저온 폐열 이용, 열 COP 약 0.6~0.8</td></tr><tr><td>2중효용</td><td>고온재생기 증기의 응축열을 저온재생기에 이용, 약 1.0~1.3</td></tr><tr><td>3중효용</td><td>3단 열 재사용, 효율 향상, 고온열원·재료·복잡성 검토</td></tr><tr><td>고온재생기</td><td>저온재생기</td><td>응축기</td></tr></table></div>
+<pre>2중효용: 고온재생기의 냉매증기 응축열을 저온재생기에 재사용(열 경로 개념)</pre>
+<pre>COP 수치는 교재 및 일반적인 참고 범위(열원·냉각수·형식 의존). 2중·3중효용은 다단 압축과 구분.</pre>
+<h3>4. 압축식과 비교</h3>
+<div class="table-wrap"><table><tr><td>구분</td><td>압축식</td><td>흡수식</td></tr><tr><td>구동</td><td>전동기 등 회전축을 통한 일</td><td>증기·온수·가스·폐</td></tr></table></div>
+<pre>열</pre>
+<div class="table-wrap"><table><tr><td>동력·소음</td><td>압축기 전력·진동</td><td>전력 상대적 작음,</td></tr></table></div>
+<pre>용액펌프</pre>
+<div class="table-wrap"><table><tr><td>냉각수</td><td>응축열 제거</td><td>응축열+흡수열 제</td></tr></table></div>
+<pre>거, 일반적으로 많</pre>
+<pre>음</pre>
+<div class="table-wrap"><table><tr><td>관리</td><td>압축기·냉매·오일</td><td>진공·불응축가스·</td></tr></table></div>
+<pre>부식·결정</pre>
+<h3>5. 세관 및 운전관리</h3>
+<pre>• 열교환기 스케일·오염 제거로 열저항 감소. 기계세관/화학세관은 재질·오염별 선정.</pre>
+<pre>• 작업 전 정지·격리·배수, 제조사 절차에 따른 세척 및 중화·헹굼, 누설·수질·부식 및 성능 확인.</pre>
+<pre>• 냉각수 온도·유량, LiBr 농도, 추기장치, 부식억제제 및 희석운전 관리. 급격한 온도 저하·정전 등 결정 위험 검토.</pre>
+<pre>• 산세척 주기·약품은 검사결과와 제조사 기준에 따름. [A,C]</pre>
+<h3>6. 기술사 차별점 포인트</h3>
+<pre>흡수식 냉동기는 냉각수온도와 용액 농도에 따라 결정이 발생할 수 있으므로, 용액 농도·진공도·냉각수 상태를 감시</pre>
+<pre>하고 정지 시 희석운전을 수행함.</pre>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 최상 (직접 관련 공조 8개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>90회</td><td>증기압축과 흡수냉동사이클 비교</td></tr><tr><td>93회</td><td>두 냉동방식의 특징과 장단점</td></tr><tr><td>92회</td><td>2중효용과 1중효용 차이</td></tr></table></div><div class="page">원본 385쪽</div><pre>114회         이중효용 흡수식 냉동기 설명</pre>
+<div class="table-wrap"><table><tr><td>95회</td><td>냉매와 흡수제 구비조건</td></tr><tr><td>123회</td><td>냉매와 흡수제 구비조건</td></tr><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>127회</td><td>냉매와 흡수제 구비조건</td></tr><tr><td>136회</td><td>4교시 1번: LiBr 수용액 사용 흡수식 냉동기의 결정사고(공개 전재 요지)</td></tr></table></div>
+<pre>타 종목·연계 기출: 86회 이중효용 흡수 사이클 작동과정(건축 종목) / 91회 흡수식 냉동기 원리 그림·각 장치 설명(건축 종목) / 104회</pre>
+<pre>흡수식 냉동기 안전장치(건축 종목) / 105회 냉매·흡수제 종류와 요구성질(건축 종목) / 135회 1중효용 흡수식 원리·냉매/흡수제 선</pre>
+<pre>정·영향(건축 종목) / 108회 냉동사이클 주요 기기와 배관계통도(건축 종목) / 114회 원리 및 효율 향상(건축 종목) / 133회 1중효용</pre>
+<pre>원리 및 흡수제·냉매(건축 종목) / 125회 터보/흡수식 각각의 운전특징(건축 종목) / 129회 흡수식 냉동기 세관작업(건축 종목) / 135</pre>
+<pre>회 세관작업 준비·방법·조치(건축 종목) / 85회 흡수기와 재생기 기능·원리(건축용어) / 제3편 Q06 듀링선도·결정, Q42 가스버너 이</pre>
+<pre>상 및 CH08 Q11 시운전.</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: 냉매/흡수제·결정 / 25점: 계통도·효용수·세관·비교.</pre>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>그림 암기</td><td>냉매 회로, LiBr 농/희용액 회로, 고/저압 영역</td><td>필수 암기</td></tr><tr><td>표 암기</td><td>4대 기기, 1/2/3중효용, 압축식 비교</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>COP=Qe/(Qg+Wp), 열수지</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>고진공·농도·냉각수·결정 및 추기</td><td>이해</td></tr><tr><td>참고</td><td>세관 상세 작업조건 및 장비별 COP</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 정의 → 냉매/흡수제 → 계통도 → 효용수 → 비교 → 운전</pre></article><article id="q06"><h2>Q06. 축열 시스템에 대하여 설명하시오.</h2><div class="page">원본 386쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 06. 축열 시스템에 대하여 설명하시오.</pre>
+<pre>기출 빈도: 최상</pre>
+<pre>교재 p.545~549</pre>
+<pre>※ 부분 중복: 제1편 CH04 Q12 부하평준화, CH08 Q02 축열형 지열.</pre>
+<h3>1. 개요</h3>
+<pre>축열은 경부하·저요금 시간에 냉열 또는 온열을 저장하고 피크 시간에 사용하여 열원 용량과 최대수요전력을 낮추</pre>
+<pre>는 기술임.</pre>
+<h3>2. 피크 저감 및 운전방식</h3>
+<pre>부하</pre>
+<pre>주황: 실제 부하</pre>
+<pre>점선: 분담 운전</pre>
+<pre>방열</pre>
+<pre>경부하 충전</pre>
+<pre>피크 방열</pre>
+<pre>충전</pre>
+<pre>시간</pre>
+<pre>• Peak Shift: 부하를 다른 시간대로 이전. Peak Cut: 최대부하 자체를 낮춤.</pre>
+<pre>• 냉동기 우선(Chiller Priority): 냉동기 부하를 우선 분담하고 부족분 축열조 방열.</pre>
+<pre>• 축열조 우선(Storage Priority): 축열조를 우선 사용하고 잔여부하 냉동기 처리.</pre>
+<h3>3. 수축열과 빙축열</h3>
+<div class="table-wrap"><table><tr><td>항목</td><td>수축열(현열)</td><td>빙축열(잠열)</td></tr><tr><td>저장원리</td><td>물의 온도차</td><td>물의 상변화 잠열</td></tr><tr><td>축열밀도</td><td>낮음, 대형 탱크</td><td>높음, 상대적으로</td></tr></table></div>
+<pre>소형</pre>
+<div class="table-wrap"><table><tr><td>냉동기</td><td>일반 냉수온도, 효율 유리</td><td>저온 브라인·제빙,</td></tr></table></div>
+<pre>COP 저하</pre>
+<div class="table-wrap"><table><tr><td>유의</td><td>온도성층·혼합 방지</td><td>결빙팽창·얼음두께</td></tr></table></div>
+<pre>·열저항</pre>
+<pre>m: kg, cp 4.186 kJ/(kg·K), Lf 334 kJ/kg</pre>
+<pre>Q: kJ. 1 kWh=3600 kJ. 실제 유효용량은 손실·사용 가능 온도차 반영.</pre>
+<h3>4. 빙축열 종류</h3>
+<div class="table-wrap"><table><tr><td>관외착빙</td><td>관내착빙</td><td>완전동결</td></tr></table></div><div class="page">원본 387쪽</div><pre>얼음: 코일 외부                     얼음: 코일 내부              얼음: 코일 외부</pre>
+<div class="table-wrap"><table><tr><td>캡슐형</td><td>빙박리형</td><td>아이스슬러리</td></tr><tr><td>캡슐 내부 결빙</td><td>빙 분리·저장</td><td>슬러리 직접 이송</td></tr><tr><td>방식</td><td>특징 및 유의사항</td></tr><tr><td>관외착빙(Ice on Coil)</td><td>코일 내부 브라인, 외부 물이 결빙. 해빙 시 외부 물 순환, 부하측 물·개방회로</td></tr><tr><td>관내착빙(Ice in Coil)</td><td>코일 외부 브라인, 코일 내부 물이 결빙. 해빙 시 내부 물 순환, 부하측 물·밀폐회로</td></tr><tr><td>완전동결(Full Ice)</td><td>코일 외부 물을 결빙, 코일 내부 브라인을 제빙·해빙에 사용. 부하측 브라인·밀폐회로</td></tr><tr><td>캡슐형</td><td>용기 내 PCM/물 상변화, 모듈화, 용기 열저항</td></tr><tr><td>빙박리형</td><td>생성 얼음을 분리 저장, 제빙·이송기구 필요</td></tr><tr><td>아이스슬러리</td><td>미세 얼음과 유체 혼합, 펌프 이송 가능, 농도·막힘 제어</td></tr></table></div>
+<pre>ASHRAE는 Internal-melt/External-melt Ice-on-coil 등 다른 분류를 사용하므로 교재의 관내착빙과 내부 용융을</pre>
+<pre>혼동하지 않음.</pre>
+<pre>• 정적 제빙: 관외·관내·완전동결·캡슐 / 동적 제빙: 빙박리·아이스슬러리. IPF(Ice Packing Factor)는 얼음 충전율</pre>
+<pre>로, 정의 기준(질량/체적)을 명시함.</pre>
+<h3>5. 전량·분담 축열 및 계간축열</h3>
+<pre>• 전량: 피크시간 냉동기를 정지하고 축열만 공급. 큰 저장조·충전용량.</pre>
+<pre>• 분담: 냉동기와 축열조 병행. 저장량 및 장비 용량 절충.</pre>
+<pre>• 계간축열: 여름 태양열/폐열 등을 계절 단위로 저장하여 난방에 이용(지중·수조 등).</pre>
+<pre>• 피크 저감과 총 전력량 절감은 다름. 충전 COP·펌프동력·저장손실·시간대별 요금 비교. [D]</pre>
+<h3>6. 기술사 차별점 포인트</h3>
+<pre>요금과 부하곡선으로 충·방열 운전을 최적화하고 저장손실 및 제빙 COP 저하를 포함한 연간 비용을 비교함.</pre>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 최상 (직접 관련 공조 7개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>90회</td><td>축열방식별 시스템 분류</td></tr><tr><td>87회</td><td>축열 장단점·수축열과 빙축열 비교</td></tr><tr><td>101회</td><td>축열식 공조시스템 정의·방식·특징</td></tr><tr><td>111회</td><td>수축열조 3가지 및 특징</td></tr><tr><td>114회</td><td>수축열 방식·구배·축열조 용량</td></tr></table></div><div class="page">원본 388쪽</div><pre>회차           실제 출제 항목(교재 목록 또는 공개 전재)</pre>
+<div class="table-wrap"><table><tr><td>119회</td><td>빙축열 시스템의 동적 제빙방식</td></tr><tr><td>122회</td><td>수축열조 온도성층(Thermal Stratification)</td></tr></table></div>
+<pre>타 종목·연계 기출: 87회 빙축열 시스템 종류 및 특징(건축 종목) / 107회 잠열축열장치의 비교·조건·종류(건축 종목) / 111회 계간축</pre>
+<pre>열(건축 종목) / 91회 축열 시스템에서 축열조의 목적(건축용어) / 104회 축열방식 5가지(건축용어) / 제1편 CH04 Q12 부하평준화</pre>
+<pre>와 연계.</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: Peak Shift/Cut·방식 / 25점: 축열 종류·원리·비교 및 계산.</pre>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>그림 암기</td><td>부하곡선, 냉동기/축열 우선, 6가지 제빙·저장 방식</td><td>필수 암기</td></tr><tr><td>표 암기</td><td>수/빙·전량/분담 장단점</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>Q=mcΔT, mLf, kWh 환산</td><td>필수 암기</td></tr><tr><td>이해</td><td>저온 제빙 COP와 저장손실, 온도성층</td><td>이해</td></tr><tr><td>참고</td><td>운전 시간·요금 예시는 계약별</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 정의 → 피크곡선 → 수/빙 비교 → 종류 → 전량/분담·계간</pre></article><article id="q07"><h2>Q07. 냉동기 성적계수(COP)를 정의하고 COP 향상방안</h2><div class="page">원본 389쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 07. 냉동기 성적계수(COP)를 정의하고 COP 향상방안</pre>
+<pre>을 설명하시오.</pre>
+<pre>기출 빈도: 중</pre>
+<pre>교재 p.550</pre>
+<pre>※ 부분 중복: 제1편 CH08 Q01 히트펌프·Q09 표준 사이클, 제3편 CH01 Q35 냉동기 성능시험(연계).</pre>
+<h3>1. 개요</h3>
+<pre>성적계수(COP)는 투입 에너지 대비 유효 냉방·난방 열량의 비로 냉동기와 히트펌프의 성능을 평가하는 무차원 지</pre>
+<pre>표임.</pre>
+<h3>2. 정의 및 수식</h3>
+<pre>Qe,Qc,W: 동일 단위(kW 등), Te,Tc: 저·고온 열원 절대온도(K). Carnot식은 이상 열원 온도 기준.</pre>
+<h3>3. COP 향상방안</h3>
+<pre>• 증발온도↑, 응축온도↓ → 압축비 및 압축일↓.</pre>
+<pre>• 냉각수/공기 온도·유량 최적화, 응축기 오염 및 불응축가스 제거.</pre>
+<pre>• 적절한 과냉각으로 냉동효과 증가 및 액관 플래시가스 감소. 과열도는 액백 방지 범위 내 제어.</pre>
+<pre>• 압축기 등엔트로피·체적효율 및 모터효율 향상, 부분부하 대수·인버터 제어.</pre>
+<pre>• 배관 압력손실·열취득 및 냉매 누설 최소화, 부하·냉수온도 설정 최적화.</pre>
+<h3>4. 증발압력의 영향(교재, 응축 조건 일정)</h3>
+<div class="table-wrap"><table><tr><td>항목</td><td>증발온도/압력 상승</td><td>하강</td></tr><tr><td>단위질량 압축일</td><td>일반적으로 감소</td><td>증가</td></tr><tr><td>단위질량 냉동효과</td><td>일반적으로 증가</td><td>감소</td></tr><tr><td>COP</td><td>증가 경향</td><td>감소 경향</td></tr><tr><td>흡입 비체적</td><td>감소</td><td>증가</td></tr></table></div>
+<pre>고정 배제용적에서는 질량유량이 증가할 수 있으나, 일정 냉동능력 기준 필요 질량유량은 감소할 수 있음.</pre>
+<h3>5. 실측 성능지표</h3>
+<pre>ρ: kg/m³, V: m ³/s, cp: kJ/(kg·K), Wtotal: kW. 냉동기 단품과 펌프·냉각탑 포함 시스템 경계 구분.</pre>
+<pre>EER(Btu/Wh)=3.412 COP, kW/USRT=3.51685/COP.</pre>
+<h3>6. 기술사 차별점 포인트</h3>
+<pre>냉수·냉각수 펌프와 냉각탑 동력을 포함한 시스템 kW/RT를 모니터링하여 열원 전체를 최적화함.</pre><div class="page">원본 390쪽</div><h3>7. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 중 (직접 관련 공조 2개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>127회</td><td>열펌프 성적계수와 냉동효율에 대하여 설명</td></tr><tr><td>136회</td><td>수냉식 원심식 냉동기의 COP 예측: 정의, 열평형 오차, 다중 회귀 및 활용(공개 전재 요지)</td></tr></table></div>
+<pre>타 종목·연계 기출: 90회 냉동기 성적계수 정의 및 향상방안(건축용어) / 137회 COP, EER, W/W 등 냉방장치 성능지표(건축 종목) /</pre>
+<pre>134회 4교시 3번의 히트펌프 COP, CH08 Q01·Q09 및 제3편 냉동기 성능시험.</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: COP 정의·향상 / 계산: COP·EER·kW/RT / 25점: 실측·성능개선.</pre>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>식 암기</td><td>COPR·COPH, Carnot COP, EER, kW/RT</td><td>필수 암기</td></tr><tr><td>키워드</td><td>Te↑ Tc↓, 과냉·압축효율·오염·부분부하</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>압축비와 냉매순환량, 시스템 경계</td><td>이해</td></tr><tr><td>참고</td><td>정격·부분부하 평가조건</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 정의 → 식 → 향상방안 → 증발압력 영향 → 실측</pre></article><article id="q08"><h2>Q08. 냉매의 특징과 필수 구비조건에 대하여 설명하시오.</h2><div class="page">원본 391쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 08. 냉매의 특징과 필수 구비조건에 대하여 설명하시오.</pre>
+<pre>기출 빈도: 하</pre>
+<pre>교재 p.551~552</pre>
+<pre>※ 부분 중복: 제1편 CH02 Q17 오존층, 제3편 CH01 Q10 암모니아 냉매·Q12 친환경 냉매·Q19 냉매 번호표기.</pre>
+<h3>1. 개요</h3>
+<pre>냉매(Refrigerant)는 냉동사이클에서 상변화 또는 상태변화를 이용하여 저온측의 열을 흡수하고 고온측으로 전달</pre>
+<pre>하는 작동유체임.</pre>
+<h3>2. 필수 구비조건</h3>
+<div class="table-wrap"><table><tr><td>구분</td><td>핵심 조건</td></tr><tr><td>열역학·물리</td><td>적절한 비등점·응고점·임계온도, 큰 증발잠열, 작은 흡입비체적 및 압축비, 적정 운전</td></tr></table></div>
+<pre>압력·토출온도, 낮은 점도·높은 열전도율</pre>
+<div class="table-wrap"><table><tr><td>화학</td><td>안정성, 금속·윤활유·패킹과 적합, 부식·분해 최소, 전기절연(밀폐형)</td></tr><tr><td>안전·생물</td><td>독성·인화성·폭발위험 낮음, 식품·인체 위해 최소, 누설검지 가능</td></tr><tr><td>환경</td><td>낮은 ODP 및 GWP, 회수·재생·처리 가능</td></tr><tr><td>경제</td><td>구입·공급성, 높은 시스템 효율, 유지비·누설비용</td></tr></table></div>
+<pre>교재의 조건은 이상적인 요구사항이며 냉매마다 상충관계가 있어 모든 조건을 만족할 필요는 없음.</pre>
+<h3>3. 냉매 안전·환경 지표 [E]</h3>
+<div class="table-wrap"><table><tr><td>예</td><td>안전등급(ASHRAE 34)</td><td>특징</td></tr><tr><td>R-134a</td><td>A1</td><td>HFC, ODP 0,</td></tr></table></div>
+<pre>GWP 관리</pre>
+<div class="table-wrap"><table><tr><td>R-32</td><td>A2L</td><td>저연소속도 가연성,</td></tr></table></div>
+<pre>설치기준 적용</pre>
+<div class="table-wrap"><table><tr><td>R-290(프로판)</td><td>A3</td><td>가연성 높음, 충전</td></tr></table></div>
+<pre>량·점화원 관리</pre>
+<div class="table-wrap"><table><tr><td>R-717(NH₃)</td><td>B2L</td><td>독성 등급 B, 가연</td></tr></table></div>
+<pre>성, 구리합금 부적</pre>
+<pre>합 등 재질 검토</pre>
+<div class="table-wrap"><table><tr><td>R-744(CO₂)</td><td>A1</td><td>고압, 초임계 운전</td></tr></table></div>
+<pre>고려</pre>
+<pre>A/B: 낮은/높은 독성 분류. 1/2L/2/3: 가연성 분류. A1도 누출 시 질식·고압 등 위험 있음. ODP는 오존층 파괴지수,</pre>
+<pre>GWP는 온실효과 지표(평가보고서·기간 명시).</pre>
+<h3>4. 선정 기준</h3>
+<pre>• 냉동온도·응축열원·운전압력 → 사이클 성능·압축기 → 재질·윤활유 → 안전·환경·규제 → 회수·정비·LCC.</pre>
+<pre>• 혼합냉매는 온도활주, 조성 변화, 충전·누설 대응을 고려함.</pre><div class="page">원본 392쪽</div><h3>5. 기술사 차별점 포인트</h3>
+<pre>냉매 GWP만으로 결정하지 않고 누설·전력에 따른 생애주기 배출과 안전·정비 가능성을 함께 평가함.</pre>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 하 (직접 관련 공조 1개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>119회</td><td>냉매의 특성을 물리적·화학적·그 외의 특성으로 구별하여 설명</td></tr></table></div>
+<pre>타 종목·연계 기출: 101회 냉매 특징 및 필수 구비조건(건축용어) / 제3편 CH01 냉매 관련 문제들의 종류·안전·환경 내용은 해당 문제</pre>
+<pre>에서 별도 상세 정리. 138회 R717/R744 특성, 139회 3교시 6번 냉매 명명법 및 R600a(공개 전재, 연계).</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: 필수조건·안전등급 / 25점: 냉매 비교 및 선정.</pre>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>표 암기</td><td>물리·화학·안전·환경·경제 5분류</td><td>필수 암기</td></tr><tr><td>수치·기호</td><td>A1·A2L·A3·B2L과 R717/R744/R290</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>냉동효과·비체적·압축비·재질·온도활주</td><td>이해</td></tr><tr><td>참고</td><td>GWP 수치는 평가기준에 따라 달라짐</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 정의 → 5분류 → 안전등급 → 선정</pre></article><article id="q09"><h2>Q09. 표준 냉동 사이클을 설명하고 몰리에르 선도를 그려</h2><div class="page">원본 393쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 09. 표준 냉동 사이클을 설명하고 몰리에르 선도를 그려</pre>
+<pre>도시하시오.</pre>
+<pre>기출 빈도: 최상</pre>
+<pre>교재 p.553~554</pre>
+<pre>※ 부분 중복: 제1편 CH08 Q04 압축식·Q07 COP, CH01 Q17 상태량 선도, 제3편 CH01 Q23 2단 압축·Q39 2원 냉동(연계).</pre>
+<h3>1. 개요</h3>
+<pre>표준 냉동사이클은 정해진 온도·상태조건에서 냉동능력과 성적을 비교하기 위한 기준 사이클임. 교재는 NH₃ 기준</pre>
+<pre>의 과냉각 포함 예시를 제시함.</pre>
+<h3>2. 기준조건(교재 p.553)</h3>
+<div class="table-wrap"><table><tr><td>항목</td><td>조건</td></tr><tr><td>냉매</td><td>암모니아 NH₃(R-717)</td></tr><tr><td>증발온도</td><td>-15℃(약 258 K)</td></tr><tr><td>응축온도</td><td>30℃(약 303 K)</td></tr><tr><td>압축기 흡입</td><td>-15℃ 건조포화증기</td></tr><tr><td>팽창밸브 직전</td><td>25℃ 과냉액(약 298 K)</td></tr></table></div>
+<pre>교재의 25℃=273 K 표기는 298 K로 정정. 토출 98℃는 교재 그림의 상태 예시이며 실제 값은 압축과정·물성에 따</pre>
+<pre>름. 압력은 실제 냉매 포화압력 자료로 산정(MPa/kPa 단위 주의).</pre>
+<h3>3. 장치도·P-h 선도</h3>
+<div class="table-wrap"><table><tr><td>② 흡입</td><td>③ 토출</td></tr></table></div>
+<pre>압축기</pre>
+<div class="table-wrap"><table><tr><td>증발기</td><td>응축기</td></tr><tr><td>① 습증기</td><td>④액</td></tr></table></div>
+<pre>팽창장치</pre>
+<pre>log p</pre>
+<pre>3→a 과열 제거</pre>
+<pre>a→b 응축</pre>
+<div class="table-wrap"><table><tr><td>4</td><td>b</td><td>a</td><td>3</td><td>b→4 과냉</td></tr></table></div>
+<pre>4→1 교축</pre>
+<pre>1→2 증발</pre>
+<div class="table-wrap"><table><tr><td>1</td><td>2</td><td>2→3 압축</td></tr></table></div>
+<pre>개념도</pre>
+<pre>h</pre>
+<pre>교재 상태점 번호: h4=h1, qE=h2h1, w=h3h2</pre>
+<div class="table-wrap"><table><tr><td>과정(교재 번호)</td><td>상태변화</td></tr></table></div><div class="page">원본 394쪽</div><pre>1→2 증발                       저압 습증기→건조포화증기, 등압 흡열</pre>
+<div class="table-wrap"><table><tr><td>2→3 압축</td><td>저압 증기→고압 과열증기, 이상 등엔트로피</td></tr><tr><td>3→a 과열 제거</td><td>고압 과열증기→포화증기</td></tr><tr><td>a→b 응축</td><td>포화증기→포화액, 등압·등온 방열</td></tr><tr><td>b→4 과냉각</td><td>포화액→25℃ 과냉액</td></tr><tr><td>4→1 팽창</td><td>등엔탈피 교축, 고압액→저압 습증기</td></tr></table></div>
+<h3>4. 열량 및 성적계수</h3>
+<pre>h·q·w: kJ/kg, m: kg/s, Q·W: kW.</pre>
+<h3>5. 몰리에르 선도 6요소</h3>
+<pre>등압선(p), 등엔탈피선(h), 등온선(T), 등비체적선(v), 등엔트로피선(s), 등건도선(x). P-h 선도는 압력이 세로(주로</pre>
+<pre>로그), 엔탈피가 가로.</pre>
+<pre>• Carnot: 가역 등온·등엔트로피 과정. 표준 증기압축은 팽창장치 교축으로 비가역 손실 존재.</pre>
+<pre>• 실제 사이클: 과열·과냉, 압력손실, 압축효율, 열취득을 고려. [A]</pre>
+<h3>6. 기술사 차별점 포인트</h3>
+<pre>냉매와 실제 압축효율·압력손실을 반영해 표준 사이클과 실운전 사이클의 성능 차이를 검증함.</pre>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 최상 (직접 관련 공조 6개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>138회</td><td>1교시 7번: 표준 냉동사이클의 장치도, P-h 선도 및 온도조건·과정(공개 전재 요지)</td></tr><tr><td>128회</td><td>표준 냉동사이클 P-h 선도와 응용 사례</td></tr><tr><td>87회</td><td>표준 냉동사이클 및 몰리에르 선도</td></tr><tr><td>134회</td><td>표준 냉동사이클 및 몰리에르 선도</td></tr><tr><td>127회</td><td>표준 냉동사이클과 Carnot 냉동사이클 비교</td></tr><tr><td>129회</td><td>비등비 냉매 사용 표준냉동사이클 P-h 및 T-s 선도</td></tr></table></div>
+<pre>타 종목·연계 기출: 127회 증기압축 냉동장치 표준냉동사이클(건축용어) / 공조 138회 1교시 8번 교축과정 제1법칙, 제3편</pre>
+<pre>Q23·Q39 다단/2원 사이클.</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: 표준 조건·P-h 도시 / 25점: 장치도·열수지·COP 및 Carnot 비교.</pre>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>법칙·수치</td><td>NH₃, -15℃ 증발/흡입, 30℃ 응축, 25℃ 과냉액</td><td>필수 암기</td></tr></table></div><div class="page">원본 395쪽</div><pre>그림 암기               1→2→3→a→b→4→1, 6개 선도 요소              필수 암기</pre>
+<div class="table-wrap"><table><tr><td>식 암기</td><td>qE=h2-h1, W=h3-h2, qC=h3-h4, h4=h1</td><td>필수 암기</td></tr><tr><td>이해</td><td>등엔트로피 압축·등엔탈피 교축·Carnot 차이</td><td>이해</td></tr><tr><td>참고</td><td>토출온도·압력은 물성표로 산정</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 정의 → 기준조건 → 장치·선도 → 과정별 상태 → COP → 비교</pre></article><article id="q10"><h2>Q10. Heat Pipe의 기본구조 및 작동원리를 설명하시오.</h2><div class="page">원본 396쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 10. Heat Pipe의 기본구조 및 작동원리를 설명하시오.</pre>
+<pre>기출 빈도: 중</pre>
+<pre>교재 p.555~556</pre>
+<pre>※ 연계: 제1편 CH01 Q07 열이동, 열회수 환기·열교환 관련 문제.</pre>
+<h3>1. 개요</h3>
+<pre>Heat Pipe(히트파이프)는 밀봉 용기 내 작동유체의 증발·응축 잠열과 모세관 환류를 이용해 작은 온도차로 열을 전</pre>
+<pre>달하는 수동 열수송장치임.</pre>
+<h3>2. 기본 구조</h3>
+<div class="table-wrap"><table><tr><td>증발부</td><td>단열부</td><td>응축부 방열</td></tr></table></div>
+<pre>증기 이동</pre>
+<pre>Wick 액체 환류</pre>
+<pre>열입력</pre>
+<pre>• 용기: 밀봉·내압·작동유체와 재질 적합성.</pre>
+<pre>• Wick: 금망·소결금속·섬유 등 다공질 구조, 액체의 모세관 환류.</pre>
+<pre>• 증기공간: 증발부→응축부 증기 이동. 증발부·단열부·응축부로 구분.</pre>
+<h3>3. 작동원리</h3>
+<pre>① 증발부 가열 → ② 작동액 증발 → ③ 압력차로 증기 이동 → ④ 응축부에서 방열·응축 → ⑤ Wick 모세관력으로</pre>
+<pre>액체 복귀.</pre>
+<pre>Q: kW, m: kg/s, hfg: kJ/kg, σ: N/m, θ: 접촉각, reff: 유효공극반경(m), Δpcap: Pa. 모세관 압력은 액체·증</pre>
+<pre>기 유동저항 및 중력수두를 극복해야 함.</pre>
+<h3>4. 장단점</h3>
+<pre>• 장점: 별도 구동동력 없이 높은 유효 열전달, 소형·경량, 작동부품 적음, 열수송 가능.</pre>
+<pre>• 단점: Wick·충전량·설치 방향·온도범위 의존, 모세관·음속·비등·동반 한계, 동결·재질부식 고려.</pre>
+<pre>• 중력식 Thermosyphon은 중력 환류를 이용하므로 방향 의존성이 큼.</pre>
+<h3>5. 적용</h3>
+<pre>• 상온: 현열회수 환기, 전자장비, 태양열 집열.</pre>
+<pre>• 극저온: 센서·검출기 냉각, 고온: 폐열수송·특수 열교환.</pre>
+<pre>• 교재 작동유체 온도 범위: 극저온 0~150 K, 상온 150~750 K, 고온 750~3000 K의 개략 분류. 실제 유체는 작</pre>
+<pre>동온도·포화압력·용기 재질로 선정.</pre><div class="page">원본 397쪽</div><h3>6. 기술사 차별점 포인트</h3>
+<pre>설치경사·열부하에서 모세관 한계와 동결 여부를 검토해 무동력 열회수의 실효성을 확보함.</pre>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 중 (직접 관련 공조 2개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>131회</td><td>2교시 5번: 히트파이프의 구조와 원리(공개 전재 요지)</td></tr><tr><td>87회</td><td>중력장에서 역전된 Heat Pipe 기본구조 및 작동원리</td></tr></table></div>
+<pre>타 종목·연계 기출: 131회 Heat Pipe 구조·작동원리·특징·적용(건축 종목) / 열회수 장치 및 열전달 3방식 연계.</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: 구조·원리 / 25점: 작동·한계·적용.</pre>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>그림 암기</td><td>증발/단열/응축, Wick 및 증기·액체 반대 흐름</td><td>필수 암기</td></tr><tr><td>키워드</td><td>증발→증기 이동→응축→모세관 복귀</td><td>필수 암기</td></tr><tr><td>이해</td><td>모세관 압력, 설치방향 및 Dry-out</td><td>이해</td></tr><tr><td>참고</td><td>유체별 온도범위·재질</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 개요 → 구조도 → 작동 → 장단점 → 적용</pre></article><article id="q11"><h2>Q11. 흡수식 냉온수기의 시운전을 위한 흐름도를 작성하</h2><div class="page">원본 398쪽</div><pre>제1편 CH08. 냉동설비Ⅰ</pre>
+<pre>Question 11. 흡수식 냉온수기의 시운전을 위한 흐름도를 작성하</pre>
+<pre>고, 시운전 시 유의사항에 대하여 설명하시오.</pre>
+<pre>기출 빈도: 하</pre>
+<pre>교재 p.557~559</pre>
+<pre>※ 부분 중복: 제1편 CH08 Q05 흡수식 냉동기, CH03 Q01 Commissioning·Q15 유지관리. 제3편 CH01 Q42 가스버너 이상(연계)</pre>
+<pre>.</pre>
+<h3>1. 개요</h3>
+<pre>흡수식 냉온수기 시운전은 냉난방 전환과 주요 계통·안전장치의 정상 기능 및 설계 성능을 검증하는 절차임.</pre>
+<h3>2. 주요 구성품</h3>
+<pre>• 흡수기: LiBr 용액으로 냉매 증기 흡수 및 저압 유지.</pre>
+<pre>• 증발기: 냉수에서 열을 흡수하여 냉매 증발.</pre>
+<pre>• 재생기: 희용액을 가열하여 냉매와 농용액 분리.</pre>
+<pre>• 응축기: 냉매 증기를 응축. 용액열교환기: 농·희용액 간 열회수.</pre>
+<h3>3. 냉난방 계통도</h3>
+<div class="table-wrap"><table><tr><td>냉방 모드</td><td>난방 모드</td></tr><tr><td>재생기</td><td>재생기</td></tr></table></div>
+<pre>온수 방열</pre>
+<div class="table-wrap"><table><tr><td>응축기</td><td>온수 HX</td></tr><tr><td>증발기</td><td>흡수기</td><td>응축액 회수</td></tr></table></div>
+<pre>냉수 흡열</pre>
+<pre>기능 계통 개념도: 실제 전환밸브·용액 회로는 제조사 도면 기준</pre>
+<pre>• 냉방: 발생기→응축기→증발기→흡수기(냉매 흐름), 용액펌프·열교환기 순환.</pre>
+<pre>• 난방: 제조사 설계에 따라 발생기에서 나온 냉매증기를 온수 열교환부로 보내 응축열을 이용, 냉방계통 우회·전</pre>
+<pre>환.</pre>
+<pre>• 교재 그림 p.558~559의 A~E 전환밸브는 해당 모델 도면에서 냉방 CLOSE, 난방 OPEN으로 표시됨. 모든 흡수</pre>
+<pre>식 냉온수기의 공통 운전조작으로 적용하지 않음.</pre>
+<h3>4. 시운전 흐름</h3>
+<div class="table-wrap"><table><tr><td>사전점검</td><td>저부하 운전</td><td>기능·안전검증</td><td>성능·기록</td></tr></table></div>
+<pre>설계조건·제조사 절차에 따라 시험하고 이상 시 안전정지</pre>
+<pre>• 사전 확인: 승인도서, 설치·누설·진공, 냉수·냉각수·온수 배관 세척·수질·유량, 전원·연료·배기.</pre>
+<pre>• 제조사 절차에 따라 저부하 운전→안전·제어 인터록 확인→단계적 부하 증가→성능시험 및 시운전 기록.</pre>
+<pre>• 냉방·난방 전환, 정상·정지·비상·희석운전 및 경보 확인. 이상 발생 시 안전정지 및 전문 점검.</pre>
+<h3>5. 교재의 시운전 유의사항</h3>
+<pre>• 초기 2~3일 저부하 운전 예시(부식억제제 작용 시간). 실제 기간은 제조사 지침.</pre><div class="page">원본 399쪽</div><pre>• 교재 가스 공급압력 변동 ±20 mmH₂O 예시는 모델 기준으로 확인, 불완전 연소·점화불량 방지.</pre>
+<pre>• 연료공급량·냉수온도 급변 및 냉각수 유량 급변·단수 방지.</pre>
+<pre>• 초기 수질검사로 스케일 예방. 용액·냉매의 적정 충전량은 안정된 정격부하에서 제조사 절차로 확인.</pre>
+<pre>• 시운전 기록: 입출구온도, 유량, 진공, 연료, 농도 및 경보·인터록 등. 정지 시 희석운전과 결정 방지 관리.</pre>
+<h3>6. 기술사 차별점 포인트</h3>
+<pre>제조사 절차에 따른 냉난방 전환·비상정지·희석운전까지 FPT로 확인하고 기준성능을 유지관리 기록에 인계함.</pre>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<pre>기출 빈도: 하 (직접 관련 공조 1개 회차; 조사 범위 기준)</pre>
+<div class="table-wrap"><table><tr><td>회차</td><td>실제 출제 항목(교재 목록 또는 공개 전재)</td></tr><tr><td>120회</td><td>흡수식 냉온수기의 주요 구성품 및 냉수 제조방법</td></tr></table></div>
+<pre>타 종목·연계 기출: 117회 흡수식 냉온수기의 시운전 흐름도 및 시운전 시 유의사항(건축 종목) / 123회 흡수식 냉온수기의 시운전 흐</pre>
+<pre>름도 및 시운전 시 유의사항(건축 종목) / 제3편 Q42 가스버너 이상, CH03 Q01 Cx 및 TAB·FPT, CH08 Q05 흡수식 냉동기.</pre>
+<pre>공개 전재 확인 표시 외에는 교재 기출 목록 요약이며 공식 원문·교시·문항 번호 미확인.</pre>
+<pre>예상 출제 유형: 10점: 주요 구성품·유의사항 / 25점: 냉난방 계통도 및 시운전 절차.</pre>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><td>암기 방법</td><td>암기 대상</td><td>구분</td></tr><tr><td>그림 암기</td><td>냉방 흡수사이클, 난방 전환 및 열회수</td><td>필수 암기</td></tr><tr><td>목차 암기</td><td>사전점검→저부하→인터록→정격 성능→기록</td><td>필수 암기</td></tr><tr><td>키워드</td><td>진공·수질·가스압·유량·충전·희석·기록</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>결정·스케일·불완전연소 방지</td><td>이해</td></tr><tr><td>참고</td><td>A~E 밸브·압력 허용치 등은 모델별</td><td>참고</td></tr></table></div>
+<pre>핵심 답안 흐름: 정의 → 구성품 → 냉/난방 계통도 → 시운전 → 유의사항</pre></article><footer><a href="index.html">전체 목차로 돌아가기</a></footer></main><script>document.getElementById("search").addEventListener("input",e=>{const q=e.target.value.trim().toLowerCase();for(const a of document.querySelectorAll("article"))a.classList.toggle("hidden",q&&!a.textContent.toLowerCase().includes(q));});</script></body></html>
