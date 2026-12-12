@@ -20,7 +20,7 @@ const onlySaved=button("즐겨찾기",()=>{showSaved=!showSaved;onlySaved.setAtt
 const path=location.pathname.split("/").pop()||"index.html";
 const norm=s=>s.toLowerCase().replace(/\s+/g," ").trim();
 let entries=[];
-const frequency=a=>{const p=[...a.querySelectorAll("pre")].find(p=>/^기출 빈도:/.test(p.textContent));return p?.textContent.match(/^기출 빈도:\s*(최상|상|중|하)/)?.[1]||"미확인"};
+const frequency=a=>{if(a.dataset.frequency)return a.dataset.frequency;const p=[...a.querySelectorAll("pre,p.frequency")].find(p=>/^기출 빈도:/.test(p.textContent));return p?.textContent.match(/^기출 빈도:\s*(최상|상|중|하)/)?.[1]||"미확인"};
 for(const a of d.querySelectorAll("article")){
  for(const p of a.querySelectorAll("pre")){const t=p.textContent;if(/^•/.test(t))p.classList.add("bullet");if(/^기출 빈도:/.test(t))p.classList.add("frequency");if(/^[^:]{1,30}\s*:\s*.+\[[^\]]+\]$/.test(t))p.classList.add("symbol")}
  for(const tr of a.querySelectorAll("tr")){const cells=[...tr.cells];if(cells.at(-1)?.textContent.trim()==="필수 암기"&&cells.length>=3){cells[1].classList.add("marked");cells.at(-1).classList.add("marked")}}
@@ -52,6 +52,7 @@ if(isChapter||isConstants){
  for(const a of d.querySelectorAll("article")){
   const nums=[...a.querySelectorAll(".page")].map(p=>Number(p.textContent.match(/(\d+)쪽/)?.[1])).filter(Boolean);
   if(!nums.length)continue;
+  if(a.querySelector(".source-section details"))continue;
   const row=el("div","","source-row");
   row.append(sourceLink(nums[0],nums[nums.length-1],path+"#"+a.id,"원본 보기 · "+nums[0]+(nums.length>1?"–"+nums[nums.length-1]:"")+"쪽"));
   const small=el("span","PDF 기준 수식·도식·강조 확인","note");row.append(small);a.querySelector("h2").after(row);
