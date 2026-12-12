@@ -1,4 +1,4 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CH05 공기조화 | 혼합형 학습판</title><link rel="stylesheet" href="notes.css"><style>article .source-section>p{margin:7px 0;line-height:1.7}.bullet{padding-left:1.18em;text-indent:-1.18em}.symbol{padding-left:12px}.source-section h3{margin-top:22px}.source-section h4{font-size:1em}article .frequency{color:var(--accent);font-weight:700}.table-wrap{overflow:auto}table{min-width:300px!important}td,th{border:1px solid var(--line);padding:8px}.original-block img{display:block;max-width:100%;height:auto;margin:auto;background:white}.original-block.equation-source img{width:calc(var(--crop-width)*1.55);max-width:100%}.original-inline{width:calc(var(--crop-width)*1.32);height:auto;vertical-align:baseline;background:white}.original-block.figure img,.original-block.table-source img,.original-block.table-reference img,.original-block.page-reference img{width:100%}.table-original{margin:8px 0;font-size:.9em}.table-original summary{cursor:pointer;color:var(--sub)}.source-section sup,.source-section sub{font-size:.76em;line-height:0}.table-wrap td.marked{background:#fff0a7;color:#332900}.study-figure figcaption{font-size:.8em}.study-figure img:not([src]){min-height:24px}.source-section{scroll-margin-top:100px}@media(max-width:550px){.table-wrap td,.table-wrap th{padding:6px}}</style><script>window.MathJax={tex:{inlineMath:[[String.raw`\(`,String.raw`\)`]],displayMath:[[String.raw`\[`,String.raw`\]`]]},svg:{fontCache:"global"}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script></head><body><main><nav><a href="index.html">전체 목차</a><a href="constants.html">계산 암기노트</a></nav><h1>CH05 · 공기조화 — 혼합형 학습판</h1><p class="note">5차 개정본 기반 · 63문제. 본문과 일반 표는 편집 가능한 HTML, 수식·그림 및 복합표는 학습용 이미지로 보존했습니다. 자동 변환판이며 기술적 내용 및 법규의 추가 검증이 필요합니다.</p><input id="search" type="search" placeholder="CH05 문제 검색"><div class="panel toc"><a href="#q01">Q01. 건축물의 공조계획에서 건물의 에너지 절약 방안을 설명하시오.</a><a href="#q02">Q02. 기존 건축물 공조시스템의 에너지 절약방법에 대하여 설명하시오.</a><a href="#q03">Q03. 공조설비 계획 시 검토하는 조닝(Zoning)에 대하여 설명하시오.</a><a href="#q04">Q04. 공기조화설비 계획 시 검토사항에 대하여 설명하시오.</a><a href="#q05">Q05. 건축물에서 기계설비의 소음과 방진계획에 대하여 설명하시오.</a><a href="#q06">Q06. 공기반송설비인 Duct계에서 발생하는 소음의 원인 과 방지대책에 대하여 설명하시오.</a><a href="#q07">Q07. 열원설비 및 열원반송설비의 소음 발생원인과 방지 대책에 대하여 설명하시오.</a><a href="#q08">Q08. 변풍량 방식에 대하여 설명하시오.</a><a href="#q09">Q09. 바닥취출 공조시스템에 대하여 설명하시오.</a><a href="#q10">Q10. 칠드 빔(Chilled Beam) 공조방식의 종류와 장단점 을 설명하시오.</a><a href="#q11">Q11. 저온공조(대온도차)시스템에 대하여 설명하시오.</a><a href="#q12">Q12. 클린룸에 대하여 기술하시오.</a><a href="#q13">Q13. 초고층 건축물의 공조계획에 대하여 기술하시오.</a><a href="#q14">Q14. 음압 입원치료병상의 기본개념과 설계 시 고려사항 에 대하여 설명하시오.</a><a href="#q15">Q15. 병원의 공기조화계획에 대하여 설명하시오.</a><a href="#q16">Q16. 냉각탑에 대하여 설명하시오.</a><a href="#q17">Q17. 냉각탑의 백연현상에 대하여 설명하시오.</a><a href="#q18">Q18. 폐열회수방식에 대하여 설명하시오.</a><a href="#q19">Q19. 서징(맥동, Surging)현상에 대하여 설명하시오.</a><a href="#q20">Q20. 송풍기의 종류 및 특징을 설명하시오.</a><a href="#q21">Q21. 펌프의 직렬 및 병렬운전의 특성</a><a href="#q22">Q22. 펌프의 선정 시 고려사항</a><a href="#q23">Q23. 공기정화장치(공기여과기)</a><a href="#q24">Q24. 가습장치</a><a href="#q25">Q25. 제습 방식</a><a href="#q26">Q26. 데시칸트 공조시스템</a><a href="#q27">Q27. 공조용 덕트 설계순서 및 설계법</a><a href="#q28">Q28. 하이브리드 환기 시스템</a><a href="#q29">Q29. 도로터널 환기방식의 종류 및 특성</a><a href="#q30">Q30. 신축공동주택 기계·자연환기설비 설치기준</a><a href="#q31">Q31. 공동주택 환기설비 구성 및 시공 주의사항</a><a href="#q32">Q32. 환기량 산정방식</a><a href="#q33">Q33. 저속치환공조(DACS)</a><a href="#q34">Q34. 펌프의 유효흡입양정 및 이상현상</a><a href="#q35">Q35. 덕트의 접속 및 보강</a><a href="#q36">Q36. 덕트의 T-method</a><a href="#q37">Q37. 공기취출구 및 취출기류</a><a href="#q38">Q38. 환기방식의 종류 및 특징</a><a href="#q39">Q39. 송풍기의 풍량제어 방법</a><a href="#q40">Q40. 고속덕트의 설계 및 시공</a><a href="#q41">Q41. 열교환기의 오염계수(Fouling factor)</a><a href="#q42">Q42. 데이터센터의 공조계획</a><a href="#q43">Q43. 덕트의 오염 및 청소</a><a href="#q44">Q44. 대수평균온도차(LMTD)</a><a href="#q45">Q45. 실내수영장의 공조계획</a><a href="#q46">Q46. 냉각탑의 수질관리</a><a href="#q47">Q47. 송풍기 선정 시 고려사항</a><a href="#q48">Q48. 공기조화방식의 분류 및 특징</a><a href="#q49">Q49. 덕트 시공도 작성 시 유의사항</a><a href="#q50">Q50. 공기조화기 드레인 트랩의 최소 봉수 깊이</a><a href="#q51">Q51. 공기조화설비의 설계단계</a><a href="#q52">Q52. 공기조화기 코일의 분류 및 선정</a><a href="#q53">Q53. 제약공장의 Bio Clean Room</a><a href="#q54">Q54. HACCP 및 공조설비 적용</a><a href="#q55">Q55. 풍량조절댐퍼·방화댐퍼·방연댐퍼</a><a href="#q56">Q56. 멀티존 유닛 방식</a><a href="#q57">Q57. 비속도와 펌프 임펠러의 형식</a><a href="#q58">Q58. 덕트 내 정압·동압·전압의 변화</a><a href="#q59">Q59. 레지오넬라균(Legionella)과 예방</a><a href="#q60">Q60. 완전공기조화방식(교재의 일체형 방식)</a><a href="#q61">Q61. 교육시설의 공조계획</a><a href="#q62">Q62. 조리흄(Cooking Fumes)과 주방환기</a><a href="#q63">Q63. 공기조화기 동파사고의 원인과 방지대책</a></div><article id="q01" data-frequency="미확인" data-source-pages="164–165"><h2>Q01. 건축물의 공조계획에서 건물의 에너지 절약 방안을 설명하시오.</h2><section class="source-section" data-page="164"><p class="frequency">기출 빈도: 미확인</p>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CH05 공기조화 | 혼합형 학습판</title><link rel="stylesheet" href="notes.css"><style>article .source-section>p{margin:7px 0;line-height:1.7}.bullet{padding-left:1.18em;text-indent:-1.18em}.symbol{padding-left:12px}.source-section h3{margin-top:22px}.source-section h4{font-size:1em}article .frequency{color:var(--accent);font-weight:700}.table-wrap{overflow:auto}table{min-width:300px!important}td,th{border:1px solid var(--line);padding:8px}.original-block img{display:block;max-width:100%;height:auto;margin:auto;background:white}.original-block.equation-source img{width:calc(var(--crop-width)*1.55);max-width:100%}.original-inline{width:calc(var(--crop-width)*1.32);height:auto;vertical-align:baseline;background:white}.original-block.figure img,.original-block.table-source img,.original-block.table-reference img,.original-block.page-reference img{width:100%}.table-original{margin:8px 0;font-size:.9em}.table-original summary{cursor:pointer;color:var(--sub)}.source-section sup,.source-section sub{font-size:.76em;line-height:0}.table-wrap td.marked{background:#fff0a7;color:#332900}.study-figure figcaption{font-size:.8em}.study-figure img:not([src]){min-height:24px}.source-section{scroll-margin-top:100px}@media(max-width:550px){.table-wrap td,.table-wrap th{padding:6px}}</style><script>window.MathJax={tex:{inlineMath:[[String.raw`\(`,String.raw`\)`]],displayMath:[[String.raw`\[`,String.raw`\]`]]},svg:{fontCache:"global"}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script><style id="unified-math-style">article .equation{font-size:1.08em;line-height:1.6;position:relative;text-align:center;min-height:34px;padding:9px 5px;overflow-x:auto;max-width:100%;box-sizing:border-box}article .equation .math-text{display:block}article .equation.original-math:not(.math-ready)>.math-text{visibility:hidden;position:absolute;width:0;height:0;overflow:hidden}article .equation.math-ready>.math-text{visibility:visible;position:static;width:auto;height:auto;overflow:visible}article .equation.math-ready>figure.equation-source,article .equation.math-ready>.formula-fallback{display:none!important}article .equation>figure.equation-source{margin:0!important}article .equation .math-text mjx-container{margin:.45em 0!important;max-width:none!important}article .equation mjx-container svg{overflow:visible}article .equation>figure.equation-source figcaption{display:none}</style></head><body><main><nav><a href="index.html">전체 목차</a><a href="constants.html">계산 암기노트</a></nav><h1>CH05 · 공기조화 — 혼합형 학습판</h1><p class="note">5차 개정본 기반 · 63문제. 본문과 일반 표는 편집 가능한 HTML, 독립 수식은 MathJax로 재조판했으며 그림과 복합표는 학습용 이미지로 보존했습니다. 기술적 내용 및 법규의 추가 검증이 필요합니다.</p><input id="search" type="search" placeholder="CH05 문제 검색"><div class="panel toc"><a href="#q01">Q01. 건축물의 공조계획에서 건물의 에너지 절약 방안을 설명하시오.</a><a href="#q02">Q02. 기존 건축물 공조시스템의 에너지 절약방법에 대하여 설명하시오.</a><a href="#q03">Q03. 공조설비 계획 시 검토하는 조닝(Zoning)에 대하여 설명하시오.</a><a href="#q04">Q04. 공기조화설비 계획 시 검토사항에 대하여 설명하시오.</a><a href="#q05">Q05. 건축물에서 기계설비의 소음과 방진계획에 대하여 설명하시오.</a><a href="#q06">Q06. 공기반송설비인 Duct계에서 발생하는 소음의 원인 과 방지대책에 대하여 설명하시오.</a><a href="#q07">Q07. 열원설비 및 열원반송설비의 소음 발생원인과 방지 대책에 대하여 설명하시오.</a><a href="#q08">Q08. 변풍량 방식에 대하여 설명하시오.</a><a href="#q09">Q09. 바닥취출 공조시스템에 대하여 설명하시오.</a><a href="#q10">Q10. 칠드 빔(Chilled Beam) 공조방식의 종류와 장단점 을 설명하시오.</a><a href="#q11">Q11. 저온공조(대온도차)시스템에 대하여 설명하시오.</a><a href="#q12">Q12. 클린룸에 대하여 기술하시오.</a><a href="#q13">Q13. 초고층 건축물의 공조계획에 대하여 기술하시오.</a><a href="#q14">Q14. 음압 입원치료병상의 기본개념과 설계 시 고려사항 에 대하여 설명하시오.</a><a href="#q15">Q15. 병원의 공기조화계획에 대하여 설명하시오.</a><a href="#q16">Q16. 냉각탑에 대하여 설명하시오.</a><a href="#q17">Q17. 냉각탑의 백연현상에 대하여 설명하시오.</a><a href="#q18">Q18. 폐열회수방식에 대하여 설명하시오.</a><a href="#q19">Q19. 서징(맥동, Surging)현상에 대하여 설명하시오.</a><a href="#q20">Q20. 송풍기의 종류 및 특징을 설명하시오.</a><a href="#q21">Q21. 펌프의 직렬 및 병렬운전의 특성</a><a href="#q22">Q22. 펌프의 선정 시 고려사항</a><a href="#q23">Q23. 공기정화장치(공기여과기)</a><a href="#q24">Q24. 가습장치</a><a href="#q25">Q25. 제습 방식</a><a href="#q26">Q26. 데시칸트 공조시스템</a><a href="#q27">Q27. 공조용 덕트 설계순서 및 설계법</a><a href="#q28">Q28. 하이브리드 환기 시스템</a><a href="#q29">Q29. 도로터널 환기방식의 종류 및 특성</a><a href="#q30">Q30. 신축공동주택 기계·자연환기설비 설치기준</a><a href="#q31">Q31. 공동주택 환기설비 구성 및 시공 주의사항</a><a href="#q32">Q32. 환기량 산정방식</a><a href="#q33">Q33. 저속치환공조(DACS)</a><a href="#q34">Q34. 펌프의 유효흡입양정 및 이상현상</a><a href="#q35">Q35. 덕트의 접속 및 보강</a><a href="#q36">Q36. 덕트의 T-method</a><a href="#q37">Q37. 공기취출구 및 취출기류</a><a href="#q38">Q38. 환기방식의 종류 및 특징</a><a href="#q39">Q39. 송풍기의 풍량제어 방법</a><a href="#q40">Q40. 고속덕트의 설계 및 시공</a><a href="#q41">Q41. 열교환기의 오염계수(Fouling factor)</a><a href="#q42">Q42. 데이터센터의 공조계획</a><a href="#q43">Q43. 덕트의 오염 및 청소</a><a href="#q44">Q44. 대수평균온도차(LMTD)</a><a href="#q45">Q45. 실내수영장의 공조계획</a><a href="#q46">Q46. 냉각탑의 수질관리</a><a href="#q47">Q47. 송풍기 선정 시 고려사항</a><a href="#q48">Q48. 공기조화방식의 분류 및 특징</a><a href="#q49">Q49. 덕트 시공도 작성 시 유의사항</a><a href="#q50">Q50. 공기조화기 드레인 트랩의 최소 봉수 깊이</a><a href="#q51">Q51. 공기조화설비의 설계단계</a><a href="#q52">Q52. 공기조화기 코일의 분류 및 선정</a><a href="#q53">Q53. 제약공장의 Bio Clean Room</a><a href="#q54">Q54. HACCP 및 공조설비 적용</a><a href="#q55">Q55. 풍량조절댐퍼·방화댐퍼·방연댐퍼</a><a href="#q56">Q56. 멀티존 유닛 방식</a><a href="#q57">Q57. 비속도와 펌프 임펠러의 형식</a><a href="#q58">Q58. 덕트 내 정압·동압·전압의 변화</a><a href="#q59">Q59. 레지오넬라균(Legionella)과 예방</a><a href="#q60">Q60. 완전공기조화방식(교재의 일체형 방식)</a><a href="#q61">Q61. 교육시설의 공조계획</a><a href="#q62">Q62. 조리흄(Cooking Fumes)과 주방환기</a><a href="#q63">Q63. 공기조화기 동파사고의 원인과 방지대책</a></div><article id="q01" data-frequency="미확인" data-source-pages="164–165"><h2>Q01. 건축물의 공조계획에서 건물의 에너지 절약 방안을 설명하시오.</h2><section class="source-section" data-page="164"><p class="frequency">기출 빈도: 미확인</p>
 <p>교재 p.243~245</p>
 <p>※ 부분 중복: 제1편 CH03 Q02 에너지절약, CH05 Q02 기존 건축물, CH11 Q01·Q02 제로에너지 및 설계기준.</p>
 <h3>1. 개요</h3>
@@ -16,7 +16,7 @@
 <p class="bullet">• 에너지원별 1차에너지·비용·탄소를 구분하여 비교. 빙·수축열과 대체냉방으로 피크 이전, 자연채광 및 축열벽 활 용.</p>
 <p class="bullet">• 중앙감시·BEMS·FCU 개별/통합제어·최적기동/정지·외기량 제어.</p>
 <p class="bullet">• 필터·코일·응축기·증발기·배관 청소, 부식·마모 기기 교체, 보일러·냉각수 수처리.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p164-1" width="152" height="40" loading="lazy" alt="수식" style="--crop-width:76.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p164-1"><span class="math-text">\[E=\int P(t)\,dt\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p164-1" width="152" height="40" loading="lazy" alt="수식" style="--crop-width:76.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">E : 에너지 사용량 [kWh]</p>
 <p>P: 동력 (kW) t: h. 절감량은 기상·재실·가동시간을 보정한 기준선 대비 실측. 피크 저감(kW)과 소비량 저감 (kWh)을 구분.</p>
 <h3>5. 기술사 차별점 포인트</h3>
@@ -45,7 +45,7 @@
 <p class="bullet">• 설비: 외기댐퍼·열회수·CAV→<mark>VAV,</mark> 전공기→공기-수 방식, 페리미터 공조, 고효율 열원·태양열·축열.</p>
 <p class="bullet">• 자동제어: 중앙감시·<mark>스케줄·</mark>FCU 구역제어·BEMS·수요전력 제어.</p>
 <p class="bullet">• 기타: 노후기기 교환, 불필요한 조명 저감, 송풍·반송동력 개선, 필요 시 축열·대체냉방. 재열 정지는 제습·온습도 요구를 훼손하지 않는 범위.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p166-2" width="245" height="31" loading="lazy" alt="수식" style="--crop-width:122.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p166-2"><span class="math-text">\[S=E_{\mathrm{base,adj}}-E_{\mathrm{post}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p166-2" width="245" height="31" loading="lazy" alt="수식" style="--crop-width:122.0px"><figcaption>수식</figcaption></figure></div>
 <p>S: 동일기간 절감량(kWh), Ebase,adj: 기상·재실 등을 보정한 기준 소비량. 단순회수기간=투자비/연간 순절감비.</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>저비용 운전 개선과 고비용 설비 교체를 분리하고 보정 기준선에 대한 실측 절감비로 투자순위를 결정함.</p>
@@ -117,9 +117,9 @@
 <p class="bullet">• 급배수: 급폐쇄 수격, 고유속·압력변화·배수충격, 관 지지. 적정 유속·감압·수격흡수·저소음 배수관.</p>
 <p class="bullet">• 공조·열원: 팬/펌프 회전·캐비테이션·서징, 압축기·버너·냉각탑 낙수, 덕트 난류·취출구 소음. 운전점 개선 및 경로 차단.</p>
 <h3>3. 방진설계 및 방진재</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p172-6" width="264" height="52" loading="lazy" alt="수식" style="--crop-width:131.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p172-6"><span class="math-text">\[f_n=\frac{1}{2\pi}\sqrt{\frac{k}{m}},\qquad r=\frac{f}{f_n}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p172-6" width="264" height="52" loading="lazy" alt="수식" style="--crop-width:131.3px"><figcaption>수식</figcaption></figure></div>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p172-5" width="1022" height="291" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p172-7" width="244" height="63" loading="lazy" alt="수식" style="--crop-width:121.3px"><figcaption>수식</figcaption></figure></section><section class="source-section" data-page="173"><p>T: 전달률, ζ: 감쇠비(단자유도 힘 전달 모델). r&gt;√2에서 방진 영역, 공진 근처에서 감쇠 중요.</p>
+<div class="equation original-math" data-source-crop="p172-7"><span class="math-text">\[T=\sqrt{\frac{1+(2\zeta r)^2}{(1-r^2)^2+(2\zeta r)^2}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p172-7" width="244" height="63" loading="lazy" alt="수식" style="--crop-width:121.3px"><figcaption>수식</figcaption></figure></div></section><section class="source-section" data-page="173"><p>T: 전달률, ζ: 감쇠비(단자유도 힘 전달 모델). r&gt;√2에서 방진 영역, 공진 근처에서 감쇠 중요.</p>
 <div class="table-wrap"><table><tr><th scope="col">방진재·장치</th><th scope="col">적용</th></tr><tr><td><mark>고무</mark>패드/마운트</td><td>소·중형기기, 감쇠·고주파 차진</td></tr><tr><td><mark>스프링/</mark>제한형</td><td>저주파 기기, 큰 정적변위; 하중변화 시 제한형</td></tr><tr><td>방진행거</td><td>천장 송풍기·수평배관·덕트, 고무/스프링 조합</td></tr><tr><td class="marked"><mark>공기스프링</mark></td><td>넓은 하중범위·저고유진동수, 압축공기/높이제어</td></tr><tr><td>부가하중 베이스</td><td>펌프 등 관성 증가·정렬 및 진폭 감소</td></tr></table></div>
 <div class="table-wrap"><table><tr><th scope="col">방진재·장치</th><th scope="col">적용</th></tr><tr><td>배관용·이중바닥·구조체</td><td>배관 열변위, 기계실 구조전달음, 대하중 건축물</td></tr></table></div>
 <h3>4. 장비별 시공</h3>
@@ -150,7 +150,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p175-9" width="647" height="110" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:323.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리</th></tr><tr><td>Splitter/Cell</td><td>흡음재 분할 유로로 주로 중·고주파 소음 저감</td></tr><tr><td>공명형</td><td>공명기 또는 측분기 이용, 특정 저주파 대역</td></tr><tr><td>공동형</td><td>확대 공동의 반사·간섭 이용, 대상 주파수 설계</td></tr><tr><td class="marked">흡음 <mark>Chamber</mark></td><td>큰 체임버 내 흡음 및 방향전환</td></tr><tr><td>흡음 Duct</td><td>덕트 내면 흡음재, 길이에 따른 감쇠</td></tr></table></div>
 <h3>4. 소음 산정 및 선정</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p175-10" width="332" height="58" loading="lazy" alt="수식" style="--crop-width:165.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p175-10"><span class="math-text">\[L_{\mathrm{sum}}=10\log_{10}\left(\sum_i10^{L_i/10}\right)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p175-10" width="332" height="58" loading="lazy" alt="수식" style="--crop-width:165.3px"><figcaption>수식</figcaption></figure></div>
 <p>Li: 독립 소음원의 음압/음향파워 레벨(dB, 동일 기준)</p></section><section class="source-section" data-page="176"><p>Lsum: 합성 레벨. 단순 산술합 금지.</p>
 <p class="bullet">• 주파수대별 송풍기 음향파워→덕트·엘보·소음기 감쇠 및 재생소음→취출구→실내 NC/NR 목표 검토.</p>
 <p class="bullet">• 소음기 삽입손실(Insertion Loss)뿐 아니라 압력손실·자체 발생소음·필터/흡음재 위생 및 정비성 확인. [S,A]</p>
@@ -192,9 +192,9 @@
 <p>VAV(Variable Air Volume)는 급기온도를 기본적으로 일정하게 유지하면서 실내 현열부하 변동에 따라 각 <mark>Zone</mark>의 급기풍량을 변화시키는 방식임. 대규모 사무실·점포·내주부 등에 적합.</p>
 <h3>2. 계통 및 에너지절약</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p179-11" width="979" height="244" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:489.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p179-12" width="234" height="41" loading="lazy" alt="수식" style="--crop-width:116.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p179-12"><span class="math-text">\[\dot Q_s=\rho c_p\dot V(T_r-T_s)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p179-12" width="234" height="41" loading="lazy" alt="수식" style="--crop-width:116.7px"><figcaption>수식</figcaption></figure></div>
 <p>Qs: kW, ρ: kg/m³, cp: kJ/(kg·K), V: m ³/s, Tr/Ts: 실내·급기온도(℃).</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p179-13" width="329" height="36" loading="lazy" alt="수식" style="--crop-width:164.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p179-13"><span class="math-text">\[\dot V\propto N,\quad\Delta p\propto N^2,\quad P\propto N^3\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p179-13" width="329" height="36" loading="lazy" alt="수식" style="--crop-width:164.0px"><figcaption>수식</figcaption></figure></div>
 <p>동일 팬의 상사조건. 속도 80%에서 이상 축<mark>동력</mark> 51.2%이나 실제는 고정정압·효율 고려.</p>
 <h3>3. 장단점</h3>
 <div class="table-wrap"><table><tr><th scope="col">장점</th><th scope="col">단점</th></tr><tr><td>Zone별 제어, 부하변화·칸막이 대응</td><td>VAV 장치·제어 초기비, 소음</td></tr><tr><td>부분부하 송풍동력 절감, 외기 냉방 가능</td><td>최소풍량에서 환기·확산 성능 저하</td></tr><tr><td>다양한 Zone 부하를 단일 AHU로 대응</td><td>온도·습도·재열·급환기 연동 필요</td></tr></table></div>
@@ -252,9 +252,9 @@
 <p class="bullet">• 장점: 냉수에 의한 현열 반송, 외기 중심의 작은 덕트 및 AHU, 기계실·샤프트·층고 축소 가능, 저소음·말단 정비 단순.</p>
 <p class="bullet">• 단점: 잠열 별도 처리, 고습 시 결로, 자연형 용량 제한<mark>·설비형</mark> <mark>노즐</mark> 압손, 수배관 누수, 제습 제어 추가.</p>
 <h3>4. 고온다습 지역 설계</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p183-16" width="317" height="41" loading="lazy" alt="수식" style="--crop-width:158.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p183-16"><span class="math-text">\[\dot Q_s=\dot m_w c_{p,w}(T_{w,r}-T_{w,s})\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p183-16" width="317" height="41" loading="lazy" alt="수식" style="--crop-width:158.0px"><figcaption>수식</figcaption></figure></div>
 <p>Qs: kW, mw: kg/s, cp,w: kJ/(kg·K), T: ℃.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p183-17" width="298" height="31" loading="lazy" alt="수식" style="--crop-width:148.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p183-17"><span class="math-text">\[T_{\mathrm{surface}}&gt;T_{dp}+\Delta T_{\mathrm{margin}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p183-17" width="298" height="31" loading="lazy" alt="수식" style="--crop-width:148.3px"><figcaption>수식</figcaption></figure></div>
 <p>Ts: 코일/배관 표면온도 Tdp: 실내 노점, 여유온도는 설계조건. DOAS로 외기·실내 잠열 처리, 빔은 건코일 운전.</p>
 <p class="bullet">• 저온 냉수(외기조화기 제습용)와 고온 냉수(칠드빔 현열용) 분리 또는 혼합·열교환 계통. 노점 센서·혼합밸브·차단 및 기밀·차압 관리. [D]</p></section><section class="source-section" data-page="184"><h3>5. 기술사 차별점 포인트</h3>
 <p>칠드빔 표면온도가 실내 노점보다 낮으면 결로가 발생하므로, 외기전담장치의 제습성능과 연계하여 공급 냉수온도 를 제어함.</p>
@@ -271,12 +271,12 @@
 <h3>1. 개요</h3>
 <p>저온공조는 일반 급기온도 약 13~14℃보다 낮은 공기를 공급하여 동일 현열부하에서 송풍량을 줄이는 방식임. 냉수 대온도차는 동일 열량에서 냉수 유량을 줄이는 별도의 반송 절약수단이며 병용 가능.</p>
 <h3>2. 원리</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p185-18" width="379" height="55" loading="lazy" alt="수식" style="--crop-width:189.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p185-18"><span class="math-text">\[\dot V=\frac{\dot Q_s}{\rho c_p(T_r-T_s)},\quad\dot m_w=\frac{\dot Q_w}{c_{p,w}\Delta T_w}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p185-18" width="379" height="55" loading="lazy" alt="수식" style="--crop-width:189.0px"><figcaption>수식</figcaption></figure></div>
 <p>V: m ³/s, Qs/Qw: kW, mw: kg/s, ρ: kg/m³, cp: kJ/(kg·K), <mark>ΔT:</mark> K.</p>
 <p class="bullet">• 실내 26℃에서 14℃→8℃ 급기 시 동일 현열 기준 풍량비 12/18=0.667. 최소환기와 잠열은 별도 검토.</p>
 <p><mark>저온</mark> <mark>열원 </mark>냉각감습 코일 <mark>단열</mark> 급기덕트 <mark>혼합취출·</mark>실내</p>
 <p>현열 동일, 실내 26℃</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p185-19" width="562" height="27" loading="lazy" alt="수식" style="--crop-width:280.7px"><figcaption>수식</figcaption></figure>
+
 <p>14℃ 급기 100%</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p185-20" width="375" height="27" loading="lazy" alt="그림·기호" style="--crop-width:187.3px"><figcaption>그림·기호</figcaption></figure>
 <p>8℃ 급기 66.7%</p>
@@ -316,13 +316,13 @@
 <p class="bullet">• HEPA/ULPA는 실제 지정 등급 및 MPPS 시험조건 기준. 교재의 0.1μm 99.9995% 및 누설 5개 판정 예시는 제 품/과거 시방의 조건이며 일률 적용하지 않음.</p>
 <p class="bullet">• 필터차압·풍량/풍속·설치 누설(Scanning)·입자농도·차압·온습도 정기검증. HEPA 교체는 최종 허용압손·누설·성 능 및 시방 기준.</p>
 <h3>6. 청정도 분류</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p188-23" width="217" height="39" loading="lazy" alt="수식" style="--crop-width:108.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p188-23"><span class="math-text">\[C_n=10^N\left(\frac{0.1}{D}\right)^{2.08}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p188-23" width="217" height="39" loading="lazy" alt="수식" style="--crop-width:108.3px"><figcaption>수식</figcaption></figure></div>
 <p>Cn: 농도(개/m<sup>3</sup> )</p>
 <p>N: ISO Class D: 입경(μm). 적용 가능한 입경·등급의 지정 범위에서 사용.</p>
 <div class="table-wrap"><table><tr><th scope="col">ISO Class</th><th scope="col">0.1μm 이상(교재 표)</th><th scope="col"><mark>0.5μm</mark> 이상</th></tr><tr><td>1</td><td>10</td><td>—</td></tr><tr><td>2</td><td>100</td><td>4</td></tr><tr><td>3</td><td>1,000</td><td>35</td></tr><tr><td>4</td><td>10,000</td><td>352</td></tr><tr><td>5</td><td>100,000</td><td>3,520</td></tr><tr><td>6</td><td>1,000,000</td><td>35,200</td></tr><tr><td>7</td><td>—</td><td>352,000</td></tr><tr><td>8</td><td>—</td><td>3,520,000</td></tr><tr><td>9</td><td>—</td><td>35,200,000</td></tr></table></div>
 <p>교재 p.282 표의 대표값. 실제 인증은 ISO 14644-1:2015의 지정 입경·분류조건·시료수와 표의 제한사항 적용. FED-STD-209E Class는 종전 기준으로 구분. [I,C]</p>
 <h3>7. 항온항습·안정운전·부속설비</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p188-24" width="144" height="50" loading="lazy" alt="수식" style="--crop-width:72.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p188-24"><span class="math-text">\[ACH=\frac{\dot V_h}{V_{\mathrm{room}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p188-24" width="144" height="50" loading="lazy" alt="수식" style="--crop-width:72.0px"><figcaption>수식</figcaption></figure></div>
 <p>ACH: 회/h, Vh: m ³/h, Vroom: m³. 순환횟수와 외기환기횟수를 구분. 교재의 온도허용차 ±2/±1/±0.5/±0.25℃ 에 15/30/60/120회/h는 동일 부하 조건의 예시이며 ISO Class별 필수 풍량이 아님.</p>
 <p class="bullet">• 가공오차 감소·품질·수율·원가 개선, 청정도 유지. 온습도·기기발열·공정별 목표조건을 설계.</p>
 <p class="bullet">• UPS는 제어·핵심 장비, 예비 열원/AHU·펌프·전원 계통 분리 및 고장 시 시퀀스.</p>
@@ -350,7 +350,7 @@
 <p>2차측 압력구역 분리</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p190-25" width="936" height="254" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:467.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <div class="table-wrap"><table><tr><th scope="col">문제</th><th scope="col">대책</th></tr><tr><td>정수압·기기 내압</td><td>저·중·고층 <mark>압력조닝,</mark> 중간 기계실·열교환기로 수계 분리, 기기 내압 검토</td></tr><tr><td>풍압·침기·연돌효과</td><td>이중문·회전문·방풍실·기밀, 층간구획, 로비 압력·출입문 제어</td></tr><tr><td>배관변위</td><td>열팽창·층간변위·크리프/수축·풍·지진 대응, Loop·가요이음·Anchor/Guide</td></tr><tr><td>반송동력·층고</td><td>공기-수/수방식, 대온도차·VAV/VWV, 샤프트·플리넘 최적화</td></tr></table></div>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p190-26" width="324" height="30" loading="lazy" alt="수식" style="--crop-width:161.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p190-26"><span class="math-text">\[\Delta p=\rho gh,\qquad\Delta L=\alpha L\Delta T\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p190-26" width="324" height="30" loading="lazy" alt="수식" style="--crop-width:161.7px"><figcaption>수식</figcaption></figure></div>
 <p>Δp: Pa, ρ: kg/m³, g: m/s², h: m. ΔL: m, α: 1/K, L: m, ΔT: K. 100m 물높이의 정수압 약 0.98MPa. 밀폐 순환양 정과 정수압은 구분.</p>
 <h3>4. 공조계획</h3>
 <p class="bullet">• 외주부 Perimeter 공조·FCU·복사패널, 내주부 전공기·외기냉방, 층별 AHU 및 바닥취출 검토.</p>
@@ -377,7 +377,7 @@
 <p class="bullet">• 교재 실간 차압: 각각 <mark>2.5Pa</mark> 이상의 압력차(오염측 기준 음압), 차압<mark>표시</mark>기 <mark>0.1Pa</mark> <mark>표시.</mark> 문 개폐·기밀·압력제어 안정성 검토.</p>
 <h3>3. 공조설비 계획</h3>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">교재 설계기준 및 고려</th></tr><tr><td>방식</td><td>별도 급·<mark>배기</mark>계통, 24h 운전, <mark>전외기,</mark> 재순환 배제, 급배기 연동 및 역류 방지</td></tr><tr><td>급기</td><td>최소 6회/h, 12회/h 이상 권장, 급기 HEPA 미설치 시 <mark>역류방지</mark>댐퍼</td></tr><tr><td>배기</td><td>HEPA 후 전량 외부배출, 실별 배기덕트, 말단팬·예비팬 자동절환, UPS/비상발전기</td></tr><tr><td>배출구</td><td>교재 예: 반경 8m 이내 외기 인입구 배제, 지상 2m 이상. 실제 배출구 확산·재유입 및 최신 시설기준 확인</td></tr><tr><td>HEPA 유닛</td><td>PAO 누설 Scan·소독·밀폐 가능 구조, 교재 투과율 <mark>0.01%</mark> <mark>미만</mark></td></tr><tr><td>병실</td><td>교재 소음 50dB(A) 이하, 환자 머리 근처 배기 및 실별 급·배기 제어</td></tr></table></div>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p192-28" width="368" height="48" loading="lazy" alt="수식" style="--crop-width:183.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p192-28"><span class="math-text">\[ACH=\frac{\dot V_h}{V},\qquad\dot V_E-\dot V_S=\dot V_{\mathrm{infil}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p192-28" width="368" height="48" loading="lazy" alt="수식" style="--crop-width:183.7px"><figcaption>수식</figcaption></figure></div>
 <p>ACH: 회/h, Vh: m ³/h, V: m³. VE/VS: 배기/급기량(m³/h), 침입공기는 압력차·기밀에 의해 결정. 단순 풍량차만 으로 차압을 보장하지 않음.</p>
 <h3>4. 성능검증 및 안전</h3>
 <p class="bullet">• 차압센서·경보·간호스테이션 감시, 기밀·문 인터록, 급·배기 고장/정전/복전 시퀀스, 필터 교체 시 오염 방지.</p>
@@ -427,9 +427,9 @@
 <p>대향류 직교류 밀폐식 증발형</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p196-29" width="917" height="182" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:458.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <p>공기 ↑ / 물 ↓ 공기 → / 물 ↓ 공기 ↑ / 물 ↓ 냉각수(주황) · 공기(청색) · 충진재 또는 밀폐 코일(중앙)</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p196-31" width="452" height="30" loading="lazy" alt="수식" style="--crop-width:226.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p196-31"><span class="math-text">\[R=T_{w,i}-T_{w,o},\qquad A=T_{w,o}-T_{wb,i}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p196-31" width="452" height="30" loading="lazy" alt="수식" style="--crop-width:226.0px"><figcaption>수식</figcaption></figure></div>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p196-30" width="1022" height="243" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p196-32" width="422" height="40" loading="lazy" alt="수식" style="--crop-width:210.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p196-32"><span class="math-text">\[\eta_{\mathrm{CT}}=\frac{R}{R+A}\times100,\qquad Q=\dot m_w c_pR\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p196-32" width="422" height="40" loading="lazy" alt="수식" style="--crop-width:210.7px"><figcaption>수식</figcaption></figure></div>
 <p>ηCT: 온도 기준 냉각효율(%), Q: kW, mw: kg/s, cp: kJ/(kg·K).</p>
 <p class="bullet">• Range는 부하와 물 유량에 의해 결정. Approach는 같은 부하·유량·외기에서 탑의 열성능/크기에 따라 달라짐. 낮은 습구온도가 유리. [CT]</p>
 <p class="bullet">• 교재 공칭조건: 외기 습구 27℃, 입/출구 수온 37/<mark>32℃,</mark> <mark>13L/min.</mark> 1<mark>CRT</mark>≈(13/60)×4.19×5=<mark>4.54kW.</mark> 냉동능 력 1USRT≈3.517kW와 구분.</p>
@@ -488,9 +488,9 @@
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col"><mark>고정</mark>식(판형)</th><th scope="col"><mark>회전식(</mark>Rotor)</th></tr><tr><td>열교환</td><td>분리된 유로·투습막 등으로 현열/잠열 교환</td><td>허니컴 로터 회전에 의한 축열·수분 이동</td></tr><tr><td>특징</td><td>가동부 적음, 낮은 교차누설 가능, 덕트 배치 고려</td><td>대풍량·콤팩트 가능, 구동·Seal·Purge 및 오 염 이행</td></tr><tr><td>유의</td><td>결로·동결·압손, 기밀</td><td>회전수·압력차·Carryover·누설</td></tr></table></div>
 <p class="bullet">• 구성: 급기/배기팬·열교환소자·필터·댐퍼·제어. 필터는 입자·가스 종류 및 성능에 맞게 선정하며 오염이행을 필터 만으로 완전히 제거한다고 보지 않음.</p>
 <h3>3. 효율 및 회수열량</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-35" width="223" height="44" loading="lazy" alt="수식" style="--crop-width:111.3px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-36" width="238" height="48" loading="lazy" alt="수식" style="--crop-width:118.3px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-37" width="253" height="38" loading="lazy" alt="수식" style="--crop-width:126.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p201-35"><span class="math-text">\[\eta_t=\frac{t_{SA}-t_{OA}}{t_{RA}-t_{OA}}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-35" width="223" height="44" loading="lazy" alt="수식" style="--crop-width:111.3px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p201-36"><span class="math-text">\[\eta_h=\frac{h_{SA}-h_{OA}}{h_{RA}-h_{OA}}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-36" width="238" height="48" loading="lazy" alt="수식" style="--crop-width:118.3px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p201-37"><span class="math-text">\[\dot Q_r=\dot m_{da}|h_{SA}-h_{OA}|\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-37" width="253" height="38" loading="lazy" alt="수식" style="--crop-width:126.0px"><figcaption>수식</figcaption></figure></div>
 <p>OA: 외기, SA: 열회수 후 급기, RA: 실내 환기, EA: 배기. t: ℃, h: kJ/kgDA, mda: kgDA/s, Qr: kW. 위 식은 급기측 온도<mark>/엔탈피</mark> <mark>회수비,</mark> 동일유량·누설 없는 단순조건. 불균형 유량 및 EATR(배기이행률)·OACF·동결은 별도 반 영. [E]</p>
 <p class="bullet">• 난방: 저온·저엔탈피 외기 상승, 냉방: 고온·고엔탈피 외기 감소. 중간기 외기냉방 시 Bypass/회전수제어.</p>
 <p class="bullet">• 연료절감량은 회수열량×가동시간/(열원효율×연료발열량), 보조 팬·펌프동력을 차감하여 순절감 평가.</p>
@@ -500,7 +500,7 @@
 <p>소각로 폐열 폐열보일러로 증기·온수, 발전·지역난방·공정열</p>
 <h3>5. 폐열회수형 환기 성능(교재 기준)</h3>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">교재 p.308 수치</th></tr><tr><td>유효환기량</td><td>표시용량의 <mark>90%</mark> 이상</td></tr><tr><td>유효전열교환효율</td><td>냉방 45% 이상, 난방 <mark>70%</mark> 이상</td></tr><tr><td>에너지계수(<mark>COE)</mark></td><td>냉방 8 이상, 난방 15 이상</td></tr><tr><td>소음/결로</td><td>창문형 40dB 이하, 결로 발생 없음</td></tr></table></div>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p202-38" width="288" height="50" loading="lazy" alt="수식" style="--crop-width:143.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p202-38"><span class="math-text">\[COE=\frac{\rho_{da}\dot V_{SA}\eta_{h,e}|h_{OA}-h_{RA}|}{W}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p202-38" width="288" height="50" loading="lazy" alt="수식" style="--crop-width:143.7px"><figcaption>수식</figcaption></figure></div>
 <p>ρda: 건공기 기준 밀도(kgDA/m³), VSA: m ³/s, ηh,e: 유효효율 소수, W: 정격전력(kW). 교재 %값 대입 시 100 으로 나눔. 위 수치의 최신 고효율인증·KS <mark>적용판</mark> 전체는 미대조로 교재 기준 표시.</p>
 <h3>6. 기술사 차별점 포인트</h3>
 <p>열교환 효율뿐 아니라 배기이행률·팬 추가동력 및 외기냉방 시간을 반영한 순 연간 절감량으로 평가함.</p>
@@ -554,7 +554,7 @@
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">종류 및 특징</th></tr><tr><td>원심형 후향/익형</td><td>Turbo·Airfoil·Limit Load, 중고정압·고효율, 동력특성 및 안정 운전영역 확인</td></tr><tr><td>원심형 전향(다익)</td><td>Sirocco, 저속·콤팩트, 저중압, 과풍량 시 동력 증가</td></tr><tr><td>원심형 방사</td><td>Radial, 분진·이송용, 내마모·오염 대응</td></tr><tr><td>원심형 관류형</td><td>Tubular centrifugal, 관형 케이싱·축방향 유입/토출</td></tr><tr><td>축류형</td><td>Propeller(대풍량·저정압), Tube Axial(관형), Vane Axial(안내익으로 압력회복)</td></tr><tr><td>사류형</td><td>Mixed Flow, 원심·축류 중간 형상, 중압·대풍량</td></tr><tr><td>횡류형</td><td>Cross Flow, 긴 원통 회전차, 균일 폭방향 토출, 소형기기</td></tr></table></div>
 <p class="bullet">• 교재 형식별 풍량·정압·효율표는 장비 규격별 예시이며 실제 선정은 제조사 곡선/시험자료 사용. 교재 <mark>팬번호:</mark> 원 심형 D(mm)/150, 축류형 D(mm)/100(제조사 호칭 확인).</p>
 <h3>4. 성능 및 선정</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p206-42" width="461" height="50" loading="lazy" alt="수식" style="--crop-width:230.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p206-42"><span class="math-text">\[P=\frac{\dot V\Delta p}{\eta},\quad\dot V\propto N,\quad\Delta p\propto N^2,\quad P\propto N^3\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p206-42" width="461" height="50" loading="lazy" alt="수식" style="--crop-width:230.3px"><figcaption>수식</figcaption></figure></div>
 <p>P: W, V: m ³/s, Δp: Pa, η: 팬효율(동일 압력정의 적용), N: 회전수. <mark>상사법칙</mark>은 동일 팬·밀도 및 상사 운전조건.</p>
 <p class="bullet">• 설계풍량·정압/전압, 시스템곡선과 팬곡선 교점, 공기밀도·온도·분진, 효율·소음·크기·최소풍량 및 모터 정격·정비 공간 검토. [F]</p></section><section class="source-section" data-page="207"><h3>5. 기술사 차별점 포인트</h3>
 <p>팬 선정 시 정격점뿐 아니라 부분부하에서의 효율·소음·안정영역과 실제 시스템 저항을 검토함.</p>
@@ -575,7 +575,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p208-43" width="795" height="208" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:397.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <p>Q</p>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">직렬</th><th scope="col">병렬</th></tr><tr><td>합성</td><td>동일 유량의 양정 합</td><td>동일 양정의 유량 합</td></tr><tr><td>동일 펌프 2대</td><td>HΣ(Q)=2H(Q)</td><td>QΣ(H)=2Q(H)</td></tr><tr><td>실제 특성</td><td>단독 대비 양정 증가, 2배 미만일 수 있음</td><td>단독 대비 유량 증가, 2배 미만일 수 있음</td></tr><tr><td>적용</td><td>고양정·긴 배관</td><td>부하변동·대용량·예비운전</td></tr></table></div>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p208-44" width="519" height="31" loading="lazy" alt="수식" style="--crop-width:259.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p208-44"><span class="math-text">\[H_s=H_1(Q)+H_2(Q),\qquad Q_p=Q_1(H)+Q_2(H)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p208-44" width="519" height="31" loading="lazy" alt="수식" style="--crop-width:259.3px"><figcaption>수식</figcaption></figure></div>
 <p>Q: 유량 (m<sup>3</sup> /s) H: 양정(m). 관로 Hsys=Hstatic+KQ<sup>2</sup> (난류 근사).</p>
 <h3>3. 서로 다른 성능 펌프의 유의사항</h3>
 <p class="bullet">• 직렬: 동일 유량에서 양정 합산. 후단 펌프의 흡입/케이싱 내압 및 운전범위 검토.</p>
@@ -597,14 +597,14 @@
 <p>필요 유량·양정·유체특성에 맞춰 펌프 형식, 회전수, 관경, <mark>동력</mark> 및 흡입조건을 선정함.</p>
 <h3>2. 선정 순서</h3>
 <p class="bullet">• 부하 및 열매체 온도차 → 유량 → 최불리 회로 양정 → 형식·구경 → 동력·<mark>BEP</mark> → NPSH·제어·내압.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-47" width="526" height="46" loading="lazy" alt="수식" style="--crop-width:263.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p210-47"><span class="math-text">\[Q=\frac{q}{\rho c_p\Delta T},\quad H=H_{\mathrm{static}}+\sum h_f+\sum h_m+\sum h_e\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-47" width="526" height="46" loading="lazy" alt="수식" style="--crop-width:263.0px"><figcaption>수식</figcaption></figure></div>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p210-45" width="1022" height="243" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-48" width="442" height="50" loading="lazy" alt="수식" style="--crop-width:220.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p210-48"><span class="math-text">\[D=\sqrt{\frac{4Q}{\pi V}},\quad P_h=\rho gQH,\quad P_{\mathrm{shaft}}=\frac{P_h}{\eta_p}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-48" width="442" height="50" loading="lazy" alt="수식" style="--crop-width:220.7px"><figcaption>수식</figcaption></figure></div>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p210-46" width="1022" height="368" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <p class="bullet">• 교재: 양수량 누수 여유 2~15%, 관내 유속 1.5~3m/s 예시. 실제 설계에서 근거 없이 여유 중복 가산하지 않음.</p>
 <h3>3. <mark>상사법칙</mark></h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-49" width="355" height="44" loading="lazy" alt="수식" style="--crop-width:177.3px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-50" width="172" height="43" loading="lazy" alt="수식" style="--crop-width:85.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p210-49"><span class="math-text">\[\frac{Q_2}{Q_1}=\frac{N_2}{N_1}\left(\frac{D_2}{D_1}\right)^3,\quad\frac{H_2}{H_1}=\left(\frac{N_2}{N_1}\right)^2\left(\frac{D_2}{D_1}\right)^2\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-49" width="355" height="44" loading="lazy" alt="수식" style="--crop-width:177.3px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p210-50"><span class="math-text">\[\frac{P_2}{P_1}=\left(\frac{N_2}{N_1}\right)^3\left(\frac{D_2}{D_1}\right)^5\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-50" width="172" height="43" loading="lazy" alt="수식" style="--crop-width:85.7px"><figcaption>수식</figcaption></figure></div>
 <p>기하학적으로 상사인 펌프, 동일 유체·효율 가정. 동일 케이싱 임펠러 트리밍은 제조사 곡선 적용(위 직경 법칙과 구 분).</p></section><section class="source-section" data-page="211"><figure class="study-figure original-block figure"><img class="original-figure" data-crop="p211-51" width="741" height="251" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:370.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <p>H</p>
 <p>효율-Q</p>
@@ -636,7 +636,7 @@
 <div class="table-wrap"><table><tr><th scope="col">원리</th><th scope="col">특징</th></tr><tr><td>관성충돌</td><td>큰 입자·높은 속도에서 관성으로 섬유 충돌</td></tr><tr><td>확산</td><td>미세입자 Brown 운동, 작은 입경·낮은 속도에서 유리</td></tr><tr><td>차단</td><td>유선을 따라가다가 입자 반경만큼 섬유에 접근하여 포집</td></tr><tr><td>중력</td><td>큰 입자 침강, 낮은 속도에서 유리</td></tr><tr><td>정전기</td><td>전하 및 전기적 인력. 전하 감소에 따른 성능 변화 고려</td></tr></table></div>
 <p>MPPS는 확산과 관성·차단 효과가 상대적으로 약한 중간 입경에서 나타남. 정전기의 효율을 일률적으로 최저라고 단 정하지 않음.</p>
 <h3>4. 성능과 시험</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p212-55" width="269" height="28" loading="lazy" alt="수식" style="--crop-width:134.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p212-55"><span class="math-text">\[\eta=(1-C_2/C_1)\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p212-55" width="269" height="28" loading="lazy" alt="수식" style="--crop-width:134.0px"><figcaption>수식</figcaption></figure></div>
 <p>C1/C2: 동일 입경·기준으로 측정한 입구/출구 농도. η: %.</p>
 <p>시험 특징</p></section><section class="source-section" data-page="213"><p><mark>질량</mark>법 시험분진 질량 포집률, 조대입자</p>
 <p><mark>비색법 </mark>여과지 착색·불투명도 비교, 과거 NBS</p>
@@ -663,7 +663,7 @@
 <p>DB</p>
 <div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">종류</th><th scope="col">특징</th></tr><tr><td><mark>수분무</mark></td><td>원심·초음파·노즐</td><td>미세수적 <mark>증발,</mark> 단열가습·냉각. 수질·비산 관 리</td></tr><tr><td class="marked"><mark>증기발생</mark></td><td>전열팬·전극·적외선</td><td>물 가열로 증기 발생. 정밀제어, 전력·스케일</td></tr><tr><td class="marked"><mark>증기공급</mark></td><td>과열증기·직접분사</td><td>증기 공급원 이용, 응축·흡수거리 검토</td></tr><tr><td>증발식</td><td>회전·모세관·적하</td><td>젖은 매체에 공기 통과, 포화 접근, 세척</td></tr><tr><td class="marked"><mark>Air</mark> <mark>Washer</mark></td><td>체임버 내 분무</td><td>물온도≈습구온도이면 단열가습 근사</td></tr></table></div>
 <h3>3. 성능 및 가습량</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p214-57" width="484" height="50" loading="lazy" alt="수식" style="--crop-width:241.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p214-57"><span class="math-text">\[G_w=\dot m_{da}(x_2-x_1),\qquad\eta_h=\frac{G_{\mathrm{evap}}}{G_{\mathrm{spray}}}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p214-57" width="484" height="50" loading="lazy" alt="수식" style="--crop-width:241.7px"><figcaption>수식</figcaption></figure></div>
 <p>Gw: kg/h, mda: kgDA/h, x: kg/kgDA, ηh: %. 증기분사 <mark>가습효율</mark>은 거의 100% 가능하나 에너지효율과 동일 하지 않음.</p>
 <p class="bullet">• 수분무/기화: 온도↓, x↑, h≈일정(단열·물 엔탈피 무시). 증기분사: x↑, h↑, 건구온도 거의 일정하거나 소폭 변화.</p>
 <h3>4. 선정 및 위생</h3>
@@ -691,9 +691,9 @@
 <div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리 및 특징</th></tr><tr><td><mark>냉각식</mark></td><td>노점 이하 냉각·응축. 일반 공조, 과냉·재열과 저온 착상 고려</td></tr><tr><td><mark>압축식</mark></td><td>압축 후 냉각하여 수분 응축·제거. 압축공기 설비에 적합, 동력 큼</td></tr><tr><td><mark>흡수식</mark></td><td>LiCl 등 액체 흡습제 수증기압차 이용, 대풍량 적용 가능, 비산·부식</td></tr><tr><td><mark>흡착식</mark></td><td>실리카겔·제올라이트·활성알루미나, 2탑/다탑/회전로터. 저노점, 재생열·압손</td></tr></table></div>
 <p>교재 고체 재생 150~200℃는 특정 흡착제 예시(저온재생 제품도 존재).</p>
 <h3>4. 습공기선도 및 제습효율</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p216-59" width="229" height="46" loading="lazy" alt="수식" style="--crop-width:114.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p216-59"><span class="math-text">\[\eta_d=\frac{(x_1-x_2)r}{h_1-h_2}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p216-59" width="229" height="46" loading="lazy" alt="수식" style="--crop-width:114.0px"><figcaption>수식</figcaption></figure></div>
 <p>교재 냉각감습 과정의 잠열/전열 비<mark>(</mark>%), x: kg/kgDA, h: kJ/kgDA, r: kJ/kg. 장치의 전력 효율이 아니며 재열 포함 시 경계 주의.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p216-60" width="224" height="31" loading="lazy" alt="수식" style="--crop-width:111.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p216-60"><span class="math-text">\[G_w=\dot m_{da}(x_1-x_2)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p216-60" width="224" height="31" loading="lazy" alt="수식" style="--crop-width:111.7px"><figcaption>수식</figcaption></figure></div>
 <p>Gw: 제거 수분량(kg/h), mda: kgDA/h. 냉각감습 후 재열은 x 일정, 건구온도 증가. 냉각식 제습기 응축열 회수 재열 가능. [D]</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>목표 노점과 부분부하 잠열처리 능력을 기준으로 냉각·데시칸트 제습 및 재열 에너지를 비교함.</p>
@@ -721,7 +721,7 @@
 <p>교재 소풍량/대풍량, 고체 재생 150~200℃는 장치별 사례이며 절대적 우열 아님.</p>
 <h3>4. 적용 및 성능</h3>
 <p class="bullet">• 지하공간: 저온에서도 노점 저감·곰팡이 예방. 아이스링크: 안개·결로. 냉동창고: 착상. 슈퍼마켓: 쇼케이스 결로· 제상. 극장: 재실 변동 잠열.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p218-63" width="247" height="31" loading="lazy" alt="수식" style="--crop-width:123.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p218-63"><span class="math-text">\[G_w=\dot m_{da}(x_{\mathrm{in}}-x_{\mathrm{out}})\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p218-63" width="247" height="31" loading="lazy" alt="수식" style="--crop-width:123.3px"><figcaption>수식</figcaption></figure></div>
 <p>kg/h. 냉각식과 비교할 때 재생열·팬·펌프·후냉각 포함 에너지 경계 일치. 폐열·태양열 이용 가능. [D]</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>폐열 재생 가능성뿐 아니라 로터 누설·후냉각·반송동력을 포함한 연간 에너지로 선정함.</p></section><section class="source-section" data-page="219"><h3>6. 기출 빈도 및 출제 유형</h3>
@@ -743,9 +743,9 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p220-64" width="961" height="146" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:480.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <div class="table-wrap"><table><tr><th scope="col">배치</th><th scope="col">특징</th></tr><tr><td>간선</td><td>주덕트 분기, 경제적·공간 절약</td></tr><tr><td>개별</td><td>각 <mark>취출구</mark> 독립 경로, 조절 용이·공간 증가</td></tr><tr><td>환상</td><td>말단 연결 루프, 압력 균등화 유리</td></tr></table></div>
 <div class="table-wrap"><table><tr><th scope="col">설계법</th><th scope="col">원리·적용</th></tr><tr><td>등마찰손실법(교재 정압법)</td><td>단위길이 마찰손실 일정, 일반 저속 공조</td></tr><tr><td>정압재취득법</td><td>감속에 따른 동압 감소 중 일부를 정압으로 회수</td></tr><tr><td>등속법</td><td>유속 기준으로 단면 결정, 분진 반송 등</td></tr><tr><td>전압법</td><td>각 경로 <mark>전압손실을</mark> 균등화, 댐퍼 등 조정</td></tr></table></div>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p220-65" width="450" height="47" loading="lazy" alt="수식" style="--crop-width:224.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p220-65"><span class="math-text">\[Q=AV,\quad\Delta p_f=f\frac{L}{D_h}\frac{\rho V^2}{2},\quad\Delta p_m=K\frac{\rho V^2}{2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p220-65" width="450" height="47" loading="lazy" alt="수식" style="--crop-width:224.7px"><figcaption>수식</figcaption></figure></div>
 <p>Q: m³/s, A: m², V: m/s, Δp: Pa. f: Darcy 마찰계수, Dh: 수력직경, K: 국부손실계수.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p220-66" width="365" height="39" loading="lazy" alt="수식" style="--crop-width:182.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p220-66"><span class="math-text">\[p_{s,2}-p_{s,1}=\frac{\rho}{2}(V_1^2-V_2^2)-\Delta p_t\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p220-66" width="365" height="39" loading="lazy" alt="수식" style="--crop-width:182.3px"><figcaption>수식</figcaption></figure></div>
 <p>정압 회수량은 실제 전압손실만큼 감소함.</p>
 <h3>4. 설계 유의사항</h3>
 <p class="bullet">• 교재 종횡비 가급적 4:1 이하, 최대 8:1 이하. 저속 0.8~2Pa/m, 고속 10Pa/m는 설계 예시.</p>
@@ -796,7 +796,7 @@
 <div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징</th></tr><tr><td><mark>자연</mark></td><td><mark>피스톤</mark>효과·자연풍, 짧은 터널 및 교통조건에 따라 가능</td></tr><tr><td>종류식 제트팬</td><td>차도 자체 풍로, 덕트 불필요·경제적, 소음·제연 검토</td></tr><tr><td>종류식 집중배기</td><td>국부/갱구 오염 억제, 흐름 역전 구간 가능</td></tr><tr><td>종류식 집진기</td><td>매연 제거, 가스 제거는 별도; 정비·화재시 성능 검토</td></tr><tr><td>수직갱 송배기</td><td>장대터널, 환기소·굴착비 증가</td></tr><tr><td>반횡류식</td><td>송기 또는 배기 한쪽 덕트, 반대쪽 갱구·차도 이용</td></tr><tr><td>횡류식</td><td>송·배기 양쪽 덕트, 농도 균일·제연 유리, 단면·비용 증가</td></tr></table></div>
 <p>교재 자연 500m 이내, 제트팬 2km 이하 표준, 횡류 2km 이상 표준은 예시이며 현행 의무길이로 단정하지 않음.</p>
 <h3>3. 소요환기량 산정</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p224-70" width="131" height="41" loading="lazy" alt="수식" style="--crop-width:65.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p224-70"><span class="math-text">\[Q=\frac{G}{C_{\mathrm{lim}}-C_o}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p224-70" width="131" height="41" loading="lazy" alt="수식" style="--crop-width:65.3px"><figcaption>수식</figcaption></figure></div>
 <p>G: 오염물 발생량 C: 허용/외기 농도(단위 일치) Q: 체적유량.</p>
 <p class="bullet">• <mark>교통량·</mark>차종·중량·속도·정체, <mark>CO</mark> 및 입자 배출계수, <mark>시정</mark> 투과계수, 벽면·차량 저항, 외기·갱구환경. 화재 제연은 별도 설계 화재·피난·연기 제어 기준 적용.</p>
 <h3>4. 공사 중 환기(교재 기준)</h3>
@@ -815,7 +815,7 @@
 <h3>1. 개요</h3>
 <p>건축물설비기준규칙 제11조와 별표 1의4(자연), 1의5(기계), 1의6(<mark>다중이용</mark>시설)로 환기설비를 규정함. 제11조 대 상 신축·리모델링 공동주택 등은 시간당 0.5회 이상 확보. 30세대 미만 등은 허가권자 권장 대상. [L]</p>
 <h3>2. 기계환기설비(별표1의5)</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p226-71" width="374" height="31" loading="lazy" alt="수식" style="--crop-width:187.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p226-71"><span class="math-text">\[ACH=Q/V,\qquad Q_{\mathrm{design}}=0.5V\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p226-71" width="374" height="31" loading="lazy" alt="수식" style="--crop-width:187.0px"><figcaption>수식</figcaption></figure></div>
 <p>Q: 체적유량 (m<sup>3</sup> /h) V: 체적 (m <sup>3</sup>)</p>
 <p>ACH: 회/h.</p>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">핵심</th></tr><tr><td>풍량·운전</td><td>최소/적정/최대 3단계 이상, 적정 0.5회/h, 24시간 가동 가능</td></tr><tr><td>복수 실</td><td>각 실 요구량 합계 이상. <mark>2026.8.24</mark> 개정: <mark>별도</mark> 환기설비가 설치된 <mark>욕실·화장실</mark>은 <mark>합산</mark> <mark>제외</mark> 가능</td></tr><tr><td>압손·재료</td><td>전 압손 반영, 내구·강도 및 KS 적합</td></tr><tr><td>체계</td><td>급배기 팬/급기팬+배기구/흡입구+배기팬</td></tr><tr><td>필터</td><td>입자·가스 제거·정비성, KS B6141 계수법 <mark>60%</mark> 이상(흡입구+배기팬은 별표1의4 제5 호)</td></tr><tr><td>소음</td><td>KS B6361, 1m 40dB 이하·암소음 보정. 거주공간 외 본체 1m <mark>50dB</mark> 이하 <mark>또는</mark> 실내 중 앙 <mark>높이</mark> 1.0~1.2m 40dB 이하</td></tr><tr><td>교차오염</td><td>흡입·배기구 <mark>1.5m</mark> 이상 이격 또는 방향 <mark>90°</mark> 이상, 화재 안전</td></tr><tr><td>열회수</td><td>KS B6879 유효<mark>환기량</mark> 표시용량 <mark>90%</mark> 이상, 결로 최소화</td></tr><tr><td>기타</td><td>위치·완충장치·철망, 급속환기 병용, 사용 지장 방지, 시방·사용설명서·정비성</td></tr><tr><td>혼합형/중앙관리</td><td>각 설비 환기기준 충족·객관 입증, 중앙관리 <mark>24h</mark> 환기(별도 계통 예외)·통제 기능</td></tr></table></div>
@@ -868,26 +868,26 @@
 <h3>1. 개요</h3>
 <p>발생 오염물질<mark>·현열·수분</mark>의 정상상태 수지로 필요 외기량을 계산하고 법정 최소환기량과 비교하여 결정함. 완전혼합· 정상상태·별도 제거 없음 가정.</p>
 <h3>2. 5가지 산정법</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-74" width="152" height="46" loading="lazy" alt="수식" style="--crop-width:75.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p230-74"><span class="math-text">\[Q_{\mathrm{CO_2}}=\frac{G_{\mathrm{CO_2}}}{C_i-C_o}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-74" width="152" height="46" loading="lazy" alt="수식" style="--crop-width:75.7px"><figcaption>수식</figcaption></figure></div>
 <p>GCO₂: m³/h, C: 체적비(ppm×10⁻).</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-75" width="125" height="45" loading="lazy" alt="수식" style="--crop-width:62.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p230-75"><span class="math-text">\[Q_d=\frac{G_d}{P_i-P_o}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-75" width="125" height="45" loading="lazy" alt="수식" style="--crop-width:62.0px"><figcaption>수식</figcaption></figure></div>
 <p>Gd: 분진 발생량(mg/h)</p>
 <p>P: mg/m<sup>3</sup> . 교재의 CO  발생량 기호설명 오류 정정.</p>
 <p>2</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-76" width="158" height="48" loading="lazy" alt="수식" style="--crop-width:78.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p230-76"><span class="math-text">\[Q_s=\frac{3.6H_s}{\rho c_p(t_i-t_s)}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-76" width="158" height="48" loading="lazy" alt="수식" style="--crop-width:78.7px"><figcaption>수식</figcaption></figure></div>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p230-73" width="1022" height="292" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-77" width="170" height="45" loading="lazy" alt="수식" style="--crop-width:84.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p230-77"><span class="math-text">\[Q_w=\frac{G_w}{\rho_{da}(x_i-x_o)}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-77" width="170" height="45" loading="lazy" alt="수식" style="--crop-width:84.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">Gw : 수분 발생량 [kg/h]</p>
 <p>x: kg/kgDA</p>
 <p class="symbol">ρ<sub>da</sub> : 건공기 밀도 [kgDA/m³]</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-78" width="128" height="46" loading="lazy" alt="수식" style="--crop-width:63.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p230-78"><span class="math-text">\[Q_g=\frac{G_g}{C_i-C_o}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-78" width="128" height="46" loading="lazy" alt="수식" style="--crop-width:63.7px"><figcaption>수식</figcaption></figure></div>
 <p>Gg: m³/h(체적비) 또는 mg/h(질량농도). 모든 Q: m³/h. 분모 양수인 경우에만 외기 희석 가능.</p>
 <h3>3. 거실 환기 및 비정상 수지(기출 보충)</h3>
 <p>확정 인원: Q=Nq , 미확정 인원: Q=A/a ·q (면적 A, 1인 점유면적 ap, 인당 필요량 qp). 법규상 면적·인원 기</p>
 <p>p p p</p>
 <p>준은 용도별 적용.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-79" width="250" height="40" loading="lazy" alt="수식" style="--crop-width:124.3px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-80" width="428" height="41" loading="lazy" alt="수식" style="--crop-width:214.0px"><figcaption>수식</figcaption></figure></section><section class="source-section" data-page="231"><figure class="study-figure original-block figure"><img class="original-figure" data-crop="p231-81" width="1022" height="244" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<div class="equation original-math" data-source-crop="p230-79"><span class="math-text">\[V\frac{dC}{dt}=G+Q(C_o-C)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-79" width="250" height="40" loading="lazy" alt="수식" style="--crop-width:124.3px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p230-80"><span class="math-text">\[C(t)=C_o+\frac{G}{Q}+\left(C_0-C_o-\frac{G}{Q}\right)e^{-Qt/V}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-80" width="428" height="41" loading="lazy" alt="수식" style="--crop-width:214.0px"><figcaption>수식</figcaption></figure></div></section><section class="source-section" data-page="231"><figure class="study-figure original-block figure"><img class="original-figure" data-crop="p231-81" width="1022" height="244" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <h3>4. 참고 기출문제</h3>
 <p class="bullet">• 126회: 1인 CO₂ 발생량 0.03 m³/h, 실내 1,000 ppm, 외기 350 ppm일 때 필요 환기량을 구하시오.</p>
 <p class="bullet">• 129회: 실내 체적 80 m³, 5명, 1인 CO₂ 발생량 0.012 m³/h, 환기횟수 0.5회/h, 초기 800 ppm, 외기 500 ppm에서 1시간 후 농도를 구하시오.</p>
@@ -930,19 +930,19 @@
 <h3>1. 개요</h3>
 <p>흡입부 압력이 부족하거나 계통 유량·압력이 불안정하면 <mark>공동</mark>현상, <mark>서징,</mark> <mark>베이퍼록</mark> 및 수격작용이 발생한다.</p>
 <h3>2. 유효흡입양정(NPSH)</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-84" width="408" height="40" loading="lazy" alt="수식" style="--crop-width:203.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p235-84"><span class="math-text">\[NPSH_a=\frac{p_{s,\mathrm{abs}}-p_v}{\rho g}+(z_s-z_p)-h_{fs}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-84" width="408" height="40" loading="lazy" alt="수식" style="--crop-width:203.7px"><figcaption>수식</figcaption></figure></div>
 <p>개방 흡입수조 기준: p =수면 절대압(Pa), p =액체 포화증기압(Pa), ρ=밀도(kg/m³), g=중력가속도(m/s²), z=표고(m), h =흡입 손실수두(m). 수조 유속은 무시한다.</p>
 <p>fs</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-85" width="198" height="27" loading="lazy" alt="수식" style="--crop-width:98.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p235-85"><span class="math-text">\[NPSH_a&gt;NPSH_r\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-85" width="198" height="27" loading="lazy" alt="수식" style="--crop-width:98.3px"><figcaption>수식</figcaption></figure></div>
 <p><mark>NPSHr</mark>은 제작사 시험값으로, 실제 설계 시 운전범위 전체에서 추가 여유를 확보한다. 교재의 1.3배는 설계 예시이지 일률적인 법정값이 아니다.</p>
 <p>수면-펌프 표고차</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p235-83" width="864" height="130" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:431.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <h3>3. 이상현상과 방지</h3>
 <div class="table-wrap"><table><tr><th scope="col">현상</th><th scope="col">발생<mark>원인·</mark>특징</th><th scope="col">방지대책</th></tr><tr><td>공동현상</td><td>국부 압력＜증기압→기포 발생·붕괴, 소음·침 식·양정 저하</td><td>흡입양정 감소, 흡입관 확대, 손실 감소, 액온· 회전수 저감</td></tr><tr><td>서징</td><td>불안정한 H-Q 특성 및 계통 상호작용→압력· 유량 주기 변동</td><td>안정 운전점, 최소유량 확보, 배관·제어 개선</td></tr><tr><td>베이퍼록</td><td>흡입관 등에 증기가 연속적으로 체류하여 유 동 차단</td><td>흡입압 확보, 액온 저감, 증기 체류부 제거</td></tr><tr><td>수격</td><td>급격한 유속 변화에 의한 압력파</td><td>완폐쇄 밸브, 완만한 기동·정지, 서지탱크 등</td></tr></table></div>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-86" width="133" height="28" loading="lazy" alt="수식" style="--crop-width:66.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p235-86"><span class="math-text">\[\Delta p=\rho a\Delta v\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-86" width="133" height="28" loading="lazy" alt="수식" style="--crop-width:66.3px"><figcaption>수식</figcaption></figure></div>
 <p>a=압력파 전파속도(m/s), Δv=유속 변화(m/s), Δp=압력변화(Pa). 급변 조건의 근사식.</p>
 <h3>4. 공동현상 지표</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-87" width="102" height="38" loading="lazy" alt="수식" style="--crop-width:50.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p235-87"><span class="math-text">\[\sigma=\frac{NPSH}{H}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-87" width="102" height="38" loading="lazy" alt="수식" style="--crop-width:50.3px"><figcaption>수식</figcaption></figure></div>
 <p>Thoma 계수의 일반적인 펌프 표현. H=펌프 양정(m). 임계값은 형식과 시험조건에 따라 다르며 모든 펌프에서 σ＞1 을 요구하지 않는다.</p>
 <p class="bullet">• 흡입배관은 짧고 굴곡을 적게 하며 공기 포켓·편심 레듀서 설치 방향 및 스트레이너 손실을 검토한다.</p>
 <h3>5. 기술사 차별점 포인트</h3>
@@ -983,8 +983,8 @@
 <h3>1. 개요</h3>
 <p>복잡한 덕트망을 등가 계통으로 축약하여 실제 풍량·압력분포 및 송풍기 <mark>운전점</mark>을 산정하고, 전체 비용 최적화에 이 용하는 방법이다.</p>
 <h3>2. 기본 원리</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p239-90" width="173" height="37" loading="lazy" alt="수식" style="--crop-width:86.0px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p239-91" width="173" height="30" loading="lazy" alt="수식" style="--crop-width:86.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p239-90"><span class="math-text">\[\sum Q_{\mathrm{in}}=\sum Q_{\mathrm{out}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p239-90" width="173" height="37" loading="lazy" alt="수식" style="--crop-width:86.0px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p239-91"><span class="math-text">\[\Delta p_{\mathrm{path}}=\Delta p_{\mathrm{fan}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p239-91" width="173" height="30" loading="lazy" alt="수식" style="--crop-width:86.3px"><figcaption>수식</figcaption></figure></div>
 <p>Q=풍량(m³/s), Δp=압력손실(Pa). 분기점 질량보존과 각 병렬 <mark>경로</mark>의 <mark>압력차</mark> 일치를 만족한다. 송풍기 특성곡선과 계통 저항곡선이 만나는 점이 운전점이다.</p>
 <h3>3. 해석 절차</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p239-89" width="983" height="62" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:491.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
@@ -1009,7 +1009,7 @@
 <p>취출구는 조화공기를 실내에 분배하며 기류의 도달거리, 확산, 유인 및 온도차로 거주역 환경을 결정한다.</p>
 <h3>2. 주요 용어</h3>
 <div class="table-wrap"><table><tr><th scope="col">용어</th><th scope="col">의미</th></tr><tr><td>종횡비</td><td>직사각형 취출구 장변/단변</td></tr><tr><td>유효면적</td><td>유량·속도 관계에 사용되는 실효 면적</td></tr><tr><td>도달거리 <mark>Throw</mark></td><td>정해진 말단풍속에 이르는 거리</td></tr><tr><td>확산·강하·상승</td><td>제트 폭 및 냉·온풍의 수직 변위</td></tr><tr><td><mark>유인비</mark></td><td>주변 공기 유입에 따른 혼합유량 비</td></tr></table></div>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p241-93" width="121" height="44" loading="lazy" alt="수식" style="--crop-width:60.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p241-93"><span class="math-text">\[E=\frac{Q_1+Q_2}{Q_1}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p241-93" width="121" height="44" loading="lazy" alt="수식" style="--crop-width:60.0px"><figcaption>수식</figcaption></figure></div>
 <p>Q1=1차 급기량, Q2=유인된 2차 공기량(동일 단위).</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p241-92" width="904" height="202" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:451.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <h3>3. 취출기류 4역</h3>
@@ -1062,9 +1062,9 @@
 <p>Q</p>
 <p>교재의 소비동력 순서는 일반적으로 회전수＜가변피치＜흡입베인＜흡입댐퍼＜토출댐퍼이나, 팬 형식<mark>·운전점·</mark>효율 에 따라 달라진다.</p>
 <h3>3. 상사법칙</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p245-98" width="143" height="44" loading="lazy" alt="수식" style="--crop-width:71.0px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p245-99" width="208" height="45" loading="lazy" alt="수식" style="--crop-width:104.0px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p245-100" width="196" height="43" loading="lazy" alt="수식" style="--crop-width:97.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p245-98"><span class="math-text">\[\frac{Q_2}{Q_1}=\frac{N_2}{N_1}\left(\frac{D_2}{D_1}\right)^3\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p245-98" width="143" height="44" loading="lazy" alt="수식" style="--crop-width:71.0px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p245-99"><span class="math-text">\[\frac{\Delta p_2}{\Delta p_1}=\frac{\rho_2}{\rho_1}\left(\frac{N_2}{N_1}\right)^2\left(\frac{D_2}{D_1}\right)^2\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p245-99" width="208" height="45" loading="lazy" alt="수식" style="--crop-width:104.0px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p245-100"><span class="math-text">\[\frac{P_2}{P_1}=\frac{\rho_2}{\rho_1}\left(\frac{N_2}{N_1}\right)^3\left(\frac{D_2}{D_1}\right)^5\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p245-100" width="196" height="43" loading="lazy" alt="수식" style="--crop-width:97.3px"><figcaption>수식</figcaption></figure></div>
 <p>Q=풍량, N=회전수, D=<mark>직경,</mark> ρ=밀도, Δp=압력, P=동력. 기하학적 상사·효율 <mark>일정</mark> 조건.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p245-97" width="1032" height="262" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:516.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure></section><section class="source-section" data-page="246"><h3>5. 기술사 차별점 포인트</h3>
 <p>VFD 적용 시 정압 설정값 리셋, 최저풍량 및 모터 냉각 한계를 함께 검토한다.</p>
@@ -1082,7 +1082,7 @@
 <p>고속덕트는 풍속을 높여 단면적을 줄이는 대신 마찰손실·소음·누기 및 구조강도 관리가 중요하다.</p>
 <h3>2. 구분 및 설계</h3>
 <p>교재 구분: 풍속 <mark>15m/</mark>s 초과, 정압 <mark>50mmAq</mark> 초과(약 490Pa). 실제 시방의 압력등급은 별도 기준으로 판단한다.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p247-101" width="294" height="47" loading="lazy" alt="수식" style="--crop-width:146.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p247-101"><span class="math-text">\[Q=Av,\qquad\Delta p_f=f\frac{L}{D_h}\frac{\rho v^2}{2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p247-101" width="294" height="47" loading="lazy" alt="수식" style="--crop-width:146.3px"><figcaption>수식</figcaption></figure></div>
 <p>Q=m³/s, A=m², v=m/s, f=<mark>Darcy</mark> 마찰계수, L·Dh=m, ρ=kg/m³.</p>
 <p class="bullet">• 원형 우선, 직사각형 종횡비 8:1 이하(교재 상한 예시).</p>
 <p class="bullet">• 교재 권장 <mark>형상:</mark> 축소각 30° 이하, 확대각 15° 이하, 곡관 반경 1.5D 이상. 각도의 정의 및 손실계수는 실제 피팅 자료 확인.</p>
@@ -1106,7 +1106,7 @@
 <h3>1. 개요</h3>
 <p>열교환기의 오염계수는 열전달면에 스케일·부식물·생물막 등이 쌓여 추가되는 단위면적당 열저항을 나타냄. 오염이 심해지면 열관류율이 낮아져 같은 온도차에서 전달되는 열량이 감소함.</p>
 <h3>2. 오염계수와 열저항</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p248-103" width="148" height="46" loading="lazy" alt="수식" style="--crop-width:73.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p248-103"><span class="math-text">\[\frac{1}{U_f}=\frac{1}{U_c}+R_f\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p248-103" width="148" height="46" loading="lazy" alt="수식" style="--crop-width:73.7px"><figcaption>수식</figcaption></figure></div>
 <p>Uf=오염 후 총괄열전달계수, Uc=청정 상태 계수(W/m²·K), Rf=오염열저항(m²·K/W). 동일 기준 면적을 사용하며 양측 오염은 면적 환산 후 합산한다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p248-102" width="983" height="61" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:491.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <p>오염층 추가 → 전체 열저항 증가 → U 감소</p>
@@ -1145,8 +1145,8 @@
 <h3>4. 가용성(<mark>Tier)</mark></h3>
 <div class="table-wrap"><table><tr><th scope="col">등급</th><th scope="col">핵심 개념</th></tr><tr><td>I</td><td>기본 용량·단일 경로</td></tr><tr><td>II</td><td>예비 용량 구성요소</td></tr><tr><td>III</td><td>동시 유지보수 가능</td></tr><tr><td>IV</td><td>내결함성</td></tr></table></div></section><section class="source-section" data-page="251"><p>Tier는 특정 N+1/2N 숫자나 연간 정지시간만으로 인증되는 것이 아니다. 실제 배치·경로·장애영향을 평가한다.</p>
 <h3>5. 성능지표</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p251-106" width="338" height="47" loading="lazy" alt="수식" style="--crop-width:169.0px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p251-107" width="163" height="46" loading="lazy" alt="수식" style="--crop-width:81.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p251-106"><span class="math-text">\[PUE=\frac{E_{\mathrm{facility}}}{E_{IT}},\qquad DCiE=\frac{1}{PUE}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p251-106" width="338" height="47" loading="lazy" alt="수식" style="--crop-width:169.0px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p251-107"><span class="math-text">\[REF=\frac{E_{\mathrm{renewable}}}{E_{\mathrm{facility}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p251-107" width="163" height="46" loading="lazy" alt="수식" style="--crop-width:81.3px"><figcaption>수식</figcaption></figure></div>
 <p>E=동일 기간·경계의 에너지(kWh). <mark>PUE</mark>는 1에 가까울수록 기반설비 에너지 비중이 낮다.</p>
 <p>ITEEsv: 서버 성능/정격 전력에 관한 지표 ITEUsv: 서버 가동 중 이용률. 지표별 측정 경계 및 평가방법 명시.</p>
 <p class="bullet">• MLC: ASHRAE 90.4에서 사용하는 기계설비 에너지 성능지표. PUE와 산정 목적·경계가 다르므로 해당 판의 계 산 절차 적용.</p>
@@ -1204,8 +1204,8 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p255-109" width="913" height="188" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:456.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <p>입구/출구 <mark>양단</mark> 온도차 입구/출구 양단 온도차</p>
 <h3>2. 관계식</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p255-110" width="194" height="44" loading="lazy" alt="수식" style="--crop-width:97.0px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p255-111" width="162" height="26" loading="lazy" alt="수식" style="--crop-width:80.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p255-110"><span class="math-text">\[\Delta T_{lm}=\frac{\Delta T_1-\Delta T_2}{\ln(\Delta T_1/\Delta T_2)}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p255-110" width="194" height="44" loading="lazy" alt="수식" style="--crop-width:97.0px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p255-111"><span class="math-text">\[Q=UAF\Delta T_{lm}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p255-111" width="162" height="26" loading="lazy" alt="수식" style="--crop-width:80.7px"><figcaption>수식</figcaption></figure></div>
 <p>ΔT1, ΔT2=양 끝 온도차(K), U=W/(m²·K), A=m², F=온도차 보정계수, Q=W.</p>
 <p class="bullet">• 향류: ΔT1=Th,in-Tc,out, ΔT2=Th,out-Tc,in.</p>
 <p class="bullet">• 병류: ΔT1=Th,in-Tc,in, ΔT2=Th,out-Tc,out.</p>
@@ -1232,7 +1232,7 @@
 <p>설계 예시로서 실제 수온·용도·쾌적·법정 환기조건을 반영한다.</p>
 <h3>3. 부하 및 공조계획</h3>
 <p class="bullet">• 수면적·수온·활동도·기류·실내 수증기압차에 따른 증발부하.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p257-112" width="134" height="35" loading="lazy" alt="수식" style="--crop-width:67.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p257-112"><span class="math-text">\[Q_l=\dot m_wh_{fg}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p257-112" width="134" height="35" loading="lazy" alt="수식" style="--crop-width:67.0px"><figcaption>수식</figcaption></figure></div>
 <p>w= 증발량(kg/s), hfg=증발잠열(J/kg), Ql=W.</p>
 <p class="bullet">• 노점온도보다 외피 표면온도를 높게 유지하고 창호에 적절히 송풍.</p>
 <p class="bullet">• 제습기·열회수로 배기열/응축열 활용, 수면 덮개, 변유량·대수제어.</p>
@@ -1254,8 +1254,8 @@
 <p>증발 냉각에 따른 용존고형물 농축, <mark>부식,</mark> <mark>스케일,</mark> 미생물 및 레지오넬라 증식 위험을 관리한다.</p>
 <h3>2. 물수지 및 농축배수</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p259-113" width="895" height="153" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:447.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p259-114" width="173" height="22" loading="lazy" alt="수식" style="--crop-width:86.0px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p259-115" width="318" height="39" loading="lazy" alt="수식" style="--crop-width:158.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p259-114"><span class="math-text">\[M=E+B+D\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p259-114" width="173" height="22" loading="lazy" alt="수식" style="--crop-width:86.0px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p259-115"><span class="math-text">\[C=\frac{M}{B+D},\qquad B=\frac{E}{C-1}-D\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p259-115" width="318" height="39" loading="lazy" alt="수식" style="--crop-width:158.7px"><figcaption>수식</figcaption></figure></div>
 <p>M=보충수, E=증발량, B=Blowdown, D=비산·기타 농축수 손실(동일 유량 단위), C=농축배수. 정상상태·증발수의 용존물질 무시 조건.</p>
 <h3>3. 수질관리</h3>
 <p class="bullet">• 전도도·pH·경도·부식·미생물 등 관리 목표 설정, 자동 농축배수.</p>
@@ -1280,7 +1280,7 @@
 <h3>2. 선정 시 8개 항목</h3>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">주요 검토</th></tr><tr><td>운전 범위</td><td>정격·부분부하·제어</td></tr><tr><td><mark>기체</mark> 성상</td><td>온도·밀도·먼지·미스트·부식</td></tr><tr><td>설치·구동</td><td>기초·진동·소음·전동기</td></tr><tr><td>형식<mark>·경제</mark>성</td><td>원심/축류, 신뢰성·수명비용</td></tr><tr><td><mark>외형</mark></td><td>치수·중량·정비 공간</td></tr><tr><td><mark>저항</mark></td><td>덕트·피팅·필터·코일·댐퍼</td></tr><tr><td><mark>동력</mark></td><td>축동력·효율·모터 여유</td></tr><tr><td><mark>용도</mark></td><td>급기·배기·특수환경</td></tr></table></div>
 <h3>3. 동력 및 운전점</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p261-116" width="136" height="42" loading="lazy" alt="수식" style="--crop-width:67.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p261-116"><span class="math-text">\[P_{\mathrm{shaft}}=\frac{Q\Delta p}{\eta_f}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p261-116" width="136" height="42" loading="lazy" alt="수식" style="--crop-width:67.7px"><figcaption>수식</figcaption></figure></div>
 <p>Q=m³/s, Δp=Pa, ηf=동일 압력기준의 팬 효율, P=W. 모터 입력동력은 구동·모터 효율 추가 반영.</p>
 <p class="bullet">• 운전점은 팬 곡선과 계통곡선의 교점, 최고효율점 부근 선정.</p>
 <p class="bullet">• 필터 말기 저항·밀도 보정·서징 및 가변속 운전범위 확인.</p>
@@ -1341,9 +1341,9 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p267-118" width="796" height="206" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:397.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <p>음압 크기·기동 시 수위변동을 고려한 개념도</p>
 <h3>2. 교재 관계식</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p267-119" width="223" height="42" loading="lazy" alt="수식" style="--crop-width:111.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p267-119"><span class="math-text">\[h=\frac{|P_2-P_1|}{\rho_wg}\times1000\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p267-119" width="223" height="42" loading="lazy" alt="수식" style="--crop-width:111.3px"><figcaption>수식</figcaption></figure></div>
 <p>h=압력차 상당 수주(mm), P2=드레인팬부 압력, P1=배수 개구부 압력(Pa), ρw=물 밀도(kg/m³), g=m/s².</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p267-120" width="373" height="27" loading="lazy" alt="수식" style="--crop-width:186.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p267-120"><span class="math-text">\[L\ge\max(50,1.25h/2)\quad[\mathrm{mm}]\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p267-120" width="373" height="27" loading="lazy" alt="수식" style="--crop-width:186.0px"><figcaption>수식</figcaption></figure></div>
 <p>L은 교재 p.392에 표시된 U자형 트랩의 봉수깊이 치수이다. 실제 모든 트랩의 유효 수봉능력을 위 식 하나로 일반화 하지 않는다.</p>
 <h3>3. 설계 및 설치</h3>
 <p class="bullet">• 음압식(draw-through)·양압식(blow-through)의 수위 변동과 H, L 등 제작사 지정 치수 확인.</p>
@@ -1392,9 +1392,9 @@
 <p class="bullet">• 교재 예시: 면풍속 2~3m/s(2.5m/s 초과 시 비산 방지 검토), 수속 약 1m/s, 냉수 ΔT 약 5℃, 지역냉방·고층건물 8~10℃ 예시. 일률적 규정은 아니다.</p>
 <p class="bullet">• 냉각코일은 제습·응축수 배출·물방울 비산, 가열코일은 동파·팽창 및 증기 응축수 처리 고려.</p>
 <h3>4. <mark>열량</mark> 및 <mark>전열면적</mark></h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p270-122" width="446" height="40" loading="lazy" alt="수식" style="--crop-width:222.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p270-122"><span class="math-text">\[\dot Q=\dot m_a(h_1-h_2)=\dot m_wc_{pw}(T_{wo}-T_{wi})\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p270-122" width="446" height="40" loading="lazy" alt="수식" style="--crop-width:222.3px"><figcaption>수식</figcaption></figure></div>
 <p>a= 건공기 질량유량(kg/s), h=kJ/kgDA, w= 냉수 유량(kg/s), cp=kJ/(kg·K), Q=kW.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p270-123" width="274" height="43" loading="lazy" alt="수식" style="--crop-width:136.3px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p270-123"><span class="math-text">\[A=\frac{Q}{UF\Delta T_{lm}},\qquad N=\frac{A}{A_{\mathrm{row}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p270-123" width="274" height="43" loading="lazy" alt="수식" style="--crop-width:136.3px"><figcaption>수식</figcaption></figure></div>
 <p>건코일 전열면적의 개략식(Q는 W), Arow=1열당 기준 전열면적(m²). 실제 습코일은 <mark>엔탈피차</mark> 해석 및 제작사 선정 자료로 열수·회로를 결정.</p>
 <h3>5. 설치</h3>
 <p>향류에 가까운 배치, 에어벤트·드레인·스트레이너·밸브, 코일 인출 및 세정 공간, 동파방지 제어를 확보한다.</p>
@@ -1508,9 +1508,9 @@
 <h3>1. 개요</h3>
 <p>펌프의 비속도는 최고효율점에서의 회전수·유량·양정을 조합한 지표로, 펌프 임펠러의 형상과 유동 방향을 선정하 는 데 사용함.</p>
 <h3>2. 관계식</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p280-128" width="110" height="50" loading="lazy" alt="수식" style="--crop-width:54.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p280-128"><span class="math-text">\[N_s=\frac{N\sqrt Q}{H^{3/4}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p280-128" width="110" height="50" loading="lazy" alt="수식" style="--crop-width:54.7px"><figcaption>수식</figcaption></figure></div>
 <p>N=rpm, Q=최고효율점 유량, H=양정(m). Q를 m³/min 또는 m³/s로 사용하는 관례가 달라 수치 비교 시 단위체계 를 명시한다. 다단펌프는 단당 양정, 양흡입형은 적용 정의에 따른 유량으로 산정한다.</p>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p280-129" width="126" height="53" loading="lazy" alt="수식" style="--crop-width:62.7px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p280-129"><span class="math-text">\[\Omega_s=\frac{\omega\sqrt Q}{(gH)^{3/4}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p280-129" width="126" height="53" loading="lazy" alt="수식" style="--crop-width:62.7px"><figcaption>수식</figcaption></figure></div>
 <p>무차원 비속도 표현: ω=rad/s, Q=m³/s, g=m/s².</p>
 <h3>3. 임펠러 형식</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p280-127" width="873" height="118" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:436.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
@@ -1533,8 +1533,8 @@
 <h3>1. 개요</h3>
 <p>저속 공기 유동에서 전압은 정압과 동압의 합이며, 마찰과 국부손실에 의해 흐름 방향으로 감소한다(중간에 팬이 없 는 조건).</p>
 <h3>2. 압력 관계</h3>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p282-132" width="302" height="45" loading="lazy" alt="수식" style="--crop-width:151.0px"><figcaption>수식</figcaption></figure>
-<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p282-133" width="290" height="28" loading="lazy" alt="수식" style="--crop-width:145.0px"><figcaption>수식</figcaption></figure>
+<div class="equation original-math" data-source-crop="p282-132"><span class="math-text">\[p_t=p_s+p_v,\qquad p_v=\frac{\rho v^2}{2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p282-132" width="302" height="45" loading="lazy" alt="수식" style="--crop-width:151.0px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p282-133"><span class="math-text">\[\Delta p_s=p_{v1}-p_{v2}-\Delta p_{\mathrm{loss}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p282-133" width="290" height="28" loading="lazy" alt="수식" style="--crop-width:145.0px"><figcaption>수식</figcaption></figure></div>
 <p>p=Pa, ρ=kg/m³, v=m/s, Δps=ps2-ps1, Δploss=pt1-pt2(양수).</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p282-130" width="942" height="56" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:470.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p282-131" width="944" height="148" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:471.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
@@ -1678,4 +1678,4 @@
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>원인</td><td>외기·순환·잔수·보온·제어</td><td>필수 암기</td></tr><tr><td>그림</td><td>외기댐퍼→혼합/예열→코일→저온검출</td><td>필수 암기</td></tr><tr><td>원리</td><td>국부 저온·순환 확보·기동/정지 인터록</td><td>원리 이해</td></tr></table></div>
 <p>핵심 답안 흐름: 개요→원인→4대책→자동제어→점검</p></section><section class="source-section" data-page="291"><p>https://www.cdc.gov/legionella/about/</p>
 <p>Codex/FAO - HACCP principles</p>
-<p>https://www.fao.org/4/y1390e/y1390e09.htm</p></section></article><footer><a href="index.html">전체 목차</a> · CH05 혼합형 변환판</footer></main><script>(()=>{const manifest={"p164-1":1,"p166-2":1,"p168-3":1,"p172-4":1,"p172-5":1,"p172-6":1,"p172-7":1,"p175-8":1,"p175-9":1,"p175-10":1,"p179-11":1,"p179-12":1,"p179-13":1,"p181-14":1,"p183-15":1,"p183-16":1,"p183-17":1,"p185-18":1,"p185-19":1,"p185-20":1,"p187-21":1,"p187-22":1,"p188-23":1,"p188-24":1,"p190-25":1,"p190-26":1,"p192-27":1,"p192-28":1,"p196-29":1,"p196-30":1,"p196-31":1,"p196-32":1,"p199-33":1,"p201-34":1,"p201-35":1,"p201-36":1,"p201-37":1,"p202-38":1,"p204-39":1,"p206-40":1,"p206-41":1,"p206-42":1,"p208-43":1,"p208-44":1,"p210-45":1,"p210-46":1,"p210-47":1,"p210-48":1,"p210-49":1,"p210-50":1,"p211-51":1,"p211-52":1,"p212-53":1,"p212-54":1,"p212-55":1,"p214-56":1,"p214-57":1,"p216-58":1,"p216-59":1,"p216-60":1,"p218-61":1,"p218-62":1,"p218-63":1,"p220-64":1,"p220-65":1,"p220-66":2,"p222-67":2,"p224-68":2,"p224-69":2,"p224-70":2,"p226-71":2,"p228-72":2,"p230-73":2,"p230-74":2,"p230-75":2,"p230-76":2,"p230-77":2,"p230-78":2,"p230-79":2,"p230-80":2,"p231-81":2,"p233-82":2,"p235-83":2,"p235-84":2,"p235-85":2,"p235-86":2,"p235-87":2,"p237-88":2,"p239-89":2,"p239-90":2,"p239-91":2,"p241-92":2,"p241-93":2,"p243-94":2,"p243-95":2,"p245-96":2,"p245-97":2,"p245-98":2,"p245-99":2,"p245-100":2,"p247-101":2,"p248-102":2,"p248-103":2,"p250-104":2,"p250-105":2,"p251-106":2,"p251-107":2,"p253-108":2,"p255-109":2,"p255-110":2,"p255-111":2,"p257-112":2,"p259-113":2,"p259-114":2,"p259-115":2,"p261-116":2,"p263-117":2,"p267-118":2,"p267-119":2,"p267-120":2,"p270-121":2,"p270-122":2,"p270-123":2,"p272-124":2,"p276-125":2,"p278-126":2,"p280-127":2,"p280-128":2,"p280-129":2,"p282-130":2,"p282-131":2,"p282-132":2,"p282-133":2,"p285-134":2,"p285-135":2,"p289-136":2},loads=new Map();function load(i){if(!loads.has(i))loads.set(i,new Promise((ok,no)=>{let s=document.createElement('script');s.src='ch05-assets-'+i+'.js';s.onload=ok;s.onerror=()=>no(Error('원본 이미지 로드 실패'));document.head.append(s)}));return loads.get(i)}async function image(im){if(im.dataset.loaded)return;im.dataset.loaded='1';try{const key=im.dataset.crop;await load(manifest[key]);im.src='data:image/webp;base64,'+window.HVAC_CROPS[key];}catch(e){im.alt='원본 이미지 로드 실패: 새로고침 후 다시 확인';im.dataset.loaded='error'}}const obs=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){obs.unobserve(e.target);image(e.target)}},{rootMargin:'700px'});document.querySelectorAll('img[data-crop]').forEach(e=>obs.observe(e));document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)d.querySelectorAll('img[data-crop]').forEach(image)}));})();</script><script src="study.js" defer></script></body></html>
+<p>https://www.fao.org/4/y1390e/y1390e09.htm</p></section></article><footer><a href="index.html">전체 목차</a> · CH05 혼합형 변환판</footer></main><script>(()=>{const manifest={"p164-1":1,"p166-2":1,"p168-3":1,"p172-4":1,"p172-5":1,"p172-6":1,"p172-7":1,"p175-8":1,"p175-9":1,"p175-10":1,"p179-11":1,"p179-12":1,"p179-13":1,"p181-14":1,"p183-15":1,"p183-16":1,"p183-17":1,"p185-18":1,"p185-19":1,"p185-20":1,"p187-21":1,"p187-22":1,"p188-23":1,"p188-24":1,"p190-25":1,"p190-26":1,"p192-27":1,"p192-28":1,"p196-29":1,"p196-30":1,"p196-31":1,"p196-32":1,"p199-33":1,"p201-34":1,"p201-35":1,"p201-36":1,"p201-37":1,"p202-38":1,"p204-39":1,"p206-40":1,"p206-41":1,"p206-42":1,"p208-43":1,"p208-44":1,"p210-45":1,"p210-46":1,"p210-47":1,"p210-48":1,"p210-49":1,"p210-50":1,"p211-51":1,"p211-52":1,"p212-53":1,"p212-54":1,"p212-55":1,"p214-56":1,"p214-57":1,"p216-58":1,"p216-59":1,"p216-60":1,"p218-61":1,"p218-62":1,"p218-63":1,"p220-64":1,"p220-65":1,"p220-66":2,"p222-67":2,"p224-68":2,"p224-69":2,"p224-70":2,"p226-71":2,"p228-72":2,"p230-73":2,"p230-74":2,"p230-75":2,"p230-76":2,"p230-77":2,"p230-78":2,"p230-79":2,"p230-80":2,"p231-81":2,"p233-82":2,"p235-83":2,"p235-84":2,"p235-85":2,"p235-86":2,"p235-87":2,"p237-88":2,"p239-89":2,"p239-90":2,"p239-91":2,"p241-92":2,"p241-93":2,"p243-94":2,"p243-95":2,"p245-96":2,"p245-97":2,"p245-98":2,"p245-99":2,"p245-100":2,"p247-101":2,"p248-102":2,"p248-103":2,"p250-104":2,"p250-105":2,"p251-106":2,"p251-107":2,"p253-108":2,"p255-109":2,"p255-110":2,"p255-111":2,"p257-112":2,"p259-113":2,"p259-114":2,"p259-115":2,"p261-116":2,"p263-117":2,"p267-118":2,"p267-119":2,"p267-120":2,"p270-121":2,"p270-122":2,"p270-123":2,"p272-124":2,"p276-125":2,"p278-126":2,"p280-127":2,"p280-128":2,"p280-129":2,"p282-130":2,"p282-131":2,"p282-132":2,"p282-133":2,"p285-134":2,"p285-135":2,"p289-136":2},loads=new Map();function load(i){if(!loads.has(i))loads.set(i,new Promise((ok,no)=>{let s=document.createElement('script');s.src='ch05-assets-'+i+'.js';s.onload=ok;s.onerror=()=>no(Error('원본 이미지 로드 실패'));document.head.append(s)}));return loads.get(i)}async function image(im){if(im.dataset.loaded)return;im.dataset.loaded='1';try{const key=im.dataset.crop;await load(manifest[key]);im.src='data:image/webp;base64,'+window.HVAC_CROPS[key];}catch(e){im.alt='원본 이미지 로드 실패: 새로고침 후 다시 확인';im.dataset.loaded='error'}}const obs=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){obs.unobserve(e.target);image(e.target)}},{rootMargin:'700px'});document.querySelectorAll('img[data-crop]').forEach(e=>obs.observe(e));document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)d.querySelectorAll('img[data-crop]').forEach(image)}));})();</script><script src="study.js" defer></script><script id="unified-math-ready">(()=>{const ready=()=>document.querySelectorAll('.equation.original-math').forEach(e=>{if(e.querySelector('.math-text mjx-container')&&!e.querySelector('.math-text mjx-merror'))e.classList.add('math-ready')});const start=()=>{if(window.MathJax?.startup?.promise)window.MathJax.startup.promise.then(ready).catch(()=>{});};if(document.readyState==='complete')start();else window.addEventListener('load',start,{once:true});})();</script></body></html>
