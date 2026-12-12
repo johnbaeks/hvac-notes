@@ -1,5 +1,4 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CH04 공조부하 | 혼합형 학습판</title><link rel="stylesheet" href="notes.css"><style>article .source-section>p{margin:7px 0;line-height:1.7}.bullet{padding-left:1.18em;text-indent:-1.18em}.symbol{padding-left:12px}.source-section h3{margin-top:22px}.source-section h4{font-size:1em}article .frequency{color:var(--accent);font-weight:700}.table-wrap{overflow:auto}table{min-width:300px!important}td,th{border:1px solid var(--line);padding:8px}.original-block img{display:block;max-width:100%;height:auto;margin:auto;background:white}.original-block.equation-source img{width:calc(var(--crop-width)*1.55);max-width:100%}.original-inline{width:calc(var(--crop-width)*1.32);height:auto;vertical-align:baseline;background:white}.original-block.figure img,.original-block.table-source img,.original-block.table-reference img,.original-block.page-reference img{width:100%}.table-original{margin:8px 0;font-size:.9em}.table-original summary{cursor:pointer;color:var(--sub)}.source-section sup,.source-section sub{font-size:.76em;line-height:0}.table-wrap td.marked{background:#fff0a7;color:#332900}.study-figure figcaption{font-size:.8em}.study-figure img:not([src]){min-height:24px}.source-section{scroll-margin-top:100px}@media(max-width:550px){.table-wrap td,.table-wrap th{padding:6px}}</style><script>window.MathJax={tex:{inlineMath:[[String.raw`\(`,String.raw`\)`]],displayMath:[[String.raw`\[`,String.raw`\]`]]},svg:{fontCache:"global"}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script><style id="unified-math-style">article .equation{font-size:1.08em;line-height:1.6;position:relative;text-align:center;min-height:34px;padding:9px 5px;overflow-x:auto;max-width:100%;box-sizing:border-box}article .equation .math-text{display:block}article .equation.original-math:not(.math-ready)>.math-text{visibility:hidden;position:absolute;width:0;height:0;overflow:hidden}article .equation.math-ready>.math-text{visibility:visible;position:static;width:auto;height:auto;overflow:visible}article .equation.math-ready>figure.equation-source,article .equation.math-ready>.formula-fallback{display:none!important}article .equation>figure.equation-source{margin:0!important}article .equation .math-text mjx-container{margin:.45em 0!important;max-width:none!important}article .equation mjx-container svg{overflow:visible}article .equation>figure.equation-source figcaption{display:none}</style></head><body><main><nav><a href="index.html">전체 목차</a><a href="constants.html">계산 암기노트</a></nav><h1>CH04 · 공조부하 — 혼합형 학습판</h1><p class="note">5차 개정본 기반 · 19문제. 본문과 일반 표는 편집 가능한 HTML, 독립 수식은 MathJax로 재조판했으며 그림과 복합표는 학습용 이미지로 보존했습니다. 기술적 내용 및 법규의 추가 검증이 필요합니다.</p><input id="search" type="search" placeholder="CH04 문제 검색"><div class="panel toc"><a href="#q01">Q01. 지하공간의 공조 및 환기계획을 설명하시오.</a><a href="#q02">Q02. 호텔의 부하특성 및 에너지 절약 계획에 대하여 설명하시오.</a><a href="#q03">Q03. 판매시설의 부하특성에 대하여 설명하시오.</a><a href="#q04">Q04. 습공기선도에 대하여 설명하시오.</a><a href="#q05">Q05. 바이패스 팩터(BF), 콘택트 팩터(CF), 장치노점온 도(ADP)에 대하여 설명하시오.</a><a href="#q06">Q06. 열수분비와 습공기선도에서의 가습 종류에 따른 표기사항에 대하여 설명하시오.</a><a href="#q07">Q07. 극간풍의 발생원인 및 최소화 방안에 대하여 설명 하시오.</a><a href="#q08">Q08. 공조부하 계산방법 중 최대부하 계산법과 기간부 하 계산법에 대하여 설명하시오.</a><a href="#q09">Q09. 건물 에너지 해석에 대하여 설명하시오.</a><a href="#q10">Q10. 외기 설계온도 TAC에 대하여 설명하시오.</a><a href="#q11">Q11. 공기조화과정을 습공기선도상에 나타내시오.</a><a href="#q12">Q12. 건축물에서 부하평준화의 개요 및 구체적 실현방 안을 설명하시오.</a><a href="#q13">Q13. 건물의 난방부하(Heating Load)와 열손실(Heat Loss)을 설명하시오.</a><a href="#q14">Q14. 각종 공조설비 평가지표에 대하여 설명하시오.</a><a href="#q15">Q15. 현열(Sensible Heat)과 잠열(Latent Heat)에 대하여 설명하시오.</a><a href="#q16">Q16. 균형점 온도에 대하여 설명하시오.</a><a href="#q17">Q17. 습공기의 엔탈피에 대해 설명하시오.</a><a href="#q18">Q18. 공조부하 계산법 중 RTS(Radiant Time Series, 복 사시계열분석)법을 설명하시오.</a><a href="#q19">Q19. 냉방부하 계산법에 대하여 설명하시오.</a></div><article id="q01" data-frequency="상" data-source-pages="116–119"><h2>Q01. 지하공간의 공조 및 환기계획을 설명하시오.</h2><section class="source-section" data-page="116"><p class="frequency">기출 빈도: 상</p>
-<p>교재 p.173~175</p>
 <p>※ 부분 중복: 제1편 CH02 Q01 실내공기질 / CH05 Q32 환기량・Q38 환기방식</p>
 <h3>1. 개요</h3>
 <p>지하공간은 외기·직접 일사의 영향이 상대적으로 작고 <mark>내부</mark>발열과 <mark>외기부하</mark>의 비중이 큰 공간으로, 온습도·실내공기 질·<mark>방재</mark>를 동시에 확보하도록 계획함.</p>
@@ -22,7 +21,7 @@
 
 </section><section class="source-section" data-page="117"><div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징 및 유의사항</th></tr><tr><td>급기·배기덕트(저속)</td><td>분배 용이, 층고·비용·압력손실 증가</td></tr><tr><td>급기노즐<mark>·</mark>배기덕트(고속)</td><td>유인효과, 자연환기와 조합 가능 / 소음·비산먼지</td></tr><tr><td>유인팬·배기팬(무덕트)</td><td>층고·설비비 절감, 개별제어 / 사각지대·배치 검토</td></tr></table></div>
 <p class="bullet">• 급·배기 단락 및 Dead Zone <mark>방지,</mark> 인접 거실로 오염 확산 방지(차압), CO 감지 연동.</p>
-<p class="bullet">• 제연용으로 겸용하는 배기송풍기: 250℃ 이상에서 60분 이상 운전 가능(KDS 31 25 20:2026). 평상 환기와 화 재 제연모드 구분.</p>
+<p class="bullet">• 제연용으로 겸용하는 배기송풍기: 250℃ 이상에서 60분 이상 운전 가능(KDS 31 25 20:2026). 평상 환기와 화재 제연모드 구분.</p>
 <p class="bullet">• 참고: 교재 환기 예시 음식점 45, 점포 40 m³/(m²·h), 영업용 주방 60회/h 이상·비영업용 40회/h. 법정 최소와 구분.</p>
 <h3>5. 법규 및 필요 환기량 [L1, L2, L3]</h3>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">지하역사·지하도상가</th><th scope="col">실내주차장</th></tr><tr><td>PM10 (μg/m³)</td><td>100 이하</td><td>200 이하</td></tr><tr><td>PM2.5 (μg/m³)</td><td>50 이하</td><td>기준 없음</td></tr><tr><td>CO₂ (ppm)</td><td>1,000 이하</td><td>1,000 이하</td></tr><tr><td>HCHO (μg/m³)</td><td>100 이하</td><td>100 이하</td></tr><tr><td>CO (ppm)</td><td>10 이하</td><td>25 이하</td></tr></table></div>
@@ -46,10 +45,10 @@
 <h3>7. 기술사 차별점 포인트</h3>
 <p>CFD로 환기 사각지대를 검토하고 CO 농도 기반 DCV로 법정 환기량과 반송동력 절감을 함께 확보함.</p>
 <h3>8. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 상 | 관련 공조 기출 4개 회차</p>
+<p class="frequency">기출 빈도: 상 | 관련 공조기출 4개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>89회</td><td>지하주차장의 공조설계 시, 고려사항과 공조방식에 대하여 설명하시오.</td></tr><tr><td>104회</td><td>지하상가의 공조방식을 결정하기 위해서 고려해야 할 점을 설명하시오.</td></tr><tr><td>113회</td><td>스크린도어가 설치된 지하철 승강장 및 대합실의 열부하 특성에 대하여 설명하고 냉난방 설계 시 고려해야 할 점을 설명하시오.</td></tr><tr><td>135회 2교시 1번</td><td>지하상가의 공조방식에 대하여 다음을 설명하시오. 1) 설계조건 2) 열원설비 3) 환기설비</td></tr></table></div>
-<p>교재 p.166. 135회 문항 위치는 공개 기출 인덱스 [K135] 확인. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표 기.</p>
+<p>교재 p.166. 135회 문항 위치는 공개 기출 인덱스 [K135] 확인. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
 <p>연계 기출 / 타 종목 참고</p>
 <p>132회 1교시 4번(10점): 실내 CO₂ 농도 기준 필요 환기량 계산식. 132회 4교시 2번: 거실 환기방식·독립 환기계통· 환기량. 134회 3교시 1·2번(25점): 오염물질 물질수지 및 필요 환기량, 일반·특수거실 환기. 136회: 지하공간 데시 컨트 제습과 에어컨 제습 비교(교시·문항 미확인). 직접 빈도에는 미산입.</p>
 <p>예상 출제 유형 (실제 기출과 구분)</p>
@@ -64,7 +63,6 @@
 
 
 <p>핵심 답안 흐름: 특성 → 공조 → 용도별 환기·3방식 → 법규 → 환기량</p></section></article><article id="q02" data-frequency="하" data-source-pages="120–121"><h2>Q02. 호텔의 부하특성 및 에너지 절약 계획에 대하여 설명하시오.</h2><section class="source-section" data-page="120"><p class="frequency">기출 빈도: 하</p>
-<p>교재 p.176~178</p>
 <p>※ 연계: 제1편 CH03 Q02 에너지절약 / CH04 Q08 최대・기간부하</p>
 <h3>1. 개요</h3>
 <p>호텔은 <mark>객실·공용부·</mark>식당·<mark>주방</mark>의 사용시간과 부하특성이 다르므로 <mark>용도별</mark> 조닝 및 개별<mark>제어,</mark> 부분부하 효율이 중요함.</p>
@@ -82,7 +80,7 @@
 <h3>4. 기술사 차별점 포인트</h3>
 <p>객실 재실 연동과 급탕·냉방 피크의 비동시성을 반영하여 열원 대수분할 및 폐열회수를 최적화함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 하 | 관련 공조 기출 1개 회차</p>
+<p class="frequency">기출 빈도: 하 | 관련 공조기출 1개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <p>회차·교시·문항 출제 문구</p></section><section class="source-section" data-page="121"><p>101회 특급호텔의 공조설비계획과 관련하여 다음 사항을 설명하시오. 1) 기본계획 시 유의사항</p>
 <h4>2) 부하특성 3) 열원 및 공조시스템 계획 4) 에너지 절약 계획</h4>
@@ -93,7 +91,6 @@
 <h3>6. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td>객실 FCU+외기, 공용부 전공기, 주방 독립배기·음압, 용도별 부하</td><td>필수 암기</td></tr><tr><td>키워드 암기</td><td>열원·공조·반송·환기/제어의 절약대책</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td>객실 FCU 순환·외기 AHU·욕실 배기</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>재실/방위별 부하, 급탕 피크·열회수.</td><td>이해</td></tr><tr><td>참고</td><td>객실 외기량·대수분할 교재 예시.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 부하특성 → 용도별 공조 → 열원·에너지절약</p></section></article><article id="q03" data-frequency="미확인" data-source-pages="122–123"><h2>Q03. 판매시설의 부하특성에 대하여 설명하시오.</h2><section class="source-section" data-page="122"><p class="frequency">기출 빈도: 미확인</p>
-<p>교재 p.179~180</p>
 <p>※ 연계: 제1편 CH04 Q02 호텔부하 / Q08 최대・기간부하</p>
 <h3>1. 개요</h3>
 <p>판매시설은 인원밀도·<mark>조명</mark>발열이 크고 출입이 빈번하여 일반 건축물보다 냉방부하 비중이 큰 시설임.</p>
@@ -107,7 +104,7 @@
 <h3>4. 기술사 차별점 포인트</h3>
 <p>매장별 재실·조명 스케줄의 동시최대부하를 산정하여 과대설계를 방지함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 미확인 | 조사 범위 내 직접 공조 기록 없음</p>
+<p class="frequency">기출 빈도: 미확인 | 조사 범위 내 직접 공조기록 없음</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <p>교재 해당 문제의 공조냉동기계기술사 직접 기록은 확인되지 않음. 아래 연계 기출은 별도 참고.</p>
 <p>교재 p.166. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
@@ -123,7 +120,6 @@
 
 
 <p>핵심 답안 흐름: 부하특성 → 구역별 조닝 → 열원·환기·절약</p></section></article><article id="q04" data-frequency="최상" data-source-pages="124–126"><h2>Q04. 습공기선도에 대하여 설명하시오.</h2><section class="source-section" data-page="124"><p class="frequency">기출 빈도: 최상</p>
-<p>교재 p.181~183</p>
 <p>※ 부분 중복: 제1편 CH01 Q09 습도 / CH04 Q05・Q06・Q11・Q15・Q17</p>
 <h3>1. 개요</h3>
 <p>습공기선도(Psychrometric Chart)는 일정 전압력에서 습공기의 상태량 및 공기조화과정을 표시한 선도임. h-x(Mollier), t-x, t-h형이 있으며 일반 t-x 선도는 가로 <mark>DB,</mark> 세로 x임.</p>
@@ -151,7 +147,7 @@
 <h3>5. 기술사 차별점 포인트</h3>
 <p>고도별 대기압을 반영한 선도로 습도비·비체적을 산정하여 코일 및 송풍기 용량 오차를 방지함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 최상 | 관련 공조 기출 8개 회차</p>
+<p class="frequency">기출 빈도: 최상 | 관련 공조기출 8개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>93회</td><td>습공기선도의 종류를 분류하고 각 종류별 특성을 기술하시오.</td></tr><tr><td>111회</td><td>그림과 같은 공기조화설비에서 현열·잠열부하가 있는 실내를 냉방할 경우 각 지점의 공기 상태를 공기선도상에 나타내고 설명하시오. (급기송풍기와 급기덕트의 열취득 고려; 그림 은 교재 참조)</td></tr><tr><td>113회</td><td>습구온도와 단열포화온도를 비교하여 설명하시오.</td></tr><tr><td>118회</td><td>습공기선도를 작도하고 한 상태점에 대한 건구온도, 습구온도, 노점온도, 상대습도, 절대 습도, 비체적, 수증기분압, 엔탈피 값을 찾을 수 있는 선을 표시하시오. 현열비, 열수분비 를 설명하고 습공기선도상에 나타내시오.</td></tr><tr><td>129회</td><td>습공기선도의 구성요소를 도시하고, 1) 현열 가열, 2) 현열 + 잠열 냉각 과정에서 각 상태 량의 변화를 나타내시오.</td></tr><tr><td>131회</td><td>공조기 운전과정에서 재열부하에 대하여 공기선도를 도시하고 설명하시오.</td></tr></table></div></section><section class="source-section" data-page="126"><p>135회 3교시 3번 준공 건축물의 기계설비 TAB 업무와 기계설비법에 의한 성능 점검·진단 업무에 사용하는 습공기선도(h-x): 1) 구성요소 2) 용도 3) 공기조화기기 설계 시 면풍속. (교재 내용 정리)</p>
 <p>136회 2교시 1번 습공기선도의 기준 상태량, 건조공기 질량 기준 상태량과 이유, 상태점의 8개 상태량·현열 비·열수분비, 중앙 냉방 및 난방 공조과정 작도. (교재 소문항 정리)</p>
@@ -162,7 +158,6 @@
 <h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의 암기</td><td>DB/WB/DP/RH/x/h/v/pv의 의미·단위 및 판독</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>RH, x, h, v, SHF, u 공식</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td>포화곡선, RH·WB·등비체적선, 분압 눈금, 8가지 변화방향</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>포화조건, 선도 기준점 및 평행이동, 고도에 따른 대기압.</td><td>이해</td></tr><tr><td>참고</td><td>정밀 물성은 선도 또는 물성식 이용.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 상태량 → 공식 → 선도 작도</p></section></article><article id="q05" data-frequency="중" data-source-pages="127–128"><h2>Q05. 바이패스 팩터(BF), 콘택트 팩터(CF), 장치노점온 도(ADP)에 대하여 설명하시오.</h2><section class="source-section" data-page="127"><p class="frequency">기출 빈도: 중</p>
-<p>교재 p.184~185</p>
 <p>※ 부분중복: 제1편CH04 Q04 습공기선도/ Q11 공기조화과정</p>
 <h3>1. 개요</h3>
 <p>공조코일에서 BF(바이패스 팩터)는 공기가 코일과 충분히 열교환하지 못한 정도, CF(접촉계수)는 열교환한 정도이 며, ADP(장치노점)는 코일의 냉각·제습 과정을 포화선까지 연장한 온도임.</p>
@@ -190,7 +185,7 @@
 <div class="equation original-math" data-source-crop="p127-18"><span class="math-text">\[BF=\frac{18-10}{30-10}=0.40,\qquad CF=0.60\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p127-18" width="416" height="40" loading="lazy" alt="수식" style="--crop-width:207.7px"><figcaption>수식</figcaption></figure></div></section><section class="source-section" data-page="128"><h3>5. 기술사 차별점 포인트</h3>
 <p>코일의 BF를 줄이면 제습성능은 향상되지만 공기측 압력손실이 커질 수 있으므로, 요구 노점과 송풍기 동력을 함께 고려해 코일을 선정함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 중 | 관련 공조 기출 2개 회차</p>
+<p class="frequency">기출 빈도: 중 | 관련 공조기출 2개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>98회</td><td>공기선도상에서 다음 용어를 설명하시오. 1) 바이패스 팩터(By-pass Factor) 및 콘택트 팩터(Contact Factor) 2) 건코일과 습코일</td></tr><tr><td>121회</td><td>냉수코일에서 By-pass Factor와 이 값을 작아지게 하는 요인에 대하여 설명하시오.</td></tr></table></div>
 <p>교재 p.167~168. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
@@ -202,7 +197,6 @@
 <h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의 암기</td><td>BF 유효 미접촉비, CF 유효 접촉비, ADP 포화곡선 교점</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>BF 온도·습도비·엔탈피 3가지 비율, CF=1-BF</td><td>필수 암기</td></tr><tr><td>그림·표 암기</td><td>I–O–ADP 작도, 건·습코일 차이, BF 저감(열수↑·풍속↓)</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>건/습코일, BF 감소와 출구상태·압력손실.</td><td>이해</td></tr><tr><td>참고</td><td>계산 예시는 반복 연습용.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: BF/CF/ADP 정의 → 선도 → 공식 → 저감·건습코일</p></section></article><article id="q06" data-frequency="상" data-source-pages="129–131"><h2>Q06. 열수분비와 습공기선도에서의 가습 종류에 따른 표기사항에 대하여 설명하시오.</h2><section class="source-section" data-page="129"><p class="frequency">기출 빈도: 상</p>
-<p>교재 p.186~187</p>
 <p>※ 부분 중복: 제1편 CH04 Q04 습공기선도 / Q11 공기조화과정 / CH05 Q24 가습장치</p>
 <h3>1. 개요</h3>
 <p>열수분비(Heat and Moisture Ratio)는 공기의 엔탈피 변화량과 습도비 변화량의 비로, 공기조화<mark>과정</mark>선의 방향을 결정하는 지표임.</p>
@@ -228,7 +222,7 @@
 <h3>5. 기술사 차별점 포인트</h3>
 <p>가습량뿐 아니라 가습과정의 현열변화 및 재열·재냉각 에너지까지 비교하여 가습기를 선정함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 상 | 관련 공조 기출 4개 회차</p>
+<p class="frequency">기출 빈도: 상 | 관련 공조기출 4개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>95회</td><td>가습과정에서의 상태변화를 순환수가습, 온수가습, 증기가습인 경우로 구분하여 공기선 도상에서 기울기를 작도하고 각 과정에 대해서 설명하시오.</td></tr><tr><td>101회</td><td>열수분비(Moisture Ratio)를 정의하고, 순환수와 온수 및 증기에 의한 가습을 습공기선 도를 이용하여 상태점으로 설명하시오.</td></tr><tr><td>114회</td><td>현열비와 열수분비에 대하여 설명하시오.</td></tr><tr><td>117회</td><td>열수분비를 유도하고, 습공기선도상에서 사용용도에 대하여 설명하시오.</td></tr></table></div>
 <p>교재 p.168. 연계 기출 [K132]. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
@@ -239,7 +233,6 @@
 <p class="bullet">• 25점형: 가습기별 과정 작도·열수분 평형</p>
 <h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td>u=Δh/Δx, Gw=GdaΔx, 가습기 에너지 수지</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td>열수분비 기준점에서 평행이동 작도, 냉수·순환수·온수·증기 4가지 과정</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>냉수 노점 미만 시 감습, 순환수 거의 등엔탈피, 증기 거의 등온.</td><td>이해</td></tr><tr><td>참고</td><td>가습기별 수온·효율은 설계조건.</td><td>암기 불필요</td></tr></table></div></section><section class="source-section" data-page="131"><p>핵심 답안 흐름: 정의·식 → 과정선 작도 → 가습방식 비교 → 수지식</p></section></article><article id="q07" data-frequency="중" data-source-pages="132–133"><h2>Q07. 극간풍의 발생원인 및 최소화 방안에 대하여 설명 하시오.</h2><section class="source-section" data-page="132"><p class="frequency">기출 빈도: 중</p>
-<p>교재 p.188~189</p>
 <p>※ 부분 중복: 제1편 CH02 Q06 연돌효과 / CH04 Q08 최대・기간부하</p>
 <h3>1. 개요</h3>
 <p>극간풍(Infiltration)은 창호·출입문 틈새 및 개구부를 통해 실내외 <mark>압력차</mark>로 의도하지 않게 유입되는 외기임.</p>
@@ -259,7 +252,7 @@
 <h3>5. 기술사 차별점 포인트</h3>
 <p>풍압·연돌·기계환기 압력의 복합효과를 분석하여 출입구 및 수직샤프트 차압을 관리함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 중 | 관련 공조 기출 2개 회차</p>
+<p class="frequency">기출 빈도: 중 | 관련 공조기출 2개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p></section><section class="source-section" data-page="133"><div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>102회</td><td>난방부하 계산에서 극간풍(틈새바람)의 풍량을 구하는 방법에 대하여 설명하시오.</td></tr><tr><td>116회</td><td>건축물에서 공조 설계 시 열부하의 종류와 극간풍을 방지하는 방법에 대하여 설명하시오.</td></tr></table></div>
 <p>교재 p.168. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
 <p>예상 출제 유형 (실제 기출과 구분)</p>
@@ -268,7 +261,6 @@
 <h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>키워드 암기</td><td>풍압·연돌·기밀·급배기 불균형·출입구 → 대응 대책</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>Q=nV, LqL, AqA; qs≈1.21QΔt, ql≈3000QΔx; /3600</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td>난방기 연돌효과 및 압력차</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>압력차·단위 환산 및 침기 중복 방지.</td><td>이해</td></tr><tr><td>참고</td><td>실제 침기계수는 창호·압력조건에 따름.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 원인·대책 → 풍량 → 현열·잠열</p></section></article><article id="q08" data-frequency="최상" data-source-pages="134–136"><h2>Q08. 공조부하 계산방법 중 최대부하 계산법과 기간부 하 계산법에 대하여 설명하시오.</h2><section class="source-section" data-page="134"><p class="frequency">기출 빈도: 최상</p>
-<p>교재 p.190~194</p>
 <p>※ 부분 중복: 제1편 CH04 Q13・Q16・Q18・Q19 / 연계: 제3편 CH01 Q56 냉장부하</p>
 <h3>1. 개요</h3>
 <p>최대부하는 설계 최대 열량률(kW)을 구해 장비용량을 결정하는 계산, <mark>기간부하</mark>는 계절·연간 열량(kWh 등)을 구해 에너지 및 운전비를 평가하는 계산임. 부하</p>
@@ -314,7 +306,7 @@
 <h3>5. 기술사 차별점 포인트</h3>
 <p>Zone별 최대부하 단순합 대신 동시최대부하와 연간 부분부하 성능을 함께 검토하여 열원 용량을 최적화함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 최상 | 관련 공조 기출 5개 회차</p>
+<p class="frequency">기출 빈도: 최상 | 관련 공조기출 5개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>92회</td><td>냉방부하 계산 시 실내에서의 취득열량(내부부하)의 종류를 열거하고 부하계산법에 대하 여 설명하시오.</td></tr><tr><td>114회</td><td>난방부하의 종류를 설명하고 각 종류가 현열과 잠열 중 어느 것인지 설명하시오.</td></tr><tr><td>122회</td><td>공기조화에서 냉방 및 난방 부하의 종류와 계산식을 설명하시오.</td></tr><tr><td>127회</td><td>공조부하계산법의 개요를 설명하고 기간부하계산법과 최대부하계산법을 구별하여 설명 하시오.</td></tr><tr><td>133회</td><td>연중 냉방기간 및 난방기간을 외기온도 및 실내 냉·난방온도를 활용한 도일 (Degree-Day) 그래프로 표시하고 난방도일을 활용한 보일러 난방 연료비 산출과정을 설 명하시오. (가로 일, 세로 온도)</td></tr></table></div>
 <p>교재 p.169. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
@@ -324,7 +316,6 @@
 <h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>전체 목차</td><td>최대부하와 기간부하 목적·단위·방법 비교</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>관류 UAΔT, 외기 엔탈피차, 현열·잠열, 가습량·가습부하</td><td>필수 암기</td></tr><tr><td>식·표 암기</td><td>DD/수정DD/VDD/BIN/수정BIN, BPT 및 효율 환산</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>BPT·부분부하 효율·동시최대 개념.</td><td>이해</td></tr><tr><td>참고</td><td>방위·도일 보정계수는 교재 조건.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 최대부하(난방·냉방) → 기간부하(DD/VDD/BIN) → 비교</p></section></article><article id="q09" data-frequency="하" data-source-pages="137–138"><h2>Q09. 건물 에너지 해석에 대하여 설명하시오.</h2><section class="source-section" data-page="137"><p class="frequency">기출 빈도: 하</p>
-<p>교재 p.195~196</p>
 <p>※ 연계: 제1편 CH03 Q02 에너지절약 / CH09 Q05 BEMS</p>
 <h3>1. 개요</h3>
 <p>건물 에너지 해석은 <mark>건축·</mark>설비·운영조건에 따른 기간별 에너지소비량을 예측하고 절감대안 및 경제성을 <mark>평가</mark>하는 과 정임.</p>
@@ -343,7 +334,7 @@
 <h3>5. 기술사 차별점 포인트</h3>
 <p>실측 에너지·기상·운영자료를 활용해 모델을 보정한 뒤 대안의 연간 소비량과 경제성을 평가함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 하 | 관련 공조 기출 1개 회차</p>
+<p class="frequency">기출 빈도: 하 | 관련 공조기출 1개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>99회</td><td>건물 부하해석 및 에너지 시뮬레이션 요소에 대하여 설명하시오.</td></tr></table></div>
 <p>교재 p.169. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
@@ -352,7 +343,6 @@
 <p class="bullet">• 25점형: 모델 입력·검증 절차·대안 평가</p></section><section class="source-section" data-page="138"><h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>키워드 암기</td><td>건축·내부·외부·시스템 4요소</td><td>필수 암기</td></tr><tr><td>절차</td><td>목표→도구→모델→검증/보정→평가</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>EUI=연간 에너지/연면적; ECO2·EnergyPlus 용도 차이</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>설계부하 vs 연간 해석, 모델 보정.</td><td>이해</td></tr><tr><td>참고</td><td>프로그램 세부 운영방법.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 영향요소 → 해석절차 → 프로그램·평가</p></section></article><article id="q10" data-frequency="하" data-source-pages="139–140"><h2>Q10. 외기 설계온도 TAC에 대하여 설명하시오.</h2><section class="source-section" data-page="139"><p class="frequency">기출 빈도: 하</p>
-<p>교재 p.197~198</p>
 <p>※ 연계: 제1편 CH04 Q08 최대・기간부하 / Q19 냉방부하 계산</p>
 <h3>1. 개요</h3>
 <p>TAC는 설계 외기온도의 통계적 허용<mark>위험률</mark>을 반영하여 공조<mark>장비</mark>의 경제성 및 실내 쾌적성을 조화시키는 설계조건 임(교재 Technical Advisory Committee).</p>
@@ -375,7 +365,7 @@
 <h3>5. 기술사 차별점 포인트</h3>
 <p>병원·데이터센터 등 중요시설은 극한기후 민감도와 설비 이중화를 고려해 허용위험률을 결정함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 하 | 관련 공조 기출 1개 회차</p>
+<p class="frequency">기출 빈도: 하 | 관련 공조기출 1개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>101회</td><td>ASHRAE의 TAC(Technical Advisory Committee)의 TAC(1%, 2.5%, 5%)를 정의하 시오.</td></tr></table></div>
 <p>교재 p.169. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p></section><section class="source-section" data-page="140"><p>예상 출제 유형 (실제 기출과 구분)</p>
@@ -384,7 +374,6 @@
 <h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의 암기</td><td>냉방 초과·난방 미달, 위험률과 장비 용량 관계</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>대상시간×위험률; 2,880×2.5%=72h</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td>설계온도선과 초과 구간; 연간 ASHRAE 조건과 계절 TAC 구분</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>위험률과 용량·경제성, 계절/연간 통계 구분.</td><td>이해</td></tr><tr><td>참고</td><td>지역 기상자료 및 중요도별 조건.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 필요성 → 위험률 계산 → 연간 기준 비교</p></section></article><article id="q11" data-frequency="최상" data-source-pages="141–144"><h2>Q11. 공기조화과정을 습공기선도상에 나타내시오.</h2><section class="source-section" data-page="141"><p class="frequency">기출 빈도: 최상</p>
-<p>교재 p.199~201</p>
 <p>※ 부분 중복: 제1편 CH04 Q04・Q05・Q06 습공기・BF・열수분비</p>
 <h3>1. 개요</h3>
 <p>외기(OA)와 환기(RA)를 <mark>혼합</mark>한 뒤 <mark>코일</mark>·가습기 등으로 열과 수분을 처리하여 취출 상태를 결정하는 과정임. <mark>계통도</mark> 와 습공기선도의 <mark>상태점</mark> <mark>번호</mark>를 함께 암기함.</p>
@@ -463,9 +452,9 @@
 <h3>5. 기술사 차별점 포인트</h3>
 <p>저현열비 공간은 별도 외기 제습이나 폐열재열을 검토하여 과냉각·재열에 의한 에너지 낭비를 줄임.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 최상 | 관련 공조 기출 5개 회차</p>
+<p class="frequency">기출 빈도: 최상 | 관련 공조기출 5개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>93회</td><td>하절기 공조설계에서 잠열부하가 클 때 재열이 요구되는 현상을 습공기선도상에서 스케치 하고 설명하시오.</td></tr><tr><td>110회</td><td>실내공기와 실외공기를 혼합하여 냉각시켜서 실내에 공급하는 시스템을 SHF(Sensible Heat Factor: 현열비)를 사용하여 구하는 방법을 공기선도상에 나타내어 설명하시오.</td></tr><tr><td>114회</td><td>냉방 시 예냉, 혼합, 냉각+감습 과정에 대하여 다음 사항을 설명하시오. 1) 장치의 구성 2) 습공기선도상의 상태변화 과정 3) 작도법(각 상태를 구하는 방법) 4) 송풍량, 공조기 출구온도, 총냉각열량, 총응축수량의 산출식</td></tr><tr><td>119회</td><td>습공기선도상의 프로세스에서 혼합·냉각·재열에 대하여 다음 사항을 설명하시오. 1) 장치 의 구성 2) 습공기선도상의 작도 3) 계산식(냉각열량, 감습량, 송풍량, 송풍기 출구온도)</td></tr><tr><td>136회 2교시 1번</td><td>습공기선도에 관한 문항 중 중앙 냉방과 난방의 공조과정 작도: 실내 1, 실외 2, 혼합 3, 냉방 ADP 4·공조기 출구 5, 난방 가열기 출구 4·온수가습기 출구 5. (교재 소문항 4·5 정 리)</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>93회</td><td>하절기 공조설계에서 잠열부하가 클 때 재열이 요구되는 현상을 습공기선도상에서 스케치 하고 설명하시오.</td></tr><tr><td>110회</td><td>실내공기와 실외공기를 혼합하여 냉각시켜서 실내에 공급하는 시스템을 SHF(Sensible Heat Factor: 현열비)를 사용하여 구하는 방법을 공기선도상에 나타내어 설명하시오.</td></tr><tr><td>114회</td><td>냉방 시 예냉, 혼합, 냉각+감습 과정에 대하여 다음 사항을 설명하시오. 1) 장치의 구성 2) 습공기선도상의 상태변화 과정 3) 작도법(각 상태를 구하는 방법) 4) 송풍량, 공조기출구온도, 총냉각열량, 총응축수량의 산출식</td></tr><tr><td>119회</td><td>습공기선도상의 프로세스에서 혼합·냉각·재열에 대하여 다음 사항을 설명하시오. 1) 장치 의 구성 2) 습공기선도상의 작도 3) 계산식(냉각열량, 감습량, 송풍량, 송풍기출구온도)</td></tr><tr><td>136회 2교시 1번</td><td>습공기선도에 관한 문항 중 중앙 냉방과 난방의 공조과정 작도: 실내 1, 실외 2, 혼합 3, 냉방 ADP 4·공조기출구 5, 난방 가열기출구 4·온수가습기출구 5. (교재 소문항 4·5 정 리)</td></tr></table></div>
 <p>교재 p.171~172. 136회 문항 위치 [K136, KS]. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
 <p>예상 출제 유형 (실제 기출과 구분)</p>
 <p class="bullet">• 10점형: 혼합점·코일·가습량 공식</p>
@@ -473,7 +462,6 @@
 <h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td>교재 7가지 계통도+습공기선도, 재열 연계형; 상태점 일치</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>혼합 h·x, 예냉·최종 코일 부하, 감습량, 송풍량 G·취출온도</td><td>필수 암기</td></tr><tr><td>계산 반복</td><td>상태점 번호→질량/열수지→kW 환산; 136회 번호는 문제 조건 우선</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>ADP/BF, RSHF, 재열·가습 및 예냉 역할.</td><td>이해</td></tr><tr><td>참고</td><td>정밀 상태점은 문제의 조건·해당 선도.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 계통도 → 상태점 → 선도 → 혼합·열수지 → 풍량/감습</p></section></article><article id="q12" data-frequency="미확인" data-source-pages="145–146"><h2>Q12. 건축물에서 부하평준화의 개요 및 구체적 실현방 안을 설명하시오.</h2><section class="source-section" data-page="145"><p class="frequency">기출 빈도: 미확인</p>
-<p>교재 p.202</p>
 <p>※ 부분 중복: 제1편 CH08 Q06 축열 시스템 / CH03 Q07 스마트그리드</p>
 <h3>1. 개요</h3>
 <p>부하평준화(Load Leveling)는 <mark>피크</mark>부하를 줄이고 경부하 시간의 이용을 늘려 부하<mark>곡선</mark>을 평탄하게 하는 기술임. 부하</p>
@@ -491,7 +479,7 @@
 <h3>4. 기술사 차별점 포인트</h3>
 <p>시간대별 요금과 축열손실·냉동기 COP를 함께 고려하여 충·방열 스케줄을 최적화함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 미확인 | 조사 범위 내 직접 공조 기록 없음</p>
+<p class="frequency">기출 빈도: 미확인 | 조사 범위 내 직접 공조기록 없음</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <p>교재 해당 문제의 공조냉동기계기술사 직접 기록은 확인되지 않음. 아래 연계 기출은 별도 참고.</p>
 <p>교재 p.172. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
@@ -502,7 +490,6 @@
 <p class="bullet">• 25점형: 피크 이동·축열/ESS 및 운영계획</p></section><section class="source-section" data-page="146"><h3>6. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>키워드 암기</td><td>축열·ESS·분산전원·기동분산·DR/BEMS</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td>기존 피크 및 평준화 곡선</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>부하율=평균/최대×100</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>피크 저감과 총 소비량 절감 차이.</td><td>이해</td></tr><tr><td>참고</td><td>요금·저장효율 등 실제 설계조건.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 개요 → 부하평준화 곡선 → 실현방안 → 평가</p></section></article><article id="q13" data-frequency="하" data-source-pages="147–148"><h2>Q13. 건물의 난방부하(Heating Load)와 열손실(Heat Loss)을 설명하시오.</h2><section class="source-section" data-page="147"><p class="frequency">기출 빈도: 하</p>
-<p>교재 p.203~204</p>
 <p>※ 부분 중복: 제1편 CH01 Q08 열전달 / CH04 Q08・Q16 난방・균형점온도</p>
 <h3>1. 개요</h3>
 <p>열<mark>손실</mark>은 실내에서 외부로 빠져나가는 열량률, 난방부하는 설정 실내조건을 유지하기 위해 설비가 공급해야 하는 순 열량률임.</p>
@@ -520,7 +507,7 @@
 <h3>5. 기술사 차별점 포인트</h3>
 <p>침기와 외기부하의 중복 계상을 피하고 열회수 성능을 반영하여 실제 열원용량을 산정함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 하 | 관련 공조 기출 1개 회차</p>
+<p class="frequency">기출 빈도: 하 | 관련 공조기출 1개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>90회</td><td>건축물의 동절기 난방 열부하를 계산하는 데 필요한 요소를 구별하고 설명하시오.</td></tr></table></div>
 <p>교재 p.172. 연계 기출 [K134]. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
@@ -532,7 +519,6 @@
 <h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의 암기</td><td>열취득·열손실·실부하·장치부하·열원부하</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>열평형, ΣUAΔT, mcpΔT, 순 난방부하</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td>내부·일사취득 및 공급열과 관류·침기 손실</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>열취득과 부하의 시간지연, 내부취득 공제 여부.</td><td>이해</td></tr><tr><td>참고</td><td>예열·가습·반송손실 세부조건.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 열평형 → 부하 구분 → 계산</p></section></article><article id="q14" data-frequency="상" data-source-pages="149–150"><h2>Q14. 각종 공조설비 평가지표에 대하여 설명하시오.</h2><section class="source-section" data-page="149"><p class="frequency">기출 빈도: 상</p>
-<p>교재 p.205~206</p>
 <p>※ 연계: 제1편CH11 Q04 EPI / Q09 에너지원단위</p>
 <h3>1. 개요</h3>
 <p>PAL은 건물 외피를 통한 연간 열부하를 평가하는 지표이며, CEC는 설비의 에너지소비량을 기준 에너지소비량과 비교하여 에너지 절약 성능을 평가하는 지표임.</p>
@@ -548,7 +534,7 @@
 <h3>4. 기술사 차별점 포인트</h3>
 <p>PAL 감소와 설비 소비량 감소가 항상 비례하지 않으므로 CEC 및 EUI를 함께 평가함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 상 | 관련 공조 기출 4개 회차</p>
+<p class="frequency">기출 빈도: 상 | 관련 공조기출 4개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>120회·122회</td><td>PAL, CEC에 대하여 각각 설명하시오.</td></tr><tr><td>131회</td><td>P.A.L(연간열부하계수)에 대하여 설명하시오.</td></tr><tr><td>132회 1교시 1번</td><td>공조설비의 평가지표에 대하여 다음을 설명하시오. (1) PAL(Perimeter Annual Load) (2) CEC(Coefficient of Energy Consumption)</td></tr></table></div>
 <p>교재 p.172. 132회 1교시 1번 공개 문제지 전재 [K132] 대조. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p></section><section class="source-section" data-page="150"><p>예상 출제 유형 (실제 기출과 구분)</p>
@@ -557,7 +543,6 @@
 <h3>6. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·식 암기</td><td>PAL=외주부 연간 냉난방부하/외주부 면적; 단위 에너지/(m²·yr)</td><td>필수 암기</td></tr><tr><td>식·키워드 암기</td><td>CEC=설비 소비/기준량; AC·V·L·HW·EV 분모 구분</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>외피와 설비 평가의 차이, 분모·단위.</td><td>이해</td></tr><tr><td>참고</td><td>교재 과거 평가 수치.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: PAL → CEC → 설비별 지표 → 비교</p></section></article><article id="q15" data-frequency="상" data-source-pages="151–153"><h2>Q15. 현열(Sensible Heat)과 잠열(Latent Heat)에 대하여 설명하시오.</h2><section class="source-section" data-page="151"><p class="frequency">기출 빈도: 상</p>
-<p>교재 p.207~208</p>
 <p>※ 부분 중복: 제1편 CH04 Q04 습공기선도 / Q08 외기부하 / Q17 엔탈피</p>
 <h3>1. 개요</h3>
 <p>현열은 상변화 없이 온도변화에 필요한 열량, 잠열은 일정 압력에서 상변화에 수반되는 열량임.</p>
@@ -585,7 +570,7 @@
 <h3>5. 기술사 차별점 포인트</h3>
 <p>잠열 우세 시설은 단순 온도제어 대신 외기제습·현열처리 분리를 검토하여 습도제어 성능을 확보함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 상 | 관련 공조 기출 4개 회차</p>
+<p class="frequency">기출 빈도: 상 | 관련 공조기출 4개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>87회</td><td>현열비의 종류를 열거하고 임의 스케일의 Psychrometric Chart에 표시하시오.</td></tr><tr><td>105회</td><td>현열(Sensible Heat)과 잠열(Latent Heat)에 대하여 설명하시오.</td></tr><tr><td>126회</td><td>현열과 잠열에 대하여 설명하시오.</td></tr><tr><td>135회</td><td>1kg, -10℃의 얼음을 가열하여 110℃의 수증기로 변화시킬 때 다음 사항에 대하여 설명 하시오. 1) 온도상승 구간별 공급해야 하는 열량 계산 2) 가열시간에 따른 온도변화 그래 프</td></tr></table></div>
 <p>교재 p.172. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
@@ -597,7 +582,6 @@
 
 
 <p>핵심 답안 흐름: 정의·식 → 상변화 그래프 → 현열비 → 열량 계산</p></section></article><article id="q16" data-frequency="하" data-source-pages="154–155"><h2>Q16. 균형점 온도에 대하여 설명하시오.</h2><section class="source-section" data-page="154"><p class="frequency">기출 빈도: 하</p>
-<p>교재 p.209</p>
 <p>※ 부분 중복: 제1편 CH04 Q08 기간부하 / Q13 난방부하</p>
 <h3>1. 개요</h3>
 <p>균형점 온도<mark>(BPT)</mark>는 유효 내부<mark>발열·</mark>일사취득과 건물 열손실이 같아 별도 난방공급이 필요하지 않은 외기온도임.</p>
@@ -616,7 +600,7 @@
 <h3>4. 기술사 차별점 포인트</h3>
 <p>내부발열 및 운영스케줄에 맞춰 균형점 온도를 보정하여 연간 난방에너지 예측을 개선함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 하 | 관련 공조 기출 1개 회차</p>
+<p class="frequency">기출 빈도: 하 | 관련 공조기출 1개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>93회</td><td>난방과 관계되는 외기온도(BPT)에 대해 설명하시오.</td></tr></table></div>
 <p>교재 p.172. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
@@ -629,7 +613,6 @@
 
 
 <p>핵심 답안 흐름: 정의 → 열수지 → BPT 공식 → 영향·기간부하</p></section></article><article id="q17" data-frequency="중" data-source-pages="156–157"><h2>Q17. 습공기의 엔탈피에 대해 설명하시오.</h2><section class="source-section" data-page="156"><p class="frequency">기출 빈도: 중</p>
-<p>교재 p.210~211</p>
 <p>※ 부분 중복: 제1편 CH01 Q14 엔탈피 / CH04 Q04・Q11 습공기선도・과정</p>
 <h3>1. 개요</h3>
 <p>엔탈피는 내부에너지와 유동일의 합이며, 습공기 엔탈피는 건공기 1 kg 기준으로 건공기와 포함된 수증기의 엔탈피 를 합산한 값임.</p>
@@ -649,7 +632,7 @@
 <h3>4. 기술사 차별점 포인트</h3>
 <p>냉각감습부하는 온도차만으로 산정하지 않고 엔탈피차와 응축수량을 함께 검토함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 중 | 관련 공조 기출 2개 회차</p>
+<p class="frequency">기출 빈도: 중 | 관련 공조기출 2개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p></section><section class="source-section" data-page="157"><div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>95회</td><td>건구온도 30℃인 건공기 1kg에 수증기 15g이 포함된 습공기의 엔탈피를 구하시오. (건공 기 정압비열 1.01kJ/(kg·K), 0℃ 물 증발잠열 2,501kJ/kg, 수증기 정압비열 1.85kJ/(kg·K))</td></tr><tr><td>113회</td><td>습공기의 엔탈피에 대해 설명하시오.</td></tr></table></div>
 <p>교재 p.172. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
 <p>예상 출제 유형 (실제 기출과 구분)</p>
@@ -658,7 +641,6 @@
 <h3>6. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td>ha=1.01t, hv=2501+1.85t, h=ha+xhv</td><td>필수 암기</td></tr><tr><td>계산 반복</td><td>g/kg→kg/kgDA, 습공기 엔탈피 산정</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>건공기 기준, 코일부하·혼합식 연계.</td><td>이해</td></tr><tr><td>참고</td><td>물성치 차이는 문제의 제시값 우선.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 엔탈피 정의 → 성분별 식 → 혼합물 공식 → 계산</p></section></article><article id="q18" data-frequency="상" data-source-pages="158–159"><h2>Q18. 공조부하 계산법 중 RTS(Radiant Time Series, 복 사시계열분석)법을 설명하시오.</h2><section class="source-section" data-page="158"><p class="frequency">기출 빈도: 상</p>
-<p>교재 p.212~213</p>
 <p>※ 부분 중복: 제1편 CH04 Q08 최대부하 / Q19 냉방부하 계산법</p>
 <h3>1. <mark>개요</mark></h3>
 <p>RTS법은 열평형법(<mark>HB)</mark>에서 유도된 최대 <mark>냉방부하</mark> 계산법으로, 전도와 <mark>복사</mark> <mark>열취득</mark>의 시간<mark>지연</mark>을 <mark>24시간</mark> 계수로 반 영함. [B] 부하</p>
@@ -686,7 +668,7 @@
 <h3>6. 기술사 차별점 포인트</h3>
 <p>열취득과 냉방부하 피크의 시각 차이를 반영하여 계통별 동시최대부하를 구하고 장비를 선정함.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 상 | 관련 공조 기출 4개 회차</p>
+<p class="frequency">기출 빈도: 상 | 관련 공조기출 4개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>93회</td><td>최근에 제시된 부하계산법으로 RTS(Radiant Time Series)법에 대해 설명하시오.</td></tr><tr><td>104회</td><td>공조부하 계산법 중에서 RTS법을 설명하시오.</td></tr><tr><td>130회 4교시 1번</td><td>건물의 최대열부하계산방법으로 RTS(Radiant Time Series, 복사시계열)법과 열평형법의 유사점과 차이점을 설명하시오.</td></tr><tr><td>135회 2교시 2번</td><td>건축물의 최대열부하계산방법으로 RTS(Radiant Time Series, 복사시계열)법과 열평형법 을 비교하여 설명하시오.</td></tr></table></div>
 <p>교재 p.172. 130·135회 문항 위치 [K130, K135]. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
@@ -696,7 +678,6 @@
 <h3>8. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>전체 목차</td><td>개요·가정→CTS→대류/복사 분리→RTS→동시최대</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>24시간 CTS·RTS 합산 및 즉시 대류·잠열 합산</td><td>필수 암기</td></tr><tr><td>그림·표 암기</td><td>열취득·냉방부하 피크 지연, HB/RTS 비교</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>복사/전도 지연, solar/nonsolar RTS, HB와 비교.</td><td>이해</td></tr><tr><td>참고</td><td>구조별 시계열 계수는 자료 활용.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 개요·가정 → CTS/RTS → 절차 → HB 비교</p></section></article><article id="q19" data-frequency="미확인" data-source-pages="160–162"><h2>Q19. 냉방부하 계산법에 대하여 설명하시오.</h2><section class="source-section" data-page="160"><p class="frequency">기출 빈도: 미확인</p>
-<p>교재 p.214~215</p>
 <p>※ 부분 중복: 제1편 CH04 Q08・Q18 / 연계: 제3편 CH01 Q56 냉장부하</p>
 <h3>1. 개요</h3>
 <p>냉방부하 계산은 실내 온습도 유지에 필요한 설계 최대 냉방능력을 산정하는 과정이며 열취득과 부하의 시간지연을 고려해야 함.</p>
@@ -719,7 +700,7 @@
 <p>교재 말미 TEM 표기는 본문 TFM과 통일함. 상세설계에서 실·계통별 동시최대부하 검토.</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>복잡한 외피·차양·스케줄의 건물은 시간별 HB/RTS로 부하 및 열원용량을 검증함.</p></section><section class="source-section" data-page="161"><h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 미확인 | 조사 범위 내 직접 공조 기록 없음</p>
+<p class="frequency">기출 빈도: 미확인 | 조사 범위 내 직접 공조기록 없음</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <p>교재 해당 문제의 공조냉동기계기술사 직접 기록은 확인되지 않음. 아래 연계 기출은 별도 참고.</p>
 <p>교재 p.172. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
