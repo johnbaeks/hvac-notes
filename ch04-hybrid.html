@@ -182,7 +182,7 @@
 <h3>4. <mark>BF</mark> <mark>저감</mark> 및 건·습코일</h3>
 <p class="bullet">• 코일 열수(Row)·유효 전열면적 증가, 통과풍속 감소, 적정 핀 간격 및 오염관리.</p>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">건코일</th><th scope="col">습코일</th></tr><tr><td>코일 표면온도</td><td>노점 이상</td><td>노점 미만인 부분 존재</td></tr><tr><td>과정</td><td>현열냉각</td><td>냉각감습</td></tr><tr><td><mark>습도비·</mark>응축수</td><td>일정·없음</td><td>감소·발생</td></tr></table></div>
-<p>원리 이해용 계산 예시(기출 풀이와 구분)</p>
+<p>계산 예시(실제 기출 여부 미확인)</p>
 <p>입구 30℃, 출구 18℃, ADP 10℃인 경우:</p>
 <div class="equation original-math" data-source-crop="p127-18"><span class="math-text">\[BF=\frac{18-10}{30-10}=0.40,\qquad CF=0.60\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p127-18" width="416" height="40" loading="lazy" alt="수식" style="--crop-width:207.7px"><figcaption>수식</figcaption></figure></div></section><section class="source-section" data-page="128"><h3>5. 기술사 차별점 포인트</h3>
 <p>코일의 BF를 줄이면 제습성능은 향상되지만 공기측 압력손실이 커질 수 있으므로, 요구 노점과 송풍기 동력을 함께 고려해 코일을 선정함.</p>
@@ -280,26 +280,26 @@
 <h3>2. 최대부하 계산법</h3>
 <h4>1) 난방부하</h4>
 <div class="table-wrap"><table><tr><th scope="col">부하 종류</th><th scope="col">산정 방법</th></tr><tr><td><mark>관류</mark>열손실</td><td>Σ<mark>UAΔT,</mark> 교재 방위보정 K&#x27;는 해당 조건 적용</td></tr><tr><td>극간풍·환기</td><td>현열·잠<mark>열(</mark>가습) 열손실</td></tr><tr><td>장치부하</td><td>덕트·배관 손실, 예열부하</td></tr><tr><td>내부·일사 취득</td><td>유효 취득열 공제 여부 검토(보수 설계 시 미공제 가능)</td></tr></table></div>
-<div class="equation original-math" data-source-crop="p134-33"><span class="math-text">\[q_{tr}=UA\Delta T\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p134-33" width="140" height="28" loading="lazy" alt="수식" style="--crop-width:70.0px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p134-33"><span class="math-text">\[q_{tr}=\frac{UA\Delta T}{1000}\]</span><figure class="study-figure original-block equation-source"><span class="corrected-equation-fallback">q<sub>tr</sub> = UAΔT / 1,000</span><figcaption>수식</figcaption></figure></div>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p134-31" width="1022" height="243" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"></figure>
 <h4>2) <mark>외기</mark> 및 극간풍 부하</h4>
 <div class="equation original-math" data-source-crop="p134-34"><span class="math-text">\[q_s=\dot m_{da}c_p\Delta T,\qquad q_l\simeq\dot m_{da}h_{fg}\Delta x\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p134-34" width="408" height="34" loading="lazy" alt="수식" style="--crop-width:203.3px"><figcaption>수식</figcaption></figure></div>
 <div class="equation original-math" data-source-crop="p134-35"><span class="math-text">\[q_T=\dot m_{da}\Delta h\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p134-35" width="150" height="33" loading="lazy" alt="수식" style="--crop-width:74.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(q_{tr}\) : 관류열량률 [kW]</p>
-<p class="symbol">\(U\) : 열관류율 [kW/(m²·K)]</p>
+<p class="symbol">\(U\) : 열관류율 [W/(m²·K)]</p>
 <p class="symbol">\(A\) : 전열면적 [m²]</p>
 <p class="symbol">\(\Delta T\) : 온도차 [K]</p>
 <p class="symbol">\(q_s\) : 현열부하 [kW]</p>
 <p class="symbol">\(q_l\) : 잠열부하 [kW]</p>
 <p class="symbol">\(q_T\) : 전열부하 [kW]</p>
 <p class="symbol">\(\dot m_{da}\) : 건공기 질량유량 [kgDA/s]</p>
-<p class="symbol">\(c_p\) : 공기의 정압비열 [kJ/(kg·K)]</p><p>열관류율이 W/(m²·K)로 주어지면 관류열량률을 kW로 표시하기 위해 1,000으로 나눔.</p>
+<p class="symbol">\(c_p\) : 공기의 정압비열 [kJ/(kg·K)]</p><p>열관류율은 W/(m²·K)로 적용하고, 관류열량률의 단위를 kW로 통일하기 위해 1,000으로 나눔.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p134-32" width="1022" height="148" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"></figure></section><section class="source-section" data-page="135"><p class="symbol">\(h_{fg}\) : 물의 증발잠열 [kJ/kg]</p>
 <p class="symbol">\(h\) : 습공기 비엔탈피 [kJ/kgDA]</p>
 <p class="symbol">\(q\) : 열량률 [kW]</p><p>공기 체적유량 \(Q\) [m³/h]에서 건공기 질량유량을 근사 환산할 때 \(\dot m_{da}\approx1.2Q/3600\)을 적용함(밀도 약 1.2 kg/m³).</p>
 <h4>3) 난방 <mark>가습량</mark> 및 <mark>가습부하(</mark>교재 p.191)</h4>
 <div class="equation original-math" data-source-crop="p135-37"><span class="math-text">\[G_w=1.2(Q_o+Q_i)\Delta x\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p135-37" width="264" height="28" loading="lazy" alt="수식" style="--crop-width:131.3px"><figcaption>수식</figcaption></figure></div>
-<div class="equation original-math" data-source-crop="p135-38"><span class="math-text">\[q_w=\frac{G_wh_v}{3600}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p135-38" width="135" height="28" loading="lazy" alt="수식" style="--crop-width:67.0px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p135-38"><span class="math-text">\[q_w=\frac{G_wh_v}{3600}\]</span><figure class="study-figure original-block equation-source"><span class="corrected-equation-fallback">q<sub>w</sub> = G<sub>w</sub>h<sub>v</sub> / 3,600</span><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(G_w\) : 필요 가습수량 [kg/h]</p>
 <p class="symbol">\(Q_o\) : 외기량 [m³/h]</p>
 <p class="symbol">\(Q_i\) : 침기량 [m³/h]</p>
@@ -325,7 +325,7 @@
 <div class="equation original-math" data-source-crop="p135-41"><span class="math-text">\[E_{\mathrm{mod}}=CD\cdot E_h\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p135-41" width="182" height="28" loading="lazy" alt="수식" style="--crop-width:91.0px"><figcaption>수식</figcaption></figure></div>
 <p>CD: 교재 보정계수 0.5~0.8(예시). 내부발열 등 보정. 일반 CDD(냉방도일) 약어와 구분.</p>
 <h4>3) 가변도일법(VDD)</h4>
-<div class="equation original-math" data-source-crop="p135-42"><span class="math-text">\[T_b=T_i-\frac{q_{\mathrm{int}}}{BLC}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p135-42" width="157" height="43" loading="lazy" alt="수식" style="--crop-width:78.3px"><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math" data-source-crop="p135-42"><span class="math-text">\[T_b=T_i-\frac{q_{\mathrm{int}}}{BLC}\]</span><figure class="study-figure original-block equation-source"><span class="corrected-equation-fallback">T<sub>b</sub> = T<sub>i</sub> − q<sub>int</sub> / BLC</span><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(T_i\) : 실내 설정온도 [℃]</p>
 <p class="symbol">\(q_{\mathrm{int}}\) : 내부 및 일사 열취득률 [W]</p><p>침기량 Qᵢ와 내부 열취득률은 서로 다른 물리량이므로 기호를 구분함.</p>
 <div class="equation original-math" data-source-crop="p135-43"><span class="math-text">\[E_{\mathrm{vdd}}=\frac{BLC\cdot HDD_b\cdot24}{1000},\qquad E_{\mathrm{in}}=\frac{E_{\mathrm{vdd}}}{\eta}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p135-43" width="391" height="44" loading="lazy" alt="수식" style="--crop-width:195.0px"><figcaption>수식</figcaption></figure></div>
@@ -388,7 +388,7 @@
 <h3>3. 위험률 산정</h3>
 <div class="equation original-math" data-source-crop="p139-47"><span class="math-text">\[N_{\mathrm{risk}}=N_{\mathrm{period}}\frac{p}{100}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p139-47" width="208" height="40" loading="lazy" alt="수식" style="--crop-width:104.0px"><figcaption>수식</figcaption></figure></div>
 <p>Nperiod: 대상기간 (h) p: 위험률 (%) Nrisk: 초과 또는 미달시간 (h)</p>
-<p>원리 이해용 계산 예시(기출 풀이와 구분)</p>
+<p>계산 예시(실제 기출 여부 미확인)</p>
 <p>냉방기간 2,880 h, TAC 2.5%:</p>
 <div class="equation original-math" data-source-crop="p139-48"><span class="math-text">\[N_{\mathrm{risk}}=2880\times0.025=72\ \mathrm{h}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p139-48" width="361" height="29" loading="lazy" alt="수식" style="--crop-width:180.3px"><figcaption>수식</figcaption></figure></div>
 <h3>4. <mark>연간</mark> 통계와 비교</h3>
