@@ -18,6 +18,8 @@ const title=main.querySelector("h1");title.after(bar);
 let saved;try{saved=JSON.parse(get("hvac-bookmarks","[]"))}catch{saved=[]}
 const onlySaved=button("즐겨찾기",()=>{showSaved=!showSaved;onlySaved.setAttribute("aria-pressed",String(showSaved));run()});let showSaved=false;
 const path=location.pathname.split("/").pop()||"index.html";
+const canonical=k=>String(k).replace(/^(ch\d{2})(?:-study|-hybrid)?\.html(?=#)/,"$1-hybrid.html");
+const isSaved=k=>saved.some(x=>canonical(x)===canonical(k));
 const norm=s=>s.toLowerCase().replace(/\s+/g," ").trim();
 let entries=[];
 const frequency=a=>{if(a.dataset.frequency)return a.dataset.frequency;const p=[...a.querySelectorAll("pre,p.frequency")].find(p=>/^기출 빈도:/.test(p.textContent));return p?.textContent.match(/^기출 빈도:\s*(최상|상|중|하)/)?.[1]||"미확인"};
@@ -28,13 +30,13 @@ for(const a of d.querySelectorAll("article")){
 }
 let results=el("div","","panel study-results");results.hidden=true;bar.after(results);
 if(isChapter){
- for(let i=0;i<articles.length;i++){const a=articles[i],key=path+"#"+a.id;const b=el("button",saved.includes(key)?"★ 저장됨":"☆ 저장","bookmark");b.type="button";b.setAttribute("aria-pressed",String(saved.includes(key)));a.querySelector("h2").before(b);b.onclick=()=>{saved=saved.includes(key)?saved.filter(x=>x!==key):[...saved,key];set("hvac-bookmarks",JSON.stringify(saved));b.textContent=saved.includes(key)?"★ 저장됨":"☆ 저장";b.setAttribute("aria-pressed",String(saved.includes(key)));run()};const n=el("div","","study-nav");if(i>0){const l=el("a","← 이전 문제");l.href="#"+articles[i-1].id;n.append(l)}if(i<articles.length-1){const l=el("a","다음 문제 →");l.href="#"+articles[i+1].id;n.append(l)}const l=el("a","문제 목차");l.href="#study-toc";n.append(l);a.append(n)}
+ for(let i=0;i<articles.length;i++){const a=articles[i],key=path+"#"+a.id;const b=el("button",isSaved(key)?"★ 저장됨":"☆ 저장","bookmark");b.type="button";b.setAttribute("aria-pressed",String(isSaved(key)));a.querySelector("h2").before(b);b.onclick=()=>{saved=isSaved(key)?saved.filter(x=>canonical(x)!==canonical(key)):[...saved,key];set("hvac-bookmarks",JSON.stringify(saved));b.textContent=isSaved(key)?"★ 저장됨":"☆ 저장";b.setAttribute("aria-pressed",String(isSaved(key)));run()};const n=el("div","","study-nav");if(i>0){const l=el("a","← 이전 문제");l.href="#"+articles[i-1].id;n.append(l)}if(i<articles.length-1){const l=el("a","다음 문제 →");l.href="#"+articles[i+1].id;n.append(l)}const l=el("a","문제 목차");l.href="#study-toc";n.append(l);a.append(n)}
  const toc=d.querySelector(".toc");if(toc)toc.id="study-toc";
  entries=articles.map(a=>({a,key:path+"#"+a.id,title:a.querySelector("h2").textContent,freq:frequency(a),body:norm(a.textContent)}));
 }else if(path!=="constants.html"){
  fetch("search-index.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{entries=data;run()}).catch(()=>{count.textContent="전체 검색 색인 로드 실패"});
 }else{freq.hidden=true;onlySaved.hidden=true;entries=[...d.querySelectorAll("article")].map(a=>({a,key:path+"#"+a.id,title:a.querySelector("h2").textContent,freq:"미확인",body:norm(a.textContent)}))}
-function run(){const q=norm(search.value),terms=q.split(" ").filter(Boolean),f=freq.value;const match=e=>(!showSaved||saved.includes(e.key))&&(f==="전체 빈도"||e.freq===f)&&terms.every(t=>e.body.includes(t)||norm(e.title).includes(t));let found=entries.filter(match);
+function run(){const q=norm(search.value),terms=q.split(" ").filter(Boolean),f=freq.value;const match=e=>(!showSaved||isSaved(e.key))&&(f==="전체 빈도"||e.freq===f)&&terms.every(t=>e.body.includes(t)||norm(e.title).includes(t));let found=entries.filter(match);
  if(isChapter||path==="constants.html"){for(const e of entries)e.a.classList.toggle("hidden",!match(e));let intro=d.querySelector("article#intro");if(intro)intro.classList.toggle("hidden",!!q||showSaved||f!=="전체 빈도");count.textContent=found.length+" / "+entries.length+(isChapter?"문제":"항목");for(const l of d.querySelectorAll('.toc a[href^="#q"]')){const e=entries.find(e=>e.key.endsWith(l.getAttribute("href")));l.classList.toggle("hidden",!!e&&!match(e))}}
  else{let active=!!q||showSaved||f!=="전체 빈도";results.hidden=!active;results.replaceChildren();count.textContent=entries.length?"전체 "+entries.length+"문제":"";if(active){results.append(el("h2","검색 결과 "+found.length+"문제"));for(const e of found){let a=el("a",e.chapter+" · "+e.title);a.href=e.key;let sm=el("small","기출 빈도: "+e.freq);a.append(sm);results.append(a)}if(!found.length)results.append(el("p","일치하는 문제가 없습니다."))}}
 }

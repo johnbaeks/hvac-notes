@@ -1,0 +1,1681 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CH05 공기조화 | 혼합형 학습판</title><link rel="stylesheet" href="notes.css"><style>article .source-section>p{margin:7px 0;line-height:1.7}.bullet{padding-left:1.18em;text-indent:-1.18em}.symbol{padding-left:12px}.source-section h3{margin-top:22px}.source-section h4{font-size:1em}article .frequency{color:var(--accent);font-weight:700}.table-wrap{overflow:auto}table{min-width:300px!important}td,th{border:1px solid var(--line);padding:8px}.original-block img{display:block;max-width:100%;height:auto;margin:auto;background:white}.original-block.equation-source img{width:calc(var(--crop-width)*1.55);max-width:100%}.original-inline{width:calc(var(--crop-width)*1.32);height:auto;vertical-align:baseline;background:white}.original-block.figure img,.original-block.table-source img,.original-block.table-reference img,.original-block.page-reference img{width:100%}.table-original{margin:8px 0;font-size:.9em}.table-original summary{cursor:pointer;color:var(--sub)}.source-section sup,.source-section sub{font-size:.76em;line-height:0}.table-wrap td.marked{background:#fff0a7;color:#332900}.study-figure figcaption{font-size:.8em}.study-figure img:not([src]){min-height:24px}.source-section{scroll-margin-top:100px}@media(max-width:550px){.table-wrap td,.table-wrap th{padding:6px}}</style><script>window.MathJax={tex:{inlineMath:[[String.raw`\(`,String.raw`\)`]],displayMath:[[String.raw`\[`,String.raw`\]`]]},svg:{fontCache:"global"}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script></head><body><main><nav><a href="index.html">전체 목차</a><a href="constants.html">계산 암기노트</a></nav><h1>CH05 · 공기조화 — 혼합형 학습판</h1><p class="note">5차 개정본 기반 · 63문제. 본문과 일반 표는 편집 가능한 HTML, 수식·그림 및 복합표는 학습용 이미지로 보존했습니다. 자동 변환판이며 기술적 내용 및 법규의 추가 검증이 필요합니다.</p><input id="search" type="search" placeholder="CH05 문제 검색"><div class="panel toc"><a href="#q01">Q01. 건축물의 공조계획에서 건물의 에너지 절약 방안을 설명하시오.</a><a href="#q02">Q02. 기존 건축물 공조시스템의 에너지 절약방법에 대하여 설명하시오.</a><a href="#q03">Q03. 공조설비 계획 시 검토하는 조닝(Zoning)에 대하여 설명하시오.</a><a href="#q04">Q04. 공기조화설비 계획 시 검토사항에 대하여 설명하시오.</a><a href="#q05">Q05. 건축물에서 기계설비의 소음과 방진계획에 대하여 설명하시오.</a><a href="#q06">Q06. 공기반송설비인 Duct계에서 발생하는 소음의 원인 과 방지대책에 대하여 설명하시오.</a><a href="#q07">Q07. 열원설비 및 열원반송설비의 소음 발생원인과 방지 대책에 대하여 설명하시오.</a><a href="#q08">Q08. 변풍량 방식에 대하여 설명하시오.</a><a href="#q09">Q09. 바닥취출 공조시스템에 대하여 설명하시오.</a><a href="#q10">Q10. 칠드 빔(Chilled Beam) 공조방식의 종류와 장단점 을 설명하시오.</a><a href="#q11">Q11. 저온공조(대온도차)시스템에 대하여 설명하시오.</a><a href="#q12">Q12. 클린룸에 대하여 기술하시오.</a><a href="#q13">Q13. 초고층 건축물의 공조계획에 대하여 기술하시오.</a><a href="#q14">Q14. 음압 입원치료병상의 기본개념과 설계 시 고려사항 에 대하여 설명하시오.</a><a href="#q15">Q15. 병원의 공기조화계획에 대하여 설명하시오.</a><a href="#q16">Q16. 냉각탑에 대하여 설명하시오.</a><a href="#q17">Q17. 냉각탑의 백연현상에 대하여 설명하시오.</a><a href="#q18">Q18. 폐열회수방식에 대하여 설명하시오.</a><a href="#q19">Q19. 서징(맥동, Surging)현상에 대하여 설명하시오.</a><a href="#q20">Q20. 송풍기의 종류 및 특징을 설명하시오.</a><a href="#q21">Q21. 펌프의 직렬 및 병렬운전의 특성</a><a href="#q22">Q22. 펌프의 선정 시 고려사항</a><a href="#q23">Q23. 공기정화장치(공기여과기)</a><a href="#q24">Q24. 가습장치</a><a href="#q25">Q25. 제습 방식</a><a href="#q26">Q26. 데시칸트 공조시스템</a><a href="#q27">Q27. 공조용 덕트 설계순서 및 설계법</a><a href="#q28">Q28. 하이브리드 환기 시스템</a><a href="#q29">Q29. 도로터널 환기방식의 종류 및 특성</a><a href="#q30">Q30. 신축공동주택 기계·자연환기설비 설치기준</a><a href="#q31">Q31. 공동주택 환기설비 구성 및 시공 주의사항</a><a href="#q32">Q32. 환기량 산정방식</a><a href="#q33">Q33. 저속치환공조(DACS)</a><a href="#q34">Q34. 펌프의 유효흡입양정 및 이상현상</a><a href="#q35">Q35. 덕트의 접속 및 보강</a><a href="#q36">Q36. 덕트의 T-method</a><a href="#q37">Q37. 공기취출구 및 취출기류</a><a href="#q38">Q38. 환기방식의 종류 및 특징</a><a href="#q39">Q39. 송풍기의 풍량제어 방법</a><a href="#q40">Q40. 고속덕트의 설계 및 시공</a><a href="#q41">Q41. 열교환기의 오염계수(Fouling factor)</a><a href="#q42">Q42. 데이터센터의 공조계획</a><a href="#q43">Q43. 덕트의 오염 및 청소</a><a href="#q44">Q44. 대수평균온도차(LMTD)</a><a href="#q45">Q45. 실내수영장의 공조계획</a><a href="#q46">Q46. 냉각탑의 수질관리</a><a href="#q47">Q47. 송풍기 선정 시 고려사항</a><a href="#q48">Q48. 공기조화방식의 분류 및 특징</a><a href="#q49">Q49. 덕트 시공도 작성 시 유의사항</a><a href="#q50">Q50. 공기조화기 드레인 트랩의 최소 봉수 깊이</a><a href="#q51">Q51. 공기조화설비의 설계단계</a><a href="#q52">Q52. 공기조화기 코일의 분류 및 선정</a><a href="#q53">Q53. 제약공장의 Bio Clean Room</a><a href="#q54">Q54. HACCP 및 공조설비 적용</a><a href="#q55">Q55. 풍량조절댐퍼·방화댐퍼·방연댐퍼</a><a href="#q56">Q56. 멀티존 유닛 방식</a><a href="#q57">Q57. 비속도와 펌프 임펠러의 형식</a><a href="#q58">Q58. 덕트 내 정압·동압·전압의 변화</a><a href="#q59">Q59. 레지오넬라균(Legionella)과 예방</a><a href="#q60">Q60. 완전공기조화방식(교재의 일체형 방식)</a><a href="#q61">Q61. 교육시설의 공조계획</a><a href="#q62">Q62. 조리흄(Cooking Fumes)과 주방환기</a><a href="#q63">Q63. 공기조화기 동파사고의 원인과 방지대책</a></div><article id="q01" data-frequency="미확인" data-source-pages="164–165"><h2>Q01. 건축물의 공조계획에서 건물의 에너지 절약 방안을 설명하시오.</h2><section class="source-section" data-page="164"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.243~245</p>
+<p>※ 부분 중복: 제1편 CH03 Q02 에너지절약, CH05 Q02 기존 건축물, CH11 Q01·Q02 제로에너지 및 설계기준.</p>
+<h3>1. 개요</h3>
+<p>건축물 공조에너지 절약은 건축적 부하를 먼저 줄이고 열원·반송·제어·유지관리를 최적화하여 요구되는 <mark>실내</mark>환경을 최소 에너지로 달성하는 것임.</p>
+<h3>2. 건축 및 공조부하 측면</h3>
+<p class="bullet">• 건축: 고단열·고기밀·고성능 창호·이중외피, 일사차폐, 옥상녹화, 전실·회전문·틈새 밀폐, 자연채광 및 조명제어.</p>
+<p class="bullet">• 설계조건: 현행 에너지절약설계기준 제8조 <mark>외기</mark> <mark>위험률</mark> <mark>2.5%(</mark>냉·난방기 분리) <mark>또는</mark> 1%(연간) 또는 <mark>별표7.</mark> 제9 조 <mark>권장</mark> 실내 설계온도 난방 20℃·냉방 <mark>28℃(</mark>목욕장·수영장 제외, 용도별 범위 고려). [L]</p>
+<p class="bullet">• 필요 <mark>외기</mark>량은 확보하되 CO₂ 기반 수요제어환기(DCV)로 과잉 외기 저감. 과열·과랭·과가습 방지 및 Zone별 제 어.</p>
+<h3>3. 공조 시스템 및 <mark>기기</mark> 측면</h3>
+<p>부하 저감 고효율 열원 반송 절감 최적 제어 성과 검증</p>
+<p>부하·열원·반송·제어·유지관리 통합</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">절약대책</th></tr><tr><td>공조방식</td><td>조닝·VAV·외주부 공조·바닥취출·저온공조</td></tr><tr><td>열원</td><td>외기냉방·수측 Free Cooling, 히트펌프, 폐열·전열회수, 태양열·축열</td></tr><tr><td>기기</td><td>전부하와 부분부하 고효율, 대수·비례제어, 냉동기 증발·응축온도 최적화</td></tr><tr><td>반송</td><td>대온도차·가변풍량·가변유량, 저압손 덕트/배관</td></tr></table></div>
+<p class="bullet">• 열회수 장치는 외기냉방 등 회수 불필요 시 Bypass. 과대용량을 피하고 부분부하 운전점 검토.</p>
+<h3>4. <mark>에너지사용·자동제어·유지보수</mark></h3>
+<p class="bullet">• 에너지원별 1차에너지·비용·탄소를 구분하여 비교. 빙·수축열과 대체냉방으로 피크 이전, 자연채광 및 축열벽 활 용.</p>
+<p class="bullet">• 중앙감시·BEMS·FCU 개별/통합제어·최적기동/정지·외기량 제어.</p>
+<p class="bullet">• 필터·코일·응축기·증발기·배관 청소, 부식·마모 기기 교체, 보일러·냉각수 수처리.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p164-1" width="152" height="40" loading="lazy" alt="수식" style="--crop-width:76.0px"><figcaption>수식</figcaption></figure>
+<p class="symbol">E : 에너지 사용량 [kWh]</p>
+<p>P: 동력 (kW) t: h. 절감량은 기상·재실·가동시간을 보정한 기준선 대비 실측. 피크 저감(kW)과 소비량 저감 (kWh)을 구분.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>설비 선정 전 부하저감을 우선하고 연간 부분부하 시뮬레이션과 BEMS 실측으로 절감성과를 검증함.</p></section><section class="source-section" data-page="165"><h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (확인 범위 내 직접 관련 공조 0개 회차)</p>
+<p>직접 관련 공조 기출을 충분히 확인하지 못함. 실제 출제 빈도는 미확정.</p>
+<p>타 종목·연계 기출: 125회 2교시 1번: 공기조화계획 시 고려사항 중 다음 사항 설명(공개 전재 확인; 연계 포함). / 교재 p.218 목록의 건 축 131회 전열교환기 등 연계. 125회는 공조계획 관련 문제로서 이 문항과 동일한 절약방안 단독 질문으로 보지 않음. 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 25점: 건축·부하·시스템·기기·에너지사용·제어·유지관리 7측면.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>목차 암기</td><td>건축→부하→시스템→기기→에너지사용→자동제어→유지보수</td><td>필수 암기</td></tr><tr><td>법규</td><td>외기 위험률 2.5%/1% 또는 별표7, 실내 20/28℃ 권장</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>부하→열원→반송→운영, 피크와 연간 에너지 구별</td><td>이해</td></tr><tr><td>참고</td><td>에너지원별 환산계수·비용·탄소계수</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 7개 절약측면 → 실측 검증</p></section></article><article id="q02" data-frequency="미확인" data-source-pages="166–167"><h2>Q02. 기존 건축물 공조시스템의 에너지 절약방법에 대하여 설명하시오.</h2><section class="source-section" data-page="166"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.246~248</p>
+<p>※ 부분 중복: 제1편 CH05 Q01, CH09 Q05 BEMS<mark>·</mark>Q06 TAB, CH11 Q02.</p>
+<h3>1. 개요</h3>
+<p>기존 건물은 에너지진단을 통해 <mark>운전제어</mark>→보수·관리→시스템 개조 순으로 에너지절약 대안을 검토하고 투자비 대비 실측 절감량을 평가함.</p>
+<h3>2. 운전제어에 의한 방법</h3>
+<p class="bullet">• 실내온습도·가동시간·야간 설정온도 조정, 예열·예냉 최적기동, 사용시간별 조닝.</p>
+<p class="bullet">• 필요<mark>외기</mark>량 준수, DCV·외기댐퍼·Free Cooling, 과열·과랭·가습 및 재열 제어 개선.</p>
+<p class="bullet">• 적절한 열원 분담·대수제어, 냉동기의 증발·응축온도, 송풍기·펌프 가변속, 냉난방 동시운전 억제.</p>
+<h3>3. 보수·관리</h3>
+<div class="table-wrap"><table><tr><th scope="col">대상</th><th scope="col">조치</th></tr><tr><td>공기측</td><td><mark>필터</mark> 차압 점검·교체, 코일/덕트 청소, 누기 보수</td></tr><tr><td>물측</td><td>응축기·증발기 <mark>세관,</mark> 배관 플러싱·<mark>수처리,</mark> 밸런싱</td></tr><tr><td>장비</td><td>부식·마모·벨트·베어링 점검, 효율 저하 장비 교환</td></tr></table></div>
+<h3>4. 시스템 개조</h3>
+<p>에너지 진단 운전 개선 보수·관리 시스템 개조 실측 평가</p>
+<p>기상·재실·운전시간 보정 기준선</p>
+<p class="bullet">• 건축: 외피 단열, 창호·일사차폐·기밀, 자연채광.</p>
+<p class="bullet">• 설비: 외기댐퍼·열회수·CAV→<mark>VAV,</mark> 전공기→공기-수 방식, 페리미터 공조, 고효율 열원·태양열·축열.</p>
+<p class="bullet">• 자동제어: 중앙감시·<mark>스케줄·</mark>FCU 구역제어·BEMS·수요전력 제어.</p>
+<p class="bullet">• 기타: 노후기기 교환, 불필요한 조명 저감, 송풍·반송동력 개선, 필요 시 축열·대체냉방. 재열 정지는 제습·온습도 요구를 훼손하지 않는 범위.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p166-2" width="245" height="31" loading="lazy" alt="수식" style="--crop-width:122.0px"><figcaption>수식</figcaption></figure>
+<p>S: 동일기간 절감량(kWh), Ebase,adj: 기상·재실 등을 보정한 기준 소비량. 단순회수기간=투자비/연간 순절감비.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>저비용 운전 개선과 고비용 설비 교체를 분리하고 보정 기준선에 대한 실측 절감비로 투자순위를 결정함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (확인 범위 내 직접 관련 공조 0개 회차)</p>
+<p>직접 관련 공조 기출을 충분히 확인하지 못함. 실제 출제 빈도는 미확정.</p>
+<p>타 종목·연계 기출: 132회 건물의 에너지 관리 및 불필요한 에너지 사용 개선을 위한 기본적인 에너지 관리 방법 설명(교재 목록 요지). / 교재 p.218: 기존 공조시스템 절약의 운전·보수·개조 구분 문제(건축 종목).</p></section><section class="source-section" data-page="167"><p>공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 25점: 기존 건물의 3대 대책 및 개선 우선순위.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>목차 암기</td><td>운전제어 / 보수관리 / 시스템개조</td><td>필수 암기</td></tr><tr><td>키워드</td><td>설정값·외기·스케줄·필터·세관·수처리·VAV·BEMS</td><td>필수 암기</td></tr><tr><td>이해</td><td>무·저비용 개선과 투자 개조, 기준선 보정</td><td>이해</td></tr><tr><td>참고</td><td>공법별 회수기간·에너지단가</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 3대 절약방법 → 효과검증</p></section></article><article id="q03" data-frequency="상" data-source-pages="168–169"><h2>Q03. 공조설비 계획 시 검토하는 조닝(Zoning)에 대하여 설명하시오.</h2><section class="source-section" data-page="168"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.249~251</p>
+<p>※ 부분 중복: 제1편 CH05 Q04·Q13·Q15·Q61, CH09 Q04 VAV.</p>
+<h3>1. 개요</h3>
+<p>조닝은 요구 <mark>환경·</mark>부하 특성·사용<mark>시간</mark>이 유사한 실들을 공조구역으로 묶어 독립적으로 제어하는 계획임. 과열·과랭· 과가습·과제습을 방지하고 유지관리 및 에너지효율을 높임.</p>
+<h3>2. 조닝 시 <mark>고려사항(</mark>교재 7가지)</h3>
+<p class="bullet">• 실의 <mark>용도</mark> 및 기능, 사용시간대, 방위, 실내로의 열운송경로.</p>
+<p class="bullet">• 실내 온습도조건, 부하량 및 구성(현열·잠열), 요구청정도.</p>
+<h3>3. 조닝 방법별 특성</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p168-3" width="914" height="245" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:456.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>오전 오후</p>
+<div class="table-wrap"><table><tr><th scope="col">분류</th><th scope="col">세부 구분·특징</th></tr><tr><td>실내환경별</td><td>온·습도, 공기청정도, 개실제어. 병원·기계실·회의실 등 요구조건별 구분</td></tr><tr><td>열부하별</td><td>외주부(Perimeter)와 내주부(Interior), 방위별, 인원/내부발열밀도</td></tr><tr><td>용도별</td><td>주방·식당·전산실·관리실 등 특수부하·오염원 분리</td></tr><tr><td>사용시간별</td><td>업무 10h 예시, 경비·중앙감시·전산 24h 등 독립운전</td></tr></table></div>
+<p class="bullet">• 외주부: 외기온습도·일사·관류 영향. 동측 오전, 서측 오후 일사 피크. 내주부: 인체·조명·기기 발열 중심, 겨울에도 냉방 가능.</p>
+<p class="bullet">• 공기청정도 및 차압요구가 다른 공간은 필요 시 계통 자체를 분리. 국소배기와 환기량은 재실밀도·오염원에 맞춤.</p>
+<h3>4. 제어 및 경제성</h3>
+<p class="bullet">• 공조기별 Zone 분리 또는 단일 AHU+VAV/이중덕트·FCU 등 말단 개별제어. 지나친 세분화는 초기비·정비점 증 가.</p>
+<p class="bullet">• 외주부 부하를 감소시키는 Air Flow Window 등은 별도 외주부 시스템 필요성을 재검토할 수 있으나 부하·결로· 기밀 검증 필요.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>최대부하만이 아니라 시간별 부하패턴·현열비·운전시간·압력요구의 동시성을 검토해 Zone을 설정함.</p></section><section class="source-section" data-page="169"><h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (확인 범위 내 직접 관련 공조 4개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>124회</td><td>3교시 2번: 공조설비 조닝의 필요성·고려사항·조닝계획(공개 전재 확인).</td></tr><tr><td>128회</td><td>공기조화설비의 Zoning 필요성과 Zoning계획에 대하여 설명하시오.</td></tr><tr><td>105회</td><td>조닝(Zoning) 및 존(Zone)의 구분요소를 설명하시오.</td></tr><tr><td>131회</td><td>공기조화설비에서 조닝(Zoning)에 필요한 요소에 대하여 설명하시오(1교시 11번, 공개 출제이력).</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 114회 조닝 방법별 특성 등. 95회 4교시 6번은 공개 주제별 출제이력에 있으나 원문 미확인으로 별도 연계. 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 10점: 구분요소 / 25점: 필요성·7요소·4방법 및 평면도.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td>환경/부하/용도/시간 4분류, 7개 고려사항</td><td>필수 암기</td></tr><tr><td>그림</td><td>동서남북 외주부와 내주부, 동·서 시간대별 일사</td><td>필수 암기</td></tr><tr><td>이해</td><td>부하 동시성·환기·청정도·독립운전</td><td>이해</td></tr><tr><td>참고</td><td>Perimeterless 외피 기술</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 필요성 → 7요소 → 4방법 → 시스템 및 제어</p></section></article><article id="q04" data-frequency="중" data-source-pages="170–171"><h2>Q04. 공기조화설비 계획 시 검토사항에 대하여 설명하시오.</h2><section class="source-section" data-page="170"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.252~252</p>
+<p>※ 부분 중복: 제1편 CH05 Q03 <mark>조닝·</mark>Q51 설계단계·Q01 에너지절약.</p>
+<h3>1. 개요</h3>
+<p>공조설비 계획은 건축주의 요구조건과 현장제약을 파악하고 부하·설비방식·경제성을 비교하여 설계 <mark>사양</mark>을 결정하는 과정임.</p>
+<h3>2. 공조설비 계획 6단계</h3>
+<p><mark>사전조사 </mark>조닝 부하 <mark>대안 </mark>사양 <mark>협의</mark></p>
+<p><mark>최대부하</mark> 및 연간 성능 → 경제성·<mark>안전성</mark></p>
+<div class="table-wrap"><table><tr><th scope="col">단계</th><th scope="col">검토사항</th></tr><tr><td>사전조사</td><td>유사 건물, 실내온습도·운전조건, 건축주 요구, 에너지·급배수·대기오염·소음</td></tr><tr><td>조닝</td><td>방위·용도·현열비·부하패턴·사용시간</td></tr><tr><td>부하계산</td><td>실·장치·열원 최대부하 및 기간 에너지소비·시간별 전력수요</td></tr><tr><td>기기·방식 대안</td><td>2~3개 후보, 초기·운영비·쾌적성, 펌프·열회수·덕트·기계실·제어</td></tr><tr><td>계산서·사양</td><td>용량·압손·효율·보온·조닝·샤프트·냉각탑 및 공사비</td></tr><tr><td>발주처 협의</td><td><mark>계통도·</mark>평면·단면·계산서·기기표 및 대안의 합의</td></tr></table></div>
+<h3>3. 최대부하 및 <mark>기간부하</mark></h3>
+<p class="bullet">• 최대부하: 설계 외기조건 및 시간별 동시부하에 따른 장비·배관·덕트 용량.</p>
+<p class="bullet">• 기간부하: 연간 에너지·부분부하·경제성. 계약전력은 기간 해석의 시간대별 최대 전력 및 계약조건으로 검토하며 연간 kWh만으로 정하지 않음.</p>
+<h3>4. 성능 및 안전 검증</h3>
+<p class="bullet">• 열원·공조·반송·제어를 통합 선정하고 환기·공기질·소음·결로·방재·예비용량·정비접근성을 반영.</p>
+<p class="bullet">• 설계도서에 TAB 및 기능성능시험(FPT), 계측점·설정값·시운전 판정조건 포함.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>발주자 요구조건을 정량화하고 대안별 LCC와 시운전 판정기준까지 계획단계에서 확정함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (확인 범위 내 직접 관련 공조 2개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>124회</td><td>4교시 2번: 공기조화 계획법 중 기본설계에 대하여 다음을 설명하시오(공개 전재 확인).</td></tr><tr><td>136회</td><td>2교시 5번: 건축물 용도·에너지성능·유지관리성을 고려한 공조시스템 계획(공개 출제이력 확인).</td></tr></table></div></section><section class="source-section" data-page="171"><p>타 종목·연계 기출: 건축 110회: 공조설비 계획의 단계별 검토사항. 공조 125회 2교시 1번은 계획 고려사항 관련. 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 25점: 계획 6단계와 각 단계 검토내용.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>순서 암기</td><td>사전조사→조닝→부하→대안→사양→협의</td><td>필수 암기</td></tr><tr><td>키워드</td><td>최대부하/기간부하·LCC·운영성·안전·계통도</td><td>필수 암기</td></tr><tr><td>이해</td><td>설계용량과 연간 에너지/계약전력</td><td>이해</td></tr><tr><td>참고</td><td>후보 시스템별 성능·투자비</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 6단계 → 부하·대안 → 검증</p></section></article><article id="q05" data-frequency="최상" data-source-pages="172–174"><h2>Q05. 건축물에서 기계설비의 소음과 방진계획에 대하여 설명하시오.</h2><section class="source-section" data-page="172"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.253~258</p>
+<p>※ 부분 중복: 제1편 CH02 소음·진동 관련 문제, CH05 Q06·Q07, CH07 Q06 지지.</p>
+<h3>1. 개요</h3>
+<p>설비 소음·진동은 <mark>발생원</mark>(Source)→전달<mark>경로(</mark>Path)→<mark>수음점(</mark>Receiver) 관점에서 계획하며 공기전달음과 <mark>고체</mark>전달 음을 구분함.</p>
+<h3>2. 발생원 및 전달경로</h3>
+<p>흡음·차음·소음기</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p172-4" width="978" height="191" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:488.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p><mark>방</mark>진·<mark>플렉</mark>시<mark>블</mark>·<mark>행</mark>거</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">전달경로</th><th scope="col">대책</th></tr><tr><td>공기전달음</td><td>직접음·반사음, 덕트/개구부, 기계실 벽 투과</td><td>저소음기기, 흡음·차음·소음기, 기밀</td></tr><tr><td>고체전달음</td><td>기기 진동→기초·배관·덕트·구조체→2차 방 사</td><td><mark>방진기초·</mark>플렉시블·방진행거·구조적 분리</td></tr></table></div>
+<p class="bullet">• 급배수: 급폐쇄 수격, 고유속·압력변화·배수충격, 관 지지. 적정 유속·감압·수격흡수·저소음 배수관.</p>
+<p class="bullet">• 공조·열원: 팬/펌프 회전·캐비테이션·서징, 압축기·버너·냉각탑 낙수, 덕트 난류·취출구 소음. 운전점 개선 및 경로 차단.</p>
+<h3>3. 방진설계 및 방진재</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p172-6" width="264" height="52" loading="lazy" alt="수식" style="--crop-width:131.3px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p172-5" width="1022" height="291" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p172-7" width="244" height="63" loading="lazy" alt="수식" style="--crop-width:121.3px"><figcaption>수식</figcaption></figure></section><section class="source-section" data-page="173"><p>T: 전달률, ζ: 감쇠비(단자유도 힘 전달 모델). r&gt;√2에서 방진 영역, 공진 근처에서 감쇠 중요.</p>
+<div class="table-wrap"><table><tr><th scope="col">방진재·장치</th><th scope="col">적용</th></tr><tr><td><mark>고무</mark>패드/마운트</td><td>소·중형기기, 감쇠·고주파 차진</td></tr><tr><td><mark>스프링/</mark>제한형</td><td>저주파 기기, 큰 정적변위; 하중변화 시 제한형</td></tr><tr><td>방진행거</td><td>천장 송풍기·수평배관·덕트, 고무/스프링 조합</td></tr><tr><td class="marked"><mark>공기스프링</mark></td><td>넓은 하중범위·저고유진동수, 압축공기/높이제어</td></tr><tr><td>부가하중 베이스</td><td>펌프 등 관성 증가·정렬 및 진폭 감소</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">방진재·장치</th><th scope="col">적용</th></tr><tr><td>배관용·이중바닥·구조체</td><td>배관 열변위, 기계실 구조전달음, 대하중 건축물</td></tr></table></div>
+<h3>4. 장비별 시공</h3>
+<p class="bullet">• AHU·팬: 바닥 스프링/네오프렌, 천장 스프링행거. 냉각탑은 풍하중·중량변화에 맞는 제한형. 보일러·냉온수 유닛 은 방진패드 또는 적합 방진기.</p>
+<p class="bullet">• 펌프: <mark>관성베이스,</mark> 흡입·토출 플렉시블, 배관 독립지지. 수평관·덕트 방진행거, 입상관 방진앵커·가이드 및 열팽창 여유.</p>
+<p class="bullet">• 교재 패드 6~8mm, 냉각탑 스프링 간격 13mm 등의 수치는 시방 예시. 실제 하중·변위·주파수·설치기준으로 선 정.</p>
+<p class="bullet">• 방음벽·문·관통부 기밀, 소음기 압손, 장비의 방진기초와 배관 등 우회전달 경로 확인. [S]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>대상 실의 주파수별 허용소음과 구조체 진동을 기준으로 방음·방진을 선정하고 우회전달 경로까지 확인함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (확인 범위 내 직접 관련 공조 7개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>126회</td><td>3교시 2번: 공조시스템에 있어서 소음의 전달방법과 방지대책 설명(공개 전재 확인).</td></tr><tr><td>111회</td><td>덕트에서 진동의 원인 및 방진대책.</td></tr><tr><td>121회</td><td>공조용 Fan 소음 특성과 방음·방진대책.</td></tr><tr><td>131회</td><td>회의실이 공조기계실과 인접된 경우 방음·방진대책.</td></tr><tr><td>123회</td><td>공조냉동기의 기초 방진재 관련 사항.</td></tr><tr><td>128회</td><td>방진기초에 적용하는 방진재 종류·특성·장단점.</td></tr><tr><td>98회</td><td>공기전달음과 고체전달음의 발생경로·차이 및 고체전달음 특징.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 93회 등: 기계설비 방음·방진계획. CH05 Q06·Q07의 개별 장비 소음도 연계. 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 10점: 전달음·방진재 / 25점: 발생원별 방음·방진·시공.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td>발생원→공기/고체 경로→수음점, 방진기초</td><td>필수 암기</td></tr></table></div></section><section class="source-section" data-page="174"><p>표 암기 고무·스프링·행거·공기스프링·관성베이스 필수 암기</p>
+<p>식·원리 fn·r·전달률, 공진 및 √2 기준 이해</p>
+<p>참고 교재 패드/스프링 수치 및 개별 시방 참고</p>
+<p>핵심 답안 흐름: 개요 → 전달경로 → 발생원별 대책 → 방진재 → 시공</p></section></article><article id="q06" data-frequency="중" data-source-pages="175–176"><h2>Q06. 공기반송설비인 Duct계에서 발생하는 소음의 원인 과 방지대책에 대하여 설명하시오.</h2><section class="source-section" data-page="175"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.259~260</p>
+<p>※ 부분 중복: 제1편 CH05 Q05·Q37·Q40·Q47.</p>
+<h3>1. 개요</h3>
+<p><mark>덕트</mark> 소음은 송풍기에서 생성된 소음이 덕트를 통해 전달되거나 덕트·댐퍼·<mark>취출구</mark>의 기류에서 재생성되는 소음으로 구분함.</p>
+<h3>2. 발생원별 원인·대책</h3>
+<div class="table-wrap"><table><tr><th scope="col">발생원</th><th scope="col">원인</th><th scope="col">방지대책</th></tr><tr><td>송풍기</td><td>회전·날개 통과·난류, 불균형, 서징, 베어링</td><td>고효율 저소음 팬, 적정 운전점, 밸런스·방진, 플렉시블</td></tr><tr><td>덕트</td><td>고유속, 급격한 확대/축소·굴곡, 댐퍼 교축, 판 진동·누기</td><td>저속·완만한 변형, Guide Vane, 보강·밀봉, 소음기/<mark>흡음</mark></td></tr><tr><td>흡입·취출구</td><td>높은 면풍속, 불균일 유입, 분기 직후 난류</td><td>충분한 유효면적, 균일 접근기류, 플리넘, 적 절한 위치·풍량</td></tr></table></div>
+<h3>3. 소음기의 종류별 특징</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p175-8" width="987" height="114" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:493.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p175-9" width="647" height="110" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:323.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리</th></tr><tr><td>Splitter/Cell</td><td>흡음재 분할 유로로 주로 중·고주파 소음 저감</td></tr><tr><td>공명형</td><td>공명기 또는 측분기 이용, 특정 저주파 대역</td></tr><tr><td>공동형</td><td>확대 공동의 반사·간섭 이용, 대상 주파수 설계</td></tr><tr><td class="marked">흡음 <mark>Chamber</mark></td><td>큰 체임버 내 흡음 및 방향전환</td></tr><tr><td>흡음 Duct</td><td>덕트 내면 흡음재, 길이에 따른 감쇠</td></tr></table></div>
+<h3>4. 소음 산정 및 선정</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p175-10" width="332" height="58" loading="lazy" alt="수식" style="--crop-width:165.3px"><figcaption>수식</figcaption></figure>
+<p>Li: 독립 소음원의 음압/음향파워 레벨(dB, 동일 기준)</p></section><section class="source-section" data-page="176"><p>Lsum: 합성 레벨. 단순 산술합 금지.</p>
+<p class="bullet">• 주파수대별 송풍기 음향파워→덕트·엘보·소음기 감쇠 및 재생소음→취출구→실내 NC/NR 목표 검토.</p>
+<p class="bullet">• 소음기 삽입손실(Insertion Loss)뿐 아니라 압력손실·자체 발생소음·필터/흡음재 위생 및 정비성 확인. [S,A]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>소음기의 삽입손실과 압손·재생소음까지 포함한 음향계산으로 실내 목표 소음도를 만족시킴.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (확인 범위 내 직접 관련 공조 2개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>87회</td><td>공조용 덕트 소음방지 방법과 소음기의 종류에 대해서 설명하시오.</td></tr><tr><td>122회</td><td>공조실 공기조화기 덕트 계통의 소음에 대한 설명(교재 목록).</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 111·109회: 덕트계 발생원·디퓨저 소음. 공조 126회 공기·고체 전달방식 연계. 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 10점: 소음기 종류 / 25점: 원인별 대책 및 소음경로.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td>팬/덕트/취출구의 원인↔대책</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td>Splitter·공명·공동·흡음 Chamber·Lined Duct</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>주파수별 감쇠·재생소음·압력손실</td><td>이해</td></tr><tr><td>참고</td><td>NC/NR 곡선 및 제조사 삽입손실</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 3발생원 → 5소음기 → 주파수별 검증</p></section></article><article id="q07" data-frequency="미확인" data-source-pages="177–178"><h2>Q07. 열원설비 및 열원반송설비의 소음 발생원인과 방지 대책에 대하여 설명하시오.</h2><section class="source-section" data-page="177"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.261~262</p>
+<p>※ 부분 중복: 제1편 CH05 Q05·Q19·Q34, CH07 Q04 <mark>수격.</mark></p>
+<h3>1. 개요</h3>
+<p>열원 및 반송설비는 <mark>연소·압축·</mark>회전·유체흐름 등으로 소음이 발생하며 기계실 주변과 구조체를 통한 전달을 함께 검 토함.</p>
+<h3>2. 열원설비</h3>
+<div class="table-wrap"><table><tr><th scope="col">장비</th><th scope="col">원인</th><th scope="col">방지대책</th></tr><tr><td><mark>보일러</mark></td><td>버너 연소·공기팬, 연도 기류</td><td>저소음 버너·연소 안정, 흡기/배기 소음기, 방 음실</td></tr><tr><td><mark>냉동기</mark></td><td>압축기 회전/맥동·냉매흐름, 모터·서징</td><td>적정 운전범위, 방진기초, 흡음·차음 및 배관 플렉시블</td></tr><tr><td><mark>냉각탑</mark></td><td>팬 회전·바람·<mark>낙수,</mark> 기체 진동</td><td>저속·저소음 팬, 낙수 소음저감, 방음벽·방진 및 재순환 방지</td></tr></table></div>
+<h3>3. 열원반송설비</h3>
+<div class="table-wrap"><table><tr><th scope="col">장비</th><th scope="col">원인</th><th scope="col">방지대책</th></tr><tr><td><mark>펌프</mark></td><td>캐비테이션·서징·베어링·불균형</td><td>흡입양정 확보, 적정 운전점, 관성베이스·방 진</td></tr><tr><td><mark>수배관</mark></td><td>수격·난류·과유속·밸브 교축</td><td>적정 유속·관경, 완폐쇄·흡수기, 밸브 차압 관 리, 방진지지</td></tr><tr><td><mark>증기배관</mark></td><td>증기수격, <mark>응축수</mark> 정체, 급개폐</td><td>배관구배·드레인·트랩, 완만한 기동, 보온·지 지</td></tr></table></div>
+<p>이상 원인 진단 발생원 개선 전달 차단 실측 검증</p>
+<p>열원 및 반송설비 — 공기전달음과 고체전달음</p>
+<h3>4. 실무 검토</h3>
+<p class="bullet">• 발생음의 주파수 및 전달경로에 맞는 흡음·차음·방진. 방음벽은 냉각탑 공기유입·열배출을 저해하지 않도록 배치.</p>
+<p class="bullet">• 장비 운전·정지별 소음·진동 및 압력·유량을 계측하고 수격·공진·이상운전 여부 구분.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>소음 발생시 무조건 방음재를 추가하기보다 운전점·캐비테이션·수격 등 원인을 먼저 제거하고 전달경로를 차단함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (확인 범위 내 직접 관련 공조 0개 회차)</p>
+<p>직접 관련 공조 기출을 충분히 확인하지 못함. 실제 출제 빈도는 미확정.</p></section><section class="source-section" data-page="178"><p>타 종목·연계 기출: 교재 p.220대 기출목록: 건축 85회 등 펌프 가동 소음 원인·대책. 공조 126회 소음전달, CH05 Q34 펌프 이상현상 은 연계(동일 문제 제외). 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 25점: 열원 3기기 및 반송 3계통의 원인·대책.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td>보일러·냉동기·냉각탑 / 펌프·수배관·증기배관</td><td>필수 암기</td></tr><tr><td>키워드</td><td>연소·압축·낙수 / 공동·수격·응축수</td><td>필수 암기</td></tr><tr><td>이해</td><td>발생원 개선·공기 및 고체 전달 차단</td><td>이해</td></tr><tr><td>참고</td><td>장비별 허용 소음·진동 기준</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 열원 3종 → 반송 3종 → 실측 검증</p></section></article><article id="q08" data-frequency="상" data-source-pages="179–180"><h2>Q08. 변풍량 방식에 대하여 설명하시오.</h2><section class="source-section" data-page="179"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.263~265</p>
+<p>※ 중복: 제1편 CH09 Q04 VAV 자동제어. 부분 중복: 제1편 CH05 Q39 송풍기 제어.</p>
+<h3>1. 개요</h3>
+<p>VAV(Variable Air Volume)는 급기온도를 기본적으로 일정하게 유지하면서 실내 현열부하 변동에 따라 각 <mark>Zone</mark>의 급기풍량을 변화시키는 방식임. 대규모 사무실·점포·내주부 등에 적합.</p>
+<h3>2. 계통 및 에너지절약</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p179-11" width="979" height="244" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:489.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p179-12" width="234" height="41" loading="lazy" alt="수식" style="--crop-width:116.7px"><figcaption>수식</figcaption></figure>
+<p>Qs: kW, ρ: kg/m³, cp: kJ/(kg·K), V: m ³/s, Tr/Ts: 실내·급기온도(℃).</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p179-13" width="329" height="36" loading="lazy" alt="수식" style="--crop-width:164.0px"><figcaption>수식</figcaption></figure>
+<p>동일 팬의 상사조건. 속도 80%에서 이상 축<mark>동력</mark> 51.2%이나 실제는 고정정압·효율 고려.</p>
+<h3>3. 장단점</h3>
+<div class="table-wrap"><table><tr><th scope="col">장점</th><th scope="col">단점</th></tr><tr><td>Zone별 제어, 부하변화·칸막이 대응</td><td>VAV 장치·제어 초기비, 소음</td></tr><tr><td>부분부하 송풍동력 절감, 외기 냉방 가능</td><td>최소풍량에서 환기·확산 성능 저하</td></tr><tr><td>다양한 Zone 부하를 단일 AHU로 대응</td><td>온도·습도·재열·급환기 연동 필요</td></tr></table></div>
+<h3>4. VAV Unit 종류</h3>
+<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리·특징</th></tr><tr><td><mark>Venturi(</mark>교축형)</td><td>샤프트 이동으로 유로면적 조정, 단순·내구, 압력손실 고려</td></tr><tr><td>Damper(교축형)</td><td>댐퍼 개도 조절, 간단·현장조정·팬절감, 풍량센서·정압변화 대응</td></tr><tr><td><mark>Bypass</mark>형</td><td>필요량 급기, 잉여량 환기측 바이패스, 시스템 풍량 유지로 팬절감 작음</td></tr><tr><td><mark>유인형</mark></td><td>1차 공기로 실내/천장 공기 유인·혼합, 공기확산 및 1차 덕트 축소, 동력·압손 검토</td></tr></table></div></section><section class="source-section" data-page="180"><h3>5. 선정 및 제어</h3>
+<p class="bullet">• 덕트 <mark>정압센서</mark> 기반 또는 VAV 유닛의 개도/요구풍량 기반 정압 리셋. 실내온도→Zone 풍량설정→유량센서·댐퍼 제어.</p>
+<p class="bullet">• 최소풍량: 법정/설계 외기량과 최소 환기·확산·난방요구 확보, 저유량 서징·소음 및 Cold Draft 방지.</p>
+<p class="bullet">• 예열(Warming up)·예랭(Pull down)·야간설정 완화(Night setback) 및 외기냉방과 연계. [A]</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>말단 요구풍량과 댐퍼 개도로 정압을 리셋하고 최소외기 및 취출기류 성능을 확보함.</p>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (확인 범위 내 직접 관련 공조 3개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>125회</td><td>3교시 2번: 변풍량방식의 공조시스템 설계 시 고려사항(공개 전재 확인).</td></tr><tr><td>92회</td><td>2교시 5번: VAV 채용 고려사항, 예열·예랭·야간기동 제어의 필요성(공개 출제이력 및 교재 목록).</td></tr><tr><td>110회</td><td>4교시 5번: 변풍량시스템 개략도, 장단점 및 에너지절약기능(공개 출제이력 및 교재 목록).</td></tr></table></div>
+<p>타 종목·연계 기출: 137회 4교시 1번: VAV 관련 문제(공개 출제이력, 세부문구 미확인). / 건축 88회 등: VAV 선정 고려사항 및 제어. 제1편 CH09 Q04는 동일 시스템 제어에 초점. 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 25점: 계통도·절감원리·4유닛·최소풍량 제어.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td>AHU→덕트→VAV BOX→Zone, 정압센서/VFD</td><td>필수 암기</td></tr><tr><td>표 암기</td><td>Venturi·댐퍼·Bypass·유인형</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>Q=ρcpVΔT, 풍량·압력·동력 상사법칙</td><td>필수 암기</td></tr><tr><td>이해</td><td>최소외기·정압리셋·저풍량 확산·재열</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 계통·식 → 장단점 → 4유닛 → 설계</p></section></article><article id="q09" data-frequency="상" data-source-pages="181–182"><h2>Q09. 바닥취출 공조시스템에 대하여 설명하시오.</h2><section class="source-section" data-page="181"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.266~268</p>
+<p>※ 부분 중복: 제1편 CH05 Q33 저속치환공조·Q37 공기취출구.</p>
+<h3>1. 개요</h3>
+<p>UFAD(Underfloor Air Distribution)는 이중바닥 아래 덕트 또는 플리넘을 통해 거주역에 공기를 공급하고 일반적 으로 상부에서 환기·배기하는 공조방식임.</p>
+<h3>2. 종류 및 계통</h3>
+<p><mark>덕트형 덕트레스</mark> <mark>팬부착 덕트레스</mark> <mark>가압형</mark></p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p181-14" width="984" height="208" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:491.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>플리넘 → 거주역 → 상부 플리넘 → 거주역 → 상부 플리넘 → 거주역 → 상부</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">특징</th></tr><tr><td>덕트형</td><td>바닥 하부 덕트로 각 취출구 연결, <mark>열취득·</mark>분배 제어 용이, Layout 변경 공사</td></tr><tr><td>덕트레스 <mark>팬부착</mark></td><td>플리넘 내 공기를 말단 팬으로 강제 급기, 비가압 가능, 팬동력·<mark>소음</mark> 고려</td></tr><tr><td>덕트레스 무팬(가압형)</td><td>공조기 급기로 플리넘 양압 유지, 취출구 배치 유연·저비용, <mark>기밀·</mark>정압 균일성 중요</td></tr><tr><td>벽하부 저속형</td><td>바닥면 저속 수평취출→열원 상승류→상부 배기</td></tr><tr><td>의자취출형</td><td>극장·강의실 등 재실자 근처 직접 공급</td></tr></table></div>
+<h3>3. 장단점</h3>
+<p class="bullet">• 장점: 개인별 풍향·풍량 제어, 레이아웃 변경 대응, 천장덕트 축소, 거주역 공조, 환기 및 팬동력 개선 가능.</p>
+<p class="bullet">• 단점: 바닥 플리넘 누기·온도상승·장해물 및 압력불균일, 가까운 AHU 소음, Cold Draft, 바닥먼지·누수 관리.</p>
+<h3>4. 설계 시 고려사항</h3>
+<p class="bullet">• 교재 예시: 머리-발 온도차 약 2℃ 이내, 바닥취출/실내온도차 8℃ 이상 시 Draft 우려, 가압 플리넘 장해물 높이 1/4 이하·급기거리 18m 이하. 실제는 플리넘 설계·기류 해석·쾌적 기준에 따름.</p>
+<p class="bullet">• 바닥 단열·기밀 및 취출구 내하중·마모, 먼지청소·누수감지, 공조기 위치·소음.</p>
+<p class="bullet">• 플리넘 경로의 공기 온도변화(Thermal Decay), 내부/외주부 부하 구분, 취출풍속·온도 및 환기효율 검토. [D]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>플리넘 열취득과 압력분포 및 누기를 해석해 최불리 취출구 풍량과 거주역 쾌적성을 확인함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (확인 범위 내 직접 관련 공조 3개 회차)</p></section><section class="source-section" data-page="182"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>98회</td><td>바닥취출 공조방식과 관련한 문제(교재 목록).</td></tr><tr><td>99회</td><td>외기조화기와 Zone별 공조기를 통합한 바닥 공조시스템에 대한 설명.</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>123회</td><td>바닥취출구 및 퍼스널 공조용 취출구의 설계 고려사항.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 88회: 바닥취출 종류·선정·장단점 등. 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 25점: 바닥 3방식+벽·의자, 장단점 및 설계.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td>덕트형·덕트레스 팬부착·가압형, 하부급기/상부환기</td><td>필수 암기</td></tr><tr><td>표 암기</td><td>공간유연성·기밀·열취득·소음</td><td>필수 암기</td></tr><tr><td>수치</td><td>교재 예시 2℃·8℃·1/4·18m</td><td>참고</td></tr><tr><td>이해</td><td>플리넘 압력·온도분포, Cold Draft 및 먼지관리</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 종류·계통 → 장단점 → 설계</p></section></article><article id="q10" data-frequency="중" data-source-pages="183–184"><h2>Q10. 칠드 빔(Chilled Beam) 공조방식의 종류와 장단점 을 설명하시오.</h2><section class="source-section" data-page="183"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.269~270</p>
+<p>※ 부분 중복: 제1편 CH06 Q13 복사냉난방, CH09 Q02 DOAS.</p>
+<h3>1. 개요</h3>
+<p>칠드빔은 천장에 설치한 <mark>냉수</mark>코일을 이용해 실내 현열부하를 주로 대류로 처리하는 공기-수 방식임. 천장 설비의 모 듈화와 덕트 축소가 가능함.</p>
+<h3>2. 종류 및 원리</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p183-15" width="956" height="220" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:477.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>자연대류 노즐 유인·혼합</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col"><mark>자연형(</mark>Passive)</th><th scope="col"><mark>설비형(</mark>Active)</th></tr><tr><td>공기유동</td><td>냉각코일의 자연대류</td><td>1차 공기 노즐로 실내 공기 유인·혼합</td></tr><tr><td>외기</td><td>별도 환기설비</td><td>1차 급기로 공급</td></tr><tr><td>특징</td><td>팬·노즐 없음, 자연대류 용량 제한</td><td>유인으로 현열능력 증대, 노즐압·소음</td></tr></table></div>
+<p class="bullet">• 복합형(Multi-service): 칠드빔에 조명·스프링클러 등 천장 설비를 통합한 모듈이며 자연/유인 기류방식과 다른 분류 관점.</p>
+<h3>3. 장단점</h3>
+<p class="bullet">• 장점: 냉수에 의한 현열 반송, 외기 중심의 작은 덕트 및 AHU, 기계실·샤프트·층고 축소 가능, 저소음·말단 정비 단순.</p>
+<p class="bullet">• 단점: 잠열 별도 처리, 고습 시 결로, 자연형 용량 제한<mark>·설비형</mark> <mark>노즐</mark> 압손, 수배관 누수, 제습 제어 추가.</p>
+<h3>4. 고온다습 지역 설계</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p183-16" width="317" height="41" loading="lazy" alt="수식" style="--crop-width:158.0px"><figcaption>수식</figcaption></figure>
+<p>Qs: kW, mw: kg/s, cp,w: kJ/(kg·K), T: ℃.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p183-17" width="298" height="31" loading="lazy" alt="수식" style="--crop-width:148.3px"><figcaption>수식</figcaption></figure>
+<p>Ts: 코일/배관 표면온도 Tdp: 실내 노점, 여유온도는 설계조건. DOAS로 외기·실내 잠열 처리, 빔은 건코일 운전.</p>
+<p class="bullet">• 저온 냉수(외기조화기 제습용)와 고온 냉수(칠드빔 현열용) 분리 또는 혼합·열교환 계통. 노점 센서·혼합밸브·차단 및 기밀·차압 관리. [D]</p></section><section class="source-section" data-page="184"><h3>5. 기술사 차별점 포인트</h3>
+<p>칠드빔 표면온도가 실내 노점보다 낮으면 결로가 발생하므로, 외기전담장치의 제습성능과 연계하여 공급 냉수온도 를 제어함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (확인 범위 내 직접 관련 공조 2개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>121회</td><td>우리나라 기후에 적합한 고효율 칠드빔 수배관 시스템에 대하여 설명하시오.</td></tr><tr><td>124회</td><td>우리나라에 적합한 고효율 칠드빔 시스템에 대하여 설명하시오.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 98회: 종류·장단점. 제1편 CH09 Q02 외기전담 제습 연계. 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 10점: Passive/Active 비교 / 25점: 고온다습 지역 냉수계통·결로제어.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td>자연형 하강대류, 설비형 노즐·유인·혼합 및 DOAS</td><td>필수 암기</td></tr><tr><td>표 암기</td><td>Passive/Active 차이, 장단점</td><td>필수 암기</td></tr><tr><td>식·원리</td><td>냉수 열수지, 표면온도&gt;노점+여유</td><td>필수 암기</td></tr><tr><td>이해</td><td>현열/잠열 분리, 고온수·저온수 계통</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 2방식 → 장단점 → 결로 및 국내 적용</p></section></article><article id="q11" data-frequency="최상" data-source-pages="185–186"><h2>Q11. 저온공조(대온도차)시스템에 대하여 설명하시오.</h2><section class="source-section" data-page="185"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.271~272</p>
+<p>※ 부분 중복: 제1편 CH08 축열 관련 문제, CH05 Q52 냉각코일<mark>.</mark></p>
+<h3>1. 개요</h3>
+<p>저온공조는 일반 급기온도 약 13~14℃보다 낮은 공기를 공급하여 동일 현열부하에서 송풍량을 줄이는 방식임. 냉수 대온도차는 동일 열량에서 냉수 유량을 줄이는 별도의 반송 절약수단이며 병용 가능.</p>
+<h3>2. 원리</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p185-18" width="379" height="55" loading="lazy" alt="수식" style="--crop-width:189.0px"><figcaption>수식</figcaption></figure>
+<p>V: m ³/s, Qs/Qw: kW, mw: kg/s, ρ: kg/m³, cp: kJ/(kg·K), <mark>ΔT:</mark> K.</p>
+<p class="bullet">• 실내 26℃에서 14℃→8℃ 급기 시 동일 현열 기준 풍량비 12/18=0.667. 최소환기와 잠열은 별도 검토.</p>
+<p><mark>저온</mark> <mark>열원 </mark>냉각감습 코일 <mark>단열</mark> 급기덕트 <mark>혼합취출·</mark>실내</p>
+<p>현열 동일, 실내 26℃</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p185-19" width="562" height="27" loading="lazy" alt="수식" style="--crop-width:280.7px"><figcaption>수식</figcaption></figure>
+<p>14℃ 급기 100%</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p185-20" width="375" height="27" loading="lazy" alt="그림·기호" style="--crop-width:187.3px"><figcaption>그림·기호</figcaption></figure>
+<p>8℃ 급기 66.7%</p>
+<h3>3. 종류(교재 예시)</h3>
+<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">급기온도</th><th scope="col">특징</th></tr><tr><td><mark>저온</mark></td><td><mark>9~11</mark>℃</td><td>일반 냉동기 적용 가능, 유인형/슬롯형 취출</td></tr><tr><td><mark>중저온</mark></td><td><mark>5~8</mark>℃</td><td>냉수 약 2~3℃, 축냉 연계, 코일 열수·압손 검 토</td></tr><tr><td><mark>초저온</mark></td><td><mark>3~4℃</mark></td><td>빙축열·DX·브라인, 혼합 BOX 및 강화 단열, 효율/경제성 검토</td></tr></table></div>
+<h3>4. 장단점 및 설계</h3>
+<p class="bullet">• 장점: 덕트·팬·배관 축소, 층고·기계실 및 반송동력 감소 가능, 제습능력 증가. 단점: 냉동기 증발온도 저하에 따른 COP 감소, Cold Draft, 취출구/덕트 누기 결로.</p>
+<p class="bullet">• 교재 부하조건: 실내온도 약 1℃ 상향 예시, 침기·투습 잠열 및 덕트·팬 열취득 반영.</p>
+<p class="bullet">• 코일 선정: 출구공기보다 입구 열매체 약 3℃ 낮게, 정면풍속 1.5~2.3m/s(교재 예시). p.271의 8~10열과 p.272의 8열 이하 권장은 예시 및 압손·청소 고려의 차이로, 성능선정 시 제조사 계산 적용.</p>
+<p class="bullet">• 저온 브라인 물성·동결·펌프동력, <mark>방습</mark>층 연속·누기·표면온도, 취출기류 유인·혼합·EDT(Effective Draft Temperature), 필요시 팬부착 혼합터미널. [T,A]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>저온화에 따른 열원 COP 감소와 반송동력 절감을 연간 비교하고 최소외기·결로·기류 쾌적성을 동시에 검증함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (확인 범위 내 직접 관련 공조 6개 회차)</p></section><section class="source-section" data-page="186"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>121회</td><td>빙축열을 이용한 대온도차 공조시스템 개념도·구성요소·특성(2교시 1번, 공개 출제이력).</td></tr><tr><td>89회</td><td>대온도차 공조시스템 설명 및 설계 시 고려사항(2교시 5번, 공개 출제이력).</td></tr><tr><td>99회</td><td>대온도차 공조시스템의 출현배경·기대효과·장단점(2교시 3번, 공개 출제이력).</td></tr><tr><td>133회</td><td>1교시 7번: 저온공조시스템의 장점과 주요 문제점에 대한 대안(공개 전재 확인).</td></tr><tr><td>135회</td><td>2교시 4번: 에너지절약형 대온도차 시스템 적용 관련 사항(공개 전재 및 출제이력 확인).</td></tr><tr><td>95회</td><td>3교시 4번: 저온냉수공급 대온도차 시스템의 기대효과·냉열원·주의사항(공개 전재 요지).</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 116회: 일반/저온공조 차이 및 적용 효과. 공조 124·128회 대온도차 관련 출제이력은 세부문구 미확인. 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 10점: 장단점·문제 대안 / 25점: 방식·설계 및 빙축열.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td>저온 9~11, 중저온 5~8, 초저온 3~4℃</td><td>필수 암기</td></tr><tr><td>식 암기</td><td>공기/물 반송량 ∝ 1/ΔT</td><td>필수 암기</td></tr><tr><td>그림</td><td>저온 열원→코일→혼합취출, 방습·단열</td><td>필수 암기</td></tr><tr><td>이해</td><td>COP 저하 vs 반송절감, 결로·EDT·유인</td><td>이해</td></tr><tr><td>참고</td><td>코일 풍속/열수 등 교재 설계 예시</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 풍량식 → 3종 → 효과/문제 → 설계</p></section></article><article id="q12" data-frequency="최상" data-source-pages="187–189"><h2>Q12. 클린룸에 대하여 기술하시오.</h2><section class="source-section" data-page="187"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.273~282</p>
+<p>※ 부분 중복: 제1편 CH05 Q23 공기필터·Q53 바이오클린룸·Q54 HACCP, CH09 TAB.</p>
+<h3>1. 개요</h3>
+<p>Clean Room은 공기 중 입자·미생물 등 오염물 농도를 지정 수준으로 제어하고, 공정 요구 온도·습도·차압·기류 조건 을 유지하는 공간임.</p>
+<h3>2. 종류</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">적용 및 특징</th></tr><tr><td><mark>ICR(</mark>Industrial)</td><td>반도체·정밀기계·전자, 입자·가스오염 제어</td></tr><tr><td><mark>BCR(</mark>Biological)</td><td>제약·병원·식품, 생물학적 오염 제어</td></tr><tr><td><mark>SCR(</mark>Super)</td><td>고도 청정 공정 및 ULPA 등 고성능 필터 활용(교재 분류)</td></tr></table></div>
+<h3>3. 클린룸 <mark>4원칙</mark></h3>
+<div class="table-wrap"><table><tr><th scope="col">원칙</th><th scope="col">대책</th></tr><tr><td>먼지 <mark>유입·</mark>침투 방지</td><td>차압·Air Lock·HEPA/ULPA, 인원/물류 동선 분리</td></tr><tr><td>먼지 <mark>발생</mark> 방지</td><td>출입관리·무진복·저발진 내장·장비</td></tr><tr><td>먼지 <mark>집적</mark> 방지</td><td>매끄러운 표면·청소·정전기 및 정체기류 제어</td></tr><tr><td>먼지 신속 배제</td><td>적정 환기<mark>·일방향류·</mark>국소배기·필터</td></tr></table></div>
+<p class="bullet">• 제품 보호 양압이 일반적이나 위험물질·감염원 차단 목적은 음압 등 오염격리에 맞춰 설계.</p>
+<h3>4. 공조방식</h3>
+<p>덕트 <mark>혼합 </mark>패키지 혼합 실내 덕트</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p187-21" width="958" height="133" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:478.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p187-22" width="959" height="162" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:479.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>청색: 청정 급기 / 주황: 환기·재순환 경로(개념도)</p>
+<div class="table-wrap"><table><tr><th scope="col">방식(교재)</th><th scope="col">구성 및 특성</th></tr><tr><td>Clean 덕트 컨벤션</td><td>기계실 AHU→천장 덕트·말단 HEPA, 혼합기류</td></tr><tr><td>패키지 컨벤션</td><td>실내/인접 공간 패키지, Up/Down Blow, 소규모</td></tr><tr><td>실내 덕트</td><td>패키지+실내 덕트, 배치 및 분포 확보</td></tr></table></div></section><section class="source-section" data-page="188"><div class="table-wrap"><table><tr><th scope="col">방식(교재)</th><th scope="col">구성 및 특성</th></tr><tr><td>패키지 상부 FFU</td><td>AHU 온습도, FFU 청정 순환, 모듈 증설</td></tr><tr><td>수직 일방향류</td><td>천장 전면급기·바닥/하부 환기, 높은 청정성</td></tr><tr><td>수평 일방향류</td><td>한쪽 벽 급기·반대편 회수, 공정 배치·오염 하류 검토</td></tr></table></div>
+<h3>5. FFU 및 유지관리</h3>
+<p class="bullet">• FFU(Fan Filter Unit): 안전망·벨마우스·팬/모터·제어기·케이싱·개스킷·고성능필터·공기유도부. 천장 분산형 팬/ 필터, 대수·회전수제어·모듈화 가능.</p>
+<p class="bullet">• HEPA/ULPA는 실제 지정 등급 및 MPPS 시험조건 기준. 교재의 0.1μm 99.9995% 및 누설 5개 판정 예시는 제 품/과거 시방의 조건이며 일률 적용하지 않음.</p>
+<p class="bullet">• 필터차압·풍량/풍속·설치 누설(Scanning)·입자농도·차압·온습도 정기검증. HEPA 교체는 최종 허용압손·누설·성 능 및 시방 기준.</p>
+<h3>6. 청정도 분류</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p188-23" width="217" height="39" loading="lazy" alt="수식" style="--crop-width:108.3px"><figcaption>수식</figcaption></figure>
+<p>Cn: 농도(개/m<sup>3</sup> )</p>
+<p>N: ISO Class D: 입경(μm). 적용 가능한 입경·등급의 지정 범위에서 사용.</p>
+<div class="table-wrap"><table><tr><th scope="col">ISO Class</th><th scope="col">0.1μm 이상(교재 표)</th><th scope="col"><mark>0.5μm</mark> 이상</th></tr><tr><td>1</td><td>10</td><td>—</td></tr><tr><td>2</td><td>100</td><td>4</td></tr><tr><td>3</td><td>1,000</td><td>35</td></tr><tr><td>4</td><td>10,000</td><td>352</td></tr><tr><td>5</td><td>100,000</td><td>3,520</td></tr><tr><td>6</td><td>1,000,000</td><td>35,200</td></tr><tr><td>7</td><td>—</td><td>352,000</td></tr><tr><td>8</td><td>—</td><td>3,520,000</td></tr><tr><td>9</td><td>—</td><td>35,200,000</td></tr></table></div>
+<p>교재 p.282 표의 대표값. 실제 인증은 ISO 14644-1:2015의 지정 입경·분류조건·시료수와 표의 제한사항 적용. FED-STD-209E Class는 종전 기준으로 구분. [I,C]</p>
+<h3>7. 항온항습·안정운전·부속설비</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p188-24" width="144" height="50" loading="lazy" alt="수식" style="--crop-width:72.0px"><figcaption>수식</figcaption></figure>
+<p>ACH: 회/h, Vh: m ³/h, Vroom: m³. 순환횟수와 외기환기횟수를 구분. 교재의 온도허용차 ±2/±1/±0.5/±0.25℃ 에 15/30/60/120회/h는 동일 부하 조건의 예시이며 ISO Class별 필수 풍량이 아님.</p>
+<p class="bullet">• 가공오차 감소·품질·수율·원가 개선, 청정도 유지. 온습도·기기발열·공정별 목표조건을 설계.</p>
+<p class="bullet">• UPS는 제어·핵심 장비, 예비 열원/AHU·펌프·전원 계통 분리 및 고장 시 시퀀스.</p>
+<p class="bullet">• Pass Box: 물류 전달, Air Shower: 표면 부착입자 제거, Clean Bench: 국부 청정 작업대(생물안전작업대와 구분) .</p></section><section class="source-section" data-page="189"><h3>8. 에너지 절약</h3>
+<p>반송: 저압손 필터·덕트, FFU 효율·요구청정도에 따른 풍량 제어, 누기 최소. 열원: 외기량 최적화·열회수·대온도차 ·Free Cooling·폐열 활용. 청정도·차압·안전 우선.</p>
+<h3>9. 기술사 차별점 포인트</h3>
+<p>공정별 요구 청정도·차압·입자 발생량을 근거로 풍량을 최적화하고 ISO 분류시험 및 필터 누설시험으로 성능을 검 증 함.</p>
+<h3>10. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (확인 범위 내 직접 관련 공조 6개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>133회</td><td>4교시 4번: 클린룸 4대원칙 및 반송동력/열원부문 공조 에너지절약기술(공개 전재 확인).</td></tr><tr><td>110회</td><td>클린룸 공기조화설비의 유지보수 관리 중요성과 사용기술.</td></tr><tr><td>122회</td><td>바이오로지컬 클린룸 공기조화방식 관련 문제.</td></tr><tr><td>117회</td><td>1교시 7번: 클린룸의 4원칙(공개 출제이력).</td></tr><tr><td>135회</td><td>1교시 4번: 클린룸의 4원칙(공개 전재 확인).</td></tr><tr><td>129회</td><td>Clean Room의 종류 및 기류방식에 대하여 설명하시오.</td></tr></table></div>
+<p>타 종목·연계 기출: 138회 4교시 5번: 클린룸 에너지 절약 관련 문제(공개 출제이력, 세부 문구 미확인). / 건축 106회 등 방식·실내기류, 공조 120회 항온항습 필요성·공조 125회 HEPA/ULPA는 연계. 공개 전재 또는 출제이력 확인 표기 외에는 교재 목록 문구·요지임. 공식 원본 및 교시·문항 번호 미확인 부분은 임의로 보완하지 않음.</p>
+<p>예상 출제 유형: 10점: 4원칙·기류·FFU / 25점: 방식, 등급, 유지·절약.</p>
+<h3>11. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>목차·표</td><td>유입/발생/집적/신속배제 4원칙, ICR/BCR/SCR</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td>혼합·수직/수평 일방향류, AHU/FFU</td><td>필수 암기</td></tr><tr><td>식·수치</td><td>ISO 농도식, 0.5μm Class5=3,520·7=352,000</td><td>필수 암기</td></tr><tr><td>이해</td><td>청정도/풍량/차압·FFU 누설검증·열원 및 반송절감</td><td>이해</td></tr><tr><td>참고</td><td>교재 ACH·필터 누설수치와 최신 시험조건 구분</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 3종 → 4원칙 → 6방식 → FFU·ISO → 유지·절감</p></section></article><article id="q13" data-frequency="하" data-source-pages="190–191"><h2>Q13. 초고층 건축물의 공조계획에 대하여 기술하시오.</h2><section class="source-section" data-page="190"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.283~285</p>
+<p>※ 부분 중복: 제1편 CH02 연돌효과, CH05 Q03 조닝, CH07 Q01 급수조닝·Q07 배관변위.</p>
+<h3>1. 개요</h3>
+<p>초고층 건축물은 건축법 시행령 제2조상 <mark>50층</mark> <mark>이상</mark> <mark>또는</mark> <mark>높이</mark> <mark>200m</mark> <mark>이상</mark>인 건축물임. <mark>높이</mark>에 따른 <mark>정수압·풍압·</mark>연 돌효과 및 배관변위를 고려한 공조계획이 필요함. [B]</p>
+<h3>2. 부하특성</h3>
+<p class="bullet">• 높은 창면적비로 관류·일사부하, 높이에 따른 풍압과 침기 증가.</p>
+<p class="bullet">• 방위 및 내주부/외주부 부하 차이, 사무실·호텔·판매 등 복합용도·사용시간별 부하.</p>
+<p class="bullet">• 수직 <mark>반송</mark>거리 및 샤프트·기계실 면적, 동시사용 및 부분부하 특성.</p>
+<h3>3. 문제점 및 대책</h3>
+<p>2차측 압력구역 분리</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p190-25" width="936" height="254" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:467.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<div class="table-wrap"><table><tr><th scope="col">문제</th><th scope="col">대책</th></tr><tr><td>정수압·기기 내압</td><td>저·중·고층 <mark>압력조닝,</mark> 중간 기계실·열교환기로 수계 분리, 기기 내압 검토</td></tr><tr><td>풍압·침기·연돌효과</td><td>이중문·회전문·방풍실·기밀, 층간구획, 로비 압력·출입문 제어</td></tr><tr><td>배관변위</td><td>열팽창·층간변위·크리프/수축·풍·지진 대응, Loop·가요이음·Anchor/Guide</td></tr><tr><td>반송동력·층고</td><td>공기-수/수방식, 대온도차·VAV/VWV, 샤프트·플리넘 최적화</td></tr></table></div>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p190-26" width="324" height="30" loading="lazy" alt="수식" style="--crop-width:161.7px"><figcaption>수식</figcaption></figure>
+<p>Δp: Pa, ρ: kg/m³, g: m/s², h: m. ΔL: m, α: 1/K, L: m, ΔT: K. 100m 물높이의 정수압 약 0.98MPa. 밀폐 순환양 정과 정수압은 구분.</p>
+<h3>4. 공조계획</h3>
+<p class="bullet">• 외주부 Perimeter 공조·FCU·복사패널, 내주부 전공기·외기냉방, 층별 AHU 및 바닥취출 검토.</p>
+<p class="bullet">• 반송: 물의 높은 체적열용량 활용, 펌프·팬 대수 및 가변속, 열원 위치와 최불리 회로 검토. 옥상 냉동기/냉각탑은 개방 냉각수 양정·구조하중·소음까지 비교.</p>
+<p class="bullet">• 전열교환·CO₂ 기반 외기제어·축열·폐열회수. 비상전원 및 방재 시퀀스는 일반 양압제어와 분리.</p>
+<p class="bullet">• 교재의 20mm 상대변위·3층 간격 방진 등은 예시이며 구조해석의 실제 층간변위와 지지 시방을 적용. p.285의 고압관 선정 수치를 모든 관종에 일반화하지 않음.</p>
+<h3>5. 기술사 차별점 포인트</h3></section><section class="source-section" data-page="191"><p>수직 압력조닝과 구조 변위를 함께 설계하고 연돌효과·방재 운전 및 연간 반송동력을 검증함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (확인 범위 내 직접 관련 공조 1개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>92회</td><td>초고층 건물의 열원·공조·급수급탕·오배수·가스 및 기타 설비 계획사항.</td></tr></table></div>
+<p>타 종목·연계 기출: 공조 119회 2교시 5번: 초고층 건축물 정의·기계설비 설계·배관변위·연돌효과 대책(제1편 CH07 Q07 연계). 건축 종목 관련 초고층 설계 문제. 공개 전재·출제이력 확인 표기 외에는 교재 목록의 문구·요지이며 공식 문제지 원본·교시·문항 번호 전수 확인은 아님.</p>
+<p>예상 출제 유형: 25점: 정의, 부하, 연돌·압력·변위 및 공조계획.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>법규</td><td>50층 이상 또는 높이 200m 이상</td><td>필수 암기</td></tr><tr><td>표·그림</td><td>정수압/풍압/연돌/변위/반송, 압력조닝·HX</td><td>필수 암기</td></tr><tr><td>식</td><td>ρgh, αLΔT 및 밀폐순환양정 구분</td><td>필수 암기</td></tr><tr><td>이해</td><td>중성대·내주부 부하, 차압·가용성·반송</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 부하특성 → 4문제·대책 → 조닝/공조 → 배관</p></section></article><article id="q14" data-frequency="최상" data-source-pages="192–193"><h2>Q14. 음압 입원치료병상의 기본개념과 설계 시 고려사항 에 대하여 설명하시오.</h2><section class="source-section" data-page="192"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.286~288</p>
+<p>※ 부분 중복: 제1편 CH05 Q15 병원, Q12 클린룸·Q53 바이오클린룸, CH07 Q14 음압병상 위생설비.</p>
+<h3>1. 개요</h3>
+<p>음압 입원치료병상은 병실의 압력을 인접구역보다 낮게 유지하여 공기가 <mark>청결</mark>측에서 <mark>오염</mark>측으로 흐르게 하고 감염성 에어로졸의 외부 확산을 억제하는 시설임.</p>
+<h3>2. 구역 구성 및 차압</h3>
+<p>청결측(높은 압력) 오<mark>염측(낮은</mark> <mark>압</mark>력)</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p192-27" width="1003" height="146" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:501.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p class="bullet">• 비음압구역(간호·지원)→복도전실(착·탈의실)→내부복도→병실전실→병실→화장실. 폐기물처리실은 내부복도보 다 낮은 압력(교재).</p>
+<p class="bullet">• 교재 실간 차압: 각각 <mark>2.5Pa</mark> 이상의 압력차(오염측 기준 음압), 차압<mark>표시</mark>기 <mark>0.1Pa</mark> <mark>표시.</mark> 문 개폐·기밀·압력제어 안정성 검토.</p>
+<h3>3. 공조설비 계획</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">교재 설계기준 및 고려</th></tr><tr><td>방식</td><td>별도 급·<mark>배기</mark>계통, 24h 운전, <mark>전외기,</mark> 재순환 배제, 급배기 연동 및 역류 방지</td></tr><tr><td>급기</td><td>최소 6회/h, 12회/h 이상 권장, 급기 HEPA 미설치 시 <mark>역류방지</mark>댐퍼</td></tr><tr><td>배기</td><td>HEPA 후 전량 외부배출, 실별 배기덕트, 말단팬·예비팬 자동절환, UPS/비상발전기</td></tr><tr><td>배출구</td><td>교재 예: 반경 8m 이내 외기 인입구 배제, 지상 2m 이상. 실제 배출구 확산·재유입 및 최신 시설기준 확인</td></tr><tr><td>HEPA 유닛</td><td>PAO 누설 Scan·소독·밀폐 가능 구조, 교재 투과율 <mark>0.01%</mark> <mark>미만</mark></td></tr><tr><td>병실</td><td>교재 소음 50dB(A) 이하, 환자 머리 근처 배기 및 실별 급·배기 제어</td></tr></table></div>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p192-28" width="368" height="48" loading="lazy" alt="수식" style="--crop-width:183.7px"><figcaption>수식</figcaption></figure>
+<p>ACH: 회/h, Vh: m ³/h, V: m³. VE/VS: 배기/급기량(m³/h), 침입공기는 압력차·기밀에 의해 결정. 단순 풍량차만 으로 차압을 보장하지 않음.</p>
+<h3>4. 성능검증 및 안전</h3>
+<p class="bullet">• 차압센서·경보·간호스테이션 감시, 기밀·문 인터록, 급·배기 고장/정전/복전 시퀀스, 필터 교체 시 오염 방지.</p>
+<p class="bullet">• 질병관리청 2026 운영규정은 연 1회 시설설비 검증보고서(밀폐완전성, 환기횟수·차압, HEPA 완전성, 배출덕트 누기)를 요구함. 2026 운영지침 게시를 확인했으나 세부 시설기준 전문을 모두 대조하지 못했으므로 위 수치는</p>
+<p>교재 기준으로 구분함. [K]</p></section><section class="source-section" data-page="193"><h3>5. 기술사 차별점 포인트</h3>
+<p>팬 고장·정전·문 개방 상태에서도 역류 방지 및 차압 복원 시퀀스를 기능시험하고 연간 적격성을 검증함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (확인 범위 내 직접 관련 공조 5개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>122회</td><td>음압병동 공조설비 설계 시 고려사항.</td></tr><tr><td>123회</td><td>신종 코로나바이러스 감염환자 음압치료병상의 기본개념·공조계획·운영방안.</td></tr><tr><td>124회</td><td>의료시설 음압격리병실의 공조설비 관련 사항.</td></tr><tr><td>110회</td><td>전염성 감염병원균 방지 의료시설의 공기조화.</td></tr><tr><td>118회</td><td>감염병동·격리실 병동 설계 시 고려사항.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 132회: 음압병실 차압·교차오염 관련 기준. 제1편 CH07 Q14 위생설비 연계. 공개 전재·출제이력 확인 표기 외에는 교재 목록의 문구·요지이며 공식 문제지 원본·교시·문항 번호 전수 확인은 아님.</p>
+<p>예상 출제 유형: 25점: 차압계통·급배기·HEPA·고장 시 제어.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td>청결→오염 압력단계 및 급/배기·HEPA</td><td>필수 암기</td></tr><tr><td>수치</td><td>교재 2.5Pa, 6회/h(12권장), 0.1Pa 표시, 0.01% 미만</td><td>필수 암기</td></tr><tr><td>키워드</td><td>전외기·독립계통·예비배기·비상전원·역류방지</td><td>필수 암기</td></tr><tr><td>참고</td><td>8m/2m·소음 등 실제 현행 시설기준</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 구역·차압 → 급기/배기 → 필터 → 검증</p></section></article><article id="q15" data-frequency="상" data-source-pages="194–195"><h2>Q15. 병원의 공기조화계획에 대하여 설명하시오.</h2><section class="source-section" data-page="194"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.289~290</p>
+<p>※ 부분 중복: 제1편 CH05 Q14 음압병상, Q03 조닝, Q12 클린룸.</p>
+<h3>1. 개요</h3>
+<p>병원 공조는 쾌적한 온습도, 공기질, 감염확산 방지, 실별 차압·<mark>청정도</mark>와 의료기능의 연속성을 동시에 확보해야 함.</p>
+<h3>2. 열원·기본계획</h3>
+<p class="bullet">• <mark>24h</mark> 중요부하·부분부하 및 정전·고장에 대비한 복수 열원/공조기 및 <mark>예비</mark>전원, <mark>독립계통.</mark></p>
+<p class="bullet">• 교재는 의료기기·급탕·주방·가습에 증기, 중앙식 냉수열원을 제시. 실제는 요구온도·열원 가용성·열회수·에너지 비교.</p>
+<p class="bullet">• 부서별 재실·온습도·환기량·차압·필터·오염원·운전시간 조닝, 의료진·환자·물류 동선과 공조계통 연계.</p>
+<h3>3. 부문별 공조환기</h3>
+<p>열원·예비설비 독립 공조계통 부서별 압력/환기 실측 검증</p>
+<p><mark>수술</mark>부 양압 · 격리병실 음압 · 일반실은 기능별 기준</p>
+<div class="table-wrap"><table><tr><th scope="col">부문</th><th scope="col">교재 대표 방식·특성</th></tr><tr><td>중앙<mark>진료·</mark>진료실</td><td>전공기 또는 FCU+외기덕트, 청정도·실별 환기 확보</td></tr><tr><td><mark>검사</mark>실·<mark>RI·</mark>방사선 오염실</td><td>국소배기·단독 배기·오염측 음압, 재순환 제한. RI 교재 10~15회/h 예시</td></tr><tr><td>산부인과·<mark>중환자</mark>실</td><td>전공기·온습도 제어, 요구 필터 및 환기·차압</td></tr><tr><td><mark>응급</mark>실·<mark>병동</mark></td><td>24h 독립운전, 일반병실 및 격리병실의 압력요구를 구분</td></tr><tr><td>수술부</td><td>전공기, 청정급기·양압, 기류와 오염원 배치, 수술실 등급 및 실제 기준</td></tr><tr><td><mark>장례식</mark>장</td><td>개별공조·바닥난방·환기덕트, 냄새 확산 방지 음압</td></tr></table></div>
+<p class="bullet">• 교재가 일반 진료실·병실을 일률적 양압으로, 수술실을 Class 100 등으로 기술한 것은 대표 예시임. 실제는 기능 및 환자 감염위험별 시설기준(양압·음압·중성, 환기횟수·필터)에 따름. FED-STD-209E 청정도는 과거 기준.</p>
+<h3>4. 에너지 및 유지관리</h3>
+<p class="bullet">• 저오염/고오염 배기 분리, 열회수는 교차오염 가능성 검토. 고위험 배기와 급기 간 직접 누설을 피하는 열회수 방 식 고려.</p>
+<p class="bullet">• 온습도·차압·필터차압·외기량 감시, TAB·FPT, 예비기 전환시험 및 시설 유지관리.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>의료부서별 감염위험·압력 및 환기요건을 설계표로 정의하고 중요 설비의 고장 시에도 감염격리 기능을 확보함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (확인 범위 내 직접 관련 공조 3개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>87회</td><td>종합병원의 환기계획에 대하여 설명하시오.</td></tr></table></div></section><section class="source-section" data-page="195"><p>95회 대규모 종합병원의 공조 조닝(Zoning)에 대하여 설명하시오.</p>
+<p>135회 호텔과 같은 숙박시설과 비교한 병원의 공기조화 시설 기본 차이점과 감염원 확산 방지대책.</p>
+<p>타 종목·연계 기출: 건축 105회: 의료용 건축물 공기조화 기본계획 및 부문별 방식. Q14 관련 공조 기출은 별도 분류. 공개 전재·출제이력 확인 표기 외에는 교재 목록의 문구·요지이며 공식 문제지 원본·교시·문항 번호 전수 확인은 아님.</p>
+<p>예상 출제 유형: 25점: 부하·열원·부문별 공조·감염관리.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td>진료/검사/RI/중환자/응급/병동/수술/장례</td><td>필수 암기</td></tr><tr><td>키워드</td><td>24h·예비·압력구배·청정도·독립계통</td><td>필수 암기</td></tr><tr><td>이해</td><td>기능별 양압/음압/중성, 열회수 교차오염</td><td>이해</td></tr><tr><td>참고</td><td>교재 환기횟수·과거 Class 표기는 최신 기준 대조</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 열원·조닝 → 부서별 공조 → 감염·에너지 검증</p></section></article><article id="q16" data-frequency="최상" data-source-pages="196–198"><h2>Q16. 냉각탑에 대하여 설명하시오.</h2><section class="source-section" data-page="196"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.291~297</p>
+<p>※ 부분 중복: 제1편 CH05 Q17 백연·Q46 수질·Q59 레지오넬라, CH08 냉동설비.</p>
+<h3>1. 개요</h3>
+<p>냉각탑은 응축기 등에서 취득한 열을 공기와의 현열 및 물의 일부 증발에 의한 잠열교환으로 대기에 방출하여 냉각수 를 재사용하는 장치임.</p>
+<h3>2. 냉각원리 및 성능</h3>
+<p>대향류 직교류 밀폐식 증발형</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p196-29" width="917" height="182" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:458.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>공기 ↑ / 물 ↓ 공기 → / 물 ↓ 공기 ↑ / 물 ↓ 냉각수(주황) · 공기(청색) · 충진재 또는 밀폐 코일(중앙)</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p196-31" width="452" height="30" loading="lazy" alt="수식" style="--crop-width:226.0px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p196-30" width="1022" height="243" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p196-32" width="422" height="40" loading="lazy" alt="수식" style="--crop-width:210.7px"><figcaption>수식</figcaption></figure>
+<p>ηCT: 온도 기준 냉각효율(%), Q: kW, mw: kg/s, cp: kJ/(kg·K).</p>
+<p class="bullet">• Range는 부하와 물 유량에 의해 결정. Approach는 같은 부하·유량·외기에서 탑의 열성능/크기에 따라 달라짐. 낮은 습구온도가 유리. [CT]</p>
+<p class="bullet">• 교재 공칭조건: 외기 습구 27℃, 입/출구 수온 37/<mark>32℃,</mark> <mark>13L/min.</mark> 1<mark>CRT</mark>≈(13/60)×4.19×5=<mark>4.54kW.</mark> 냉동능 력 1USRT≈3.517kW와 구분.</p>
+<h3>3. 종류</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">원리·특징</th></tr><tr><td>개<mark>방식</mark> 대기/자연통풍</td><td>외기 직접 접촉, 자연풍/부력, 팬동력 적고 기상·공간 영향</td></tr><tr><td>개방식 강제/유인통풍</td><td>팬으로 공기유동, 대향류·직교류·평행류. 대향류는 상하 반대, 직교류는 수평 공기와 하 강수</td></tr><tr><td>밀폐식 증발형</td><td>열매체는 코일 내 순환, 외부 살수·공기와 교환, 계통 수질 분리</td></tr></table></div></section><section class="source-section" data-page="197"><p>건식 Dry Cooler 공기 현열교환, 증발수 절감, 외기 건구온도에 제한</p>
+<h3>4. 설치·용량 및 수온제어</h3>
+<p class="bullet">• 통풍·토출 재순환, 옥상 운전중량·내진·풍하중, 소음/진동·비산·동절기 동파, 수질 및 정비공간.</p>
+<p class="bullet">• 물량 조정(2방·분류/혼합 3방밸브·Bypass), 팬 ON/OFF·가변속, Cell 분할/대수제어. 최저유량·살수균일·냉동기 최소 응축압·동결 방지.</p>
+<h3>5. 이상현상 및 대책</h3>
+<div class="table-wrap"><table><tr><th scope="col">현상</th><th scope="col">원인 및 대책</th></tr><tr><td>출구수온 상승</td><td>과부하·과유량·재순환·충진재 막힘·팬/산수 이상 → 설계조건·통풍·세척·풍량 확인</td></tr><tr><td>냉각수량 감소</td><td>스트레이너·산수구 막힘, 보급수·펌프 이상 → 청소·수위·유량 회복</td></tr><tr><td>이상음/진동·과전류</td><td>팬 접촉·축/감속기·볼트·전압·과부하 → 점검·정렬·수리</td></tr><tr><td>비산</td><td>엘리미네이터·과풍량·과유량 → 비산방지장치 및 운전조정</td></tr></table></div>
+<p class="bullet">• 인증: 교재 기계통풍식 냉각탑 단체표준, 해외 CTI 성능인증. 실제 제품의 인증 조건/시험점 확인.</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>외기 습구 및 냉동기 최소 응축압을 고려한 냉각수온도 리셋으로 열원과 팬의 총동력을 최소화함.</p>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (확인 범위 내 직접 관련 공조 9개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>128회</td><td>냉각탑 성능 관련 용어 및 설치 주의사항.</td></tr><tr><td>101회</td><td>대기식 냉각탑 종류 및 작동원리.</td></tr><tr><td>125회</td><td>냉각탑 설치 주의사항(옥내·옥외 구분).</td></tr><tr><td>129회</td><td>냉각수온도가 기준보다 낮을 때 장애 및 온도제어 방법.</td></tr><tr><td>135회</td><td>엔진/압축기 냉각용 밀폐식 냉각탑 및 반도체공장 냉각탑 설치 검토.</td></tr><tr><td>87회</td><td>냉각능력 측정 표준조건.</td></tr><tr><td>98회</td><td>냉각탑 성능 관련 설계조건·표준온도·영향요인.</td></tr><tr><td>114회</td><td>냉각탑 Approach와 Cooling Range 설명.</td></tr><tr><td>134회</td><td>냉각탑 관련 사항 설명(교재 요지).</td></tr></table></div>
+<p>타 종목·연계 기출: 공조 133회 3교시 6번: 냉각탑 장애(소음·비산·백연·백청), Q17·Q46 연계. 공개 전재·출제이력 확인 표기 외에는 교재 목록의 문구·요지이며 공식 문제지 원본·교시·문항 번호 전수 확인은 아님.</p>
+<p>예상 출제 유형: 10점: Range·Approach·CRT / 25점: 종류·설치·제어·고장대책.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식·수치</td><td>Range, Approach, 효율, 27/37/32℃, 13L/min, 4.54kW/CRT</td><td>필수 암기</td></tr><tr><td>그림</td><td>대향류·직교류·밀폐형, 온도 관계</td><td>필수 암기</td></tr><tr><td>표</td><td>4종 방식 및 고장 5현상·제어</td><td>필수 암기</td></tr></table></div></section><section class="source-section" data-page="198"><p>이해 부하/유량과 Range, 탑 크기/습구와 Approach 이해</p>
+<p>핵심 답안 흐름: 개요 → 원리·식 → 종류 → 설치·제어 → 고장·인증</p></section></article><article id="q17" data-frequency="최상" data-source-pages="199–200"><h2>Q17. 냉각탑의 백연현상에 대하여 설명하시오.</h2><section class="source-section" data-page="199"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.298~300</p>
+<p>※ 부분 중복: 제1편 CH05 Q16 냉각탑·Q46 수질.</p>
+<h3>1. 개요</h3>
+<p>백연(Plume)은 냉각탑에서 배출되는 고온다습한 공기가 찬 외기와 <mark>혼합</mark>할 때 포화선을 넘어 <mark>과포화</mark>되어 수증기가 미세 액적으로 <mark>응축</mark>하면서 흰 연기처럼 보이는 현상임.</p>
+<h3>2. 발생원리 및 문제점</h3>
+<p>습도비</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p199-33" width="750" height="241" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:374.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>건구온도</p>
+<p class="bullet">• 습공기선도상 토출공기와 외기의 혼합선이 포화곡선을 넘으면 백연이 발생. 토출공기의 건구온도 상승·습도비 감 소 또는 건조 가열공기 혼합으로 과포화를 억제.</p>
+<p class="bullet">• 시각공해, 시야·교통·항공 장애, 화재연기 오인, 주변 결빙. 비산(Drift)은 순환수 액적이 직접 유출되는 현상으로 백연과 구분.</p>
+<h3>3. <mark>저감</mark>방식</h3>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">원리·특징</th></tr><tr><td>토출공기 가열</td><td>고온 환수로 상부 코일에서 배기 재가열, 상대습도 저하. 코일압손·가열능력</td></tr><tr><td class="marked"><mark>가열외기</mark> <mark>혼합</mark></td><td>건식 코일로 외기 가열, 습식부 포화배기와 혼합. Dry/Wet 복합, 크기·오염 관리</td></tr><tr><td>응축(Condenser)</td><td>배출공기 냉각·수분응축 회수 후 건조공기 혼합, HX·압손·동결 검토</td></tr><tr><td><mark>플라스마</mark></td><td>교재의 대전 액적 포집방식, 고전압·비용·안전·적용실적 검토</td></tr></table></div>
+<p class="bullet">• 교재의 플라스마 방식은 보편 적용기술로 단정하지 않음. 동절기 Dry mode/가변 운전과 백연저감 요구를 비교.</p>
+<h3>4. 설계 유의</h3>
+<p class="bullet">• 기상조건별 습공기 혼합상태와 백연 발생시간, 부지·민원 및 배기 재순환·결빙 평가.</p>
+<p class="bullet">• 백연저감 코일 및 열교환기 압력손실·열원능력·펌프/팬 에너지·수회수·정비비 비교. 엘리미네이터는 비산 방지용 이며 백연 자체를 완전히 제거하지 않음. [CT]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>설계 외기조건에서 백연 발생 가능 시간과 팬동력·용수·민원 비용을 함께 비교해 저감방식을 선정함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (확인 범위 내 직접 관련 공조 5개 회차)</p></section><section class="source-section" data-page="200"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>108회</td><td>냉각탑 백연현상 방지대책.</td></tr><tr><td>125회</td><td>백연방지 냉각탑의 종류·개념도·특징.</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>133회</td><td>3교시 6번: 냉각탑 소음·비산·백연·백청의 원인과 대책(공개 출제이력 및 교재 목록).</td></tr><tr><td>89회</td><td>1교시 11번: 냉각탑 백연발생 원인과 방지방안(공개 출제이력).</td></tr><tr><td>128회</td><td>2교시 2번: 백연의 개념·문제점·저감기술 종류와 특징(공개 전재 확인).</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 종목의 백연 관련 출제. CH05 Q16·Q46 냉각탑 및 수질관리 연계. 공개 전재·출제이력 확인 표기 외에는 교재 목록의 문구·요지이며 공식 문제지 원본·교시·문항 번호 전수 확인은 아님.</p>
+<p>예상 출제 유형: 10점: 원리·방지 / 25점: 습공기선도 및 4방식 비교.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td>포화곡선과 혼합선의 과포화, 재가열/혼합 저감</td><td>필수 암기</td></tr><tr><td>표</td><td>재가열/가열외기 혼합/응축/플라스마</td><td>필수 암기</td></tr><tr><td>이해</td><td>백연 vs 비산, 온습도와 혼합상태·압손</td><td>이해</td></tr><tr><td>참고</td><td>플라스마 실적 및 설계사양</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 혼합선 → 문제 → 4방식 → 설계</p></section></article><article id="q18" data-frequency="최상" data-source-pages="201–203"><h2>Q18. 폐열회수방식에 대하여 설명하시오.</h2><section class="source-section" data-page="201"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.301~309</p>
+<p>※ 부분 중복: 제1편 CH06 Q20 절탄기·Q25 콘덴싱, CH09 Q01 외기냉방, CH10 Q11 열병합.</p>
+<h3>1. 개요</h3>
+<p>폐열회수는 배기·배기가스·공정폐열·응축열 등 버려지는 열에너지를 회수하여 외기 예냉/예열·급탕·난방·공정열 등 으로 재이용하는 기술임.</p>
+<h3>2. 공조 전열교환기</h3>
+<p>분리된 유로에서 현열 및 잠열 회수</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p201-34" width="970" height="177" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:484.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>중간기 Bypass · 누설 및 교차오염 검토</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col"><mark>고정</mark>식(판형)</th><th scope="col"><mark>회전식(</mark>Rotor)</th></tr><tr><td>열교환</td><td>분리된 유로·투습막 등으로 현열/잠열 교환</td><td>허니컴 로터 회전에 의한 축열·수분 이동</td></tr><tr><td>특징</td><td>가동부 적음, 낮은 교차누설 가능, 덕트 배치 고려</td><td>대풍량·콤팩트 가능, 구동·Seal·Purge 및 오 염 이행</td></tr><tr><td>유의</td><td>결로·동결·압손, 기밀</td><td>회전수·압력차·Carryover·누설</td></tr></table></div>
+<p class="bullet">• 구성: 급기/배기팬·열교환소자·필터·댐퍼·제어. 필터는 입자·가스 종류 및 성능에 맞게 선정하며 오염이행을 필터 만으로 완전히 제거한다고 보지 않음.</p>
+<h3>3. 효율 및 회수열량</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-35" width="223" height="44" loading="lazy" alt="수식" style="--crop-width:111.3px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-36" width="238" height="48" loading="lazy" alt="수식" style="--crop-width:118.3px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-37" width="253" height="38" loading="lazy" alt="수식" style="--crop-width:126.0px"><figcaption>수식</figcaption></figure>
+<p>OA: 외기, SA: 열회수 후 급기, RA: 실내 환기, EA: 배기. t: ℃, h: kJ/kgDA, mda: kgDA/s, Qr: kW. 위 식은 급기측 온도<mark>/엔탈피</mark> <mark>회수비,</mark> 동일유량·누설 없는 단순조건. 불균형 유량 및 EATR(배기이행률)·OACF·동결은 별도 반 영. [E]</p>
+<p class="bullet">• 난방: 저온·저엔탈피 외기 상승, 냉방: 고온·고엔탈피 외기 감소. 중간기 외기냉방 시 Bypass/회전수제어.</p>
+<p class="bullet">• 연료절감량은 회수열량×가동시간/(열원효율×연료발열량), 보조 팬·펌프동력을 차감하여 순절감 평가.</p>
+<h3>4. 기타 폐열회수방식</h3>
+<div class="table-wrap"><table><tr><th scope="col">회수원</th><th scope="col">회수장치·용도</th></tr><tr><td>보일러 배기</td><td>급수예열기(절탄기)·공기예열기·과열기·재열기, 콘덴싱 잠열회수</td></tr></table></div></section><section class="source-section" data-page="202"><p>폐열회수형 환기장치 전열/현열교환 소자와 환기팬, 주거 및 업무시설</p>
+<p>바닥열 이용 교재 바닥열 환기계통, 저온 외기 예열 및 바닥열 재이용</p>
+<p>소각로 폐열 폐열보일러로 증기·온수, 발전·지역난방·공정열</p>
+<h3>5. 폐열회수형 환기 성능(교재 기준)</h3>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">교재 p.308 수치</th></tr><tr><td>유효환기량</td><td>표시용량의 <mark>90%</mark> 이상</td></tr><tr><td>유효전열교환효율</td><td>냉방 45% 이상, 난방 <mark>70%</mark> 이상</td></tr><tr><td>에너지계수(<mark>COE)</mark></td><td>냉방 8 이상, 난방 15 이상</td></tr><tr><td>소음/결로</td><td>창문형 40dB 이하, 결로 발생 없음</td></tr></table></div>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p202-38" width="288" height="50" loading="lazy" alt="수식" style="--crop-width:143.7px"><figcaption>수식</figcaption></figure>
+<p>ρda: 건공기 기준 밀도(kgDA/m³), VSA: m ³/s, ηh,e: 유효효율 소수, W: 정격전력(kW). 교재 %값 대입 시 100 으로 나눔. 위 수치의 최신 고효율인증·KS <mark>적용판</mark> 전체는 미대조로 교재 기준 표시.</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>열교환 효율뿐 아니라 배기이행률·팬 추가동력 및 외기냉방 시간을 반영한 순 연간 절감량으로 평가함.</p>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (확인 범위 내 직접 관련 공조 10개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>121회</td><td>500세대 이상 신축 공동주택 열회수 환기장치 설치 관련 사항.</td></tr><tr><td>108회</td><td>폐열회수 에너지절약 대책 관련 사항.</td></tr><tr><td>93회</td><td>현열교환기와 전열교환기를 비교하여 설명하시오.</td></tr><tr><td>98회</td><td>2교시 6번: 전열교환기 관련 질문(공개 출제이력).</td></tr><tr><td>131회</td><td>3교시 5번: 전열교환기의 종류 및 특징, 동·하절기 습공기선도와 엔탈피 효율식(공개 출제이력).</td></tr><tr><td>130회</td><td>일반 환기장치와 열회수형 환기장치 비교.</td></tr><tr><td>129회</td><td>유효전열교환효율을 엔탈피와 누설률로 나타내는 문제.</td></tr><tr><td>132회</td><td>동절기 난방 시 전열교환기 관련 사항.</td></tr><tr><td>134회</td><td>1교시 2번: 하절기 냉방용 전열교환기 관련 사항(공개 출제이력).</td></tr><tr><td>118회</td><td>공동주택 세대별 환기시스템 하자 방지대책.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 131회 전열교환기 관련, CH06 보일러 배기회수·CH10 CHP 연계. 118회는 하자대책 관련. 공개 전재·출제이력 확인 표기 외에는 교재 목록의 문구·요지이며 공식 문제지 원본·교시·문항 번호 전수 확인은 아님.</p>
+<p>예상 출제 유형: 10점: 종류·효율 / 25점: 계통·선도·회수열량·유효효율.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림</td><td>OA/SA/RA/EA, 고정·회전식, 동·하절기 상태 변화</td><td>필수 암기</td></tr><tr><td>식</td><td>온도/엔탈피 회수비, Q= Δh, COE</td><td>필수 암기</td></tr></table></div></section><section class="source-section" data-page="203"><p>표 교재 90%, 45/70%, 8/15(적용판 확인) 필수 암기</p>
+<p>이해 누설·동결·Bypass·열원효율 및 순절감 이해</p>
+<p>참고 최신 고효율인증 시험판 참고</p>
+<p>핵심 답안 흐름: 개요 → 전열교환기 → 효율·회수식 → 기타 회수 → 성능</p></section></article><article id="q19" data-frequency="중" data-source-pages="204–205"><h2>Q19. 서징(맥동, Surging)현상에 대하여 설명하시오.</h2><section class="source-section" data-page="204"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.310~311</p>
+<p>※ 부분 중복: 제1편 CH05 Q34 <mark>펌프</mark> 이상현상·Q39 풍량제어, CH08 압축기 관련 문제.</p>
+<h3>1. 개요</h3>
+<p>서징은 펌프·팬·압축기와 연결된 계통이 <mark>저유량</mark> 불<mark>안정</mark> <mark>운전영역</mark>에 들어가 유량·압력에 주기적인 진동이 발생하는 현 상임. 심한 경우 역류·소음·진동·성능저하 및 장비손상이 발생함.</p>
+<h3>2. 발생원리</h3>
+<p>압력/양정 <mark>저</mark>유<mark>량</mark> <mark>불안정</mark></p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p204-39" width="760" height="231" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:379.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>유량</p>
+<p class="bullet">• 저유량에서 기기 성능곡선에 불안정 양의 기울기 영역이 있고, 관로 저항·탱크/덕트 내 유체 저장·압축성·관성 등 의 동특성이 결합할 때 진동 발생.</p>
+<p class="bullet">• 펌프/팬의 정특성 곡선만으로 모든 서징 발생여부를 단정할 수 없으며 운전점 및 계통 동특성 확인.</p>
+<h3>3. 발생<mark>원인</mark> 및 대책</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">발생원인</th><th scope="col">대책</th></tr><tr><td>펌프</td><td>저유량·고저항, 산형 H-Q 곡선 불안정 영역, 관로 저장/관성</td><td>안정 곡선·최소유량, 적정 관경/밸브, 대수·속 도 제어, 필요 시 최소유량 Bypass</td></tr><tr><td>팬</td><td>과도 교축·저유량, 팬 실속 영역, 덕트 및 플리 넘 저항·압력</td><td>안정 운전점 선정, 흡입/토출 조건 개선, 가변 속·베인·대수제어, 최소풍량</td></tr><tr><td>압축기</td><td>저유량·높은 압축비, 계통 저항 변화</td><td>Anti-surge 제어, 재순환/용량제어, 제작사 운전한계</td></tr></table></div>
+<p class="bullet">• 고유한 공기역학적 실속(Stall)과 계통 전체의 서징을 구분. 펌프 캐비테이션은 국부압력이 포화증기압 이하로 떨 어져 기포가 발생·붕괴하는 별개 현상.</p>
+<h3>4. 검증</h3>
+<p>회전수·풍량/유량·전압/양정·압력 진동 및 전력 추세를 확인하고 제작사 최소 안정유량과 <mark>계통곡선·</mark>제어 시퀀스 대조.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>최소 안정유량 및 운전맵을 자동제어 제한조건으로 설정하여 저부하 제어 중 불안정 영역 진입을 방지함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (확인 범위 내 직접 관련 공조 2개 회차)</p>
+<p>회차 출제 항목(교재 목록 또는 공개 전재)</p></section><section class="source-section" data-page="205"><p>116회 Fan과 압축기에서 발생되는 서징현상 및 그 대책을 설명하시오.</p>
+<p>104회 팬의 서징(Surging) 현상에 대해서 설명하시오.</p>
+<p>타 종목·연계 기출: 건축용어 124·131회 팬 맥동, CH05 Q34 펌프 이상현상·CH08 압축기 연계.</p>
+<p>공개 전재·출제이력 확인 표기 외에는 교재 목록의 문구·요지이며 공식 문제지 원본·교시·문항 번호 전수 확인은 아님.</p>
+<p>예상 출제 유형: 10점: 발생원인·대책 / 25점: 특성곡선 및 펌프·팬 비교.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림</td><td>저유량 불안정 기기곡선·계통곡선·안정 운전영역</td><td>필수 암기</td></tr><tr><td>표</td><td>펌프/팬/압축기별 원인·대책</td><td>필수 암기</td></tr><tr><td>이해</td><td>Stall·Surge·Cavitation 구분, 최소유량</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 특성곡선·동특성 → 기기별 대책 → 계측</p></section></article><article id="q20" data-frequency="상" data-source-pages="206–207"><h2>Q20. 송풍기의 종류 및 특징을 설명하시오.</h2><section class="source-section" data-page="206"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.312~315</p>
+<p>※ 부분 중복: 제1편 CH05 Q39 송풍기 풍량제어·Q47 선정, CH09 Q14 인버터.</p>
+<h3>1. 개요</h3>
+<p>송풍기는 임펠러와 케이싱 등을 이용하여 공기에 기계에너지를 전달하고 풍량 및 압력상승을 발생시키는 유체기계임.</p>
+<h3>2. 용도 및 압력 분류</h3>
+<p class="bullet">• 용도: 급기(SA)·환기(RA)·배기(EA)·외기(OA)팬, FCU·패키지 내장팬.</p>
+<p class="bullet">• 교재 압력 분류: Fan 10kPa 미만, Blower 10~<mark>100kPa</mark> 미만, Compressor 100kPa 이상. 실제 표준은 압력비· 압축성 및 기계정의에 따라 구분하며 교재 경계값을 보편 법규로 보지 않음.</p>
+<h3>3. 임펠러 형상별 분류</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p206-40" width="785" height="124" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:392.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p206-41" width="787" height="125" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:393.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">종류 및 특징</th></tr><tr><td>원심형 후향/익형</td><td>Turbo·Airfoil·Limit Load, 중고정압·고효율, 동력특성 및 안정 운전영역 확인</td></tr><tr><td>원심형 전향(다익)</td><td>Sirocco, 저속·콤팩트, 저중압, 과풍량 시 동력 증가</td></tr><tr><td>원심형 방사</td><td>Radial, 분진·이송용, 내마모·오염 대응</td></tr><tr><td>원심형 관류형</td><td>Tubular centrifugal, 관형 케이싱·축방향 유입/토출</td></tr><tr><td>축류형</td><td>Propeller(대풍량·저정압), Tube Axial(관형), Vane Axial(안내익으로 압력회복)</td></tr><tr><td>사류형</td><td>Mixed Flow, 원심·축류 중간 형상, 중압·대풍량</td></tr><tr><td>횡류형</td><td>Cross Flow, 긴 원통 회전차, 균일 폭방향 토출, 소형기기</td></tr></table></div>
+<p class="bullet">• 교재 형식별 풍량·정압·효율표는 장비 규격별 예시이며 실제 선정은 제조사 곡선/시험자료 사용. 교재 <mark>팬번호:</mark> 원 심형 D(mm)/150, 축류형 D(mm)/100(제조사 호칭 확인).</p>
+<h3>4. 성능 및 선정</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p206-42" width="461" height="50" loading="lazy" alt="수식" style="--crop-width:230.3px"><figcaption>수식</figcaption></figure>
+<p>P: W, V: m ³/s, Δp: Pa, η: 팬효율(동일 압력정의 적용), N: 회전수. <mark>상사법칙</mark>은 동일 팬·밀도 및 상사 운전조건.</p>
+<p class="bullet">• 설계풍량·정압/전압, 시스템곡선과 팬곡선 교점, 공기밀도·온도·분진, 효율·소음·크기·최소풍량 및 모터 정격·정비 공간 검토. [F]</p></section><section class="source-section" data-page="207"><h3>5. 기술사 차별점 포인트</h3>
+<p>팬 선정 시 정격점뿐 아니라 부분부하에서의 효율·소음·안정영역과 실제 시스템 저항을 검토함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (확인 범위 내 직접 관련 공조 3개 회차)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>93회</td><td>송풍기 종류별 풍량·정압·특성 및 용도를 기술하시오.</td></tr><tr><td>132회</td><td>송풍기 축동력 및 회전수 변화에 따른 풍량·압력·동력 변화.</td></tr><tr><td>129회</td><td>송풍기의 상사법칙 및 특성곡선에 대하여 설명하시오.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 91회 임펠러 형상·사용처, CH05 Q39 풍량제어·Q47 선정 관련 기출. 공개 전재·출제이력 확인 표기 외에는 교재 목록의 문구·요지이며 공식 문제지 원본·교시·문항 번호 전수 확인은 아님.</p>
+<p>예상 출제 유형: 10점: 팬 분류·상사법칙 / 25점: 형상·특성·용도 및 선정.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표·그림</td><td>후향·전향·방사, 축류 3종, 사류·횡류</td><td>필수 암기</td></tr><tr><td>식·수치</td><td>동력식, 상사법칙, 교재 10/100kPa·팬번호</td><td>필수 암기</td></tr><tr><td>이해</td><td>풍량/정압·효율·운전점·Stall·소음</td><td>이해</td></tr><tr><td>참고</td><td>형식별 풍량·정압·효율 제조사 곡선</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 압력/용도 → 형상별 비교 → 식 → 선정</p></section></article><article id="q21" data-frequency="미확인" data-source-pages="208–209"><h2>Q21. 펌프의 직렬 및 병렬운전의 특성</h2><section class="source-section" data-page="208"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.316~318</p>
+<p>※ 부분 중복: CH05 Q22 펌프 선정·Q34 이상현상, CH06 Q05·Q06 배관.</p>
+<h3>1. 개요</h3>
+<p>펌프를 직렬로 연결하면 같은 유량에서 양정이 더해지고, 병렬로 연결하면 같은 양정에서 유량이 더해짐. 실제 운전 점은 합성 펌프곡선과 배관 저항곡선이 만나는 점에서 결정됨.</p>
+<h3>2. 합성곡선 및 운전점</h3>
+<p>동일 펌프 2대의 합성곡선(개념), ● 실제 운전점 H</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p208-43" width="795" height="208" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:397.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>Q</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">직렬</th><th scope="col">병렬</th></tr><tr><td>합성</td><td>동일 유량의 양정 합</td><td>동일 양정의 유량 합</td></tr><tr><td>동일 펌프 2대</td><td>HΣ(Q)=2H(Q)</td><td>QΣ(H)=2Q(H)</td></tr><tr><td>실제 특성</td><td>단독 대비 양정 증가, 2배 미만일 수 있음</td><td>단독 대비 유량 증가, 2배 미만일 수 있음</td></tr><tr><td>적용</td><td>고양정·긴 배관</td><td>부하변동·대용량·예비운전</td></tr></table></div>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p208-44" width="519" height="31" loading="lazy" alt="수식" style="--crop-width:259.3px"><figcaption>수식</figcaption></figure>
+<p>Q: 유량 (m<sup>3</sup> /s) H: 양정(m). 관로 Hsys=Hstatic+KQ<sup>2</sup> (난류 근사).</p>
+<h3>3. 서로 다른 성능 펌프의 유의사항</h3>
+<p class="bullet">• 직렬: 동일 유량에서 양정 합산. 후단 펌프의 흡입/케이싱 내압 및 운전범위 검토.</p>
+<p class="bullet">• 병렬: 동일 헤더 양정에서 유량 합산. 저양정 펌프의 체절양정보다 헤더 압력이 높아지면 공급 불가, 역류 방지 체 크밸브 필요.</p>
+<p class="bullet">• 동일 성능·비슷한 곡선의 펌프가 안정적이며 각 펌프의 BEP, 최소유량, 모터 과부하 확인.</p>
+<p class="bullet">• 개별 관로 저항이 다르면 각 유량에 대한 손실을 별도 반영하여 합성함. [A]</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p>병렬 1대 정지 시 남은 펌프가 과유량·과부하 영역에 진입하는지도 확인함.</p>
+<h3>5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p></section><section class="source-section" data-page="209"><p>타 종목·연계: 건축 86회: 서로 다른 관로 저항 합성; 91회: 동일·상이 성능 병렬운전; 96회: 직렬·병렬 특성곡선. 공조 직접 기출은 교재 목록 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 합성식·그림 → 동일/상이 펌프 → 적용·주의 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림</td><td>단독/직렬/병렬 H-Q와 관로곡선, 운전점</td><td>필수 암기</td></tr><tr><td>식·표</td><td>직렬 양정 합, 병렬 유량 합</td><td>필수 암기</td></tr><tr><td>원리</td><td>운전점 이동·체절양정·체크밸브</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 합성식·그림 → 동일/상이 펌프 → 적용·주의</p></section></article><article id="q22" data-frequency="최상" data-source-pages="210–211"><h2>Q22. 펌프의 선정 시 고려사항</h2><section class="source-section" data-page="210"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.319~321</p>
+<p>※ 부분 중복: CH05 Q21·Q34·Q57, CH07 Q05, CH09 Q14.</p>
+<h3>1. 개요</h3>
+<p>필요 유량·양정·유체특성에 맞춰 펌프 형식, 회전수, 관경, <mark>동력</mark> 및 흡입조건을 선정함.</p>
+<h3>2. 선정 순서</h3>
+<p class="bullet">• 부하 및 열매체 온도차 → 유량 → 최불리 회로 양정 → 형식·구경 → 동력·<mark>BEP</mark> → NPSH·제어·내압.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-47" width="526" height="46" loading="lazy" alt="수식" style="--crop-width:263.0px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p210-45" width="1022" height="243" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-48" width="442" height="50" loading="lazy" alt="수식" style="--crop-width:220.7px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p210-46" width="1022" height="368" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p class="bullet">• 교재: 양수량 누수 여유 2~15%, 관내 유속 1.5~3m/s 예시. 실제 설계에서 근거 없이 여유 중복 가산하지 않음.</p>
+<h3>3. <mark>상사법칙</mark></h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-49" width="355" height="44" loading="lazy" alt="수식" style="--crop-width:177.3px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-50" width="172" height="43" loading="lazy" alt="수식" style="--crop-width:85.7px"><figcaption>수식</figcaption></figure>
+<p>기하학적으로 상사인 펌프, 동일 유체·효율 가정. 동일 케이싱 임펠러 트리밍은 제조사 곡선 적용(위 직경 법칙과 구 분).</p></section><section class="source-section" data-page="211"><figure class="study-figure original-block figure"><img class="original-figure" data-crop="p211-51" width="741" height="251" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:370.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>H</p>
+<p>효율-Q</p>
+<p>Q</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p211-52" width="1032" height="134" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:516.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p class="bullet">• 펌프 특성곡선(Q-H, Q-P, Q-η)에서 BEP 근방 및 전 운전범위 확인. NPSHa&gt;NPSHr+여유, 소음·진동 및 저유량 보호. [A]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>최대부하뿐 아니라 연간 부하별 운전점의 효율과 NPSH·모터 과부하를 확인함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 5개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>104회</td><td>회전차 직경·회전수에 따른 유량·양정·동력 변화, 회전수 80% 시 동력 변화</td></tr><tr><td>111회</td><td>펌프 양정과 양수량, 구경 결정에 대해 설명하시오.</td></tr><tr><td>114회</td><td>유량, 양정, 동력 및 효율의 관계를 나타내는 펌프 특성곡선</td></tr><tr><td>89회</td><td>지역난방 온수 360m³/h, 압력손실 10bar, 효율 50%의 펌프동력 계산</td></tr><tr><td>95회</td><td>냉각수 펌프 양정 산정 시 고려사항</td></tr></table></div>
+<p>타 종목·연계: 건축 87·88·112·130·132회: 동력·선정·직병렬·절감; 건축용어 95·87·114·116·137회: 효율·상사·계산. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 유량 → 양정 → 구경 → 동력 → 특성곡선 → 흡입조건 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식</td><td>Q, H, D, 수/축동력, 상사법칙</td><td>필수 암기</td></tr><tr><td>그림</td><td>H-Q·P-Q·η-Q와 BEP</td><td>필수 암기</td></tr><tr><td>계산</td><td>펌프동력 및 상사법칙</td><td>필수 암기</td></tr><tr><td>원리</td><td>최불리 회로·NPSH·최소유량</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 유량 → 양정 → 구경 → 동력 → 특성곡선 → 흡입조건</p></section></article><article id="q23" data-frequency="최상" data-source-pages="212–213"><h2>Q23. 공기정화장치(공기여과기)</h2><section class="source-section" data-page="212"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.322~325</p>
+<p>※ 부분 중복: CH05 Q12 클린룸·Q53 바이오클린룸.</p>
+<h3>1. 개요</h3>
+<p>외기 및 재순환공기의 입자상·<mark>가스</mark>상 오염물질을 제거하는 설비임. 필터, 집진기, 흡착·흡수 장치 등을 오염 특성에 맞게 조합함.</p>
+<h3>2. 분류</h3>
+<div class="table-wrap"><table><tr><th scope="col">목적</th><th scope="col">방식</th></tr><tr><td><mark>분진</mark></td><td>여과식(롤·패널·유닛), 정전집진, 충돌점착</td></tr><tr><td>가스</td><td>활성탄 흡착, 흡수, 화학반응</td></tr><tr><td><mark>미생물</mark></td><td>여과·UVGI 등. 교재의 건열·고압증기·가스멸균은 별도 멸균 공정이며 재실공간에 직접 적용하지 않음</td></tr></table></div>
+<p class="bullet">• <mark>HEPA:</mark> 미국식 대표 기준 0.3μm에서 99.97% 이상. ULPA: 교재 99.9997% 예시. 실제 ISO 등급은 <mark>MPPS(</mark>최대 투과 입경) 및 <mark>총합/국부</mark> <mark>효율</mark>로 구분. 교재 254~500Pa는 압손 예시.</p>
+<h3>3. 포집 원리</h3>
+<p>관성충돌 확산 차단</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p212-53" width="856" height="61" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:427.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>중력 정전기</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p212-54" width="510" height="76" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:254.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<div class="table-wrap"><table><tr><th scope="col">원리</th><th scope="col">특징</th></tr><tr><td>관성충돌</td><td>큰 입자·높은 속도에서 관성으로 섬유 충돌</td></tr><tr><td>확산</td><td>미세입자 Brown 운동, 작은 입경·낮은 속도에서 유리</td></tr><tr><td>차단</td><td>유선을 따라가다가 입자 반경만큼 섬유에 접근하여 포집</td></tr><tr><td>중력</td><td>큰 입자 침강, 낮은 속도에서 유리</td></tr><tr><td>정전기</td><td>전하 및 전기적 인력. 전하 감소에 따른 성능 변화 고려</td></tr></table></div>
+<p>MPPS는 확산과 관성·차단 효과가 상대적으로 약한 중간 입경에서 나타남. 정전기의 효율을 일률적으로 최저라고 단 정하지 않음.</p>
+<h3>4. 성능과 시험</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p212-55" width="269" height="28" loading="lazy" alt="수식" style="--crop-width:134.0px"><figcaption>수식</figcaption></figure>
+<p>C1/C2: 동일 입경·기준으로 측정한 입구/출구 농도. η: %.</p>
+<p>시험 특징</p></section><section class="source-section" data-page="213"><p><mark>질량</mark>법 시험분진 질량 포집률, 조대입자</p>
+<p><mark>비색법 </mark>여과지 착색·불투명도 비교, 과거 NBS</p>
+<p><mark>계수</mark>법 입경별 입자수 농도 비교, HEPA 등</p>
+<p class="bullet">• 분진유지용량(g/m² 또는 g/개): 규정 종말압손까지 포집한 분진 질량. 교재 초기압손 1.5배는 해당 시험 예시. 공 기저항(Pa), 미생물 제거 성능 및 기밀·누설검사.</p>
+<p class="bullet">• ISO 29463 계열: 총합 효율은 필터 전체, <mark>국부</mark> 효율은 주사검사로 국부 누설 평가. ISO 29463-1:2024 공개표 예시(총합/국부): ISO 35 H 99.95/99.75%, ISO 45 H 99.995/99.975%. E/H/U 그룹은 EPA/HEPA/ULPA. 138회는 KS B ISO 29463-1:2017이므로 해당 판의 상세 등급표는 별도 확인. 일반 공조 필터 ISO 16890/MERV 와 직접 환산하지 않음. [B]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>필터 여재 등급과 설치 후 누설검사를 구분하고 종말압손에서 요구풍량을 확보함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 9개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>89회</td><td>공기필터 성능을 나타내는 중량법과 계수법</td></tr><tr><td>90회</td><td>제진장치 포집 방식 5가지와 원리</td></tr><tr><td>119회</td><td>에어필터 성능 분류·포집효과·시험방법</td></tr><tr><td>127회</td><td>공기필터 성능시험방법</td></tr><tr><td>138회</td><td>4교시 1번: KS B ISO 29463-1:2017 총합·국부 효율 및 필터 분류(공개 전재 확인)</td></tr><tr><td>125회</td><td>HEPA Filter와 ULPA Filter</td></tr><tr><td>133회</td><td>가스류·분진류·세균류 제거방법</td></tr><tr><td>98회</td><td>입자 크기별 포집 메커니즘과 효율</td></tr><tr><td>113회</td><td>HEPA 필터 포집원리</td></tr></table></div>
+<p>타 종목·연계: 건축 88·92·116회 및 건축용어 121·115·124회: 성능시험·포집원리·분류. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 목적별 분류 → 고성능 필터 → 포집 → 시험 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림·표</td><td>5개 포집기전·MPPS, 분진/가스/미생물 처리</td><td>필수 암기</td></tr><tr><td>식</td><td>η=(1-C₂/C₁)×100, HEPA 대표효율</td><td>필수 암기</td></tr><tr><td>표</td><td>질량·비색·계수, 총합/국부 효율</td><td>필수 암기</td></tr><tr><td>원리</td><td>압손·분진유지·누설·팬동력</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 목적별 분류 → 고성능 필터 → 포집 → 시험</p></section></article><article id="q24" data-frequency="상" data-source-pages="214–215"><h2>Q24. 가습장치</h2><section class="source-section" data-page="214"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.326~328</p>
+<p>※ 부분 중복: CH04 Q06·Q11 가습과정.</p>
+<h3>1. 개요</h3>
+<p>난방 시 습공기의 상대습도가 낮아지는 문제를 해결하기 위해 수분을 공급함. 쾌적성, 정전기·제품 품질 관리가 목적 임. 교재 RH 40~70%는 일반 예시이며 용도·결로위험에 맞춰 설정함.</p>
+<h3>2. 종류 및 원리</h3>
+<p>x</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p214-56" width="791" height="191" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:395.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>DB</p>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">종류</th><th scope="col">특징</th></tr><tr><td><mark>수분무</mark></td><td>원심·초음파·노즐</td><td>미세수적 <mark>증발,</mark> 단열가습·냉각. 수질·비산 관 리</td></tr><tr><td class="marked"><mark>증기발생</mark></td><td>전열팬·전극·적외선</td><td>물 가열로 증기 발생. 정밀제어, 전력·스케일</td></tr><tr><td class="marked"><mark>증기공급</mark></td><td>과열증기·직접분사</td><td>증기 공급원 이용, 응축·흡수거리 검토</td></tr><tr><td>증발식</td><td>회전·모세관·적하</td><td>젖은 매체에 공기 통과, 포화 접근, 세척</td></tr><tr><td class="marked"><mark>Air</mark> <mark>Washer</mark></td><td>체임버 내 분무</td><td>물온도≈습구온도이면 단열가습 근사</td></tr></table></div>
+<h3>3. 성능 및 가습량</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p214-57" width="484" height="50" loading="lazy" alt="수식" style="--crop-width:241.7px"><figcaption>수식</figcaption></figure>
+<p>Gw: kg/h, mda: kgDA/h, x: kg/kgDA, ηh: %. 증기분사 <mark>가습효율</mark>은 거의 100% 가능하나 에너지효율과 동일 하지 않음.</p>
+<p class="bullet">• 수분무/기화: 온도↓, x↑, h≈일정(단열·물 엔탈피 무시). 증기분사: x↑, h↑, 건구온도 거의 일정하거나 소폭 변화.</p>
+<h3>4. 선정 및 위생</h3>
+<p>필요 수분량·증기/전력·급수 수질, 흡수거리, 드레인 및 동결·결로·비산·미생물 관리. 증기분사 전에 예열하면 상대습 도를 낮춰 흡수 여유 확보. [C]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>덕트 내 증기 흡수거리와 노점 여유를 확보하고 미증발 수적 및 응축수로 인한 위생문제를 방지함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (직접 관련 공조 4개 회차, 확인 범위 기준)</p></section><section class="source-section" data-page="215"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>132회</td><td>공조용 가습장치의 종류와 특징</td></tr><tr><td>101회</td><td>증기취출식, 물분무식 및 기화식 가습기의 특징</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>117회</td><td>증기취출식, 물분무식, 기화식 각각의 특징</td></tr><tr><td>135회</td><td>3방식 특징·종류·작동원리 및 전극식/전열식 유니트형 가습기</td></tr></table></div>
+<p>타 종목·연계: 건축 132·138회 및 건축용어 134회: 종류, 가열 전후 증기가습, 산업·상업용 가습기. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 방식 분류 → 선도·가습량 → 선정 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표</td><td>수분무/증기발생/증기공급/증발/Air Washer</td><td>필수 암기</td></tr><tr><td>그림·식</td><td>단열·증기가습 방향, Gw= Δx, 가습효율</td><td>필수 암기</td></tr><tr><td>원리</td><td>예열·흡수거리·수질·결로</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 방식 분류 → 선도·가습량 → 선정</p></section></article><article id="q25" data-frequency="최상" data-source-pages="216–217"><h2>Q25. 제습 방식</h2><section class="source-section" data-page="216"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.329~331</p>
+<p>※ 부분 중복: CH04 Q05·Q11, CH05 Q26.</p>
+<h3>1. 개요</h3>
+<p>습공기의 습도비를 낮추어 실내환경 및 공정 품질을 유지하는 조작임.</p>
+<h3>2. 필요성(교재 10가지)</h3>
+<p>쾌적, 결로 방지, 흡습제품 품질, 녹 방지, 착상 방지, 건조, 극저온 배관실 수분 제거, 에너지 절약 가능, 미생물 번식 억제, 불쾌지수 저감. 에너지 절약은 시스템별 검증 필요.</p>
+<h3>3. 제습방법</h3>
+<p>x</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p216-58" width="821" height="191" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:410.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>DB</p>
+<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리 및 특징</th></tr><tr><td><mark>냉각식</mark></td><td>노점 이하 냉각·응축. 일반 공조, 과냉·재열과 저온 착상 고려</td></tr><tr><td><mark>압축식</mark></td><td>압축 후 냉각하여 수분 응축·제거. 압축공기 설비에 적합, 동력 큼</td></tr><tr><td><mark>흡수식</mark></td><td>LiCl 등 액체 흡습제 수증기압차 이용, 대풍량 적용 가능, 비산·부식</td></tr><tr><td><mark>흡착식</mark></td><td>실리카겔·제올라이트·활성알루미나, 2탑/다탑/회전로터. 저노점, 재생열·압손</td></tr></table></div>
+<p>교재 고체 재생 150~200℃는 특정 흡착제 예시(저온재생 제품도 존재).</p>
+<h3>4. 습공기선도 및 제습효율</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p216-59" width="229" height="46" loading="lazy" alt="수식" style="--crop-width:114.0px"><figcaption>수식</figcaption></figure>
+<p>교재 냉각감습 과정의 잠열/전열 비<mark>(</mark>%), x: kg/kgDA, h: kJ/kgDA, r: kJ/kg. 장치의 전력 효율이 아니며 재열 포함 시 경계 주의.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p216-60" width="224" height="31" loading="lazy" alt="수식" style="--crop-width:111.7px"><figcaption>수식</figcaption></figure>
+<p>Gw: 제거 수분량(kg/h), mda: kgDA/h. 냉각감습 후 재열은 x 일정, 건구온도 증가. 냉각식 제습기 응축열 회수 재열 가능. [D]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>목표 노점과 부분부하 잠열처리 능력을 기준으로 냉각·데시칸트 제습 및 재열 에너지를 비교함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 7개 회차, 확인 범위 기준)</p></section><section class="source-section" data-page="217"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>88회</td><td>표준형 냉각식 제습기 습공기선도 및 원리·특징</td></tr><tr><td>90회</td><td>제습기 사용 목적 10가지</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>93회</td><td>감습장치 종류 및 특징</td></tr><tr><td>101회</td><td>회전형 고체 흡착식과 액체 흡수식 제습기 비교</td></tr><tr><td>104회</td><td>냉각식 제습기 상태변화 선도와 국내 적용</td></tr><tr><td>118회</td><td>4교시 2번: 습공기 제습의 필요성과 제습 방법에 대하여 설명하시오(공개 전재 확인)</td></tr><tr><td>125회</td><td>제습 목적·공조용 제습방법 문제점 및 해결방안</td></tr></table></div>
+<p>타 종목·연계: 건축 96회: 4가지 제습원리, 건축용어 122회: 제습원리. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 필요성 → 4방식 → 선도·효율 → 적용 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표</td><td>냉각·압축·흡수·흡착 4종 및 10목적</td><td>필수 암기</td></tr><tr><td>그림</td><td>냉각감습→재열, 흡착/흡수 개념</td><td>필수 암기</td></tr><tr><td>식</td><td>제거수분량, 교재 잠열/전열 비</td><td>필수 암기</td></tr><tr><td>원리</td><td>노점·착상·재생열·재열</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 필요성 → 4방식 → 선도·효율 → 적용</p></section></article><article id="q26" data-frequency="하" data-source-pages="218–219"><h2>Q26. 데시칸트 공조시스템</h2><section class="source-section" data-page="218"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.332~333</p>
+<p>※ 부분 중복: CH05 Q25, CH09 Q02 DOAS.</p>
+<h3>1. 개요</h3>
+<p><mark>흡착</mark> 또는 <mark>흡수</mark> 성질을 이용하여 공기 중 수분을 제거하고 흡습제를 열 등으로 <mark>재생</mark>하는 제습공조방식임.</p>
+<h3>2. 흡습제와 방식</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col"><mark>재료</mark> 및 구조</th></tr><tr><td>고체 흡착</td><td>실리카겔, 합성제올라이트, 활성알루미나; 2탑·다탑·회전<mark>로터</mark></td></tr><tr><td>흡수</td><td>조해성 CaCl₂ 등, <mark>액체</mark> LiCl·트리에틸렌글리콜; 수증기압차</td></tr><tr><td>화학반응</td><td>교재 P₂O 등 비재 생성 흡습제 예시. 일반 재생식 공조와 구분</td></tr></table></div>
+<p>고체 로터</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p218-61" width="827" height="115" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:413.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p218-62" width="993" height="112" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:496.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p class="bullet">• 고체 로터: <mark>처리</mark>측에서 수분 흡착(온도 상승), 재생측 가열공기로 탈착. 현열회수·후냉각으로 급기 상태 조절.</p>
+<p class="bullet">• 액체식: 농용액이 수분 흡수→희용액→재생기 가열→농용액 회수. 기액 열·물질전달, 비산방지.</p>
+<h3>3. 비교</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">고체</th><th scope="col">액체</th></tr><tr><td>장점</td><td><mark>저노점·</mark>구성 단순, 흡습제 비산 위험 작음</td><td>온습도 동시조절 가능, 낮은 재생온도 가능, 낮은 압손 가능</td></tr><tr><td>단점</td><td>압손·재생열, 흡착열 후냉각, 전환식 충격</td><td>부식·비산, 농도·용액 <mark>순환</mark> 관리</td></tr></table></div>
+<p>교재 소풍량/대풍량, 고체 재생 150~200℃는 장치별 사례이며 절대적 우열 아님.</p>
+<h3>4. 적용 및 성능</h3>
+<p class="bullet">• 지하공간: 저온에서도 노점 저감·곰팡이 예방. 아이스링크: 안개·결로. 냉동창고: 착상. 슈퍼마켓: 쇼케이스 결로· 제상. 극장: 재실 변동 잠열.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p218-63" width="247" height="31" loading="lazy" alt="수식" style="--crop-width:123.3px"><figcaption>수식</figcaption></figure>
+<p>kg/h. 냉각식과 비교할 때 재생열·팬·펌프·후냉각 포함 에너지 경계 일치. 폐열·태양열 이용 가능. [D]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>폐열 재생 가능성뿐 아니라 로터 누설·후냉각·반송동력을 포함한 연간 에너지로 선정함.</p></section><section class="source-section" data-page="219"><h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>135회</td><td>데시칸트 제습과 에어컨 제습의 차이 및 지하공간·아이스링크·냉동창고·슈퍼마켓·극장 적용효과(공개 전재 요지)</td></tr></table></div>
+<p>타 종목·연계: 건축 89·92·98·103회: 개요·장점, 급배기 구성도 및 기존 공조와 차이. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 2방식 계통 → 비교 → 적용·열수지 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림</td><td>처리/재생 로터, 액체 흡수/재생 순환</td><td>필수 암기</td></tr><tr><td>표</td><td>흡착/흡수 재료·장단점</td><td>필수 암기</td></tr><tr><td>키워드</td><td>5개 적용처와 저노점·재생·후냉각</td><td>필수 암기</td></tr><tr><td>원리</td><td>수증기압·흡착열·재생열 경계</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 2방식 계통 → 비교 → 적용·열수지</p></section></article><article id="q27" data-frequency="상" data-source-pages="220–221"><h2>Q27. 공조용 덕트 설계순서 및 설계법</h2><section class="source-section" data-page="220"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.334~336</p>
+<p>※ 부분 중복: CH05 Q35·36·40·49·58, CH07 Q11, CH09 Q08.</p>
+<h3>1. 개요</h3>
+<p>설계풍량을 적정 유속·소음·압력손실·공간 조건에서 각 말단에 분배하는 설계임.</p>
+<h3>2. 설계 <mark>9단계</mark></h3>
+<p>부하계산 → 송풍량 → 취출/흡입구 형식·수량·위치 → <mark>경로</mark> → <mark>치수</mark> → 전<mark>저항</mark> → 송풍기 → 설계도 → 시공사양.</p>
+<h3>3. 배치 및 치수 결정</h3>
+<p>간선 개별 환상</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p220-64" width="961" height="146" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:480.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<div class="table-wrap"><table><tr><th scope="col">배치</th><th scope="col">특징</th></tr><tr><td>간선</td><td>주덕트 분기, 경제적·공간 절약</td></tr><tr><td>개별</td><td>각 <mark>취출구</mark> 독립 경로, 조절 용이·공간 증가</td></tr><tr><td>환상</td><td>말단 연결 루프, 압력 균등화 유리</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">설계법</th><th scope="col">원리·적용</th></tr><tr><td>등마찰손실법(교재 정압법)</td><td>단위길이 마찰손실 일정, 일반 저속 공조</td></tr><tr><td>정압재취득법</td><td>감속에 따른 동압 감소 중 일부를 정압으로 회수</td></tr><tr><td>등속법</td><td>유속 기준으로 단면 결정, 분진 반송 등</td></tr><tr><td>전압법</td><td>각 경로 <mark>전압손실을</mark> 균등화, 댐퍼 등 조정</td></tr></table></div>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p220-65" width="450" height="47" loading="lazy" alt="수식" style="--crop-width:224.7px"><figcaption>수식</figcaption></figure>
+<p>Q: m³/s, A: m², V: m/s, Δp: Pa. f: Darcy 마찰계수, Dh: 수력직경, K: 국부손실계수.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p220-66" width="365" height="39" loading="lazy" alt="수식" style="--crop-width:182.3px"><figcaption>수식</figcaption></figure>
+<p>정압 회수량은 실제 전압손실만큼 감소함.</p>
+<h3>4. 설계 유의사항</h3>
+<p class="bullet">• 교재 종횡비 가급적 4:1 이하, 최대 8:1 이하. 저속 0.8~2Pa/m, 고속 10Pa/m는 설계 예시.</p>
+<p class="bullet">• 최원거리 아닌 최대 전압손실 경로(최불리 경로) 기준 선정. 기밀·보온·결로·소음, 완만한 확대/축소, 분기 VD, 청 소·점검·내화 및 시공 간섭 고려. [E]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>초기비뿐 아니라 종횡비·압손에 따른 반송동력과 말단 TAB 가능성을 평가함.</p></section><section class="source-section" data-page="221"><h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (직접 관련 공조 3개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>114회</td><td>덕트 설계방법 중 등속법, 등마찰손실법 및 정압재취득법을 비교하여 설명하시오.</td></tr><tr><td>129회</td><td>공기조화용 덕트설계에서 종횡비를 설명하시오.</td></tr><tr><td>105회</td><td>덕트 종횡비 및 범위를 제한하는 이유</td></tr></table></div>
+<p>타 종목·연계: 건축 85·93·115회 및 건축용어 86·102·135·138회: 설계순서·치수·정압재취득. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 9단계 → 배치·4방법 → 압손 → 유의 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>순서</td><td>9단계: 부하→풍량→취출구→경로→치수→저항→팬→도면→시방</td><td>필수 암기</td></tr><tr><td>표</td><td>4설계법 및 3배치</td><td>필수 암기</td></tr><tr><td>식·수치</td><td>Q=AV, 전압손실·정압회수, 4:1/8:1</td><td>필수 암기</td></tr><tr><td>원리</td><td>최불리 경로·소음·누기·팬동력</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 9단계 → 배치·4방법 → 압손 → 유의</p></section></article><article id="q28" data-frequency="미확인" data-source-pages="222–223"><h2>Q28. 하이브리드 환기 시스템</h2><section class="source-section" data-page="222"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.337~338</p>
+<p>※ 부분 중복: CH05 Q30·Q38, CH02 Q06 <mark>연돌효</mark>과.</p>
+<h3>1. 개요</h3>
+<p><mark>자연</mark>환기와 <mark>기계</mark>환기를 외기조건·실내공기질에 따라 능동적으로 연동하여 에너지와 쾌적성을 최적화하는 방식임.</p>
+<h3>2. 종류 및 제어</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p222-67" width="999" height="179" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:499.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>CO₂·습도·외기오염·기상에 따라 <mark>전환</mark></p>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징</th></tr><tr><td>자연·기계 병용</td><td>기상·IAQ 조건에 따라 자동 전환</td></tr><tr><td><mark>보조팬</mark>형</td><td>자연 구동력 부족 시 급기 또는 배기 팬 보조</td></tr><tr><td>연돌·풍압 이용</td><td>높이차·풍압에 의한 자연구동 최대 활용</td></tr></table></div>
+<p class="bullet">• <mark>Demand</mark> <mark>Control:</mark> CO₂·습도·외기온습도·PM·풍압 → 자연환기 가능 판단 → 개구부/팬 제어 → 최소환기 검증.</p>
+<h3>3. 공동주택 적용</h3>
+<p>교재 주방 배기팬 가동 시 각 실 외기 유입구로 공기 공급, 주방으로 이동·배기. 강제 급배기 대비 설비비·공간 절약, 열손실·배기팬 정지 시 환기 불확실.</p>
+<p class="bullet">• 열회수 및 필터는 기계환기 경로에서 적용 가능. 자연환기 중 외부 오염·소음·과환기·역류 검토.</p>
+<h3>4. 법규와 실무</h3>
+<p>제11조 대상 공동주택 시간당 0.5회 이상. <mark>혼합형</mark> <mark>인정</mark>은 필요 환기량을 객관적으로 입증하고 각 설비가 요구 환기 기준을 만족해야 함(별표1의5 제17호). [L]</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>자연환기 가능 시간대만 활용하고 저풍속·미세먼지 상황에서 기계환기로 최소외기량을 보장함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p>
+<p>타 종목·연계: 건축 93·94·102회: 개요·종류·초고층 구성·제어 및 강제배기 비교. 직접 공조 기출 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 3방식 → 제어 → 공동주택 → 법규 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<p>암기 방법 암기 대상 구분</p></section><section class="source-section" data-page="223"><p>그림 자연/기계 전환, 보조팬, 연돌·풍압 필수 암기</p>
+<p>키워드 Demand Control·0.5회/h·혼합형 인정 필수 암기</p>
+<p>원리 저구동력·PM·과환기·열손실 원리 이해</p>
+<p>핵심 답안 흐름: 개요 → 3방식 → 제어 → 공동주택 → 법규</p></section></article><article id="q29" data-frequency="중" data-source-pages="224–225"><h2>Q29. 도로터널 환기방식의 종류 및 특성</h2><section class="source-section" data-page="224"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.339~341</p>
+<p>※ 부분 중복: CH05 Q38 환기방식.</p>
+<h3>1. 개요</h3>
+<p>차량 배출가스·입자에 따른 시야와 공기질을 확보하고 화재 시 <mark>제연</mark> 요구를 충족하는 설비임.</p>
+<h3>2. 환기방식</h3>
+<p><mark>종류식 </mark>송기 <mark>반횡류</mark></p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p224-68" width="982" height="62" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:490.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p224-69" width="982" height="109" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:490.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징</th></tr><tr><td><mark>자연</mark></td><td><mark>피스톤</mark>효과·자연풍, 짧은 터널 및 교통조건에 따라 가능</td></tr><tr><td>종류식 제트팬</td><td>차도 자체 풍로, 덕트 불필요·경제적, 소음·제연 검토</td></tr><tr><td>종류식 집중배기</td><td>국부/갱구 오염 억제, 흐름 역전 구간 가능</td></tr><tr><td>종류식 집진기</td><td>매연 제거, 가스 제거는 별도; 정비·화재시 성능 검토</td></tr><tr><td>수직갱 송배기</td><td>장대터널, 환기소·굴착비 증가</td></tr><tr><td>반횡류식</td><td>송기 또는 배기 한쪽 덕트, 반대쪽 갱구·차도 이용</td></tr><tr><td>횡류식</td><td>송·배기 양쪽 덕트, 농도 균일·제연 유리, 단면·비용 증가</td></tr></table></div>
+<p>교재 자연 500m 이내, 제트팬 2km 이하 표준, 횡류 2km 이상 표준은 예시이며 현행 의무길이로 단정하지 않음.</p>
+<h3>3. 소요환기량 산정</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p224-70" width="131" height="41" loading="lazy" alt="수식" style="--crop-width:65.3px"><figcaption>수식</figcaption></figure>
+<p>G: 오염물 발생량 C: 허용/외기 농도(단위 일치) Q: 체적유량.</p>
+<p class="bullet">• <mark>교통량·</mark>차종·중량·속도·정체, <mark>CO</mark> 및 입자 배출계수, <mark>시정</mark> 투과계수, 벽면·차량 저항, 외기·갱구환경. 화재 제연은 별도 설계 화재·피난·연기 제어 기준 적용.</p>
+<h3>4. 공사 중 환기(교재 기준)</h3>
+<p>작업원(3m³/min·인 예시), 발파 후 가스, 내연기관 배출, 분진(숏크리트 25mg/m³ 발생량 예시). 병행작업을 고려 하여 요구량 산정, 가장 큰 설계조건 적용. 실제 작업환경 노출기준·장비 배출량·가스계측에 근거하며 교재 수치를 현 행 허용농도로 사용하지 않음.</p></section><section class="source-section" data-page="225"><h3>5. 기술사 차별점 포인트</h3>
+<p>정상시 오염물 희석과 화재시 연기 제어의 요구풍량 및 운전 시나리오를 각각 검증함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>138회</td><td>3교시 2번: 도로터널 환기방식의 종류와 각 환기방식별 특징을 설명하시오(공개 전재 확인)</td></tr><tr><td>124회</td><td>도로터널 환기방식 고려사항과 종류</td></tr></table></div>
+<p>타 종목·연계: 건축 86·91·116·114회 및 건축용어 137회: 종류·공사 중/완료 후 환기량. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 4방식 → 특징 → 소요량 → 공사 중 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림·표</td><td>자연/종류/반횡류/횡류, 종류식 세부 방식</td><td>필수 암기</td></tr><tr><td>키워드</td><td>CO·시정·교통량·피스톤·제연</td><td>필수 암기</td></tr><tr><td>원리</td><td>정상환기와 화재모드 분리, 병행작업</td><td>원리 이해</td></tr><tr><td>참고</td><td>교재 연장·공사환기 수치(최신 기준 미확인)</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 4방식 → 특징 → 소요량 → 공사 중</p></section></article><article id="q30" data-frequency="상" data-source-pages="226–227"><h2>Q30. 신축공동주택 기계·자연환기설비 설치기준</h2><section class="source-section" data-page="226"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.342~345</p>
+<p>※ 부분 중복: CH05 Q28·Q31·Q32·Q38.</p>
+<h3>1. 개요</h3>
+<p>건축물설비기준규칙 제11조와 별표 1의4(자연), 1의5(기계), 1의6(<mark>다중이용</mark>시설)로 환기설비를 규정함. 제11조 대 상 신축·리모델링 공동주택 등은 시간당 0.5회 이상 확보. 30세대 미만 등은 허가권자 권장 대상. [L]</p>
+<h3>2. 기계환기설비(별표1의5)</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p226-71" width="374" height="31" loading="lazy" alt="수식" style="--crop-width:187.0px"><figcaption>수식</figcaption></figure>
+<p>Q: 체적유량 (m<sup>3</sup> /h) V: 체적 (m <sup>3</sup>)</p>
+<p>ACH: 회/h.</p>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">핵심</th></tr><tr><td>풍량·운전</td><td>최소/적정/최대 3단계 이상, 적정 0.5회/h, 24시간 가동 가능</td></tr><tr><td>복수 실</td><td>각 실 요구량 합계 이상. <mark>2026.8.24</mark> 개정: <mark>별도</mark> 환기설비가 설치된 <mark>욕실·화장실</mark>은 <mark>합산</mark> <mark>제외</mark> 가능</td></tr><tr><td>압손·재료</td><td>전 압손 반영, 내구·강도 및 KS 적합</td></tr><tr><td>체계</td><td>급배기 팬/급기팬+배기구/흡입구+배기팬</td></tr><tr><td>필터</td><td>입자·가스 제거·정비성, KS B6141 계수법 <mark>60%</mark> 이상(흡입구+배기팬은 별표1의4 제5 호)</td></tr><tr><td>소음</td><td>KS B6361, 1m 40dB 이하·암소음 보정. 거주공간 외 본체 1m <mark>50dB</mark> 이하 <mark>또는</mark> 실내 중 앙 <mark>높이</mark> 1.0~1.2m 40dB 이하</td></tr><tr><td>교차오염</td><td>흡입·배기구 <mark>1.5m</mark> 이상 이격 또는 방향 <mark>90°</mark> 이상, 화재 안전</td></tr><tr><td>열회수</td><td>KS B6879 유효<mark>환기량</mark> 표시용량 <mark>90%</mark> 이상, 결로 최소화</td></tr><tr><td>기타</td><td>위치·완충장치·철망, 급속환기 병용, 사용 지장 방지, 시방·사용설명서·정비성</td></tr><tr><td>혼합형/중앙관리</td><td>각 설비 환기기준 충족·객관 입증, 중앙관리 <mark>24h</mark> 환기(별도 계통 예외)·통제 기능</td></tr></table></div>
+<h3>3. 자연환기(별표1의4)</h3>
+<p class="bullet">• 모든 실에 균일 공급, 개방량 조절, 별표1의3 설치길이 기준, 풍압변동·내구성·결로·콜드드래프트 방지.</p>
+<p class="bullet">• 교재: KS B6141 질량법 70% 이상, 청소·교환 용이, KS 시험 1m 40dB 이하, 설치 높이 1.2m 이상·상하 1m 이 상·유해배출부 수평 1.2m 이상.</p>
+<p class="bullet">• 교재 자연환기 필터 수치는 최신 별표1의4 전문과 독립 대조 미완료. 적용 시점의 KS 및 경과조치 확인.</p>
+<h3>4. 다중이용시설 환기량(교재 별표1의6)</h3>
+<div class="table-wrap"><table><tr><th scope="col">분류</th><th scope="col">m³/(인·h) 이상</th></tr><tr><td>지하역사/기타</td><td>25</td></tr><tr><td>지하도상가(매장)/의료/교육연 구/노유자/장례</td><td>36</td></tr></table></div></section><section class="source-section" data-page="227"><p>문화집회/판매/운수/업무 29</p>
+<p>자동차 관련 27 m³/(m²·h)</p>
+<p>최대 예상인원 시간대 기준. 수술실 등 별도 규정 적용. 2026.8.24 별표1의6 적용대상 개정 및 경과조치 있으므로 최신 대상/수치 원문 별도 확인.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>실별 공급풍량과 유효환기량을 TAB로 검증하고 급·배기 단락 및 역류를 확인함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (직접 관련 공조 3개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>130회</td><td>공동주택 환기설비시스템 자연·기계·혼합형 방식</td></tr><tr><td>124회</td><td>신축공동주택 자연환기설비 설치기준</td></tr><tr><td>104회</td><td>다중이용시설 또는 공동주택 환기기준 요구사항</td></tr></table></div>
+<p>타 종목·연계: 건축 87·89·95·106·136·138·125·109회 및 건축용어 138·124회: 설비·환기종류·소음·이격·자연환기. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 기계 18항목 요약 → 자연 13항목 요약 → 시설별 환기량 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>법규·수치</td><td>0.5회/h·3단·24h·60%·40/50dB·1.5m 또는 90°·90%</td><td>필수 암기</td></tr><tr><td>변경사항</td><td>2026.8.24 별도 욕실·화장실 합산 제외</td><td>필수 암기</td></tr><tr><td>표</td><td>자연환기 높이·간격, 다중이용 환기량(교재)</td><td>필수 암기</td></tr><tr><td>참고</td><td>자연환기 필터·별표1의6 최신 전문 추가 대조</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 기계 18항목 요약 → 자연 13항목 요약 → 시설별 환기량</p></section></article><article id="q31" data-frequency="하" data-source-pages="228–229"><h2>Q31. 공동주택 환기설비 구성 및 시공 주의사항</h2><section class="source-section" data-page="228"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.346~348</p>
+<p>※ 부분 중복: CH05 Q30·Q38·Q62.</p>
+<h3>1. 개요</h3>
+<p>공동주택 환기는 <mark>전열교환</mark>기를 이용한 <mark>전반</mark>환기와 <mark>욕실·</mark>주방의 <mark>국소</mark>환기를 결합하여 오염 발생원에서 제거함.</p>
+<h3>2. 전반환기 구성</h3>
+<p>급·배기 단락 방지 및 보충공기 확보</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p228-72" width="981" height="200" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:490.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p class="bullet">• OA 필터→전열교환기→거실/침실 급기. 실내 환기→열회수→EA. 외기냉방 시 적합 조건에서 바이패스.</p>
+<p class="bullet">• 외기·배기구 교차오염 방지: 교재 Q31의 0.6m와 <mark>90°</mark> 동시 조건은 현행 별표1의5 <mark>1.5m</mark> 이상 <mark>또는</mark> 90° 이상으로 정정. 별표1의4의 유해배출부 이격 1.2m 조건과 구분. [L]</p>
+<p class="bullet">• 필터: 계수법 <mark>60%</mark> 이상을 HEPA 의무로 오해하지 않음. 풍량은 법정 최소와 실제 요구량, 전열교환기 압손 및 팬 선정.</p>
+<p class="bullet">• <mark>소음</mark> 40dB 이하 등 측정조건(Q30), 유효환기량 <mark>90%</mark> 이상, 결로·배수·점검공간.</p>
+<h3>3. 국소환기</h3>
+<p class="bullet">• 주방 후드 및 화장실 전용배기, 역류방지댐퍼, 옥상 풍압대 영향 검토(교재 상부 슬래브보다 1.5m 연장 예시).</p>
+<p class="bullet">• 교재 주택건설기준 규칙: 배기구 반자 또는 반자 아래 80cm 이내, 개방가능 구조, 외기 영향·빗물 방지, 배기통 불 필요한 개구부 금지, 주방 전동환기, 세대간 역류방지. 현행 세부 조문은 독립 대조 미완료.</p>
+<p class="bullet">• 후드 가동 시 보충공기 확보, 기밀주택의 과도 음압·가스연소기 역류 및 소음 검토.</p>
+<h3>4. 검증</h3>
+<p>덕트 누기·필터 압손·급배기 풍량·소음·차압·열회수 바이패스 및 역류방지 기능 점검.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>후드와 욕실 배기 동시 운전에서 보충공기량과 세대 음압을 검증해 오염 및 연소가스 역류를 예방함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>131회</td><td>공동주택의 주방 환기설비의 문제점과 개선방안에 대하여 설명하시오.</td></tr></table></div>
+<p>타 종목·연계: 건축 123회: 공동주택 환기 구성 및 시공 유의; 건축용어 129회: 부엌·욕실·화장실 배기기준. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 전반환기 → 시공기준 → 국소환기 → 검증 (개념·도시·비교, 공식/계산 해당 시).</p></section><section class="source-section" data-page="229"><h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림</td><td>전반(전열교환)·국소(후드/욕실) 및 기류 경로</td><td>필수 암기</td></tr><tr><td>수치</td><td>1.5m 또는 90°·60%·90%·소음 기준</td><td>필수 암기</td></tr><tr><td>원리</td><td>보충공기·과음압·역류·옥상풍압</td><td>원리 이해</td></tr><tr><td>참고</td><td>국소배기 교재 법규 및 옥상 연장 예시</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 전반환기 → 시공기준 → 국소환기 → 검증</p></section></article><article id="q32" data-frequency="최상" data-source-pages="230–232"><h2>Q32. 환기량 산정방식</h2><section class="source-section" data-page="230"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.349~350</p>
+<p>※ 부분 중복: CH05 Q30·Q38, CH04 Q01, CH02 IAQ.</p>
+<h3>1. 개요</h3>
+<p>발생 오염물질<mark>·현열·수분</mark>의 정상상태 수지로 필요 외기량을 계산하고 법정 최소환기량과 비교하여 결정함. 완전혼합· 정상상태·별도 제거 없음 가정.</p>
+<h3>2. 5가지 산정법</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-74" width="152" height="46" loading="lazy" alt="수식" style="--crop-width:75.7px"><figcaption>수식</figcaption></figure>
+<p>GCO₂: m³/h, C: 체적비(ppm×10⁻).</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-75" width="125" height="45" loading="lazy" alt="수식" style="--crop-width:62.0px"><figcaption>수식</figcaption></figure>
+<p>Gd: 분진 발생량(mg/h)</p>
+<p>P: mg/m<sup>3</sup> . 교재의 CO  발생량 기호설명 오류 정정.</p>
+<p>2</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-76" width="158" height="48" loading="lazy" alt="수식" style="--crop-width:78.7px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p230-73" width="1022" height="292" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-77" width="170" height="45" loading="lazy" alt="수식" style="--crop-width:84.7px"><figcaption>수식</figcaption></figure>
+<p class="symbol">Gw : 수분 발생량 [kg/h]</p>
+<p>x: kg/kgDA</p>
+<p class="symbol">ρ<sub>da</sub> : 건공기 밀도 [kgDA/m³]</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-78" width="128" height="46" loading="lazy" alt="수식" style="--crop-width:63.7px"><figcaption>수식</figcaption></figure>
+<p>Gg: m³/h(체적비) 또는 mg/h(질량농도). 모든 Q: m³/h. 분모 양수인 경우에만 외기 희석 가능.</p>
+<h3>3. 거실 환기 및 비정상 수지(기출 보충)</h3>
+<p>확정 인원: Q=Nq , 미확정 인원: Q=A/a ·q (면적 A, 1인 점유면적 ap, 인당 필요량 qp). 법규상 면적·인원 기</p>
+<p>p p p</p>
+<p>준은 용도별 적용.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-79" width="250" height="40" loading="lazy" alt="수식" style="--crop-width:124.3px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-80" width="428" height="41" loading="lazy" alt="수식" style="--crop-width:214.0px"><figcaption>수식</figcaption></figure></section><section class="source-section" data-page="231"><figure class="study-figure original-block figure"><img class="original-figure" data-crop="p231-81" width="1022" height="244" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<h3>4. 참고 기출문제</h3>
+<p class="bullet">• 126회: 1인 CO₂ 발생량 0.03 m³/h, 실내 1,000 ppm, 외기 350 ppm일 때 필요 환기량을 구하시오.</p>
+<p class="bullet">• 129회: 실내 체적 80 m³, 5명, 1인 CO₂ 발생량 0.012 m³/h, 환기횟수 0.5회/h, 초기 800 ppm, 외기 500 ppm에서 1시간 후 농도를 구하시오.</p>
+<h3>5. 적용</h3>
+<p>일반거실 희석, 특수거실 국소배기·오염원 포집 및 보충공기. 여러 인자별 요구량 중 지배 조건·동시 발생·법정 최소 량을 검토하고 외기 오염·제습 등 한계 반영.</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>오염원 포집과 외기 희석을 구분하고 외기 농도가 높거나 습할 경우 단순 환기 증량 대신 별도 처리방안을 적용함.</p>
+<h3>7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 6개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>122회</td><td>환기계획: 일반/특수거실, 인원 확정/미확정 및 CO₂ 계산</td></tr><tr><td>134회</td><td>환기설비: 일반/특수거실, 인원 확정/미확정 및 CO₂ 기준 필요환기량</td></tr><tr><td>134회</td><td>실내 오염물질 수지·농도·도입외기량</td></tr><tr><td>117회</td><td>환기량 산정방식 5가지</td></tr><tr><td>102회</td><td>환기효율 및 측정방법(연계)</td></tr><tr><td>132회</td><td>CO₂ 기준 필요 환기량 계산식</td></tr><tr><td>126회</td><td>CO₂ 0.03m³/h, 실내 1000ppm/외기 350ppm 계산</td></tr><tr><td>129회</td><td>80m³·5인·ACH 0.5에서 1시간 후 CO₂ 농도 계산</td></tr></table></div>
+<p>타 종목·연계: 건축 86·93·116·112·100·88회 및 건축용어 114·99·100·128·137·96·88·124회: 환기량·공기연령·CO₂. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요 → 5식 → 수지 → 실제 계산 → 적용 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식</td><td>CO₂·분진·현열·수분·유해가스 5식, 단위</td><td>필수 암기</td></tr><tr><td>계산</td><td>환기량 및 실내농도 산정</td><td>필수 암기</td></tr></table></div></section><section class="source-section" data-page="232"><p>원리 완전혼합·정상/비정상 수지, 외기농도 원리 이해</p>
+<p>핵심 답안 흐름: 개요 → 5식 → 수지 → 실제 계산 → 적용</p></section></article><article id="q33" data-frequency="미확인" data-source-pages="233–234"><h2>Q33. 저속치환공조(DACS)</h2><section class="source-section" data-page="233"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.351~351</p>
+<p>※ 제1편 CH05 Q38 환기, Q61 학교 공조</p>
+<h3>1. 개요</h3>
+<p>저온 공기를 거주역 <mark>하부</mark>에 저속 공급하고 인체·기기 발열에 따른 상승기류로 오염물질을 <mark>상부</mark>에서 배출하는 방식이 다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p233-82" width="834" height="180" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:417.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>하부 거주역</p>
+<h3>2. 원리와 <mark>혼합</mark>공조 비교</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">혼합공조</th><th scope="col">저속치환공조</th></tr><tr><td>공급</td><td>천장 등에서 혼합·희석</td><td>바닥 부근 저속 공급</td></tr><tr><td>온도<mark>·농도</mark></td><td>비교적 균일</td><td>수직 성층 형성</td></tr><tr><td>배기</td><td>실 전체 혼합공기</td><td>상부 고온·고농도 공기</td></tr><tr><td>특징</td><td>부하 대응 범위 넓음</td><td>거주역 공기질 개선 가능</td></tr></table></div>
+<h3>3. 설계 유의사항</h3>
+<p class="bullet">• 교재 예시: <mark>급기</mark> 약 18℃, 취출속도 약 0.2 m/s. 실제 급기온도·면풍속은 부하, 디퓨저 및 쾌적 기준으로 결정.</p>
+<p class="bullet">• 발목 냉감, 수직온도차, 열원에 의한 <mark>플룸</mark> 및 <mark>상부</mark> <mark>배기</mark> 위치 검토.</p>
+<p class="bullet">• 냉방 중심의 방식으로 난방 시 부력 역전과 단락 가능성을 검토한다.</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p>거주역 환기효율과 수직온도차를 함께 검증하여 공급풍량을 결정한다.</p>
+<h3>5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p>
+<p>타 종목·연계: 건축 107회 저속치환공조, 건축용어 86회 관련. 직접 공조 기출 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→계통도→혼합 비교→설계조건 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>계통도</td><td>하부 급기→열원 플룸→상부 배기</td><td>필수 암기</td></tr><tr><td>비교</td><td>혼합/치환의 온도·농도 분포</td><td>필수 암기</td></tr></table></div></section><section class="source-section" data-page="234"><p>설계 드래프트·수직온도차·부하 한계 원리 이해</p>
+<p>핵심 답안 흐름: 정의→계통도→혼합 비교→설계조건</p></section></article><article id="q34" data-frequency="최상" data-source-pages="235–236"><h2>Q34. 펌프의 유효흡입양정 및 이상현상</h2><section class="source-section" data-page="235"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.352~355</p>
+<p>※ 제1편 CH05 Q21·22 펌프, CH07 Q04 <mark>수격</mark></p>
+<h3>1. 개요</h3>
+<p>흡입부 압력이 부족하거나 계통 유량·압력이 불안정하면 <mark>공동</mark>현상, <mark>서징,</mark> <mark>베이퍼록</mark> 및 수격작용이 발생한다.</p>
+<h3>2. 유효흡입양정(NPSH)</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-84" width="408" height="40" loading="lazy" alt="수식" style="--crop-width:203.7px"><figcaption>수식</figcaption></figure>
+<p>개방 흡입수조 기준: p =수면 절대압(Pa), p =액체 포화증기압(Pa), ρ=밀도(kg/m³), g=중력가속도(m/s²), z=표고(m), h =흡입 손실수두(m). 수조 유속은 무시한다.</p>
+<p>fs</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-85" width="198" height="27" loading="lazy" alt="수식" style="--crop-width:98.3px"><figcaption>수식</figcaption></figure>
+<p><mark>NPSHr</mark>은 제작사 시험값으로, 실제 설계 시 운전범위 전체에서 추가 여유를 확보한다. 교재의 1.3배는 설계 예시이지 일률적인 법정값이 아니다.</p>
+<p>수면-펌프 표고차</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p235-83" width="864" height="130" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:431.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<h3>3. 이상현상과 방지</h3>
+<div class="table-wrap"><table><tr><th scope="col">현상</th><th scope="col">발생<mark>원인·</mark>특징</th><th scope="col">방지대책</th></tr><tr><td>공동현상</td><td>국부 압력＜증기압→기포 발생·붕괴, 소음·침 식·양정 저하</td><td>흡입양정 감소, 흡입관 확대, 손실 감소, 액온· 회전수 저감</td></tr><tr><td>서징</td><td>불안정한 H-Q 특성 및 계통 상호작용→압력· 유량 주기 변동</td><td>안정 운전점, 최소유량 확보, 배관·제어 개선</td></tr><tr><td>베이퍼록</td><td>흡입관 등에 증기가 연속적으로 체류하여 유 동 차단</td><td>흡입압 확보, 액온 저감, 증기 체류부 제거</td></tr><tr><td>수격</td><td>급격한 유속 변화에 의한 압력파</td><td>완폐쇄 밸브, 완만한 기동·정지, 서지탱크 등</td></tr></table></div>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-86" width="133" height="28" loading="lazy" alt="수식" style="--crop-width:66.3px"><figcaption>수식</figcaption></figure>
+<p>a=압력파 전파속도(m/s), Δv=유속 변화(m/s), Δp=압력변화(Pa). 급변 조건의 근사식.</p>
+<h3>4. 공동현상 지표</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-87" width="102" height="38" loading="lazy" alt="수식" style="--crop-width:50.3px"><figcaption>수식</figcaption></figure>
+<p>Thoma 계수의 일반적인 펌프 표현. H=펌프 양정(m). 임계값은 형식과 시험조건에 따라 다르며 모든 펌프에서 σ＞1 을 요구하지 않는다.</p>
+<p class="bullet">• 흡입배관은 짧고 굴곡을 적게 하며 공기 포켓·편심 레듀서 설치 방향 및 스트레이너 손실을 검토한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>펌프 흡입압력이 액체의 증기압 이하로 떨어지면 공동현상이 발생하므로, 최대유량·최고액온·최저수위 조건에서 유</p></section><section class="source-section" data-page="236"><p>효흡입양정의 여유를 확인함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 9개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>139회</td><td>공조 3교시 2번: 상사법칙, 비속도 및 공동현상 발생·영향·방지 (공개 전재 확인)</td></tr><tr><td>134회</td><td>공동현상, 수격작용, 서징</td></tr><tr><td>133회</td><td>공동현상·수격·서징</td></tr><tr><td>128회</td><td>공동현상의 발생한계 및 방지</td></tr><tr><td>126회</td><td>NPSH 정의·설치·과부하</td></tr><tr><td>113회</td><td>NPSHa와 NPSHr</td></tr><tr><td>135회</td><td>NPSHA/NPSHR</td></tr><tr><td>127회</td><td>공동현상 방지 배관</td></tr><tr><td>130회</td><td>펌프 이상 원인별 대책</td></tr></table></div>
+<p>타 종목·연계: 건축 105·110·111·128·134·136회 관련. 139회 문항 번호는 공개 전재 기준. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→NPSH 식→공동현상→서징·베이퍼록·수격→대책 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>공식</td><td>NPSHa, NPSHr 및 압력수두 환산</td><td>필수 암기</td></tr><tr><td>표</td><td>공동·서징·베이퍼록·수격의 원인과 대책</td><td>필수 암기</td></tr><tr><td>원리</td><td>흡입온도/압력/손실과 기포 붕괴</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→NPSH 식→공동현상→서징·베이퍼록·수격→대책</p></section></article><article id="q35" data-frequency="미확인" data-source-pages="237–238"><h2>Q35. 덕트의 접속 및 보강</h2><section class="source-section" data-page="237"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.356~357</p>
+<p>※ 제1편 CH05 Q27·40·49 덕트</p>
+<h3>1. 개요</h3>
+<p>덕트의 내압·기밀·강성을 확보하기 위해 판재 <mark>이음,</mark> 횡방향 접속 및 보강을 압력등급에 맞추어 선정한다.</p>
+<h3>2. 접속 방법</h3>
+<div class="table-wrap"><table><tr><th scope="col">분류</th><th scope="col">교재 방식</th></tr><tr><td>횡방향</td><td>Drive slip, Standing seam</td></tr><tr><td>종방향</td><td>Button punch snap seam, Pittsburgh seam, Grooved seam</td></tr><tr><td>원형</td><td>Grooved seam 등</td></tr></table></div>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p237-88" width="962" height="107" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:480.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>Slip / Standing Pittsburgh / Grooved <mark>앵글</mark> / Diamond break</p>
+<h3>3. 보강 방법</h3>
+<div class="table-wrap"><table><tr><th scope="col">보강</th><th scope="col">교재 적용 예</th></tr><tr><td>앵글</td><td><mark>장변</mark> 1,010mm 이상</td></tr><tr><td>Diamond break</td><td>장변 450mm 이상</td></tr><tr><td>리브</td><td>장변 450mm 이상, <mark>피치</mark> 300mm 이하</td></tr></table></div>
+<p>수치는 교재의 시공 예시. 실제 판두께·보강간격은 적용 시방서 및 압력등급으로 확인.</p>
+<h3>4. 밀봉</h3>
+<p>교재 분류 N: 모서리·플랜지, A: 종방향, B: 종·횡방향, C: 모든 이음 및 관통부. 이는 교재 자체 분류이며 SMACNA 의 Seal Class A/B/C와 혼동하지 않는다.</p>
+<p class="bullet">• 접속부 누기, 보강재 진동, 부식, 단열재 연속성 및 점검 접근성을 확보한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>덕트 누기시험 기준과 압력등급을 도면·시방서에 명시한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p>
+<p>타 종목·연계: 건축 101·135회 관련, 공조 직접 기출 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→접속→보강→밀봉→시공 (개념·도시·비교, 공식/계산 해당 시).</p></section><section class="source-section" data-page="238"><h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>스케치</td><td>횡·종 이음 및 앵글/리브 보강</td><td>필수 암기</td></tr><tr><td>수치</td><td>교재 장변·피치 기준</td><td>필수 암기</td></tr><tr><td>주의</td><td>압력등급과 밀봉등급 구분</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요→접속→보강→밀봉→시공</p></section></article><article id="q36" data-frequency="미확인" data-source-pages="239–240"><h2>Q36. 덕트의 T-method</h2><section class="source-section" data-page="239"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.358~358</p>
+<p>※ 제1편 CH05 Q27 덕트설계</p>
+<h3>1. 개요</h3>
+<p>복잡한 덕트망을 등가 계통으로 축약하여 실제 풍량·압력분포 및 송풍기 <mark>운전점</mark>을 산정하고, 전체 비용 최적화에 이 용하는 방법이다.</p>
+<h3>2. 기본 원리</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p239-90" width="173" height="37" loading="lazy" alt="수식" style="--crop-width:86.0px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p239-91" width="173" height="30" loading="lazy" alt="수식" style="--crop-width:86.3px"><figcaption>수식</figcaption></figure>
+<p>Q=풍량(m³/s), Δp=압력손실(Pa). 분기점 질량보존과 각 병렬 <mark>경로</mark>의 <mark>압력차</mark> 일치를 만족한다. 송풍기 특성곡선과 계통 저항곡선이 만나는 점이 운전점이다.</p>
+<h3>3. 해석 절차</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p239-89" width="983" height="62" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:491.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>분기점 <mark>연속조건</mark> + 경로 압력차 일치</p>
+<p class="bullet">• 각 구간 특성계수 산정→분기 계통 등가 축약(System condensing)→총풍량 및 압력 산정→계통 전개(System expansion)→각 구간 풍량·압력손실 산정→수렴 판정.</p>
+<h3>4. 특징</h3>
+<p class="bullet">• 초기 설계의 실제 풍량 불균형 예측, 조정 및 에너지비 비교에 유리.</p>
+<p class="bullet">• 교재의 20~30% 경제효과는 사례성 수치이며 보장값이 아니다.</p>
+<p class="bullet">• 복잡한 형상 내부의 국부 기류는 3차원 CFD나 시험으로 보완한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>초기비뿐 아니라 팬 에너지·밸런싱 비용을 포함한 생애주기비용으로 대안을 평가한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p>
+<p>타 종목·연계: 건축 107회 T-method. 직접 공조 기출 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→원리→절차→특징 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>순서</td><td>Condensing→운전점→Expansion→수렴</td><td>필수 암기</td></tr><tr><td>식</td><td>연속조건·경로 압력차 조건</td><td>필수 암기</td></tr><tr><td>비교</td><td>등마찰법 및 CFD와 차이</td><td>원리 이해</td></tr></table></div></section><section class="source-section" data-page="240"><p>핵심 답안 흐름: 정의→원리→절차→특징</p></section></article><article id="q37" data-frequency="상" data-source-pages="241–242"><h2>Q37. 공기취출구 및 취출기류</h2><section class="source-section" data-page="241"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.359~361</p>
+<p>※ 제1편 CH05 Q27·33</p>
+<h3>1. 개요</h3>
+<p>취출구는 조화공기를 실내에 분배하며 기류의 도달거리, 확산, 유인 및 온도차로 거주역 환경을 결정한다.</p>
+<h3>2. 주요 용어</h3>
+<div class="table-wrap"><table><tr><th scope="col">용어</th><th scope="col">의미</th></tr><tr><td>종횡비</td><td>직사각형 취출구 장변/단변</td></tr><tr><td>유효면적</td><td>유량·속도 관계에 사용되는 실효 면적</td></tr><tr><td>도달거리 <mark>Throw</mark></td><td>정해진 말단풍속에 이르는 거리</td></tr><tr><td>확산·강하·상승</td><td>제트 폭 및 냉·온풍의 수직 변위</td></tr><tr><td><mark>유인비</mark></td><td>주변 공기 유입에 따른 혼합유량 비</td></tr></table></div>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p241-93" width="121" height="44" loading="lazy" alt="수식" style="--crop-width:60.0px"><figcaption>수식</figcaption></figure>
+<p>Q1=1차 급기량, Q2=유인된 2차 공기량(동일 단위).</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p241-92" width="904" height="202" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:451.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<h3>3. 취출기류 4역</h3>
+<div class="table-wrap"><table><tr><th scope="col">영역</th><th scope="col"><mark>중심풍속</mark> 특징</th></tr><tr><td>제1역</td><td>잠재코어, V≈V0</td></tr><tr><td>제2역</td><td>전이, V∝x<sup>1/2</sup></td></tr><tr><td>제3역</td><td>완전 발달 자유제트, V∝x<sup>1</sup></td></tr><tr><td>제4역</td><td>말단 저속 영역</td></tr></table></div>
+<p>교재 예: 제1역 2~6D, 제3역 10~100D, 말단풍속 0.25m/s, 확산각 18~20°. 형상·제트 종류별로 달라진다.</p>
+<h3>4. 선정 및 배치</h3>
+<p class="bullet">• 교재 취출속도 4m/s, 냉풍 보정 1.4·온풍 0.7은 예시로 취급한다.</p>
+<p class="bullet">• 실제 제작사 Throw<mark>/Spread/Drop</mark> 데이터, 비등온 조건, 천장 부착효과, 소음(NC), 거주역 풍속 및 급배기 단락을 검토한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>부분부하에서도 도달거리 부족에 의한 온도 불균일과 최대부하 시 드래프트를 검토한다.</p></section><section class="source-section" data-page="242"><h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (직접 관련 공조 4개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>114회</td><td>축류 취출기류의 4영역</td></tr><tr><td>111회</td><td>취출공기의 확산반경</td></tr><tr><td>131회</td><td>취출공기의 확산반경</td></tr><tr><td>117회</td><td>취출구 및 흡입구 배치 시 유의사항</td></tr></table></div>
+<p>타 종목·연계: 건축 99회 및 건축용어 93·98·121·122회 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→용어→4역→선정 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림</td><td>4역과 중심풍속 변화</td><td>필수 암기</td></tr><tr><td>용어</td><td>Throw·Spread·Drop·Rise·유인비</td><td>필수 암기</td></tr><tr><td>수치</td><td>교재 예시와 실제 카탈로그 조건 구분</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→용어→4역→선정</p></section></article><article id="q38" data-frequency="최상" data-source-pages="243–244"><h2>Q38. 환기방식의 종류 및 특징</h2><section class="source-section" data-page="243"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.362~365</p>
+<p>※ 제1편 CH05 Q28·30·31·32·62</p>
+<h3>1. 개요</h3>
+<p>환기는 실내 오염물질·열·수분을 제거하고 필요한 외기를 공급하는 조작으로, 기계환기와 자연환기 및 국소·전체환기 로 구분한다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p243-94" width="943" height="65" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:471.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p243-95" width="943" height="64" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:471.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<h3>2. 급<mark>배기</mark> 방식</h3>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col"><mark>급기/</mark>배기</th><th scope="col">압력 및 적용</th></tr><tr><td>제1종</td><td>팬/팬</td><td>풍량차로 양·<mark>음압</mark> 조절, 일반 공조·클린룸</td></tr><tr><td>제2종</td><td>팬/자연</td><td><mark>양압,</mark> 오염 침입 억제</td></tr><tr><td>제3종</td><td>자연/팬</td><td>음압, 화장실·주방·오염실</td></tr><tr><td>제4종</td><td>자연/자연</td><td>풍압·연돌력, 자연환기</td></tr></table></div>
+<h3>3. 국소환기와 전체환기</h3>
+<p>국소배기는 발생원 가까이에서 포집하며 전체환기는 실내 농도를 희석한다. 고농도·유해 발생원은 국소포집을 우선 하며 보충공기를 확보한다.</p>
+<h3>4. 주방 환기</h3>
+<p class="bullet">• 캐노피(벽부착·아일랜드), 국소 후드, 천장 배기, 순환형, 유도기류형(Push-pull).</p>
+<p class="bullet">• 순환형은 열·수분 및 일부 가스 제거에 한계가 있으므로 외기환기를 대체한다고 볼 수 없다.</p>
+<p class="bullet">• 후드 포집, 그리스 필터, 덕트 저항, 보충공기, 실간 차압 및 화재안전을 함께 검토한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>배기량을 늘리는 것만으로 해결하지 않고 보충공기의 방향과 포집효율을 확인한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 5개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>131회</td><td>국소환기설비 설계</td></tr><tr><td>99회</td><td>환기방식</td></tr><tr><td>128회</td><td>환기방식</td></tr><tr><td>92회</td><td>환기방식</td></tr></table></div></section><section class="source-section" data-page="244"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>104회</td><td>제3종 환기방식 및 적용 사례</td></tr></table></div>
+<p>타 종목·연계: 건축 111회, 건축용어 112회 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→4종→국소/전체 비교→주방 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림</td><td>제1~4종 급기/배기 팬 위치</td><td>필수 암기</td></tr><tr><td>표</td><td>양압·음압 및 적용실</td><td>필수 암기</td></tr><tr><td>원리</td><td>후드 포집과 보충공기</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→4종→국소/전체 비교→주방</p></section></article><article id="q39" data-frequency="최상" data-source-pages="245–246"><h2>Q39. 송풍기의 풍량제어 방법</h2><section class="source-section" data-page="245"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.366~369</p>
+<p>※ 제1편 CH05 Q20·22, CH09 Q14</p>
+<h3>1. 개요</h3>
+<p>송풍기 풍량제어는 덕트 저항 또는 송풍기 특성을 변화시켜 필요한 풍량을 확보하는 방법이다.</p>
+<h3>2. 제어 방식</h3>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">원리</th><th scope="col">특징</th></tr><tr><td>토출<mark>댐퍼</mark></td><td>계통저항 증가</td><td>간단하나 압력손실 증가</td></tr><tr><td>흡입댐퍼</td><td>흡입측 저항·유입 변화</td><td>부분부하 손실</td></tr><tr><td>흡입베인</td><td>입구 선회류 조절</td><td>팬 특성곡선 변화</td></tr><tr><td>가변피치</td><td>축류팬 날개각 변경</td><td>효율적, 기구 복잡</td></tr><tr><td>회전수</td><td>인버터 등으로 N 변경</td><td>부분부하 동력 절감</td></tr></table></div>
+<p>Δp</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p245-96" width="869" height="207" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:434.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>Q</p>
+<p>교재의 소비동력 순서는 일반적으로 회전수＜가변피치＜흡입베인＜흡입댐퍼＜토출댐퍼이나, 팬 형식<mark>·운전점·</mark>효율 에 따라 달라진다.</p>
+<h3>3. 상사법칙</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p245-98" width="143" height="44" loading="lazy" alt="수식" style="--crop-width:71.0px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p245-99" width="208" height="45" loading="lazy" alt="수식" style="--crop-width:104.0px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p245-100" width="196" height="43" loading="lazy" alt="수식" style="--crop-width:97.3px"><figcaption>수식</figcaption></figure>
+<p>Q=풍량, N=회전수, D=<mark>직경,</mark> ρ=밀도, Δp=압력, P=동력. 기하학적 상사·효율 <mark>일정</mark> 조건.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p245-97" width="1032" height="262" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:516.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure></section><section class="source-section" data-page="246"><h3>5. 기술사 차별점 포인트</h3>
+<p>VFD 적용 시 정압 설정값 리셋, 최저풍량 및 모터 냉각 한계를 함께 검토한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 10개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>139회</td><td>공조 3교시 4번: 송풍기의 풍량제어 방법에 대하여 설명하시오 (공개 전재 확인)</td></tr><tr><td>92회</td><td>회전수 변화에 따른 풍량 계산</td></tr><tr><td>98회</td><td>송풍기 풍량제어</td></tr><tr><td>101회</td><td>풍량 조절</td></tr><tr><td>105회</td><td>풍량제어</td></tr><tr><td>137회</td><td>송풍기 풍량제어</td></tr><tr><td>138회</td><td>풍량제어</td></tr><tr><td>108회</td><td>풍량제어</td></tr><tr><td>134회</td><td>풍량제어 5종</td></tr><tr><td>116회</td><td>상사법칙에 따른 풍량·압력 계산</td></tr></table></div>
+<p>타 종목·연계: 건축 122·136회 관련. 139회 문항 번호는 공개 전재 기준. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→5방식→특성곡선→상사법칙→계산 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>공식</td><td>Q∝N, Δp∝N², P∝N³ (직경 일정)</td><td>필수 암기</td></tr><tr><td>그림</td><td>댐퍼와 VFD 운전점 변화</td><td>필수 암기</td></tr><tr><td>순서</td><td>5방식 원리·부분부하 손실 비교</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→5방식→특성곡선→상사법칙→계산</p></section></article><article id="q40" data-frequency="중" data-source-pages="247–247"><h2>Q40. 고속덕트의 설계 및 시공</h2><section class="source-section" data-page="247"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.370~371</p>
+<p>※ 제1편 CH05 Q27·35·49</p>
+<h3>1. 개요</h3>
+<p>고속덕트는 풍속을 높여 단면적을 줄이는 대신 마찰손실·소음·누기 및 구조강도 관리가 중요하다.</p>
+<h3>2. 구분 및 설계</h3>
+<p>교재 구분: 풍속 <mark>15m/</mark>s 초과, 정압 <mark>50mmAq</mark> 초과(약 490Pa). 실제 시방의 압력등급은 별도 기준으로 판단한다.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p247-101" width="294" height="47" loading="lazy" alt="수식" style="--crop-width:146.3px"><figcaption>수식</figcaption></figure>
+<p>Q=m³/s, A=m², v=m/s, f=<mark>Darcy</mark> 마찰계수, L·Dh=m, ρ=kg/m³.</p>
+<p class="bullet">• 원형 우선, 직사각형 종횡비 8:1 이하(교재 상한 예시).</p>
+<p class="bullet">• 교재 권장 <mark>형상:</mark> 축소각 30° 이하, 확대각 15° 이하, 곡관 반경 1.5D 이상. 각도의 정의 및 손실계수는 실제 피팅 자료 확인.</p>
+<p class="bullet">• 등속법·전압법, 분기 및 변형부 손실, 팬 정압·풍량 산정.</p>
+<h3>3. 시공 및 시험</h3>
+<p class="bullet">• 압력등급별 판두께·보강·접합부 밀봉, 부식환경 재료 적합성.</p>
+<p class="bullet">• VD/FD/SD, 가이드베인, 소음기, 방진·단열 및 방화구획.</p>
+<p class="bullet">• 누기시험, TAB, 유지관리 공간 및 타 공종 간섭을 검토한다.</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p>덕트 단면 축소로 절감하는 공간비와 증가하는 팬동력·소음대책비를 비교한다.</p>
+<h3>5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>87회</td><td>고속덕트 설계 및 시공 시 유의사항</td></tr><tr><td>111회</td><td>고속덕트 관련 설계·시공</td></tr></table></div>
+<p>타 종목·연계: 교재 목록 기준; 교시·문항 번호 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→구분→설계→시공→시험 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>수치</td><td>15m/s·50mmAq 및 교재 형상 기준</td><td>필수 암기</td></tr><tr><td>공식</td><td>연속식·Darcy 압손</td><td>필수 암기</td></tr><tr><td>체크</td><td>누기·소음·보강·TAB</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요→구분→설계→시공→시험</p></section></article><article id="q41" data-frequency="중" data-source-pages="248–249"><h2>Q41. 열교환기의 오염계수(Fouling factor)</h2><section class="source-section" data-page="248"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.372~372</p>
+<p>※ 제1편 CH05 Q44·46·52</p>
+<h3>1. 개요</h3>
+<p>열교환기의 오염계수는 열전달면에 스케일·부식물·생물막 등이 쌓여 추가되는 단위면적당 열저항을 나타냄. 오염이 심해지면 열관류율이 낮아져 같은 온도차에서 전달되는 열량이 감소함.</p>
+<h3>2. 오염계수와 열저항</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p248-103" width="148" height="46" loading="lazy" alt="수식" style="--crop-width:73.7px"><figcaption>수식</figcaption></figure>
+<p>Uf=오염 후 총괄열전달계수, Uc=청정 상태 계수(W/m²·K), Rf=오염열저항(m²·K/W). 동일 기준 면적을 사용하며 양측 오염은 면적 환산 후 합산한다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p248-102" width="983" height="61" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:491.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>오염층 추가 → 전체 열저항 증가 → U 감소</p>
+<h3>3. 참고 기출문제 (89회)</h3>
+<p class="bullet">• 청정 열관류율 500 W/(m²・K), 오염계수 0.0005 m²・K/W일 때 열전달량 감소를 구하시오.</p>
+<p class="bullet">• 전열면적과 평균온도차는 동일한 조건.</p>
+<h3>4. 원인과 대책</h3>
+<p class="bullet">• 스케일: 농축·경도·온도 → 수질·농축배수 관리.</p>
+<p class="bullet">• 부식: 부식성 수질·이종금속 → 재료 선정·수처리.</p>
+<p class="bullet">• 생물막·퇴적물: 미생물·부유물 → 여과·세정·관리계획.</p>
+<p class="bullet">• 과도한 유속은 침식·동력 증가를 유발할 수 있으므로 적정 유속을 선정한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>열교환기 오염이 누적되면 접근온도차와 수측 압력손실이 커질 수 있으므로, 두 값의 운전 추세를 이용해 세관 시기 를 판단함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>89회</td><td>열교환기 오염계수에 의한 열전달량 감소 계산</td></tr><tr><td>120회</td><td>수냉식 응축기의 오염 종류 및 방지 대책</td></tr></table></div>
+<p>타 종목·연계: 교재 목록 기준. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p></section><section class="source-section" data-page="249"><p>예상 출제 형태: 정의→열저항식→계산→원인·대책 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>공식</td><td>1/Uf=1/Uc+Rf</td><td>필수 암기</td></tr><tr><td>계산</td><td>오염 전후 열관류율 비교</td><td>필수 암기</td></tr><tr><td>원리</td><td>열저항 증가·압력손실 추세</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→열저항식→계산→원인·대책</p></section></article><article id="q42" data-frequency="최상" data-source-pages="250–252"><h2>Q42. 데이터센터의 공조계획</h2><section class="source-section" data-page="250"><p class="frequency">기출 빈도: 최상</p>
+<p>교재 p.373~380</p>
+<p>※ 제1편 CH05 Q16·23·27·46, CH09 Q01</p>
+<h3>1. 개요</h3>
+<p>데이터센터는 IT장비의 높은 현열부하를 24시간 안정적으로 제거하며, 무중단 운전·에너지효율·확장성을 확보해야 한다.</p>
+<h3>2. 단계별 계획</h3>
+<p class="bullet">• 기본구상: IT부하 밀도, 가용성 등급, 증설, 기후·전력·용수 조건.</p>
+<p class="bullet">• 기본설계: <mark>냉각</mark>원, 예비용량·경로, 공기/액체냉각, 비상전원, 계통 및 제어.</p>
+<p class="bullet">• 실시설계: 장비별 선정·배치, CFD, 상세배관, 계측, 시운전·장애 시나리오.</p>
+<h3>3. 냉각<mark>방식</mark></h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p250-104" width="925" height="115" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:462.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p250-105" width="944" height="56" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:471.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<div class="table-wrap"><table><tr><th scope="col">범위</th><th scope="col">방식 및 교재 밀도 예시</th></tr><tr><td>Room</td><td>실 전체, 바닥·측면·천장 급기, 5kW/rack 이하</td></tr><tr><td>Row</td><td>In-row 장비, 5~15kW/rack</td></tr><tr><td>Rack</td><td>랙 후면 열교환기 등, 15~30kW/rack</td></tr><tr><td>Chip</td><td>직접액냉 cold plate 등, 30kW/rack 이상</td></tr></table></div>
+<p>밀도는 교재의 분류 예시이며 실제 전환점은 장비 허용온도·열제거능력·전력밀도에 따라 달라진다. 침지냉각과 직접 칩 냉각은 별개 방식이다.</p>
+<p>CRAC: 일반적으로 DX 냉각 CRAH: 냉수 코일. 냉·온통로 분리(CACS/HACS), 블랭킹패널, 케이블 개구부 밀폐.</p>
+<p class="bullet">• ASHRAE 권장 범위(A1~A4 공랭 IT장비의 대표 입구 건구온도 18~27℃). 습도·노점, 장비 등급·제조사 및 오염 환경에 따라 확인.</p>
+<h3>4. 가용성(<mark>Tier)</mark></h3>
+<div class="table-wrap"><table><tr><th scope="col">등급</th><th scope="col">핵심 개념</th></tr><tr><td>I</td><td>기본 용량·단일 경로</td></tr><tr><td>II</td><td>예비 용량 구성요소</td></tr><tr><td>III</td><td>동시 유지보수 가능</td></tr><tr><td>IV</td><td>내결함성</td></tr></table></div></section><section class="source-section" data-page="251"><p>Tier는 특정 N+1/2N 숫자나 연간 정지시간만으로 인증되는 것이 아니다. 실제 배치·경로·장애영향을 평가한다.</p>
+<h3>5. 성능지표</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p251-106" width="338" height="47" loading="lazy" alt="수식" style="--crop-width:169.0px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p251-107" width="163" height="46" loading="lazy" alt="수식" style="--crop-width:81.3px"><figcaption>수식</figcaption></figure>
+<p>E=동일 기간·경계의 에너지(kWh). <mark>PUE</mark>는 1에 가까울수록 기반설비 에너지 비중이 낮다.</p>
+<p>ITEEsv: 서버 성능/정격 전력에 관한 지표 ITEUsv: 서버 가동 중 이용률. 지표별 측정 경계 및 평가방법 명시.</p>
+<p class="bullet">• MLC: ASHRAE 90.4에서 사용하는 기계설비 에너지 성능지표. PUE와 산정 목적·경계가 다르므로 해당 판의 계 산 절차 적용.</p>
+<h3>6. 에너지 절감 및 열원</h3>
+<p class="bullet">• 외기/수측 Free cooling, 냉수온도 최적화, 고효율 냉동기·펌프, 가변풍량·정압 리셋, 통로 분리.</p>
+<p class="bullet">• 냉동기: 부분부하·냉수 공급온도·예비대수. 냉각탑: 설계 습구온도, Range/Approach, 소음·백연·수질.</p>
+<p class="bullet">• Free cooling HX: 외기조건·냉수온도·접근온도, 전열면적·압손·오염 여유.</p>
+<p class="bullet">• 개방형 냉각탑은 직접 증발, 밀폐형은 코일 내부 유체와 살수계통을 분리. 수질농축·스케일·부식·미생물 관리, 측 류여과·자동세관 등 적용.</p>
+<h3>7. 신뢰성</h3>
+<p>정전·냉각원 상실·펌프 고장·배관 누수·제어장애 시험, 장애 시 열관성 및 IT장비 허용온도 도달시간을 검토한다.</p>
+<h3>8. 기술사 차별점 포인트</h3>
+<p>정상 PUE 최적화와 장애 시 IT 입구온도 상승률 검증을 동시에 수행한다.</p>
+<h3>9. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 5개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>98회</td><td>전산실 환경조건</td></tr><tr><td>131회</td><td>Free cooling 방식·계통도 및 MLC</td></tr><tr><td>135회</td><td>CACS/HACS 및 냉동기·냉각탑·열교환기 선정</td></tr><tr><td>136회</td><td>고밀도 랙 대응·무중단 운전·효율·CFD/BIM</td></tr><tr><td>138회</td><td>공조 1교시 12번: 서버 액냉각시스템의 종류별 특징 (공개 전재 확인)</td></tr></table></div>
+<p>타 종목·연계: 건축 133·138·139회 및 건축용어 127·137회 관련. Tier 및 온도범위는 Uptime/ASHRAE 개념 대조. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 특성→단계별 계획→공기/액냉→Tier→지표→열원·에너지→신뢰성 (개념·도시·비교, 공식/계산 해 당 시).</p>
+<h3>10. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림</td><td>Cold/Hot aisle·Room/Row/Rack/Chip</td><td>필수 암기</td></tr><tr><td>표</td><td>Tier I~IV·냉각 방식·PUE/DCiE/REF</td><td>필수 암기</td></tr><tr><td>설계</td><td>Free cooling, 단일고장, 열관성, CFD</td><td>원리 이해</td></tr></table></div></section><section class="source-section" data-page="252"><p>검증 부하·기후·예비경로·운전비 원리 이해</p>
+<p>핵심 답안 흐름: 특성→단계별 계획→공기/액냉→Tier→지표→열원·에너지→신뢰성</p></section></article><article id="q43" data-frequency="하" data-source-pages="253–254"><h2>Q43. 덕트의 오염 및 청소</h2><section class="source-section" data-page="253"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.381~382</p>
+<p>※ 제1편 CH05 Q23·27</p>
+<h3>1. 개요</h3>
+<p>외기·환기계통에서 유입한 먼지와 미생물이 덕트 및 공조기 내부에 퇴적되어 공기질과 풍량에 영향을 줄 수 있다.</p>
+<h3>2. 오염 경로</h3>
+<p>외기/환기 유입→필터 통과 또는 누설→코일·팬·덕트 퇴적→습기와 미생물 증식→실내 재비산.</p>
+<p class="bullet">• 굴곡부·조면·정체부·누기부와 응축수 발생부를 중점 관리.</p>
+<p class="bullet">• 교재의 연간 먼지 퇴적량은 현장조건별 추정치이지 일반 허용기준이 아니다.</p>
+<h3>3. 청소 방법</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">방법</th></tr><tr><td><mark>건식</mark></td><td>접촉 진공, 압축공기 Air sweep, 회전 <mark>브러시</mark></td></tr><tr><td><mark>습식</mark></td><td>수동 세척, 분사 세척, 적합한 약제 사용</td></tr></table></div>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p253-108" width="975" height="61" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:487.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>오염 재비산 방지 · 잔류 수분 제거</p>
+<h3>4. 작업 유의사항</h3>
+<p class="bullet">• 구간 격리→음압 집진→오염 제거→잔류물 회수→검사·복구.</p>
+<p class="bullet">• 실내 재배기 시 적절한 HEPA 집진, 습식 후 충분한 건조.</p>
+<p class="bullet">• 약제는 재질·재실자 안전·등록 용도를 확인하고 불필요한 무차별 분무를 피한다.</p>
+<p class="bullet">• 오염 상태 검사에 따른 청소계획, 원인 제거와 필터·드레인 유지관리를 우선한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>청소 전후 차압·풍량·내부 오염상태를 기록하여 효과와 재오염 원인을 검증한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>101회</td><td>공조덕트 오염 및 청소 방법 (교재 표기 OCR 보정)</td></tr></table></div>
+<p>타 종목·연계: 건축용어 126회 덕트 리머 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→오염경로→청소방법→안전 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<p>암기 방법 암기 대상 구분</p>
+<p>순서 격리→음압→브러시/집진→검사 필수 암기</p></section><section class="source-section" data-page="254"><p>분류 건식·습식 청소법 필수 암기</p>
+<p>원리 재비산·수분·미생물 관리 원리 이해</p>
+<p>핵심 답안 흐름: 정의→오염경로→청소방법→안전</p></section></article><article id="q44" data-frequency="상" data-source-pages="255–256"><h2>Q44. 대수평균온도차(LMTD)</h2><section class="source-section" data-page="255"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.383~383</p>
+<p>※ 제1편 CH05 Q41·52, CH01 열전달</p>
+<h3>1. 개요</h3>
+<p>열교환기 양 유체의 국부 온도차는 위치에 따라 변하므로 이를 대수평균온도차로 환산하여 전열량을 산정한다.</p>
+<p><mark>병류 향류</mark></p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p255-109" width="913" height="188" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:456.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>입구/출구 <mark>양단</mark> 온도차 입구/출구 양단 온도차</p>
+<h3>2. 관계식</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p255-110" width="194" height="44" loading="lazy" alt="수식" style="--crop-width:97.0px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p255-111" width="162" height="26" loading="lazy" alt="수식" style="--crop-width:80.7px"><figcaption>수식</figcaption></figure>
+<p>ΔT1, ΔT2=양 끝 온도차(K), U=W/(m²·K), A=m², F=온도차 보정계수, Q=W.</p>
+<p class="bullet">• 향류: ΔT1=Th,in-Tc,out, ΔT2=Th,out-Tc,in.</p>
+<p class="bullet">• 병류: ΔT1=Th,in-Tc,in, ΔT2=Th,out-Tc,out.</p>
+<p class="bullet">• 양단 온도차가 동일하면 LMTD는 그 온도차. 다중패스·직교류는 F 또는 적절한 해석법을 적용한다.</p>
+<h3>3. 비교 및 적용</h3>
+<p>같은 입출구 온도 조합에서 향류가 일반적으로 더 큰 LMTD를 확보한다.</p>
+<p class="bullet">• 교재 코일 예시: 냉수 ΔT 5℃, 4~8열, 면풍속 2~3m/s, 수속 약 1m/s.</p>
+<p class="bullet">• 실제 열수는 습코일의 엔탈피차, 풍량·수량, 압손 및 제작사 선정 데이터로 검증한다.</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p>열교환기 선정 시 LMTD뿐 아니라 오염여유와 양측 압력손실을 동시에 검토한다.</p>
+<h3>5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (직접 관련 공조 3개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>102회</td><td>대수평균온도차</td></tr><tr><td>137회</td><td>대수평균온도차</td></tr><tr><td>123회</td><td>열교환기 LMTD 관련</td></tr></table></div>
+<p>타 종목·연계: 건축용어 131·133회 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→온도분포→공식→비교→코일 (개념·도시·비교, 공식/계산 해당 시).</p></section><section class="source-section" data-page="256"><h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>공식</td><td>LMTD·Q=UAFΔTlm</td><td>필수 암기</td></tr><tr><td>그림</td><td>병류/향류 온도분포와 양단 온도차</td><td>필수 암기</td></tr><tr><td>원리</td><td>F 보정 및 습코일 한계</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→온도분포→공식→비교→코일</p></section></article><article id="q45" data-frequency="하" data-source-pages="257–258"><h2>Q45. 실내수영장의 공조계획</h2><section class="source-section" data-page="257"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.384~384</p>
+<p>※ 제1편 CH04 공조부하, CH05 Q25·26</p>
+<h3>1. 개요</h3>
+<p>수영장은 수면 <mark>증발</mark>에 따른 큰 <mark>잠열</mark>부하와 고습도·<mark>부식·결로</mark>를 제어해야 하는 특수공조시설이다.</p>
+<h3>2. 실내 환경조건</h3>
+<div class="table-wrap"><table><tr><th scope="col">구역</th><th scope="col">교재 여름</th><th scope="col">교재 겨울</th></tr><tr><td>수영장</td><td>32℃, RH 50~60%</td><td>30℃, RH 45~55%</td></tr><tr><td>탈의·휴게실</td><td>28℃</td><td>28℃</td></tr></table></div>
+<p>설계 예시로서 실제 수온·용도·쾌적·법정 환기조건을 반영한다.</p>
+<h3>3. 부하 및 공조계획</h3>
+<p class="bullet">• 수면적·수온·활동도·기류·실내 수증기압차에 따른 증발부하.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p257-112" width="134" height="35" loading="lazy" alt="수식" style="--crop-width:67.0px"><figcaption>수식</figcaption></figure>
+<p>w= 증발량(kg/s), hfg=증발잠열(J/kg), Ql=W.</p>
+<p class="bullet">• 노점온도보다 외피 표면온도를 높게 유지하고 창호에 적절히 송풍.</p>
+<p class="bullet">• 제습기·열회수로 배기열/응축열 활용, 수면 덮개, 변유량·대수제어.</p>
+<p class="bullet">• 염소계 부산물에 의한 부식 방지, 수면 주변 호흡역 및 상부의 오염 제거, 인접구역 대비 적정 음압.</p>
+<h3>4. 유지관리</h3>
+<p>수질·소독 부산물·환기량·노점·부식상태를 함께 관리한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>외피 최저 표면온도와 실내 노점의 차이를 제습 제어 목표에 반영한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>102회</td><td>수영장 공조계획</td></tr></table></div>
+<p>타 종목·연계: 건축용어 97회 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 특성→온습도→부하→공조→관리 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>키워드</td><td>증발·잠열·결로·부식·차압</td><td>필수 암기</td></tr><tr><td>수치</td><td>교재 실내 온습도 예</td><td>필수 암기</td></tr><tr><td>원리</td><td>응축열 회수 및 노점 관리</td><td>원리 이해</td></tr></table></div></section><section class="source-section" data-page="258"><p>핵심 답안 흐름: 특성→온습도→부하→공조→관리</p></section></article><article id="q46" data-frequency="중" data-source-pages="259–260"><h2>Q46. 냉각탑의 수질관리</h2><section class="source-section" data-page="259"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.385~385</p>
+<p>※ 제1편 CH05 Q16·41·59</p>
+<h3>1. 개요</h3>
+<p>증발 냉각에 따른 용존고형물 농축, <mark>부식,</mark> <mark>스케일,</mark> 미생물 및 레지오넬라 증식 위험을 관리한다.</p>
+<h3>2. 물수지 및 농축배수</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p259-113" width="895" height="153" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:447.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p259-114" width="173" height="22" loading="lazy" alt="수식" style="--crop-width:86.0px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p259-115" width="318" height="39" loading="lazy" alt="수식" style="--crop-width:158.7px"><figcaption>수식</figcaption></figure>
+<p>M=보충수, E=증발량, B=Blowdown, D=비산·기타 농축수 손실(동일 유량 단위), C=농축배수. 정상상태·증발수의 용존물질 무시 조건.</p>
+<h3>3. 수질관리</h3>
+<p class="bullet">• 전도도·pH·경도·부식·미생물 등 관리 목표 설정, 자동 농축배수.</p>
+<p class="bullet">• 여과·침전물 제거, 적합한 방식의 수처리, 충전재·수조·엘리미네이터 검사.</p>
+<p class="bullet">• 정체 방지, 시운전 및 정지·재가동 시 물관리계획 수행.</p>
+<h3>4. 레지오넬라 예방</h3>
+<p>CDC 등은 체계적인 물관리 프로그램과 관리한계 모니터링을 권고한다. 교재의 과거 염소농도·접촉시간·정기 소독주 기는 모든 시설에 적용되는 현행 기준이 아니므로 실제 약품 처리 절차로 사용하지 않는다.</p>
+<p class="bullet">• 약품 사용·소독은 관계 법령, 등록 제품, 제작사 및 전문 수처리 기준을 적용한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>농축배수 설정은 수질에 근거해 물 사용량과 열교환 효율·위생 위험을 동시에 최적화한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>101회</td><td>병원 냉각탑의 소독방법</td></tr><tr><td>128회</td><td>냉각탑 Blowdown</td></tr></table></div>
+<p>타 종목·연계: 건축 132회: 농축배수·비산·부분부하 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→물수지→수처리→위생관리 (개념·도시·비교, 공식/계산 해당 시).</p></section><section class="source-section" data-page="260"><h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식</td><td>M=E+B+D, C와 B 산정</td><td>필수 암기</td></tr><tr><td>키워드</td><td>스케일·부식·생물막·비산</td><td>필수 암기</td></tr><tr><td>원리</td><td>전도도 기반 배수 및 물관리</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요→물수지→수처리→위생관리</p></section></article><article id="q47" data-frequency="하" data-source-pages="261–262"><h2>Q47. 송풍기 선정 시 고려사항</h2><section class="source-section" data-page="261"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.386~386</p>
+<p>※ 제1편 CH05 Q20·39</p>
+<h3>1. 개요</h3>
+<p>필요 풍량과 전압·정압, 취급유체 특성, 설치조건 및 운전비를 종합하여 송풍기를 선정한다.</p>
+<h3>2. 선정 시 8개 항목</h3>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">주요 검토</th></tr><tr><td>운전 범위</td><td>정격·부분부하·제어</td></tr><tr><td><mark>기체</mark> 성상</td><td>온도·밀도·먼지·미스트·부식</td></tr><tr><td>설치·구동</td><td>기초·진동·소음·전동기</td></tr><tr><td>형식<mark>·경제</mark>성</td><td>원심/축류, 신뢰성·수명비용</td></tr><tr><td><mark>외형</mark></td><td>치수·중량·정비 공간</td></tr><tr><td><mark>저항</mark></td><td>덕트·피팅·필터·코일·댐퍼</td></tr><tr><td><mark>동력</mark></td><td>축동력·효율·모터 여유</td></tr><tr><td><mark>용도</mark></td><td>급기·배기·특수환경</td></tr></table></div>
+<h3>3. 동력 및 운전점</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p261-116" width="136" height="42" loading="lazy" alt="수식" style="--crop-width:67.7px"><figcaption>수식</figcaption></figure>
+<p>Q=m³/s, Δp=Pa, ηf=동일 압력기준의 팬 효율, P=W. 모터 입력동력은 구동·모터 효율 추가 반영.</p>
+<p class="bullet">• 운전점은 팬 곡선과 계통곡선의 교점, 최고효율점 부근 선정.</p>
+<p class="bullet">• 필터 말기 저항·밀도 보정·서징 및 가변속 운전범위 확인.</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p>필터 초기·말기 압손 양쪽에서 팬의 안정 운전과 전동기 과부하 여부를 확인한다.</p>
+<h3>5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>110회</td><td>송풍기 선정 시 고려사항</td></tr></table></div>
+<p>타 종목·연계: 건축용어 125회 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→8항목→동력→운전점 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>목차</td><td>운전·기체·설치·경제·외형·저항·동력·용도</td><td>필수 암기</td></tr></table></div></section><section class="source-section" data-page="262"><p>식 P=QΔp/η 필수 암기</p>
+<p>원리 BEP와 실제 운전점 원리 이해</p>
+<p>핵심 답안 흐름: 개요→8항목→동력→운전점</p></section></article><article id="q48" data-frequency="하" data-source-pages="263–264"><h2>Q48. 공기조화방식의 분류 및 특징</h2><section class="source-section" data-page="263"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.387~390</p>
+<p>※ 제1편 CH05 Q01~12 공조방식, Q56·60</p>
+<h3>1. 개요</h3>
+<p>공기조화방식은 열원·공조기의 집중 여부 및 실내까지 열을 운반하는 매체에 따라 구분한다.</p>
+<h3>2. <mark>중앙</mark>식과 <mark>개별</mark>식</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">중앙식</th><th scope="col">개별식</th></tr><tr><td>특징</td><td>열원·공조 집중</td><td>실별 장비<mark>·냉매</mark>계통</td></tr><tr><td>장점</td><td>통합관리·열원 효율화 가능</td><td>개별 운전·공사·증설 용이</td></tr><tr><td>단점</td><td>기계실·배관·제어 복잡</td><td>분산정비·외기처리 필요</td></tr></table></div>
+<h3>3. 열매체별 분류</h3>
+<div class="table-wrap"><table><tr><th scope="col">형식</th><th scope="col">예시</th><th scope="col">특징</th></tr><tr><td class="marked"><mark>전공기</mark></td><td>CAV, VAV, 이중덕트, 멀티존, UFAD</td><td>환기·습도·여과 통합, 덕트 공간</td></tr><tr><td class="marked"><mark>공기-수</mark></td><td>유인유닛, FCU+중앙외기, 복사+외기</td><td>외기/잠열과 현열 분담, 결로관리</td></tr><tr><td><mark>전수</mark></td><td>FCU 등</td><td>수배관 중심, 별도 환기 필요</td></tr><tr><td>냉매</td><td>패키지·VRF 등</td><td>실별 제어, 냉매배관·안전·외기처리</td></tr></table></div>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p263-117" width="984" height="141" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:492.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<h3>4. 선정</h3>
+<p>건물 규모·용도·부하변동·실별 운전시간·청정도·습도·외기·소음·공간·공사비·유지관리비를 종합 평가한다.</p>
+<p class="bullet">• 전수방식이나 냉매방식은 침기만으로 법정 환기량을 확보한다고 가정하지 않는다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>부하 처리와 외기·잠열 처리를 분리해 시스템별 에너지와 결로위험을 비교한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>110회</td><td>수-공기방식 중앙공조시스템의 장단점 및 구성</td></tr></table></div>
+<p>타 종목·연계: 건축 119·130회 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→집중 여부→열매체→특징→선정 (개념·도시·비교, 공식/계산 해당 시).</p></section><section class="source-section" data-page="264"><h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>분류</td><td>중앙/개별 및 전공기/공기-수/전수/냉매</td><td>필수 암기</td></tr><tr><td>표</td><td>방식별 장단점·적용</td><td>필수 암기</td></tr><tr><td>설계</td><td>외기·잠열 처리·실별제어</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요→집중 여부→열매체→특징→선정</p></section></article><article id="q49" data-frequency="하" data-source-pages="265–266"><h2>Q49. 덕트 시공도 작성 시 유의사항</h2><section class="source-section" data-page="265"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.391~391</p>
+<p>※ 제1편 CH05 Q27·35·40</p>
+<h3>1. 개요</h3>
+<p>설계도서의 의도를 실제 <mark>제작·</mark>설치 가능한 상세도에 반영하고 공종 간 <mark>간섭</mark> 및 시공오류를 예방한다.</p>
+<h3>2. 시공도 확인사항</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">세부 확인</th></tr><tr><td><mark>경로</mark></td><td>최단경로 검토, 작업·반입공간</td></tr><tr><td><mark>치수</mark></td><td>단면·풍량·취출구 위치 및 형식, 장애물 여유</td></tr><tr><td><mark>피팅</mark></td><td>분기·변형·곡관 및 장비 접속</td></tr><tr><td><mark>댐퍼</mark></td><td>VD/FD/SD, 조작·점검 공간</td></tr><tr><td>타 공종</td><td>배관, 전기, 조명, 스프링클러, 구조 간섭</td></tr><tr><td><mark>환경</mark></td><td>보온·도장·기밀, 소음·진동</td></tr><tr><td><mark>기류</mark></td><td>취출·흡입구 및 실내 기류분포</td></tr><tr><td>접속</td><td>캔버스/플렉시블 <mark>이음,</mark> 방진 및 지지</td></tr></table></div>
+<h3>3. 검증 및 시공</h3>
+<p>제작 전 <mark>종합도(</mark>BIM 등) 간섭검토→<mark>승인</mark>→현장 치수 확인→제작·설치→누기<mark>시험</mark> 및 TAB.</p>
+<p class="bullet">• 플렉시블 덕트의 과도한 굴곡·압축, 방화구획 관통부 처리, 점검구 및 보온재 두께를 확인한다.</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p>BIM 간섭검토 후에도 보온 두께와 댐퍼 점검 동선까지 현장 검증한다.</p>
+<h3>5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>113회</td><td>덕트 시공도 작성 시 유의사항</td></tr></table></div>
+<p>타 종목·연계: 건축용어 86회 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→8항목으로 묶어 정리→시공 검증 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>목차</td><td>경로·치수·피팅·댐퍼·간섭·환경·기류·이음</td><td>필수 암기</td></tr><tr><td>순서</td><td>종합도→승인→제작→시험</td><td>필수 암기</td></tr><tr><td>원리</td><td>설계풍량·압손 및 유지관리 확보</td><td>원리 이해</td></tr></table></div></section><section class="source-section" data-page="266"><p>핵심 답안 흐름: 개요→8항목으로 묶어 정리→시공 검증</p></section></article><article id="q50" data-frequency="하" data-source-pages="267–268"><h2>Q50. 공기조화기 드레인 트랩의 최소 봉수 깊이</h2><section class="source-section" data-page="267"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.392~392</p>
+<p>※ 제1편 CH07 배수·트랩 관련</p>
+<h3>1. 개요</h3>
+<p>공조기 내부와 외부의 <mark>압력차</mark> 때문에 응축수 배수가 방해되거나 공기가 역류할 수 있다. 트랩은 수봉으로 압력차를 차단하며 응축수를 배출한다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p267-118" width="796" height="206" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:397.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>음압 크기·기동 시 수위변동을 고려한 개념도</p>
+<h3>2. 교재 관계식</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p267-119" width="223" height="42" loading="lazy" alt="수식" style="--crop-width:111.3px"><figcaption>수식</figcaption></figure>
+<p>h=압력차 상당 수주(mm), P2=드레인팬부 압력, P1=배수 개구부 압력(Pa), ρw=물 밀도(kg/m³), g=m/s².</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p267-120" width="373" height="27" loading="lazy" alt="수식" style="--crop-width:186.0px"><figcaption>수식</figcaption></figure>
+<p>L은 교재 p.392에 표시된 U자형 트랩의 봉수깊이 치수이다. 실제 모든 트랩의 유효 수봉능력을 위 식 하나로 일반화 하지 않는다.</p>
+<h3>3. 설계 및 설치</h3>
+<p class="bullet">• 음압식(draw-through)·양압식(blow-through)의 수위 변동과 H, L 등 제작사 지정 치수 확인.</p>
+<p class="bullet">• 최대 음압/양압(필터 오염 및 기동 포함), 배관 구배, 청소구, 점검 및 초기 봉수 충수.</p>
+<p class="bullet">• 팬 운전·정지 때 원활히 배수되는지 확인하고, 응축·동파 및 진동 전달을 방지한다.</p>
+<p class="bullet">• 제작사별 요구 치수와 안전여유를 준수한다. 예를 들어 YORK는 음압식 H 치수에 정압 상당 수주와 추가 여유를 반영한다.</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p>필터 말기 압손을 포함한 최대 팬 흡입정압에서 실제 배수시험을 수행한다.</p>
+<h3>5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>113회</td><td>1교시 11번: 공기조화기의 드레인 트랩 최소 봉수 깊이 관련 (공개 전재 확인)</td></tr></table></div>
+<p>타 종목·연계: 교재 p.392 관계식과 제작사 트랩 치수 구분. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→개념도→압력 환산→교재 식→설치 (개념·도시·비교, 공식/계산 해당 시).</p></section><section class="source-section" data-page="268"><h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>공식</td><td>압력차→mmAq, L≥1.25h/2 및 최소 50mm (교재)</td><td>필수 암기</td></tr><tr><td>그림</td><td>드레인팬·트랩·배수구 및 봉수</td><td>필수 암기</td></tr><tr><td>원리</td><td>음압/양압, 기동·정지 수위 변화</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→개념도→압력 환산→교재 식→설치</p></section></article><article id="q51" data-frequency="하" data-source-pages="269–269"><h2>Q51. 공기조화설비의 설계단계</h2><section class="source-section" data-page="269"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.393~394</p>
+<p>※ 제1편 CH05 Q27·48</p>
+<h3>1. 개요</h3>
+<p>공조설계는 발주자의 요구를 수집하고 설비방식을 비교하여 시공 가능한 도서와 성능검증 조건을 확정하는 과정이다.</p>
+<h3>2. <mark>단계별</mark> 설계</h3>
+<div class="table-wrap"><table><tr><th scope="col">단계</th><th scope="col">주요 업무 및 <mark>성과품</mark></th></tr><tr><td class="marked"><mark>기본구상</mark></td><td>용도·규모·부하·대지·법규·사업목표 검토</td></tr><tr><td><mark>기획설</mark>계</td><td>요구조건, 설비방식·기계실·샤프트·개략공사비</td></tr><tr><td><mark>기본설</mark>계</td><td>부하·외기량·시스템 선정, 계통도·장비용량·기본도면</td></tr><tr><td><mark>실시설</mark>계</td><td>상세계산, 장비표·평면·단면·상세·시방·내역</td></tr></table></div>
+<h3>3. 실무 적용</h3>
+<p class="bullet">• 정보수집: 건축용도, 기상, 재실, 운전시간, 에너지·소음·청정도 조건.</p>
+<p class="bullet">• 대안비교: 초기비, 생애주기비용, 운전성·유지관리·공간·법적 적합성.</p>
+<p class="bullet">• 설계 확정: 열원, 공조, 덕트·배관, 제어 및 비상운전 시퀀스.</p>
+<p class="bullet">• 성능기준: TAB, 시험·시운전, 기능성능시험 및 인수인계 자료를 명확히 한다.</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p>설계 초기부터 발주자 요구조건과 정량적 성능인수 기준을 연결한다.</p>
+<h3>5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>117회</td><td>공기조화설비 설계 단계</td></tr></table></div>
+<p>타 종목·연계: 건축 98회 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→4단계→정보·조건→성과품→검증 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>순서</td><td>기본구상→기획→기본→실시</td><td>필수 암기</td></tr><tr><td>표</td><td>단계별 목적·성과품</td><td>필수 암기</td></tr><tr><td>원리</td><td>요구조건과 인수 성능검증의 연결</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요→4단계→정보·조건→성과품→검증</p></section></article><article id="q52" data-frequency="상" data-source-pages="270–271"><h2>Q52. 공기조화기 코일의 분류 및 선정</h2><section class="source-section" data-page="270"><p class="frequency">기출 빈도: 상</p>
+<p>교재 p.395~396</p>
+<p>※ 제1편 CH04 Q05·06·11, CH05 Q44·63</p>
+<h3>1. 개요</h3>
+<p>공조기 코일은 공기와 냉·온수, 증기 또는 냉매의 열교환을 이용해 현열 및 잠열을 처리한다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p270-121" width="919" height="199" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:459.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<h3>2. 분류</h3>
+<div class="table-wrap"><table><tr><th scope="col">기준</th><th scope="col">교재 분류</th></tr><tr><td><mark>용도</mark></td><td>예열·예냉·가열·냉각</td></tr><tr><td>열매체</td><td><mark>냉수·</mark>온수·냉온수·증기·직접팽창</td></tr><tr><td>핀</td><td>나선형·판형·슬릿형 등</td></tr><tr><td><mark>회로</mark></td><td>Full circuit·Double circuit·Half circuit</td></tr><tr><td>표면상태</td><td>건코일·습코일</td></tr></table></div>
+<h3>3. 선정 기준</h3>
+<p class="bullet">• 부하 및 풍량, 입출구 공기 상태, 냉온수 공급·환수 온도, 유량, 압손, 재질.</p>
+<p class="bullet">• 교재 예시: 면풍속 2~3m/s(2.5m/s 초과 시 비산 방지 검토), 수속 약 1m/s, 냉수 ΔT 약 5℃, 지역냉방·고층건물 8~10℃ 예시. 일률적 규정은 아니다.</p>
+<p class="bullet">• 냉각코일은 제습·응축수 배출·물방울 비산, 가열코일은 동파·팽창 및 증기 응축수 처리 고려.</p>
+<h3>4. <mark>열량</mark> 및 <mark>전열면적</mark></h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p270-122" width="446" height="40" loading="lazy" alt="수식" style="--crop-width:222.3px"><figcaption>수식</figcaption></figure>
+<p>a= 건공기 질량유량(kg/s), h=kJ/kgDA, w= 냉수 유량(kg/s), cp=kJ/(kg·K), Q=kW.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p270-123" width="274" height="43" loading="lazy" alt="수식" style="--crop-width:136.3px"><figcaption>수식</figcaption></figure>
+<p>건코일 전열면적의 개략식(Q는 W), Arow=1열당 기준 전열면적(m²). 실제 습코일은 <mark>엔탈피차</mark> 해석 및 제작사 선정 자료로 열수·회로를 결정.</p>
+<h3>5. 설치</h3>
+<p>향류에 가까운 배치, 에어벤트·드레인·스트레이너·밸브, 코일 인출 및 세정 공간, 동파방지 제어를 확보한다.</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>저온차에 따른 과다 유량을 피하도록 코일과 제어밸브를 설계 수온차 기준으로 함께 선정한다.</p></section><section class="source-section" data-page="271"><h3>7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (직접 관련 공조 4개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>113회</td><td>4교시 5번: 냉각코일 관련 (공개 전재 확인)</td></tr><tr><td>122회</td><td>코일의 분류·선정·냉각코일 설계</td></tr><tr><td>132회</td><td>핀·회로·풍속/수속·열수 산정</td></tr><tr><td>139회</td><td>가열코일 요구사항</td></tr></table></div>
+<p>타 종목·연계: 교재 목록 기준, 113회 문항 번호 공개 전재 확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→5분류→선정조건→열량·열수→설치 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>분류</td><td>용도·열매체·핀·회로·건습</td><td>필수 암기</td></tr><tr><td>식</td><td>공기 엔탈피차·냉수 열량·전열면적</td><td>필수 암기</td></tr><tr><td>수치</td><td>면풍속·수속·냉수 ΔT 교재 예</td><td>원리 이해</td></tr><tr><td>원리</td><td>열수·회로·압손·비산/동파</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요→5분류→선정조건→열량·열수→설치</p></section></article><article id="q53" data-frequency="하" data-source-pages="272–273"><h2>Q53. 제약공장의 Bio Clean Room</h2><section class="source-section" data-page="272"><p class="frequency">기출 빈도: 하</p>
+<p>교재 p.397~398</p>
+<p>※ 제1편 CH05 Q12·13·23</p>
+<h3>1. 개요</h3>
+<p>Bio Clean Room(BCR)은 미립자 및 미생물 오염을 제어하여 의약품 등 제품의 품질과 작업환경을 유지하는 청정공 간이다.</p>
+<h3>2. <mark>GMP</mark> 및 <mark>구역</mark> 구분</h3>
+<p class="bullet">• GMP는 제조·품질관리기준이며 청정도뿐 아니라 공정·설비·작업자·기록을 포함한다.</p>
+<p class="bullet">• 교재의 무균구역 Class 100~10,000 및 비무균 노출구역 Class 100,000은 과거 입자수 분류의 예이다. 현행 무 균의약품은 적용 GMP의 Grade A/B/C/D, 정지/가동 상태 및 미생물 기준을 각각 확인한다.</p>
+<p class="bullet">• 무균 핵심공정, 배경구역, 관리구역, 비관리구역을 구획한다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p272-124" width="975" height="61" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:487.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>공정·인원·물류 <mark>동선</mark> 분리 / <mark>차압</mark>과 기류 방향 관리</p>
+<p><mark>DQ</mark> → <mark>IQ</mark> → <mark>OQ</mark> → <mark>PQ</mark></p>
+<h3>3. 설계 및 관리</h3>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">핵심</th></tr><tr><td>동선</td><td>원료·제품·작업자 동선 분리, Air lock</td></tr><tr><td>여과</td><td>Pre/Medium/HEPA, 누설·완전성 시험</td></tr><tr><td>차압</td><td>청정측→저청정측. 유해물질은 격리·음압 조건 별도</td></tr><tr><td>기류</td><td>오염원 제거, 단방향류 필요구역 구분</td></tr><tr><td>환경</td><td>온습도·입자·미생물·환기·회복시간 관리</td></tr></table></div>
+<p>교재 예시: ACH 20~40회 이상, 외기율 15~100%, 유속 0.3~0.5m/s, 차압 12.25~45Pa, 20~26℃·RH 30~60%. 공정별 <mark>검증</mark>값이며 모든 청정실의 공통 기준이 아니다.</p>
+<h3>4. 적격성 평가</h3>
+<p>DQ(설계)→IQ(설치)→OQ(운전)→PQ(성능). 입자수, 기류 가시화, 차압, HEPA 완전성, 환경 모니터링 등 요구 성능 을 문서화한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>공정 오염관리전략에 맞춰 청정도·차압·회복시간의 적격성 평가 항목을 설계도서에 반영한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>101회</td><td>Bio Clean Room 관련</td></tr></table></div>
+<p>타 종목·연계: 건축용어 118회 관련. GMP 세부 수치 및 국내 적용 고시의 최신 전문 대조는 미완료.</p></section><section class="source-section" data-page="273"><p>공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→구역→설비→환경조건→적격성 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>목차</td><td>GMP→구역→설계→검증</td><td>필수 암기</td></tr><tr><td>암기</td><td>DQ/IQ/OQ/PQ, HEPA, 차압, 동선</td><td>필수 암기</td></tr><tr><td>원리</td><td>입자/미생물, 정지/가동, 오염 방지/격리 구분</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→구역→설비→환경조건→적격성</p></section></article><article id="q54" data-frequency="중" data-source-pages="274–275"><h2>Q54. HACCP 및 공조설비 적용</h2><section class="source-section" data-page="274"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.399~400</p>
+<p>※ 제1편 CH05 Q12·23·53</p>
+<h3>1. 개요</h3>
+<p>HACCP(Hazard Analysis and Critical Control Point)는 식품의 생물학적·화학적·물리적 위해요소를 분석하고 중 요관리점에서 관리하는 체계이다.</p>
+<h3>2. <mark>7원칙</mark></h3>
+<p>위해요소 분석→CCP 결정→한계기준 설정→모니터링→개선조치→검증→기록관리.</p>
+<h3>3. 작업장 구분 및 공조</h3>
+<div class="table-wrap"><table><tr><th scope="col">교재 구분</th><th scope="col">환기횟수 예</th><th scope="col">실내 차압 예</th></tr><tr><td><mark>청결</mark>구역</td><td>10회/h 이상</td><td>+10Pa</td></tr><tr><td><mark>준청결</mark>구역</td><td>6~10회/h</td><td>+5Pa</td></tr><tr><td>일반구역</td><td>4회/h</td><td>기준압</td></tr></table></div>
+<p>교재의 별도 서술(20~30회/h 등)과 위 예시를 보편적인 HACCP 법정 수치로 암기하지 않는다. 실제 위해 분석·공정 ·기준으로 결정.</p>
+<p class="bullet">• Pre/Medium/HEPA 등 적합한 여과, 청정→오염측 기류, 발생원 국소배기, 결로·누수 방지.</p>
+<p class="bullet">• 공조기는 세정 가능한 재질, 모터·벨트 오염 방지, 점검구 확보, 배관 관통부 밀폐.</p>
+<h3>4. 위생 및 검증</h3>
+<p>온습도·차압·풍량·필터 차압 등 관리항목을 선정하고 청소·점검·이탈 시 개선조치 및 기록체계를 마련한다. HVAC 관 리항목이 모두 CCP인 것은 아니며 위해 분석으로 결정한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>CCP 여부는 공정 위해분석으로 결정하고, 공조 차압·결로관리의 검증 가능한 한계 및 기록을 설정한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>92회</td><td>HACCP 개념 및 적용</td></tr><tr><td>104회</td><td>HACCP 관련</td></tr></table></div>
+<p>타 종목·연계: 건축 131회 및 건축용어 102회 관련. 7원칙은 Codex 자료 참조. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→위해요소→7원칙→구역→공조관리 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>순서</td><td>HACCP 7원칙</td><td>필수 암기</td></tr><tr><td>표</td><td>청결/준청결/일반 및 교재 예시</td><td>필수 암기</td></tr></table></div></section><section class="source-section" data-page="275"><p>원리 위해요소·기류·결로·세정 원리 이해</p>
+<p>핵심 답안 흐름: 개요→위해요소→7원칙→구역→공조관리</p></section></article><article id="q55" data-frequency="중" data-source-pages="276–277"><h2>Q55. 풍량조절댐퍼·방화댐퍼·방연댐퍼</h2><section class="source-section" data-page="276"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.401~402</p>
+<p>※ 제1편 CH05 Q27·40·49</p>
+<h3>1. 개요</h3>
+<p>댐퍼는 풍량·압력·기류경로를 조절하거나 화재 시 방화·방연 기능을 수행하는 덕트 부속장치이다.</p>
+<h3>2. 풍량조절댐퍼(<mark>VD)</mark></h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p276-125" width="979" height="132" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:489.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>Butterfly Parallel Opposed Split</p>
+<div class="table-wrap"><table><tr><th scope="col">형식</th><th scope="col">특징</th></tr><tr><td>Butterfly</td><td>단일 날개, 구조 간단</td></tr><tr><td>Parallel blade</td><td>평행 날개, 기류 방향 변화 가능</td></tr><tr><td>Opposed blade</td><td>대향 날개, 조절 시 기류분포 유리</td></tr><tr><td>Split</td><td>분기 풍량 배분</td></tr></table></div>
+<h3>3. 방화·방연 댐퍼</h3>
+<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">목적</th></tr><tr><td><mark>FD</mark></td><td>방화구획 관통부 화염·열 확산 제한</td></tr><tr><td><mark>SD</mark></td><td>연기 이동 제한·제연계통 제어</td></tr><tr><td><mark>SFD</mark></td><td>방화와 방연 기능 조합</td></tr><tr><td><mark>SFVD</mark></td><td>방화·방연 및 평상시 풍량 조절 기능 조합</td></tr></table></div>
+<p class="bullet">• 해당 용도에 승인된 내화성능·누설성능·구동방식 및 적용 규정을 확인한다.</p>
+<h3>4. 설치 및 제어</h3>
+<p>구획 관통부, 점검구, 구동기 접근, 상태감시 및 화재수신기 연동. 화재 시 댐퍼는 승인된 제연 시퀀스에 따라 개폐하 며 모두 일률적으로 폐쇄하지 않는다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>화재 시 실제 댐퍼 위치 피드백 및 송풍기 인터록의 통합 기능시험을 실시한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>98회</td><td>댐퍼 종류</td></tr></table></div></section><section class="source-section" data-page="277"><p>119회 풍량조절댐퍼·방화댐퍼·방연댐퍼</p>
+<p>타 종목·연계: 건축용어 138·111회 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→VD 형식→FD/SD→설치·연동 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표</td><td>VD/FD/SD/SFD/SFVD</td><td>필수 암기</td></tr><tr><td>스케치</td><td>VD 4형식</td><td>필수 암기</td></tr><tr><td>원리</td><td>일반공조 제어와 화재연동 구분</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요→VD 형식→FD/SD→설치·연동</p></section></article><article id="q56" data-frequency="미확인" data-source-pages="278–279"><h2>Q56. 멀티존 유닛 방식</h2><section class="source-section" data-page="278"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.403~404</p>
+<p>※ 제1편 CH05 Q48 공조방식</p>
+<h3>1. 개요</h3>
+<p>한 공조기의 냉각부와 가열부에서 만든 냉·온풍을 각 <mark>존별</mark> 댐퍼에서 혼합하고 <mark>별도</mark> 공급<mark>덕트</mark>로 송풍하는 전공기방식 이다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p278-126" width="964" height="185" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:481.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>각 존 <mark>혼합댐퍼</mark> → 별도 공급덕트</p>
+<h3>2. 구성 및 제어</h3>
+<p>냉각 Deck·가열 Deck<mark>·존별</mark> <mark>혼합댐퍼·</mark>송풍기·온도센서로 구성. 존 온도 요구에 따라 냉·온풍 혼합비를 조절한다.</p>
+<h3>3. 특징</h3>
+<div class="table-wrap"><table><tr><th scope="col">장점</th><th scope="col">단점</th></tr><tr><td>존별 온도 조절 가능</td><td>냉·온풍 동시 생성 및 혼합손실</td></tr><tr><td>중앙 공조 및 유지관리</td><td>존수 증가 시 덕트 공간 확대</td></tr><tr><td>서로 다른 부하에 대응</td><td>중간기 에너지 낭비 우려</td></tr></table></div>
+<p class="bullet">• <mark>이중덕트</mark>방식은 냉·온풍 주덕트를 별도로 보내 존 말단에서 혼합한다는 점에서 다르다.</p>
+<h3>4. 적용 및 절감</h3>
+<p>존 부하특성·수량·덕트공간을 검토하고 냉·온 Deck 온도 리셋 및 불필요한 동시 냉난방을 억제한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>존 요구량에 따라 Deck 온도를 리셋하고 동시 냉난방 시간을 계측하여 개선한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p>
+<p>타 종목·연계: 건축 117회. 직접 공조 기출 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→계통→제어→장단점→절감 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림</td><td>냉/온 Deck→존별 혼합댐퍼→별도 덕트</td><td>필수 암기</td></tr></table></div></section><section class="source-section" data-page="279"><p>비교 멀티존 vs 이중덕트 필수 암기</p>
+<p>원리 혼합손실·온도 리셋 원리 이해</p>
+<p>핵심 답안 흐름: 정의→계통→제어→장단점→절감</p></section></article><article id="q57" data-frequency="중" data-source-pages="280–281"><h2>Q57. 비속도와 펌프 임펠러의 형식</h2><section class="source-section" data-page="280"><p class="frequency">기출 빈도: 중</p>
+<p>교재 p.405~406</p>
+<p>※ 제1편 CH05 Q21·22·34</p>
+<h3>1. 개요</h3>
+<p>펌프의 비속도는 최고효율점에서의 회전수·유량·양정을 조합한 지표로, 펌프 임펠러의 형상과 유동 방향을 선정하 는 데 사용함.</p>
+<h3>2. 관계식</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p280-128" width="110" height="50" loading="lazy" alt="수식" style="--crop-width:54.7px"><figcaption>수식</figcaption></figure>
+<p>N=rpm, Q=최고효율점 유량, H=양정(m). Q를 m³/min 또는 m³/s로 사용하는 관례가 달라 수치 비교 시 단위체계 를 명시한다. 다단펌프는 단당 양정, 양흡입형은 적용 정의에 따른 유량으로 산정한다.</p>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p280-129" width="126" height="53" loading="lazy" alt="수식" style="--crop-width:62.7px"><figcaption>수식</figcaption></figure>
+<p>무차원 비속도 표현: ω=rad/s, Q=m³/s, g=m/s².</p>
+<h3>3. 임펠러 형식</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p280-127" width="873" height="118" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:436.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p><mark>원심 사류 축류</mark> 비속도 증가 → 고유량·저양정 경향</p>
+<div class="table-wrap"><table><tr><th scope="col">형식</th><th scope="col">비속도</th><th scope="col">적용 경향</th></tr><tr><td>원심(반경류)</td><td>작음</td><td>소유량·고양정</td></tr><tr><td>사류</td><td>중간</td><td>중유량·중양정</td></tr><tr><td>축류</td><td>큼</td><td>대유량·저양정</td></tr></table></div>
+<p>정확한 경계값은 제조사·단위 관례에 따라 달라진다.</p>
+<h3>4. 선정</h3>
+<p>요구유량·양정→회전수→비속도→임펠러 형식 및 BEP 확인→흡입성능·운전영역 검토.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>서로 다른 비속도 자료 비교 전에 유량 단위와 단당 양정 기준을 통일한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>137회</td><td>비속도와 펌프 임펠러 형식</td></tr><tr><td>139회</td><td>3교시 2번: 펌프 상사법칙, 비속도, 공동현상 (공개 전재 확인)</td></tr></table></div></section><section class="source-section" data-page="281"><p>타 종목·연계: 건축 117회 및 건축용어 134회 관련. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→공식→형식비교→선정 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>공식</td><td>Ns=N√Q/H<sup>3/4</sup> 및 단위</td><td>필수 암기</td></tr><tr><td>그림</td><td>원심→사류→축류</td><td>필수 암기</td></tr><tr><td>원리</td><td>유량·양정·회전수와 BEP</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→공식→형식비교→선정</p></section></article><article id="q58" data-frequency="미확인" data-source-pages="282–283"><h2>Q58. 덕트 내 정압·동압·전압의 변화</h2><section class="source-section" data-page="282"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.407~407</p>
+<p>※ 제1편 CH05 Q27·39·40</p>
+<h3>1. 개요</h3>
+<p>저속 공기 유동에서 전압은 정압과 동압의 합이며, 마찰과 국부손실에 의해 흐름 방향으로 감소한다(중간에 팬이 없 는 조건).</p>
+<h3>2. 압력 관계</h3>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p282-132" width="302" height="45" loading="lazy" alt="수식" style="--crop-width:151.0px"><figcaption>수식</figcaption></figure>
+<figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p282-133" width="290" height="28" loading="lazy" alt="수식" style="--crop-width:145.0px"><figcaption>수식</figcaption></figure>
+<p>p=Pa, ρ=kg/m³, v=m/s, Δps=ps2-ps1, Δploss=pt1-pt2(양수).</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p282-130" width="942" height="56" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:470.7px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p282-131" width="944" height="148" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:471.3px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>전압(주황) 감소 / 동압(파랑) / 정압(청록)</p>
+<h3>3. 구간별 변화</h3>
+<div class="table-wrap"><table><tr><th scope="col">구간</th><th scope="col">동압</th><th scope="col">정압</th><th scope="col">전압</th></tr><tr><td>동일 단면 직관</td><td>일정</td><td>감소</td><td>감소</td></tr><tr><td>축소부</td><td>증가</td><td>감소</td><td>감소</td></tr><tr><td>좁은 직관</td><td>일정</td><td>감소</td><td>감소</td></tr><tr><td>확대부</td><td>감소</td><td>일부 회복 가능</td><td>감소</td></tr><tr><td>넓은 직관</td><td>일정</td><td>감소</td><td>감소</td></tr></table></div>
+<p>확대부에서 동압 감소량이 국부손실보다 클 때 정압이 증가한다. 급확대 등 손실이 크면 회복이 제한된다.</p>
+<h3>4. 설계</h3>
+<p>정압재취득 원리를 이용하되 변형부·분기부 손실계수를 반영하고 팬은 전체 경로 저항에 맞춰 선정한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>급확대에서 발생하는 비가역 손실을 고려한 실제 정압 회복량으로 분기 압력을 검토한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p>
+<p>타 종목·연계: 건축 117회 관련. 직접 공조 기출 미확인.</p></section><section class="source-section" data-page="283"><p>공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→관계식→구간별 그래프→설계 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>공식</td><td>pt=ps+pv, pv=ρv²/2</td><td>필수 암기</td></tr><tr><td>그림</td><td>축소·확대 시 3압력 변화</td><td>필수 암기</td></tr><tr><td>원리</td><td>정압재취득과 전압손실</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→관계식→구간별 그래프→설계</p></section></article><article id="q59" data-frequency="미확인" data-source-pages="284–284"><h2>Q59. 레지오넬라균(Legionella)과 예방</h2><section class="source-section" data-page="284"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.408~409</p>
+<p>※ 제1편 CH05 Q16·46, CH07 <mark>급탕</mark></p>
+<h3>1. 개요</h3>
+<p>레지오넬라는 물을 포함한 환경에서 증식하며 오염된 <mark>에어로졸</mark> 흡입 등을 통해 감염될 수 있다. 1976년 미국 필라델 피아 집단발생이 계기이다(교재의 1974년 표기 정정).</p>
+<h3>2. 증식조건 및 발생장소</h3>
+<p class="bullet">• 온수계통·냉각탑·저수조 등 <mark>정체수,</mark> <mark>생물막,</mark> 침전물, 적절한 온도 및 소독제 잔류량 부족.</p>
+<p class="bullet">• CDC는 <mark>25~45℃</mark>를 대표 증식 유리 범위로 본다. 저온에서도 존재할 수 있다.</p>
+<p class="bullet">• 냉각탑 비산수, 샤워·분무수 등 에어로졸 발생설비를 중점 관리한다.</p>
+<h3>3. 예방 및 관리</h3>
+<div class="table-wrap"><table><tr><th scope="col">대상</th><th scope="col">핵심 대책</th></tr><tr><td>급탕</td><td>정체·Dead leg 최소화, 저장/순환 온도 관리</td></tr><tr><td><mark>급수</mark></td><td>보온·외부 열취득 방지, 정기 유동·수질 확인</td></tr><tr><td>냉각탑</td><td>농축배수·청소·비산억제·전문 수처리</td></tr><tr><td>공통</td><td><mark>물관리계획,</mark> 온도·잔류소독제·pH 및 이탈 관리</td></tr></table></div>
+<p class="bullet">• 교재의 냉수 20℃ 이하·온수 50℃ 이상은 관리 예. CDC의 일반 권고는 냉수 25℃ 미만(20℃에서도 증식 가능), 온 수 저장 60℃ 초과, 순환 49℃ 초과 등을 포함한다. 화상방지·시설별 규정과 함께 적용한다.</p>
+<p class="bullet">• 고정 소독농도·시간이나 균 사멸시간을 모든 설비에 적용하지 않는다. 이탈 및 검출 시 전문기관의 관리절차에 따 른다.</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p>수계의 정체구간·온도·잔류소독제 분포를 지도화하여 관리한계 이탈 시 조치한다.</p>
+<h3>5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p>
+<p>타 종목·연계: 건축 117·122회 및 건축용어 136·128회 관련. 공조 직접 기출 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→증식조건→감염경로→설비별 대책 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>조건</td><td>25~45℃·정체수·생물막·에어로졸</td><td>필수 암기</td></tr><tr><td>대책</td><td>급탕/급수/냉각탑별 물관리계획</td><td>필수 암기</td></tr><tr><td>원리</td><td>온도관리·화상방지·수질 모니터링</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 정의→증식조건→감염경로→설비별 대책</p></section></article><article id="q60" data-frequency="미확인" data-source-pages="285–286"><h2>Q60. 완전공기조화방식(교재의 일체형 방식)</h2><section class="source-section" data-page="285"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.410~410</p>
+<p>※ 제1편 CH05 Q48·56</p>
+<h3>1. 개요</h3>
+<p>교재에서 말하는 완전공기조화방식은 냉동사이클과 급·배기, 여과, 온습도 제어 기능을 일체화한 공조유닛 방식이다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p285-134" width="983" height="55" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:491.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p285-135" width="846" height="59" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:423.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>냉·난방 <mark>전환</mark></p>
+<h3>2. 구성 및 원리</h3>
+<p>압축기·응축기·증발기·팽창장치·4방밸브·급배기팬·필터·댐퍼 및 필요한 가습/제습 장치.</p>
+<p class="bullet">• 냉방: 실내코일 증발기, 실외코일 응축기.</p>
+<p class="bullet">• 난방: 4방밸브로 냉매 흐름을 전환하여 실내코일 응축기 역할.</p>
+<h3>3. <mark>중앙식</mark> 대비 특징</h3>
+<div class="table-wrap"><table><tr><th scope="col">장점</th><th scope="col">단점 및 확인사항</th></tr><tr><td>수배관·별도 열원 설비 축소 가 능</td><td>용량·외기처리 능력 및 냉매 안전</td></tr><tr><td>장비 일체화, 설치공간·시공 감 소 가능</td><td>유지관리·소음·제상 및 부분부하</td></tr><tr><td>실별 또는 구역별 제어 가능</td><td>필요 가습·환기·청정성능 별도 확인</td></tr></table></div>
+<h3>4. 적용</h3>
+<p>중소규모 건물, 개별 운전 구역 등. 모든 제품이 별도 구성 없이 완전한 습도·환기제어를 제공하는 것은 아니다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>제품의 냉방능력뿐 아니라 외기 도입·제습·제상 중 성능을 각각 확인한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p>
+<p>타 종목·연계: 건축 121회 관련. 직접 공조 기출 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 정의→구성→전환→비교→적용 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림</td><td>일체형 공조기 및 냉난방 전환</td><td>필수 암기</td></tr></table></div></section><section class="source-section" data-page="286"><p>표 중앙식과 일체형 장단점 필수 암기</p>
+<p>원리 DX 냉난방 및 별도 외기·잠열 처리 원리 이해</p>
+<p>핵심 답안 흐름: 정의→구성→전환→비교→적용</p></section></article><article id="q61" data-frequency="미확인" data-source-pages="287–287"><h2>Q61. 교육시설의 공조계획</h2><section class="source-section" data-page="287"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.411~413</p>
+<p>※ 제1편 CH05 Q28·30·32·33·38</p>
+<h3>1. 개요</h3>
+<p>학교는 <mark>교실</mark>의 높은 재실밀도, 수업·휴식시간의 간헐부하, 방위별 부하 차이 및 학생의 실내공기질을 고려한다.</p>
+<h3>2. <mark>부하특성</mark></h3>
+<p class="bullet">• 창호 일사 및 관류·침기, 교실 인체 현열/잠열·CO₂, 조명·기기, 운동장 먼지.</p>
+<p class="bullet">• 등하교·수업·방학·특별활동, 급탕의 동시 사용 등 시간대별 수요.</p>
+<p class="bullet">• 교재 채광·환기용 개구부 비율은 해당 건축기준의 대상·예외·현행 조문 확인이 필요한 수치이다.</p>
+<h3>3. 공간별 공조</h3>
+<div class="table-wrap"><table><tr><th scope="col">구역</th><th scope="col">방식 및 고려사항</th></tr><tr><td>교실</td><td>개별 EHP/GHP 등 + <mark>외기</mark>처리<mark>/열회수,</mark> 외주부 대응, 여과·소음</td></tr><tr><td>교무<mark>·사무</mark></td><td>외주부 FCU·내주부 전공기 등, 최적기동정지</td></tr><tr><td><mark>강당·</mark>체육관</td><td>대공간 성층·변동재실, 저속치환 등</td></tr><tr><td>과학실·급식실</td><td>오염원 <mark>국소배기</mark> 및 보충공기, 실간 차압</td></tr></table></div>
+<h3>4. 에너지 및 IAQ</h3>
+<p>열회수·바이패스, 수업시간 스케줄, 공기질 계측 및 필요 외기량. 공기청정기는 외기 공급을 대체하지 않는다. 학교보 건 관련 현행 기준의 해당 항목을 확인한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>수업 중 CO 와 실측 외기량을 확인하고 빈 교실 운전은 스케줄로 최소화한다.</p>
+<p>2</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p>
+<p>타 종목·연계: 건축 126회 관련. 직접 공조 기출 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→부하→공간별 시스템→제어 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>목차</td><td>부하특성→교실/사무/강당/특수실</td><td>필수 암기</td></tr><tr><td>대책</td><td>외기·열회수·개별제어·국소배기</td><td>필수 암기</td></tr><tr><td>원리</td><td>재실 변동과 IAQ·에너지</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요→부하→공간별 시스템→제어</p></section></article><article id="q62" data-frequency="미확인" data-source-pages="288–288"><h2>Q62. 조리흄(Cooking Fumes)과 주방환기</h2><section class="source-section" data-page="288"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.414~414</p>
+<p>※ 제1편 CH05 Q31·38</p>
+<h3>1. 개요</h3>
+<p>조리흄은 고온 조리 중 발생하는 기름 미스트·미세<mark>입자</mark> 및 <mark>가스</mark>상 물질 등을 포함하며, 조리방식과 온도에 따라 배출 특성이 달라진다.</p>
+<h3>2. 주요 오염물질</h3>
+<p class="bullet">• 초미세입자(교재 약 100nm 예시), 기름입자, 연소가스 및 휘발성 유기화합물.</p>
+<p class="bullet">• PAHs, 포름알데히드, 아세트알데히드 등. 아크릴아마이드·헤테로고리 아민 등은 고온 조리에서 생성될 수 있으나 모든 성분이 동일하게 공기 중에 방출되는 것은 아니다.</p>
+<h3>3. 저감 방안</h3>
+<p class="bullet">• 발생원에 가까운 적정 크기의 <mark>후드,</mark> <mark>포집</mark>성능 및 배기풍량 확보.</p>
+<p class="bullet">• 그리스 필터, 청소 가능한 전용덕트, 압손·누기·역류 방지.</p>
+<p class="bullet">• 적정 <mark>보충공기</mark> 공급, 교차기류 최소화, 주방의 오염 확산 억제.</p>
+<p class="bullet">• 필요 시 풍량 가변제어, 급·배기 연동, 적합한 열회수 방식의 경제성 검토(오염·화재 위험 고려).</p>
+<h3>4. 주방 공기질과 안전</h3>
+<p><mark>후드</mark> <mark>포집</mark>시험, 필터·덕트 기름 퇴적 관리 및 화재안전. 순환형 후드는 가스 및 수분 제거에 한계가 있어 외기환기를 대신할 수 없다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>후드 풍량만 측정하지 않고 조리 시 포집성능과 보충공기 방향을 확인한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>126회</td><td>주거용 주방 배기설비 절약시스템 (연계)</td></tr></table></div>
+<p>타 종목·연계: 건축 126·132회 조리흄 관련. 공조 직접 동일 주제 기출 미확인. 공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→오염물질→발생원 제어→검증 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>키워드</td><td>조리흄→입자·가스→후드 포집</td><td>필수 암기</td></tr><tr><td>대책</td><td>전용배기·보충공기·역류방지</td><td>필수 암기</td></tr><tr><td>원리</td><td>교차기류·기름퇴적·화재</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요→오염물질→발생원 제어→검증</p></section></article><article id="q63" data-frequency="미확인" data-source-pages="289–291"><h2>Q63. 공기조화기 동파사고의 원인과 방지대책</h2><section class="source-section" data-page="289"><p class="frequency">기출 빈도: 미확인</p>
+<p>교재 p.415~416</p>
+<p>※ 제1편 CH05 Q52, CH09 자동<mark>제어</mark></p>
+<h3>1. 개요</h3>
+<p>공조기의 수<mark>코일</mark> 및 배관에 물이 남은 상태에서 온도가 빙점 이하로 내려가면 동결팽창으로 튜브·헤더·배관이 파손될 수 있다.</p>
+<h3>2. 발생원인</h3>
+<p class="bullet">• <mark>외기댐퍼</mark> 누설·과다 <mark>외기·혼합</mark>공기 불균일로 국부 저온 발생.</p>
+<p class="bullet">• 정전·펌프 정지·밸브 이상에 따른 <mark>순환</mark> 중단, <mark>예열</mark> 부족.</p>
+<p class="bullet">• 불완전 배수, 배관 저점 <mark>잔수,</mark> <mark>보온·</mark>열선 불량, 부동액 농도 부적정.</p>
+<h3>3. 예방대책</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">대책</th></tr><tr><td>기계</td><td>예열코일, 기밀댐퍼, 혼합기/가이드베인, 적정 순환</td></tr><tr><td>배관</td><td>저점 드레인·에어벤트, 보온·열선, 필요 시 부동액</td></tr><tr><td>점검</td><td>밸브·트랩·펌프·센서·댐퍼 기능 확인</td></tr><tr><td>제어</td><td>기동 전 열원 확보, 저온 감지, 경보·인터록</td></tr></table></div>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p289-136" width="983" height="159" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:491.0px"><figcaption>그림·도식 또는 복합표</figcaption></figure>
+<p>경보·열원 확보·외기 차단/팬 정지 (승인 시퀀스)</p>
+<h3>4. 자동제어 및 동절기 관리</h3>
+<p>교재 저온 감지 약 4℃는 설정 예시. 코일 면의 국부 저온을 감지할 수 있는 위치 및 센서 형식을 검토한다.</p>
+<p class="bullet">• 동파 위험 시 승인된 시퀀스에 따라 외기댐퍼 닫힘, 팬 정지, 난방열원·순환 확보 및 경보.</p>
+<p class="bullet">• 비가동 계통은 안전하게 격리한 뒤 완전 배수 가능 여부를 확인한다. 단순 밸브 개방만으로 배수가 보장되지 않는 다.</p>
+<p class="bullet">• 부동액 사용 시 설계 최저온도, 농도·재료 적합성, 점도 상승에 따른 펌프·코일 성능 보정.</p>
+<p class="bullet">• 화재안전 및 시설별 비상운전 우선순위와 동파방지 제어의 충돌을 검토한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>동절기 시운전에서 외기댐퍼 누설·저온센서·펌프 정지 및 경보 인터록을 모의 시험한다.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
+<p>직접 관련 공조 기출 미확인. 저빈출을 의미하지 않음.</p>
+<p>타 종목·연계: 건축 135·136회 관련. 직접 공조 기출 미확인.</p></section><section class="source-section" data-page="290"><p>공개 전재 확인 표시 외에는 교재 목록 요지이며 공식 원문·교시·문항번호 미확인.</p>
+<p>예상 출제 형태: 개요→원인→4대책→자동제어→점검 (개념·도시·비교, 공식/계산 해당 시).</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>원인</td><td>외기·순환·잔수·보온·제어</td><td>필수 암기</td></tr><tr><td>그림</td><td>외기댐퍼→혼합/예열→코일→저온검출</td><td>필수 암기</td></tr><tr><td>원리</td><td>국부 저온·순환 확보·기동/정지 인터록</td><td>원리 이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요→원인→4대책→자동제어→점검</p></section><section class="source-section" data-page="291"><p>https://www.cdc.gov/legionella/about/</p>
+<p>Codex/FAO - HACCP principles</p>
+<p>https://www.fao.org/4/y1390e/y1390e09.htm</p></section></article><footer><a href="index.html">전체 목차</a> · CH05 혼합형 변환판</footer></main><script>(()=>{const manifest={"p164-1":1,"p166-2":1,"p168-3":1,"p172-4":1,"p172-5":1,"p172-6":1,"p172-7":1,"p175-8":1,"p175-9":1,"p175-10":1,"p179-11":1,"p179-12":1,"p179-13":1,"p181-14":1,"p183-15":1,"p183-16":1,"p183-17":1,"p185-18":1,"p185-19":1,"p185-20":1,"p187-21":1,"p187-22":1,"p188-23":1,"p188-24":1,"p190-25":1,"p190-26":1,"p192-27":1,"p192-28":1,"p196-29":1,"p196-30":1,"p196-31":1,"p196-32":1,"p199-33":1,"p201-34":1,"p201-35":1,"p201-36":1,"p201-37":1,"p202-38":1,"p204-39":1,"p206-40":1,"p206-41":1,"p206-42":1,"p208-43":1,"p208-44":1,"p210-45":1,"p210-46":1,"p210-47":1,"p210-48":1,"p210-49":1,"p210-50":1,"p211-51":1,"p211-52":1,"p212-53":1,"p212-54":1,"p212-55":1,"p214-56":1,"p214-57":1,"p216-58":1,"p216-59":1,"p216-60":1,"p218-61":1,"p218-62":1,"p218-63":1,"p220-64":1,"p220-65":1,"p220-66":2,"p222-67":2,"p224-68":2,"p224-69":2,"p224-70":2,"p226-71":2,"p228-72":2,"p230-73":2,"p230-74":2,"p230-75":2,"p230-76":2,"p230-77":2,"p230-78":2,"p230-79":2,"p230-80":2,"p231-81":2,"p233-82":2,"p235-83":2,"p235-84":2,"p235-85":2,"p235-86":2,"p235-87":2,"p237-88":2,"p239-89":2,"p239-90":2,"p239-91":2,"p241-92":2,"p241-93":2,"p243-94":2,"p243-95":2,"p245-96":2,"p245-97":2,"p245-98":2,"p245-99":2,"p245-100":2,"p247-101":2,"p248-102":2,"p248-103":2,"p250-104":2,"p250-105":2,"p251-106":2,"p251-107":2,"p253-108":2,"p255-109":2,"p255-110":2,"p255-111":2,"p257-112":2,"p259-113":2,"p259-114":2,"p259-115":2,"p261-116":2,"p263-117":2,"p267-118":2,"p267-119":2,"p267-120":2,"p270-121":2,"p270-122":2,"p270-123":2,"p272-124":2,"p276-125":2,"p278-126":2,"p280-127":2,"p280-128":2,"p280-129":2,"p282-130":2,"p282-131":2,"p282-132":2,"p282-133":2,"p285-134":2,"p285-135":2,"p289-136":2},loads=new Map();function load(i){if(!loads.has(i))loads.set(i,new Promise((ok,no)=>{let s=document.createElement('script');s.src='ch05-assets-'+i+'.js';s.onload=ok;s.onerror=()=>no(Error('원본 이미지 로드 실패'));document.head.append(s)}));return loads.get(i)}async function image(im){if(im.dataset.loaded)return;im.dataset.loaded='1';try{const key=im.dataset.crop;await load(manifest[key]);im.src='data:image/webp;base64,'+window.HVAC_CROPS[key];}catch(e){im.alt='원본 이미지 로드 실패: 새로고침 후 다시 확인';im.dataset.loaded='error'}}const obs=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){obs.unobserve(e.target);image(e.target)}},{rootMargin:'700px'});document.querySelectorAll('img[data-crop]').forEach(e=>obs.observe(e));document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)d.querySelectorAll('img[data-crop]').forEach(image)}));})();</script><script src="study.js" defer></script></body></html>
