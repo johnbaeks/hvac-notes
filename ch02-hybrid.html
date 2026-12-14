@@ -132,8 +132,16 @@
 <p class="bullet">• 표면결로: 표면온도 Ts가 실내공기 노점 Tdp 이하에 도달(미만 시 응축).</p>
 <p class="bullet">• 내부결로: 벽체 각 층 수증기분압 pv가 해당 온도의 포화수증기압 <mark>pws</mark>보다 높을 때 발생.</p>
 <p class="bullet">• 정상 1차원 온도·수증기압 분포로 판정, 실제는 <mark>열교·</mark>침기·흡방습·비정상조건 고려.</p>
+<p><strong>표면결로 판정용 계산식: 정상 1차원 전열에서 벽체의 열유속과 실내측 표면온도를 구하는 식.</strong></p>
 <div class="equation original-math" data-source-crop="p53-28"><span class="math-text">\[q^{\prime\prime}=\frac{T_i-T_o}{R_{\mathrm{tot}}},\qquad T_s=T_i-q^{\prime\prime}R_{si}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p53-28" height="38" loading="lazy" style="--crop-width:229.7px" width="575"/><figcaption>수식</figcaption></figure></div>
-<p>Rtot·Rsi: m²·K/W, q'': W/m², T: ℃.</p>
+<p class="symbol">\(q^{\prime\prime}\) : 벽체의 단위면적당 열전달률(실내 → 실외 방향이 양수) [W/m²]</p>
+<p class="symbol">\(T_i\) : 실내 공기온도 [℃]</p>
+<p class="symbol">\(T_o\) : 실외 공기온도 [℃]</p>
+<p class="symbol">\(T_s\) : 벽체의 실내측 표면온도 [℃]</p>
+<p class="symbol">\(R_{\mathrm{tot}}\) : 벽체 각 층과 실내·실외측 표면 열저항을 합한 단위면적당 총 열저항 [m²·K/W]</p>
+<p class="symbol">\(R_{si}\) : 실내측 표면의 단위면적당 열저항 [m²·K/W]</p>
+<p class="symbol">\(T_{\mathrm{dp}}\) : 실내 공기의 노점온도 [℃]</p>
+<p><strong>판정:</strong> 계산한 \(T_s\)를 \(T_{\mathrm{dp}}\)와 비교. \(T_s=T_{\mathrm{dp}}\)이면 표면 포화, \(T_s&lt;T_{\mathrm{dp}}\)이면 표면결로 발생.</p>
 <h3>3. 원인 및 방지대책</h3>
 <div class="table-wrap"><table><tr><th scope="col">원인</th><th scope="col">대책</th></tr><tr><td>실내 과습·<mark>환기</mark> 부족</td><td>발생원 배기·<mark>제습·</mark>적정 환기</td></tr><tr><td>낮은 표면온도·난방 부족</td><td>단열보강·적정 난방·기류</td></tr><tr><td>열교·단열 누락·불연속</td><td>외단열·연속 단열·접합부 보강</td></tr><tr><td>수증기 침투·내부결로</td><td>온습도 조건별 방습층 배치 및 <mark>기밀</mark></td></tr><tr><td>창호·냉벽·지하공간</td><td>복층/Low-E·열교차단, 창하부 방열·제습</td></tr><tr><td>냉수관·덕트</td><td>충분한 보랭 두께, 외측 연속 방습층·행거 차단</td></tr></table></div>
 
