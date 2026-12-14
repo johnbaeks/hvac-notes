@@ -8,15 +8,20 @@
 <p class="bullet">• 압축기 → 응축기 → 팽창장치 → 증발기. 4방밸브로 압축기 토출·흡입의 연결 열교환기를 전환하여 냉난방을 전환함.</p>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">실내 열교환기</th><th scope="col">실외 열교환기</th></tr><tr><td>냉방</td><td>증발기(흡열)</td><td>응축기(방열)</td></tr><tr><td>난방</td><td>응축기(방열)</td><td>증발기(흡열)</td></tr></table></div>
 <h3>3. 성적계수(<mark>COP)</mark></h3>
+<p class="equation-label"><strong>히트펌프 냉매 단위질량 기준 에너지수지</strong></p>
 <div class="equation original-math" data-source-crop="p375-2"><span class="math-text">\[q_H=q_L+w\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p375-2" width="156" height="26" loading="lazy" alt="수식" style="--crop-width:77.7px"><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong>히트펌프의 냉방·난방 성적계수 관계</strong></p>
 <div class="equation original-math" data-source-crop="p375-3"><span class="math-text">\[COP_R=\frac{q_L}{w},\qquad COP_H=\frac{q_H}{w}=COP_R+1\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p375-3" width="467" height="38" loading="lazy" alt="수식" style="--crop-width:233.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(q_L\) : 냉매 단위질량당 증발기 흡열량 [kJ/kg]</p>
 <p class="symbol">\(q_H\) : 냉매 단위질량당 응축기 방열량 [kJ/kg]</p>
 <p class="symbol">\(w\) : 냉매 단위질량당 압축일 [kJ/kg]</p>
 <p class="symbol">\(COP_R\) : 냉방 성적계수 [무차원]</p>
 <p class="symbol">\(COP_H\) : 난방 성적계수 [무차원]</p><p>같은 정상상태 사이클·경계 조건에서 성립함. 열량률로 계산할 경우 세 항에 동일한 질량유량을 곱하고 모두 kW로 통일함.</p>
+<p class="equation-label"><strong>카르노 히트펌프 난방 성적계수</strong></p>
 <div class="equation original-math" data-source-crop="p375-4"><span class="math-text">\[COP_{H,\mathrm{Carnot}}=\frac{T_H}{T_H-T_L}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p375-4" width="254" height="45" loading="lazy" alt="수식" style="--crop-width:126.7px"><figcaption>수식</figcaption></figure></div>
-<p>TH, TL: 절대온도(K). 열원과 공급온도의 차가 작을수록 이상 COP 증가.</p>
+<p class="symbol">\(T_H,T_L\) : 고온·저온 열원의 절대온도 [K]</p>
+<p class="symbol">\(\mathrm{COP}_{H,\mathrm{Carnot}}\) : 카르노 난방 성적계수 [무차원]</p>
+<p>고온·저온 열원의 온도차가 작을수록 이상 난방 COP가 커짐.</p>
 <h3>4. 열원에 따른 분류</h3>
 <div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징</th></tr><tr><td class="marked"><mark>공기-공기</mark></td><td>직접팽창식, 설치 간편, 저외기 난방능력 감소·제상</td></tr><tr><td><mark>물-물</mark></td><td>수열원에서 열을 취해 냉온수 공급, 수질·동결 관리</td></tr><tr><td><mark>물-공기</mark></td><td>수열원 열교환 후 실내공기 직접 처리</td></tr></table></div></section><section class="source-section" data-page="376"><p><mark>지열 </mark>지중·지하수 열원, 안정적 온도, 천공비·열수지</p>
 <p><mark>태양열 </mark>집열 열원을 활용, 일사 변동 및 축열·보조열원 검토</p>
@@ -52,9 +57,18 @@
 <p class="bullet">• 단점: 천공·부지·초기비, 지질 불확실성, 열적 간섭·장기 지중온도 변화, 순환동력.</p>
 <h3>5. 설계 및 성능평가</h3>
 <p class="bullet">• 부하 산정 → 지질·열응답시험(<mark>TRT)</mark> 및 지하수 검토 → 지중열교환기 길이·<mark>간격</mark> → 히트펌프·순환계통 선정 → 연간 열수지·경제성 → 시공/성능평가.</p>
+<p class="equation-label"><strong>지중 순환 열매체의 열교환량률</strong></p>
 <div class="equation original-math" data-source-crop="p377-6"><span class="math-text">\[\dot Q=\dot m c_p|T_{\mathrm{in}}-T_{\mathrm{out}}|\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p377-6" width="249" height="40" loading="lazy" alt="수식" style="--crop-width:124.3px"><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong>순환펌프와 보조전력을 포함한 시스템 성적계수</strong></p>
 <div class="equation original-math" data-source-crop="p377-7"><span class="math-text">\[COP_{\mathrm{sys}}=\frac{\dot Q_{\mathrm{useful}}}{W_{HP}+W_{\mathrm{pump}}+W_{\mathrm{aux}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p377-7" width="320" height="57" loading="lazy" alt="수식" style="--crop-width:159.7px"><figcaption>수식</figcaption></figure></div>
-<p>m: kg/s, cp: kJ/(kg·K), Q 와 W: kW, 온도차: K.</p></section><section class="source-section" data-page="378"><p class="bullet">• EWT/LWT: 히트펌프 입구/출구 수온(열원·부하 측 명시). Desuperheater: 토출 과열가스 폐열을 이용한 급탕 예열.</p>
+<p class="symbol">\(\dot Q\) : 지중 계통 열량률의 크기 [kW]</p>
+<p class="symbol">\(\dot Q_{\mathrm{useful}}\) : 실제 유효 냉난방능력 [kW]</p>
+<p class="symbol">\(\dot m\) : 열매체 질량유량 [kg/s]</p>
+<p class="symbol">\(c_p\) : 열매체 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(T_{\mathrm{in}},T_{\mathrm{out}}\) : 열매체 입구·출구온도 [℃]</p>
+<p class="symbol">\(W_{HP},W_{\mathrm{pump}},W_{\mathrm{aux}}\) : 히트펌프 본체·펌프·기타 보조 전력 [kW]</p>
+<p class="symbol">\(\mathrm{COP}_{\mathrm{sys}}\) : 계통 전체 성적계수 [무차원]</p>
+</section><section class="source-section" data-page="378"><p class="bullet">• EWT/LWT: 히트펌프 입구/출구 수온(열원·부하 측 명시). Desuperheater: 토출 과열가스 폐열을 이용한 급탕 예열.</p>
 <p class="bullet">• 계측: 외기·실내 온습도, 냉온수·지중수 입출구온도, 유량, 전력, 가동시간. 정격 COP와 시스템 계절성능 구분. [B]</p>
 <h3>6. 기술사 차별점 포인트</h3>
 <p>지중에서 열을 지속적으로 취득하거나 방출하면 장기 지중온도가 변해 성능이 저하될 수 있으므로, 연간 열수지와 보어홀 간격을 함께 검토함.</p>
@@ -103,9 +117,19 @@
 <h3>2. 냉동사이클 구성 및 원리</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p381-9" width="942" height="215" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:470.3px"></figure>
 <div class="table-wrap"><table><tr><th scope="col">기기</th><th scope="col">기능</th></tr><tr><td>압축기</td><td>저압 증기→고압 과열증기, 축동력 공급</td></tr><tr><td>응축기</td><td>과열 제거→응축→과냉각(해당 시)</td></tr><tr><td>팽창장치</td><td>고압액 교축→저압 습증기, 등엔탈피 근사</td></tr><tr><td>증발기</td><td>저압 냉매 증발로 냉각대상의 열 흡수</td></tr></table></div>
+<p class="equation-label"><strong>압축냉동사이클의 냉동효과·압축일·응축 방열량</strong></p>
 <div class="equation original-math" data-source-crop="p381-10"><span class="math-text">\[q_L=h_2-h_1,\quad w=h_3-h_2,\quad q_H=h_3-h_4\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p381-10" width="561" height="29" loading="lazy" alt="수식" style="--crop-width:280.0px"><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong>등엔탈피 교축과 압축식 냉동기의 성적계수</strong></p>
 <div class="equation original-math" data-source-crop="p381-11"><span class="math-text">\[h_4=h_1,\qquad COP_R=\frac{h_2-h_1}{h_3-h_2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p381-11" width="316" height="49" loading="lazy" alt="수식" style="--crop-width:157.3px"><figcaption>수식</figcaption></figure></div>
-<p>교재 <mark>번호:</mark> 1 팽창후, 2 증발후(흡입), 3 압축후(토출), 4 응축/과냉후. h: kJ/kg, q,w: kJ/kg. 냉동능력은 냉매 질량 유량을 곱해 산정.</p>
+<p class="symbol">\(q_L\) : 냉매 단위질량당 증발기 흡열량 [kJ/kg]</p>
+<p class="symbol">\(q_H\) : 냉매 단위질량당 응축기 방열량 [kJ/kg]</p>
+<p class="symbol">\(w\) : 냉매 단위질량당 압축일 [kJ/kg]</p>
+<p class="symbol">\(h_1\) : 팽창 후 [kJ/kg]</p>
+<p class="symbol">\(h_2\) : 증발기 출구 [kJ/kg]</p>
+<p class="symbol">\(h_3\) : 압축기 토출 [kJ/kg]</p>
+<p class="symbol">\(h_4\) : 응축기 출구의 비엔탈피 [kJ/kg]</p>
+<p class="symbol">\(\mathrm{COP}_R\) : 냉동 성적계수 [무차원]</p>
+<p>냉동능력은 단위질량당 냉동효과에 냉매 질량유량을 곱해 산정.</p>
 <h3>3. 압축식 냉동기 종류</h3>
 <div class="table-wrap"><table><tr><th scope="col">형식</th><th scope="col">특징·적용</th></tr><tr><td><mark>왕복동</mark></td><td>용적형, 중소 용량·높은 압축비, 진동·맥동</td></tr><tr><td><mark>스크류</mark></td><td>용적형, 중대형·연속압축, 오일분리 및 부분부하 검토</td></tr><tr><td><mark>원심(</mark>터보)</td><td>속도형, 대용량·연속유동, 저부하 서징 관리</td></tr><tr><td><mark>스크롤·</mark>로터리</td><td>소형·중소형, 저소음·소형화, 운전범위 검토</td></tr></table></div>
 <p>교재 회전수·냉매 종류는 기종별 예시이며 선정 고정값이 아님.</p>
@@ -130,8 +154,16 @@
 <p class="bullet">• NH₃-H₂O: 암모니아 냉매·물 흡수제, 저온냉동 가능, 정류기 등 필요.</p>
 <div class="table-wrap"><table><tr><th scope="col"><mark>기기</mark></th><th scope="col">기능</th></tr><tr><td>증발기</td><td>저압 냉매 증발, 냉수로부터 흡열</td></tr><tr><td>흡수기</td><td>냉매 증기를 농용액에 흡수, 흡수열을 냉각수로 방출</td></tr><tr><td>재생기(발생기)</td><td>희용액 가열→냉매 증기 분리, 농용액 재생</td></tr><tr><td>응축기</td><td>냉매 증기 응축, 냉각수로 방열</td></tr><tr><td>용액펌프·열교환기</td><td>희용액 승압 및 농·희용액 열회수, 교축으로 압력 저감</td></tr></table></div>
 <p>LiBr 농용액=흡수제 농도 높음. NH₃ 시스템의 강·약용액은 냉매 농도 기준일 수 있어 명칭 주의.</p>
+<p class="equation-label"><strong>재생열과 용액펌프 동력을 포함한 흡수식 냉동기 성적계수</strong></p>
 <div class="equation original-math" data-source-crop="p383-14"><span class="math-text">\[COP_{\mathrm{abs}}=\frac{Q_e}{Q_g+W_p}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p383-14" width="209" height="52" loading="lazy" alt="수식" style="--crop-width:104.0px"><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong>흡수식 냉동기의 전체 에너지수지</strong></p>
 <div class="equation original-math" data-source-crop="p383-15"><span class="math-text">\[Q_g+Q_e+W_p=Q_c+Q_a\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p383-15" width="317" height="32" loading="lazy" alt="수식" style="--crop-width:158.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\mathrm{COP}_{\mathrm{abs}}\) : 열과 펌프 입력을 합산한 흡수식 성적계수 [무차원]</p>
+<p class="symbol">\(Q_e\) : 증발기 흡열량률 [kW]</p>
+<p class="symbol">\(Q_g\) : 재생기 투입열량률 [kW]</p>
+<p class="symbol">\(W_p\) : 용액펌프 입력동력 [kW]</p>
+<p class="symbol">\(Q_c\) : 응축기 방열량률 [kW]</p>
+<p class="symbol">\(Q_a\) : 흡수기 방열량률 [kW]</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p383-13" width="1022" height="196" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.8px"></figure></section><section class="source-section" data-page="384"><p class="symbol">\(Q_e\) : 증발기 냉동능력 [kW]</p>
 <p class="symbol">\(Q_g\) : 재생기 공급 열량률 [kW]</p>
 <p class="symbol">\(W_p\) : 용액펌프 입력동력 [kW]</p>
@@ -176,8 +208,14 @@
 <p class="bullet">• 축열조 우선(Storage Priority): 축열조를 우선 사용하고 잔여부하 냉동기 처리.</p>
 <h3>3. 수축열과 빙축열</h3>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">수축열(현열)</th><th scope="col">빙축열(잠열)</th></tr><tr><td>저장원리</td><td>물의 온도차</td><td>물의 상변화 잠열</td></tr><tr><td>축열밀도</td><td>낮음, 대형 탱크</td><td>높음, 상대적으로 소형</td></tr><tr><td>냉동기</td><td>일반 냉수온도, 효율 유리</td><td>저온 브라인<mark>·제빙,</mark> COP 저하</td></tr><tr><td>유의</td><td>온도성층·혼합 방지</td><td>결빙팽창·얼음두께 ·열저항</td></tr></table></div>
+<p class="equation-label"><strong>현열 축열량과 융해잠열 축열량</strong></p>
 <div class="equation original-math" data-source-crop="p386-17"><span class="math-text">\[Q_s=mc_p\Delta T,\qquad Q_l=mL_f\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p386-17" width="344" height="32" loading="lazy" alt="수식" style="--crop-width:171.3px"><figcaption>수식</figcaption></figure></div>
-<p>m: kg, cp 4.186 kJ/(kg·K), Lf 334 kJ/kg Q: kJ. 1 kWh=3600 kJ. 실제 유효용량은 손실·사용 가능 온도차 반영.</p>
+<p class="symbol">\(Q_s,Q_l\) : 현열·잠열 축열량 [kJ]</p>
+<p class="symbol">\(m\) : 축열재 질량 [kg]</p>
+<p class="symbol">\(c_p\) : 축열재 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(\Delta T\) : 축열재 온도차 [K]</p>
+<p class="symbol">\(L_f\) : 축열재의 비융해잠열 [kJ/kg]</p>
+<p>물의 정압비열은 약 4.186 kJ/(kg·K), 얼음의 비융해잠열은 약 334 kJ/kg. 1 kWh = 3,600 kJ. 실제 유효용량은 손실과 사용 가능 온도차를 반영.</p>
 <h3>4. 빙축열 종류</h3>
 <p>관외착빙 관내착빙 완전동결</p></section><section class="source-section" data-page="387"><figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p387-18" width="1422" height="212" loading="lazy" alt="얼음: 코일 외부 얼음: 코일 내부 얼음: 코일 외부" style="--crop-width:474px"></figure>
 
@@ -207,9 +245,18 @@
 <h3>1. 개요</h3>
 <p>성적계수(COP)는 투입 에너지 대비 유효 냉방·난방 열량의 비로 냉동기와 히트펌프의 성능을 평가하는 무차원 지 표임.</p>
 <h3>2. 정의 및 수식</h3>
+<p class="equation-label"><strong>냉동기와 히트펌프 성적계수의 관계</strong></p>
 <div class="equation original-math" data-source-crop="p389-20"><span class="math-text">\[COP_R=\frac{Q_e}{W},\qquad COP_H=\frac{Q_c}{W}=COP_R+1\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p389-20" width="497" height="45" loading="lazy" alt="수식" style="--crop-width:248.3px"><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong>역카르노 냉동기의 최대 이론 성적계수</strong></p>
 <div class="equation original-math" data-source-crop="p389-21"><span class="math-text">\[COP_{R,\mathrm{Carnot}}=\frac{T_e}{T_c-T_e}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p389-21" width="251" height="46" loading="lazy" alt="수식" style="--crop-width:125.3px"><figcaption>수식</figcaption></figure></div>
-<p>Qe,Qc,W: 동일 단위(kW 등), Te,Tc: 저·고온 열원 절대온도(K). Carnot식은 이상 열원 온도 기준.</p>
+<p class="symbol">\(\mathrm{COP}_R,COP_H\) : 냉동·난방 성적계수 [무차원]</p>
+<p class="symbol">\(\mathrm{COP}_{R,\mathrm{Carnot}}\) : 역카르노 냉동 성적계수 [무차원]</p>
+<p class="symbol">\(Q_e\) : 증발기 흡열량률 [kW]</p>
+<p class="symbol">\(Q_c\) : 응축기 방열량률 [kW]</p>
+<p class="symbol">\(W\) : 구동 입력동력 [kW]</p>
+<p class="symbol">\(T_e\) : 이상 사이클의 저온 [K]</p>
+<p class="symbol">\(T_c\) : 고온 열원 절대온도 [K]</p>
+<p>카르노식은 이상 열원 온도 기준.</p>
 <h3>3. COP 향상방안</h3>
 <p class="bullet">• 증발온도↑, 응축온도↓ → 압축비 및 압축일↓.</p>
 <p class="bullet">• 냉각수/공기 온도·유량 최적화, 응축기 <mark>오염</mark> 및 불응축가스 제거.</p>
@@ -220,8 +267,14 @@
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">증발온도/압력 상승</th><th scope="col">하강</th></tr><tr><td>단위질량 압축일</td><td>일반적으로 감소</td><td>증가</td></tr><tr><td>단위질량 냉동효과</td><td>일반적으로 증가</td><td>감소</td></tr><tr><td>COP</td><td>증가 경향</td><td>감소 경향</td></tr><tr><td>흡입 비체적</td><td>감소</td><td>증가</td></tr></table></div>
 <p>고정 배제용적에서는 질량유량이 증가할 수 있으나, 일정 냉동능력 기준 필요 질량유량은 감소할 수 있음.</p>
 <h3>5. 실측 성능지표</h3>
+<p class="equation-label"><strong>보조동력을 포함한 냉동시스템 성적계수</strong></p>
 <div class="equation original-math" data-source-crop="p389-22"><span class="math-text">\[COP_{\mathrm{sys}}=\frac{\rho\dot V c_p\Delta T}{W_{\mathrm{total}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p389-22" width="200" height="56" loading="lazy" alt="수식" style="--crop-width:99.7px"><figcaption>수식</figcaption></figure></div>
-<p>ρ: kg/m³, V: m³/s, cp: kJ/(kg·K), Wtotal: kW. 냉동기 단품과 펌프·냉각탑 포함 시스템 경계 구분. <mark>EER(</mark>Btu/Wh)=3.412 COP, kW/US<mark>RT</mark>=3.51685/COP.</p>
+<p class="symbol">\(\rho\dot V\) : 2차 유체의 밀도×체적유량(질량유량) [kg/s]</p>
+<p class="symbol">\(c_p\) : 2차 유체 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(\Delta T\) : 부하측 유체의 입출구 온도차 크기 [K]</p>
+<p class="symbol">\(W_{\mathrm{total}}\) : 냉동기·보조기기 총 입력전력 [kW]</p>
+<p class="symbol">\(\mathrm{COP}_{\mathrm{sys}}\) : 계통 전체 성적계수 [무차원]</p>
+<p>냉동기 단품과 펌프·냉각탑까지 포함한 시스템 경계를 구분. EER(Btu/Wh) = 3.412 COP, kW/USRT = 3.51685/COP.</p>
 <h3>6. 기술사 차별점 포인트</h3>
 <p>냉수·냉각수 펌프와 냉각탑 동력을 포함한 시스템 kW/RT를 모니터링하여 열원 전체를 최적화함.</p></section><section class="source-section" data-page="390"><h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차; 조사 범위 기준)</p>
@@ -278,10 +331,24 @@
 <p>b→4 과냉각 포화액→25℃ 과냉액</p>
 <p>4→1 팽창 등엔탈피 교축, 고압액→저압 습증기</p>
 <h3>4. 열량 및 성적계수</h3>
+<p class="equation-label"><strong>표준 냉동사이클의 단위 질량당 열량과 압축일</strong></p>
 <div class="equation original-math" data-source-crop="p394-25"><span class="math-text">\[q_e=h_2-h_1,\quad w=h_3-h_2,\quad q_c=h_3-h_4\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p394-25" width="557" height="29" loading="lazy" alt="수식" style="--crop-width:278.3px"><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong>등엔탈피 교축 조건 및 냉동 성적계수</strong></p>
 <div class="equation original-math" data-source-crop="p394-26"><span class="math-text">\[h_4=h_1,\qquad COP_R=\frac{q_e}{w}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p394-26" width="298" height="38" loading="lazy" alt="수식" style="--crop-width:148.3px"><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong>냉매 질량유량에 따른 냉동능력과 압축동력</strong></p>
 <div class="equation original-math" data-source-crop="p394-27"><span class="math-text">\[\dot Q_e=\dot m q_e,\qquad W=\dot m w\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p394-27" width="284" height="38" loading="lazy" alt="수식" style="--crop-width:141.3px"><figcaption>수식</figcaption></figure></div>
-<p>h·q·w: kJ/kg, m: kg/s, Q·W: kW.</p>
+<p class="symbol">\(q_e\) : 단위질량당 증발기 흡열량 [kJ/kg]</p>
+<p class="symbol">\(q_c\) : 응축기 방열량 [kJ/kg]</p>
+<p class="symbol">\(w\) : 단위질량당 압축일 [kJ/kg]</p>
+<p class="symbol">\(h_1\) : 교축 후 [kJ/kg]</p>
+<p class="symbol">\(h_2\) : 증발기 출구 [kJ/kg]</p>
+<p class="symbol">\(h_3\) : 압축기 토출 [kJ/kg]</p>
+<p class="symbol">\(h_4\) : 응축기 출구 비엔탈피 [kJ/kg]</p>
+<p class="symbol">\(\mathrm{COP}_R\) : 냉동 성적계수 [무차원]</p>
+<p class="symbol">\(\dot m\) : 냉매 질량유량 [kg/s]</p>
+<p class="symbol">\(\dot Q_e\) : 냉동능력 [kW]</p>
+<p class="symbol">\(W\) : 압축동력 [kW]</p>
+
 <h3>5. 몰리에르 선도 6<mark>요소</mark></h3>
 <p>등압선(p), 등엔탈피선(h), 등온선(T), 등비체적선(v), 등엔트로피선(s), 등건도선(x). P-h 선도는 압력이 세로(주로 로그), 엔탈피가 가로.</p>
 <p class="bullet">• Carnot: 가역 등온·등엔트로피 과정. 표준 증기압축은 팽창장치 교축으로 비가역 손실 존재.</p>
@@ -310,9 +377,18 @@
 <p class="bullet">• <mark>증기</mark>공간: 증발부→응축부 증기 이동. 증발부·단열부·응축부로 구분.</p>
 <h3>3. 작동원리</h3>
 <p>① 증발부 가열 → ② 작동액 증발 → ③ 압력차로 증기 이동 → ④ 응축부에서 방열·응축 → ⑤ Wick 모세관력으로 액체 <mark>복귀.</mark></p>
+<p class="equation-label"><strong>상변화로 전달되는 히트파이프 열량률</strong></p>
 <div class="equation original-math" data-source-crop="p396-29"><span class="math-text">\[\dot Q\simeq\dot m h_{fg}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p396-29" width="123" height="41" loading="lazy" alt="수식" style="--crop-width:61.0px"><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong>윅의 유효공극 반경에 따른 모세관 압력차</strong></p>
 <div class="equation original-math" data-source-crop="p396-30"><span class="math-text">\[\Delta p_{\mathrm{cap}}\simeq\frac{2\sigma\cos\theta}{r_{\mathrm{eff}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p396-30" width="184" height="41" loading="lazy" alt="수식" style="--crop-width:91.7px"><figcaption>수식</figcaption></figure></div>
-<p>Q: kW, m: kg/s, hfg: kJ/kg, σ: N/m, θ: 접촉각, reff: 유효공극반경(m), Δpcap: Pa. 모세관 압력은 액체·증 기 유동저항 및 중력수두를 극복해야 함.</p>
+<p class="symbol">\(\dot Q\) : 상변화에 의한 열량률 [kW]</p>
+<p class="symbol">\(\dot m\) : 작동유체의 순환 질량유량 [kg/s]</p>
+<p class="symbol">\(h_{fg}\) : 작동유체의 비증발잠열 [kJ/kg]</p>
+<p class="symbol">\(\Delta p_{\mathrm{cap}}\) : 모세관 압력차 [Pa]</p>
+<p class="symbol">\(\sigma\) : 표면장력 [N/m]</p>
+<p class="symbol">\(\theta\) : 액체와 윅의 접촉각 [°]</p>
+<p class="symbol">\(r_{\mathrm{eff}}\) : 윅의 유효공극반경 [m]</p>
+<p>모세관 압력은 액체·증기 유동저항과 중력수두를 극복해야 함.</p>
 <h3>4. 장단점</h3>
 <p class="bullet">• 장점: 별도 구동동력 없이 높은 유효 열전달, 소형·경량, 작동부품 적음, 열수송 가능.</p>
 <p class="bullet">• 단점: Wick·충전량·설치 방향·온도범위 의존, 모세관·음속·비등·동반 한계, 동결·재질부식 고려.</p>
