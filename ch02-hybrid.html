@@ -285,15 +285,15 @@
 <p class="bullet">• 입력 6요소: 기온·평균복사온도·습도·기류·착의량·활동량.</p>
 <div class="table-wrap"><table><tr><th scope="col">PMV</th><th scope="col">-3</th><th scope="col">-2</th><th scope="col">-1</th><th scope="col">0</th><th scope="col">+1</th><th scope="col">+2</th><th scope="col">+3</th></tr><tr><td>온열감</td><td>춥다</td><td>서늘</td><td>약간 서늘</td><td>중립</td><td>약간 따뜻</td><td>따뜻</td><td>덥다</td></tr></table></div>
 
-<p class="equation-label"><strong><mark class="formula-memory-label">예상 평균 온열감(PMV) 산정식</mark></strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p59-50"><span class="math-text">\[\mathrm{PMV}=(0.303e^{-0.036M}+0.028)L\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p59-50" height="40" loading="lazy" style="--crop-width:216.7px" width="543"/><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong><mark class="formula-memory-label"><span class="recall-gap" style="text-decoration:underline;text-decoration-color:#ed2439;text-decoration-thickness:2px;text-underline-offset:.18em">예상 평균 온열감(PMV) 산정식</span></mark></strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p59-50" style="border-bottom:2px solid #ed2439"><span class="math-text">\[\mathrm{PMV}=(0.303e^{-0.036M}+0.028)L\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p59-50" height="40" loading="lazy" style="--crop-width:216.7px" width="543"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{PMV}\) : 예상 평균 온열감 지수 [무차원]</p>
 <p class="symbol">\(M\) : 단위 체표면적당 대사율 [W/m²]</p>
 <p class="symbol">\(L\) : 인체 열부하(대사·외부일과 열손실의 불균형) [W/m²]</p>
 
 <h3>3. PPD</h3>
-<p class="equation-label"><strong><mark class="formula-memory-label">PMV로 구하는 예상 불만족률(PPD)</mark></strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p59-51"><span class="math-text">\[\mathrm{PPD}=100-95e^{-(0.03353\mathrm{PMV}^4+0.2179\mathrm{PMV}^2)}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p59-51" height="40" loading="lazy" style="--crop-width:270.7px" width="677"/><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong><mark class="formula-memory-label"><span class="recall-gap" style="text-decoration:underline;text-decoration-color:#ed2439;text-decoration-thickness:2px;text-underline-offset:.18em">PMV로 구하는 예상 불만족률(PPD)</span></mark></strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p59-51" style="border-bottom:2px solid #ed2439"><span class="math-text">\[\mathrm{PPD}=100-95e^{-(0.03353\mathrm{PMV}^4+0.2179\mathrm{PMV}^2)}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p59-51" height="40" loading="lazy" style="--crop-width:270.7px" width="677"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{PPD}\) : 예상 불만족률 [%]</p>
 
 <figure class="study-figure original-block figure"><img alt="원본 그림·도식 또는 복합표 · PPD(%)100 · 50 · 10 · 0 -3 -2 -1 0 1 2 3 PMV" class="original-figure" data-crop="diagram2-p59-48" height="396" loading="lazy" style="--crop-width:418px" width="1254"/></figure>
@@ -305,7 +305,7 @@
 <h3>4. 산정 및 적용</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> PMV는 평균 온열감, PPD는 불만족 비율이라고 구분하고, 평균이 중립이어도 모두가 만족하는 건 아니라는 점을 쓴다.</p>
 <ol class="pmv-flow" aria-label="PMV·PPD 산정 및 적용 절차"><li><span class="pmv-box"><span>환경 4요소 <mark>계측</mark></span><small>기온·습도·풍속·평균복사온도</small></span></li><li><span class="pmv-arrow" aria-hidden="true"></span><span class="pmv-box">개인 2요소 설정<small>착의량(clo)·활동량(met)</small></span></li><li><span class="pmv-arrow" aria-hidden="true"></span><span class="pmv-box">PMV 계산</span></li><li><span class="pmv-arrow" aria-hidden="true"></span><span class="pmv-box">PPD 산정</span></li><li><span class="pmv-arrow" aria-hidden="true"></span><span class="pmv-box">환경 제어</span></li><li><span class="pmv-arrow" aria-hidden="true"></span><span class="pmv-box">재평가</span></li></ol>
-<p>복사 비대칭·국부 Draft·수직 온도차·바닥온도 등의 국부 불쾌감은 별도 평가함.</p>
+<p><span class="recall-gap" style="text-decoration:underline;text-decoration-color:#ed2439;text-decoration-thickness:2px;text-underline-offset:.18em">복사 비대칭·국부 Draft·수직 온도차·바닥온도 등의 국부 불쾌감</span>은 별도 평가함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>PMV/PPD의 평균 만족도와 국부 Draft·복사 비대칭을 함께 확인하여 쾌적도 기반 공조제어를 수행함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
