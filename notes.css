@@ -13,3 +13,9 @@
 .table-wrap caption{caption-side:top;text-align:left;padding:.2rem .2rem .45rem;font-weight:700;color:var(--ink)}
 .iaq-limit-table th:first-child,.iaq-limit-table td:first-child{min-width:8rem}
 .iaq-limit-table td:not(:first-child){white-space:nowrap;text-align:center;font-variant-numeric:tabular-nums}
+
+/* Formula memorization: labels remain visible with either rendered math or a source image. */
+article .equation.formula-memory{background:#fff6c9;color:#332900;border-radius:6px;max-width:100%;overflow-x:auto}
+article mark.formula-memory-label{background:#fff0a7;color:#332900;border-radius:3px;padding:0 .2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+html[data-theme=dark] article .equation.formula-memory{background:#e6dba2;color:#28220f}
+html[data-theme=dark] article mark.formula-memory-label{background:#f4df85;color:#28220f}
