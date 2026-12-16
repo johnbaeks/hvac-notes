@@ -17,7 +17,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p402-4" width="1503" height="363" loading="lazy" alt="외기냉방 제어 기준 비교 — h: 엔탈피, DB: 건구온도, DP: 노점온도, x: 습도비" style="--crop-width:500.7px"><figcaption>외기냉방 제어 기준 비교 — h: 엔탈피, DB: 건구온도, DP: 노점온도, x: 습도비</figcaption></figure>
 
 
-<p class="equation-label"><strong><mark class="formula-memory-label">환류와 외기 엔탈피차로 구하는 공기측 외기냉방 잠재능력</mark></strong></p>
+<p class="equation-label"><strong>환류와 외기 엔탈피차로 구하는 공기측 외기냉방 잠재능력</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p402-6"><span class="math-text">\[q_{\mathrm{free}}=\dot m_{da}(h_{RA}-h_{OA})\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p402-6" width="282" height="33" loading="lazy" alt="수식" style="--crop-width:141.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(q_{\mathrm{free}}\) : 환류공기 대신 외기를 이용할 때의 냉방 잠재량률 [kW]</p>
 <p class="symbol">\(\dot m_{da}\) : 비교하는 건공기 질량유량 [kgDA/s]</p>
@@ -52,7 +52,7 @@
 
 <p class="bullet">• 외기→필터→<mark>열회수(</mark>필요 시)→냉각감습/제습→필요 시 재열→실내.</p>
 <p class="bullet">• 실내 <mark>단말</mark>은 주로 재순환 공기 현열을 처리. DOAS가 충분히 건조한 급기를 공급하면 실내 발생 잠열도 처리 가능.</p>
-<p class="equation-label"><strong><mark class="formula-memory-label">실내와 급기 습도비 차에 따른 외기전담시스템 잠열 처리량</mark></strong></p>
+<p class="equation-label"><strong>실내와 급기 습도비 차에 따른 외기전담시스템 잠열 처리량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p404-8"><span class="math-text">\[\dot Q_L=\dot m_{da}h_{fg}(x_r-x_s)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p404-8" width="258" height="40" loading="lazy" alt="수식" style="--crop-width:128.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\dot Q_L\) : 외기전담시스템 잠열 처리량률 [kW]</p>
 <p class="symbol">\(\dot m_{da}\) : 급기의 건공기 질량유량 [kgDA/s]</p>
@@ -85,9 +85,9 @@
 <p class="bullet">• 제어목적: 설정값 일정 유지(정치제어), 설정값 변화에 추종(추치제어).</p>
 <h3>3. 제어동작</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 센서 → 제어기 → 조작기 → 설비의 흐름을 그리고, 예를 들어 온도 편차가 댐퍼나 밸브에 전달되는 과정을 쓴다.</p>
-<p class="equation-label"><strong><mark class="formula-memory-label">설정값과 측정값 사이의 제어 편차</mark></strong></p>
+<p class="equation-label"><strong>설정값과 측정값 사이의 제어 편차</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p406-10"><span class="math-text">\[e(t)=r(t)-y(t)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p406-10" width="206" height="29" loading="lazy" alt="수식" style="--crop-width:102.3px"><figcaption>수식</figcaption></figure></div>
-<p class="equation-label"><strong><mark class="formula-memory-label">비례·적분·미분(PID) 제어 출력</mark></strong></p>
+<p class="equation-label"><strong>비례·적분·미분(PID) 제어 출력</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p406-11"><span class="math-text">\[u(t)=K_Pe(t)+K_I\int_0^t e(\xi)\,d\xi+K_D\frac{de(t)}{dt}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p406-11" width="449" height="54" loading="lazy" alt="수식" style="--crop-width:224.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(e(t)\) : 설정값에서 측정값을 뺀 편차 [입력 신호 단위]</p>
 <p class="symbol">\(r(t)\) : 설정값 [입력 신호 단위]</p>
@@ -132,7 +132,7 @@
 <p class="bullet">• 교재 개방회로: 급기 정압으로 급·환기팬 동시 제어. 폐쇄회로: 급기 정압 제어와 급·환기 FMS 풍량 차 제어를 결 합. 외기덕트 FMS로 <mark>최소외기</mark>량을 별도 유지.</p>
 <p class="bullet">• 교재: 저부하 운전에서 풍량의 약 60~80% 등의 예시는 일반 고정 운전값이 아님. 시스템별 최소 풍량·팬 안정영 역 검토.</p>
 <h3>4. 에너지절감 원리</h3>
-<p class="equation-label"><strong><mark class="formula-memory-label">VAV의 현열 처리량과 송풍기 동력</mark></strong></p>
+<p class="equation-label"><strong>VAV의 현열 처리량과 송풍기 동력</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p409-14"><span class="math-text">\[\dot Q_s=\rho c_p\dot V(t_r-t_s),\qquad P_f\simeq\frac{\dot V\Delta p}{\eta}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p409-14" width="362" height="51" loading="lazy" alt="수식" style="--crop-width:180.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\dot Q_s\) : 급기로 처리하는 현열부하 [kW]</p>
 <p class="symbol">\(\rho\) : 공기 밀도 [kg/m³]</p>
@@ -143,7 +143,7 @@
 <p class="symbol">\(\Delta p\) : 송풍기 압력 상승량 [Pa]</p>
 <p class="symbol">\(\eta\) : 팬 효율 [무차원]</p>
 
-<p class="equation-label"><strong><mark class="formula-memory-label">동일 송풍기의 회전수 상사법칙</mark></strong></p>
+<p class="equation-label"><strong>동일 송풍기의 회전수 상사법칙</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p409-15"><span class="math-text">\[\dot V\propto N,\quad\Delta p\propto N^2,\quad P\propto N^3\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p409-15" width="329" height="37" loading="lazy" alt="수식" style="--crop-width:164.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\dot V\) : 체적유량 [m³/s]</p>
 <p class="symbol">\(N\) : 회전수 [rpm]</p>
@@ -203,7 +203,7 @@
 <p>계측 결과 및 설정값 기록</p>
 <div class="table-wrap"><table><tr><th scope="col">단계</th><th scope="col">공기계통</th><th scope="col">물계통</th></tr><tr><td>사전 검토</td><td>도면·팬·덕트·누기·필터·댐퍼·측정구</td><td>배관 세척·공기빼기·스트레이너·밸브·펌프 회전</td></tr><tr><td>시험</td><td>총풍량·정압·회전수·전류, 말단풍량</td><td>총유량·양정·전류·온도·차압, 분기유량</td></tr><tr><td>조정·균형</td><td>분기/말단 <mark>비례균형,</mark> 팬 회전수 조정</td><td>밸런싱밸브·차압제어·펌프 속도 조정</td></tr><tr><td>최종</td><td>재측정·운전점·오차 확인</td><td>유량·차압·열량 확인, 설정값 기록</td></tr></table></div>
 <p class="bullet">• 비례균형: 각 분기 측정유량/설계유량의 비율을 이용하여 상대적으로 균형 조정 후 총량을 맞춤. 임계 분기 과도 조임 방지.</p>
-<p class="equation-label"><strong><mark class="formula-memory-label">TAB 측정유량의 설계 대비 비율과 오차율</mark></strong></p>
+<p class="equation-label"><strong>TAB 측정유량의 설계 대비 비율과 오차율</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p413-17"><span class="math-text">\[R_i=\frac{Q_{i,\mathrm{meas}}}{Q_{i,\mathrm{design}}},\qquad E_i=\frac{Q_{i,\mathrm{meas}}-Q_{i,\mathrm{design}}}{Q_{i,\mathrm{design}}}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p413-17" width="471" height="52" loading="lazy" alt="수식" style="--crop-width:235.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(R_i\) : i번 측정유량을 설계유량으로 나눈 비 [무차원]</p>
 <p class="symbol">\(E_i\) : i번 설계 대비 유량 오차율 [%]</p>
@@ -236,7 +236,7 @@
 <div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리·특징</th></tr><tr><td>차압식</td><td>오리피스·노즐·Venturi에서 차압 측정. 구조 단순, 압력손실 및 직관부 필요</td></tr><tr><td>용적식</td><td>정해진 용적의 반복 통과 횟수. 점성액·소유량 정밀, 이물·마모 관리</td></tr><tr><td>면적식</td><td>테이퍼관 내 Float의 부력·중력·항력 평형으로 유량 표시. 수직설치·밀도 보정</td></tr><tr><td>전자식</td><td>도전성 액체의 Faraday 유도기전력. 압력손실 적고 유동 방해 없음, 접지·전도도·만 관 필요</td></tr><tr><td>와류식</td><td>Bluff body 후단 Kármán vortex의 주파수. 증기·액체·기체, 저유속·진동·직관 검토</td></tr></table></div>
 <p class="bullet">• 실무 추가: 초음파(전파시간차·Doppler), 터빈(회전속도), Coriolis(질량유량 직접). 교재의 기본 5종과 구분.</p>
 <h3>3. 대표 공식</h3>
-<p class="equation-label"><strong><mark class="formula-memory-label">차압식 유량계의 비압축성 유량 산정</mark></strong></p>
+<p class="equation-label"><strong>차압식 유량계의 비압축성 유량 산정</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p415-21"><span class="math-text">\[Q=C_dA_2\sqrt{\frac{2\Delta p}{\rho(1-\beta^4)}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p415-21" width="234" height="57" loading="lazy" alt="수식" style="--crop-width:116.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 체적유량 [m³/s]</p>
 <p class="symbol">\(C_d\) : 유량계수 [무차원]</p>
@@ -244,7 +244,7 @@
 <p class="symbol">\(\Delta p\) : 상류와 축소부 사이의 차압 [Pa]</p>
 <p class="symbol">\(\rho\) : 측정 유체의 밀도 [kg/m³]</p>
 <p class="symbol">\(\beta\) : 축소부 내경/상류 관 내경 [무차원]</p>
-<p class="equation-label"><strong><mark class="formula-memory-label">전자유량계 유도전압·와류주파수·연속식</mark></strong></p>
+<p class="equation-label"><strong>전자유량계 유도전압·와류주파수·연속식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p415-22"><span class="math-text">\[E=B\ell V,\quad f=St\frac{V}{d},\quad Q=AV\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p415-22" width="386" height="40" loading="lazy" alt="수식" style="--crop-width:192.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(E\) : 전자유량계의 유도전압 [V]</p>
 <p class="symbol">\(B\) : 자속밀도 [T]</p>
@@ -283,7 +283,7 @@
 <p>3% 이하 VAV, 주방·정화조·화장실 배기</p>
 <p>1% 이하 수술실·청정실 등 특수용도</p>
 <h3>4. 허용누기량 산정</h3>
-<p class="equation-label"><strong><mark class="formula-memory-label">계통의 허용 누기율을 시험구간의 허용 누기량으로 환산</mark></strong></p>
+<p class="equation-label"><strong>계통의 허용 누기율을 시험구간의 허용 누기량으로 환산</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p417-27"><span class="math-text">\[f_{\mathrm{allow}}=\frac{Q_{\mathrm{sys}}r}{3.6A_{\mathrm{sys}}},\qquad q_{\mathrm{allow}}=f_{\mathrm{allow}}A_{\mathrm{test}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p417-27" width="417" height="50" loading="lazy" alt="수식" style="--crop-width:208.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(f_{\mathrm{allow}}\) : 덕트 면적당 허용 누기량 [L/(s·m²)]</p>
 <p class="symbol">\(Q_{\mathrm{sys}}\) : 계통 설계풍량 [m³/h]</p>
@@ -323,7 +323,7 @@
 <h3>3. 선정방법</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 설계유량과 차압으로 밸브를 고른 뒤, 너무 큰 밸브가 작은 개도에 제어를 몰아 불안정해질 수 있는 이유를 덧붙인다.</p>
 <p class="bullet">• <mark>유체·</mark>온도·압력·부식 → 필요 유량 및 밸브 차압 → Cv/Kv → 개도·제어특성/Authority → 밸브 몸체·액추에이터 <mark>·Fail</mark> <mark>Position</mark> → 소음·캐비테이션 검토.</p>
-<p class="equation-label"><strong><mark class="formula-memory-label">밸브 액체 유량식과 유량계수 K_v·C_v 환산</mark></strong></p>
+<p class="equation-label"><strong>밸브 액체 유량식과 유량계수 K_v·C_v 환산</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p419-30"><span class="math-text">\[Q_{\mathrm{m^3/h}}=K_v\sqrt{\frac{\Delta p_{\mathrm{bar}}}{SG}},\qquad C_v\simeq1.156K_v\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p419-30" width="428" height="54" loading="lazy" alt="수식" style="--crop-width:213.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_{\mathrm{m^3/h}}\) : 밸브 체적유량 [m³/h]</p>
 <p class="symbol">\(K_v\) : 물 기준 차압 1 bar에서의 유량계수 [m³/h]</p>
@@ -331,7 +331,7 @@
 <p class="symbol">\(\Delta p_{\mathrm{bar}}\) : 밸브 전후 차압 [bar]</p>
 <p class="symbol">\(\mathrm{SG}\) : 물 기준 액체 비중 [무차원]</p>
 <p class="bullet">• 밸브 유량계수 식은 비압축성 액체 기준이며, 계수에 맞춰 유량과 차압 단위를 통일한다.</p>
-<p class="equation-label"><strong><mark class="formula-memory-label">SI 유량계수 A_v의 정의</mark></strong></p>
+<p class="equation-label"><strong>SI 유량계수 A_v의 정의</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p419-31"><span class="math-text">\[A_v=Q_{\mathrm{m^3/s}}\sqrt{\frac{\rho}{\Delta p_{\mathrm{Pa}}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p419-31" width="213" height="52" loading="lazy" alt="수식" style="--crop-width:106.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(A_v\) : 압력차·밀도·유량으로 정의한 SI 유량계수(단순 기하 면적과 구분) [m²]</p>
 <p class="symbol">\(Q_{\mathrm{m^3/s}}\) : 밸브 체적유량 [m³/s]</p>
@@ -339,7 +339,7 @@
 <p class="symbol">\(\Delta p_{\mathrm{Pa}}\) : 밸브 전후 차압 [Pa]</p></section><section class="source-section" data-page="420">
 
 <p>IEC 계수 정의 및 제조사 자료 확인.</p>
-<p class="equation-label"><strong><mark class="formula-memory-label">설계 운전점에서의 밸브 권한도</mark></strong></p>
+<p class="equation-label"><strong>설계 운전점에서의 밸브 권한도</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p420-32"><span class="math-text">\[a=\frac{\Delta p_v}{\Delta p_v+\Delta p_{\mathrm{rest}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p420-32" width="161" height="46" loading="lazy" alt="수식" style="--crop-width:80.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(a\) : 대표 분기 설계조건의 밸브 권한도 [무차원]</p>
 <p class="symbol">\(\Delta p_v\) : 설계유량에서 전개 밸브의 압력손실 [Pa]</p>
@@ -370,7 +370,7 @@
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p422-33" width="1277" height="326" loading="lazy" alt="pt / Δh" style="--crop-width:425.6px"></figure>
 
-<p class="equation-label"><strong><mark class="formula-memory-label">동일 높이 두 측정점의 차압을 구하는 액주계식</mark></strong></p>
+<p class="equation-label"><strong>동일 높이 두 측정점의 차압을 구하는 액주계식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p422-35"><span class="math-text">\[\Delta p=(\rho_m-\rho_f)g\Delta h\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p422-35" width="238" height="29" loading="lazy" alt="수식" style="--crop-width:118.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\Delta p\) : 같은 높이의 두 취출점 차압 [Pa]</p>
 <p class="symbol">\(\rho_m\) : 액주계액 밀도 [kg/m³]</p>
@@ -380,7 +380,7 @@
 
 
 <p>같은 높이의 압력취출점을 가정.</p>
-<p class="equation-label"><strong><mark class="formula-memory-label">피토튜브 전압·정압 관계와 유속</mark></strong></p>
+<p class="equation-label"><strong>피토튜브 전압·정압 관계와 유속</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p422-36"><span class="math-text">\[p_t=p_s+p_v,\qquad V=C\sqrt{\frac{2(p_t-p_s)}{\rho}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p422-36" width="389" height="53" loading="lazy" alt="수식" style="--crop-width:194.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(p_t,p_s,p_v\) : 전압·정압·동압 [Pa]</p>
 <p class="symbol">\(V\) : 측정점의 유속 [m/s]</p>
@@ -396,7 +396,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p423-37" width="1237" height="316" loading="lazy" alt="원형: 직경별 측정 장방형: 측점 배열(개념도)" style="--crop-width:412px"></figure>
 
 <div class="table-wrap"><table><tr><th scope="col">교재 방법</th><th scope="col">측정점 및 조건</th></tr><tr><td>등면적 분할법</td><td>원형덕트 2직경 방향 등면적 배치(교재 20점 이상), 장방형 16점 이상, 측정점 간격 등 해당 규격 확인</td></tr><tr><td>대수선형 분할법(Log-T)</td><td>장방형 각 방향 대수적 분할, 벽 근처 속도분포 반영. 교재는 25점 이상 예시</td></tr></table></div>
-<p class="equation-label"><strong><mark class="formula-memory-label">유속의 면적가중 평균과 체적유량</mark></strong></p>
+<p class="equation-label"><strong>유속의 면적가중 평균과 체적유량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p423-38"><span class="math-text">\[\bar V=\frac{\sum_i V_iA_i}{\sum_i A_i},\qquad Q=A\bar V\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p423-38" width="239" height="87" loading="lazy" alt="수식" style="--crop-width:119.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\bar V\) : 단면 전체의 면적가중 평균유속 [m/s]</p>
 <p class="symbol">\(V_i\) : i번 대표 구역의 측정 유속 [m/s]</p>
@@ -422,9 +422,9 @@
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 순방향과 역방향 전파시간이 왜 달라지는지 쓰고, 직관 길이·충만 여부·기포가 측정을 흔드는 이유를 덧붙인다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p424-39" width="900" height="181" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:449.7px"></figure>
 <div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">원리·적용</th></tr><tr><td class="marked"><mark>전파시간차(</mark>Transit-time)</td><td>순·역방향 전파시간차를 측정. 비교적 깨끗한 액체, 냉온수·급수</td></tr><tr><td><mark>Doppler</mark></td><td>부유물·<mark>기포</mark>에 의해 반사된 초음파 주파수 변화 측정. 반사체가 필요한 오염수·슬러 리 등</td></tr></table></div>
-<p class="equation-label"><strong><mark class="formula-memory-label">초음파의 순방향·역방향 전파시간</mark></strong></p>
+<p class="equation-label"><strong>초음파의 순방향·역방향 전파시간</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p424-41"><span class="math-text">\[t_d=\frac{L}{c+V\cos\theta},\qquad t_u=\frac{L}{c-V\cos\theta}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p424-41" width="345" height="39" loading="lazy" alt="수식" style="--crop-width:172.3px"><figcaption>수식</figcaption></figure></div>
-<p class="equation-label"><strong><mark class="formula-memory-label">전파시간차로 구하는 평균 유속과 체적유량</mark></strong></p>
+<p class="equation-label"><strong>전파시간차로 구하는 평균 유속과 체적유량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p424-42"><span class="math-text">\[V=\frac{L}{2\cos\theta}\left(\frac{1}{t_d}-\frac{1}{t_u}\right),\qquad Q=AV\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p424-42" width="344" height="42" loading="lazy" alt="수식" style="--crop-width:171.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(t_d\) : 순방향 초음파 전파시간 [s]</p>
 <p class="symbol">\(t_u\) : 역방향 초음파 전파시간 [s]</p>
@@ -458,7 +458,7 @@
 <p>타코미터(Tachometer)는 회전체의 단위시간당 회전수를 측정하는 장비로, 팬·펌프·모터 등의 회전수 및 설계 운전점 확인에 사용함.</p>
 <h3>2. 종류 및 측정법</h3>
 <div class="table-wrap"><table><tr><th scope="col">교재 종류</th><th scope="col">측정 원리</th></tr><tr><td class="marked"><mark>스트로보</mark>스코프식</td><td>주기적 섬광과 회전주기를 동기화하여 정지상처럼 보이는 주파수 측정</td></tr><tr><td><mark>접촉식</mark></td><td>축에 접촉하는 팁/롤러의 회전수 측정</td></tr><tr><td><mark>광학식</mark></td><td>반사테이프 또는 표식의 광펄스 검출</td></tr><tr><td>스트로보스코프+타코미터</td><td>비접촉 섬광과 회전수 측정 기능 복합</td></tr><tr><td>복합식</td><td>접촉·비접촉 측정 가능 장치</td></tr></table></div>
-<p class="equation-label"><strong><mark class="formula-memory-label">검출 펄스주파수를 회전수로 변환</mark></strong></p>
+<p class="equation-label"><strong>검출 펄스주파수를 회전수로 변환</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p426-43"><span class="math-text">\[N=\frac{60f}{n_p}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p426-43" width="89" height="42" loading="lazy" alt="수식" style="--crop-width:44.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">N : 회전수 [rpm]</p>
 <p class="symbol">\(f\) : 검출 펄스주파수 [Hz]</p>
@@ -511,7 +511,7 @@
 
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p430-44" width="1518" height="300" loading="lazy" alt="교류 → 직류 → 평활 → 가변전압·주파수 교류 · AC 전원 Converter DC Link Inverter Motor" style="--crop-width:506px"></figure>
-<p class="equation-label"><strong><mark class="formula-memory-label">유도전동기 동기속도와 슬립을 반영한 실제 회전수</mark></strong></p>
+<p class="equation-label"><strong>유도전동기 동기속도와 슬립을 반영한 실제 회전수</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p430-46"><span class="math-text">\[N_s=\frac{120f}{p},\qquad N=N_s(1-s)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p430-46" width="347" height="41" loading="lazy" alt="수식" style="--crop-width:173.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(N_s\) : 전동기 동기 회전수 [rpm]</p>
 <p class="symbol">\(N\) : 전동기 실제 회전수 [rpm]</p>
@@ -519,7 +519,7 @@
 <p class="symbol">\(p\) : 전동기의 극수(극쌍수 아님) [개]</p>
 <p class="symbol">\(s\) : 슬립(소수) [무차원]</p>
 
-<p class="equation-label"><strong><mark class="formula-memory-label">동일 팬·펌프의 유량·양정·축동력 상사법칙</mark></strong></p>
+<p class="equation-label"><strong>동일 팬·펌프의 유량·양정·축동력 상사법칙</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p430-47"><span class="math-text">\[Q\propto N,\quad H\propto N^2,\quad P\propto N^3\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p430-47" width="318" height="30" loading="lazy" alt="수식" style="--crop-width:158.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 체적유량 [m³/s]</p>
 <p class="symbol">\(N\) : 회전수 [rpm]</p>
