@@ -128,20 +128,25 @@
 
 <p class="equation-label"><strong>Darcy–Weisbach 직관 마찰손실수두와 압력손실</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p352-12"><span class="math-text">\[h_f=f\frac{L}{D}\frac{V^2}{2g},\qquad\Delta p_f=f\frac{L}{D}\frac{\rho V^2}{2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p352-12" width="294" height="50" loading="lazy" alt="수식" style="--crop-width:146.7px"><figcaption>수식</figcaption></figure></div>
-<p class="equation-label"><strong>국부저항계수로 구하는 국부 손실수두와 압력손실</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p352-13"><span class="math-text">\[h_m=K\frac{V^2}{2g},\qquad\Delta p_m=K\frac{\rho V^2}{2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p352-13" width="299" height="50" loading="lazy" alt="수식" style="--crop-width:149.0px"><figcaption>수식</figcaption></figure></div>
-
-<p class="equation-label"><strong>같은 관경에서 직관·국부손실의 합</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p352-14"><span class="math-text">\[h_{\mathrm{tot}}=\left(f\frac{L}{D}+\sum K\right)\frac{V^2}{2g}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p352-14" width="233" height="46" loading="lazy" alt="수식" style="--crop-width:116.0px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(h_f,h_m,h_{\mathrm{tot}}\) : 직관·국부·합계 손실수두 [m]</p>
-<p class="symbol">\(\Delta p_f,\Delta p_m\) : 직관·국부 압력손실 [Pa]</p>
+<p class="symbol">\(h_f\) : 직관 마찰손실수두 [m]</p>
+<p class="symbol">\(\Delta p_f\) : 직관 마찰 압력손실 [Pa]</p>
 <p class="symbol">\(f\) : Darcy 마찰계수 [무차원]</p>
 <p class="symbol">\(L\) : 관 길이 [m]</p>
 <p class="symbol">\(D\) : 관 내경 [m]</p>
 <p class="symbol">\(V\) : 관내 평균유속 [m/s]</p>
 <p class="symbol">\(g\) : 중력가속도 [m/s²]</p>
 <p class="symbol">\(\rho\) : 유체 밀도 [kg/m³]</p>
+
+<p class="equation-label"><strong>국부저항계수로 구하는 국부 손실수두와 압력손실</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p352-13"><span class="math-text">\[h_m=K\frac{V^2}{2g},\qquad\Delta p_m=K\frac{\rho V^2}{2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p352-13" width="299" height="50" loading="lazy" alt="수식" style="--crop-width:149.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(h_m\) : 국부손실수두 [m]</p>
+<p class="symbol">\(\Delta p_m\) : 국부 압력손실 [Pa]</p>
 <p class="symbol">\(K\) : 국부저항계수 [무차원]</p>
+
+<p class="equation-label"><strong>같은 관경에서 직관·국부손실의 합</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p352-14"><span class="math-text">\[h_{\mathrm{tot}}=\left(f\frac{L}{D}+\sum K\right)\frac{V^2}{2g}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p352-14" width="233" height="46" loading="lazy" alt="수식" style="--crop-width:116.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(h_{\mathrm{tot}}\) : 총 손실수두 [m]</p>
+
 <p>같은 관경·유속 구간에 한함. 관경 변화 시 구간별 합산. 상당길이 <mark>Le=KD/</mark>f.</p>
 <h3>3. 마찰저항계수</h3>
 <p class="equation-label"><strong>레이놀즈 수와 원형관 층류의 Darcy 마찰계수</strong></p>
@@ -205,10 +210,12 @@
 <p class="bullet">• 풍하중 및 <mark>지진</mark>에 의한 건물 흔들림·층간변위.</p>
 <p class="equation-label"><strong>배관 온도변화에 따른 자유 열팽창</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p356-22"><span class="math-text">\[\Delta L=\alpha L\Delta T\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p356-22" width="137" height="23" loading="lazy" alt="수식" style="--crop-width:68.3px"><figcaption>수식</figcaption></figure></div>
-<p>배관이 구속되지 않고 자유롭게 팽창할 때, 배관 길이와 선팽창계수 및 온도차가 클수록 길이 변화량이 커짐. 선팽창계수가 일정하다고 가정함.</p><p class="symbol">\(\Delta L\) : 배관 길이 변화량 [m]</p>
+<p class="symbol">\(\Delta L\) : 배관 길이 변화량 [m]</p>
 <p class="symbol">\(\alpha\) : 선팽창계수 [1/K]</p>
 <p class="symbol">\(L\) : 초기 배관 길이 [m]</p>
 <p class="symbol">\(\Delta T\) : 온도 변화량 [K]</p>
+
+<p>배관이 구속되지 않고 자유롭게 팽창할 때, 배관 길이와 선팽창계수 및 온도차가 클수록 길이 변화량이 커짐. 선팽창계수가 일정하다고 가정함.</p>
 
 <h3>3. 변위 대책</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 온도 변화로 인한 신축과 건물 층간 변위는 원인이 다르다고 쓰고, 변위를 받아주는 장치와 배관 고정점의 역할을 구분한다.</p>
@@ -260,10 +267,12 @@
 <h3>3. 선정 및 설치</h3>
 <p class="equation-label"><strong>밸브 유량계수와 차압을 이용한 액체 유량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p360-25"><span class="math-text">\[Q=K_v\sqrt{\frac{\Delta p_{\mathrm{bar}}}{SG}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p360-25" width="172" height="53" loading="lazy" alt="수식" style="--crop-width:85.3px"><figcaption>수식</figcaption></figure></div>
-<p>밸브 개도에 따른 유량계수와 밸브 전후 차압으로 비압축성 액체의 체적유량을 구함.</p><p class="symbol">\(Q\) : 체적유량 [m³/h]</p>
+<p class="symbol">\(Q\) : 체적유량 [m³/h]</p>
 <p class="symbol">\(K_v\) : 물 기준 차압 1 bar에서의 유량계수 [m³/h]</p>
 <p class="symbol">\(\Delta p_{\mathrm{bar}}\) : 밸브 전후 차압 [bar]</p>
 <p class="symbol">\(SG\) : 유체의 비중(물 기준) [무차원]</p>
+
+<p>밸브 개도에 따른 유량계수와 밸브 전후 차압으로 비압축성 액체의 체적유량을 구함.</p>
 
 <p class="bullet">• 설계유량·필요 차압 정확히 계산, 밸브 과대선정 방지 및 작동 차압 범위 확보.</p>
 <p class="bullet">• 교재의 0.3 kgf/cm²(약 <mark>29.4</mark> <mark>kPa)</mark> 및 전후 직관 <mark>5D</mark> 이상은 선정 예시이며 기기별 제조사 기준 적용.</p></section><section class="source-section" data-page="361"><p class="bullet">• 배관 플러싱·스트레이너, 압력계 및 유량계측 포트, 밸브 조정·점검 공간 확보.</p>
