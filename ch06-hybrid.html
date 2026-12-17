@@ -5,7 +5,7 @@
 <h3>2. 구성 및 종류</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p293-1" width="1502" height="292" loading="lazy" alt="환수 / 순환" style="--crop-width:500.5px"></figure>
 
-<p class="bullet">• 열생산시설(<mark>열전용</mark>보일러, <mark>CHP</mark> 폐열, 소각폐열 등) → 열수송 공급관 → <mark>수용</mark>가 열교환기 → 2차 난방·급탕 → 환 수관.</p>
+<p class="bullet">• 열생산시설(<mark>열전용</mark>보일러, <mark>CHP</mark> 폐열, 소각폐열 등) → 열수송 공급관 → <mark>수용</mark>가 열교환기 → 수용가에서 난방·급탕에 열을 전달 → 열을 전달한 1차측 물은 환수관으로 열원에 복귀.</p>
 <p class="bullet">• 열전용 방식은 열만 생산, 열병합 방식은 전력과 열을 동시 생산하여 종합 에너지 이용률을 높임.</p>
 <div class="table-wrap"><table><tr><th scope="col">배관망</th><th scope="col">특징</th></tr><tr><td><mark>그물</mark>망</td><td>공급 신뢰성·우회경로 확보, 공사비 증가</td></tr><tr><td><mark>환상</mark>망</td><td>순환 루프, 정비 시 다른 경로 이용 가능</td></tr><tr><td><mark>빗살망</mark></td><td>주관에서 분기, 단순·경제적이나 고장 영향</td></tr><tr><td><mark>방사</mark>상</td><td>중앙에서 각 수용가 공급, 개별 분기 용이</td></tr></table></div>
 <p class="bullet">• 열매체에 따라 증기·고온수, 관수에 따라 단관·복관·3관·4관 구성. 일반 지역난방은 공급/환수 복관.</p>
@@ -44,7 +44,7 @@
 
 
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">계통·특징</th></tr><tr><td>냉수 직접공급</td><td>중앙 냉동기·축냉조에서 생산한 냉수 수송, 수용가 HX 또는 직접 연결</td></tr><tr><td>중온수 이용</td><td>지역난방 중온수를 수용가 흡수식 냉동기에 공급하여 냉수 생산</td></tr></table></div>
-<p class="bullet">• 중앙 냉수방식은 냉동기 집중 관리·축냉 가능, 냉수 배관 투자 및 결로·열취득 관리. 중온수 방식은 기존 열망 활용, 수용가 냉동기·냉각탑 및 열원온도 확보.</p>
+<p class="bullet">• 중앙 냉수방식은 냉동기 집중 관리·축냉 가능, 냉수 배관 투자 및 결로·열취득 관리. 중온수 방식은 기존 지역난방 열망의 온수를 보내 수용가의 흡수식 냉동기에서 냉수를 만든다. 냉동기 구동에 필요한 온수 온도와 냉각탑 설치 여건을 확인한다.</p>
 <h3>3. 효과 및 설계</h3>
 <p class="bullet">• 하절기 전력 피크 완화, CHP 하절기 <mark>배열</mark> 활용, 기기 집중관리 및 냉매 사용 합리화.</p>
 <p class="bullet">• 수용가 냉방부하·동시사용률, 공급/환수 온도·유량, 수송거리·열손실, 흡수식 열원조건과 COP, 냉각수 및 공간 고 려.</p>
@@ -134,7 +134,7 @@
 <p class="symbol">\(H_{\mathrm{static,net}}\) : 계통 순정수두 [m]</p>
 <p class="symbol">\(h_f,h_m,h_e\) : 직관 마찰·국부·기기 손실수두 [m]</p>
 <p class="symbol">Hp : 펌프양정 [m]</p>
-<p>밀폐회로의 순정수두가 0이어도 최상부 양압·최대압력·NPSH를 검토.</p>
+<p>밀폐회로에서는 올라가는 물과 내려오는 물의 높이 차에 의한 수두가 상쇄된다. 그래도 최상부에서 양압이 유지되는지, 낮은 곳의 기기에서 허용압력을 넘지 않는지, 펌프 흡입여유(NPSH)가 충분한지 각각 확인한다.</p>
 <h3>4. 기술사 차별점 포인트</h3>
 <p>밀폐회로는 상승부와 하강부의 정수두가 상쇄되므로, 건물 높이를 펌프 순환양정에 중복 가산하지 않고 배관저항과 기기 내압을 별도로 검토함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
@@ -154,7 +154,7 @@
 <div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">원리·특징</th></tr><tr><td>역환수(Reverse Return)</td><td>공급 첫 분기를 환수 마지막으로 배치, 총 경로 길이 균등화</td></tr><tr><td>밸브</td><td>밸런싱밸브·압력독립밸브로 분기저항 또는 유량 제한</td></tr><tr><td><mark>관경</mark></td><td>관경 조절로 유속·압력손실 균등화</td></tr><tr><td><mark>오리피스</mark></td><td>고정 국부저항 삽입, 단순하나 운전변화 대응 제한</td></tr><tr><td><mark>펌프</mark></td><td>분기별 Booster Pump로 부족 압력 보완, 제어·동력 고려</td></tr></table></div>
 <h3>3. 설계 및 시운전</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 저항이 작은 회로의 과유량 때문에 먼 분기가 유량 부족이 될 수 있다고 설명한다. 분기 설계유량이나 차압의 실측으로 마무리한다.</p>
-<p>부하→설계유량→회로 압손→최불리 회로→분기 저항 보정→펌프선정→TAB. 역환수는 동일 부하·관경·기기저항 조건에서 균등화에 유리하나 완전 밸런싱 보장은 아님.</p>
+<p>부하→설계유량→회로 압손→최불리 회로→분기 저항 보정→펌프선정→TAB. 역환수는 공급관에서 가까운 기기의 환수 경로를 길게, 먼 기기의 환수 경로를 짧게 두어 회로 길이 차를 줄인다. 관경·설계유량·기기저항이 다르면 압력손실은 여전히 달라지므로 밸런싱이 필요하다.</p>
 <p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 열부하와 공급·환수 온도차에서 Q를 계산 → 배관 저항계수 K와 같은 단위의 유량으로 맞춤 → Δp=KQ². 저항계수 K는 그 구간의 관경·밸브·기기 조건에 따라 달라짐.</p><p class="equation-label"><strong>온수 순환유량과 배관 유량–차압 관계식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p303-11"><span class="math-text">\[Q=\frac{q}{\rho c_p\Delta T},\qquad\Delta p=KQ^2\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p303-11" width="276" height="45" loading="lazy" alt="수식" style="--crop-width:137.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 온수 체적유량 [m³/s]</p>
@@ -213,7 +213,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p307-14" width="1474" height="328" loading="lazy" alt="플로트식 열동식 디스크식 / 밀도차·부력 온도차 압력차·재증발" style="--crop-width:491px"></figure>
 
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">종류</th><th scope="col">특징</th></tr><tr><td>기계식(밀도차)</td><td>버킷·플로트</td><td>수위/부력으로 밸브 작동, 연속 또는 간헐 배출</td></tr><tr><td>열동식(온도차)</td><td>벨로즈·바이메탈</td><td>증기와 응축수 온도차, 기동 공기배출, 과냉 필요 가능</td></tr><tr><td>열역학식</td><td>디스크·충격형</td><td><mark>유속·</mark>압력 및 재증발 증기 이용, 단순·고압 적합</td></tr></table></div>
-<p class="bullet">• 디스크식: 응축수 유입 시 디스크 개방 → 고온 응축수 재증발 및 증기 유입으로 상부 제어실 압력 형성 → 닫힘 → 상부 응축·감압 후 재개방.</p>
+<p class="bullet">• 디스크식: 응축수 유입 시 디스크 개방 → 뜨거운 응축수에서 생긴 재증발 증기가 디스크 위 제어실의 압력을 높여 디스크가 닫힘 → 제어실의 증기가 식어 응축되고 압력이 내려가면 디스크가 다시 열림.</p>
 <h3>3. 선정·설치</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 트랩은 응축수와 공기를 배출하고 증기 손실은 줄이는 장치라고 쓴다. 선정할 때 차압과 응축수량을 연결한다.</p>
 <p>응축수 최대량(기동 포함), 입출구 <mark>차압,</mark> <mark>배압·</mark>운전압력·허용온도, 공기배출 및 내오염성 고려. 스트레이너·격리밸브· <mark>점검</mark>부, 필요 시 체크밸브 설치.</p>
@@ -236,7 +236,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p309-15" width="932" height="199" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:465.3px"></figure>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">원인 및 현상</th></tr><tr><td><mark>Priming</mark></td><td>급격한 부하 증가·압력 저하·과도 <mark>수위</mark>로 보일러수 비말 동반</td></tr><tr><td><mark>Foaming</mark></td><td><mark>TDS·유분·</mark>약품 및 수질 이상으로 안정한 거품 형성</td></tr><tr><td><mark>선택적</mark> Carryover</td><td><mark>실리카</mark> 등 일부 용질이 증기에 선택적으로 동반, 압력·수질 영향</td></tr></table></div>
 <h3>3. 문제점</h3>
-<p>증기 건도 저하·열효율 저하, 스케일·부식·트랩 막힘, 수격 및 터빈·밸브 손상, 수위계 오동작.</p>
+<p>물방울이 섞이면 증기 건도가 낮아지고 수격과 터빈·밸브 손상 위험이 커진다. 물방울에 섞인 불순물은 침전하거나 부식을 일으켜 트랩을 막을 수 있다. 거품이 심하면 수위 표시나 제어에도 영향을 줄 수 있다.</p>
 <h3>4. 방지</h3>
 <p class="bullet">• 적정 수위 및 증발부하·압력 유지, 급격한 증기밸브 조작 회피.</p>
 <p class="bullet">• 보급수·급수 및 보일러수 처리, TDS 제어·블로다운, 유분 유입 방지.</p>
@@ -423,7 +423,7 @@
 <p>핵심 답안 흐름: 개요 → 3종 그림·표 → 혼합식 → 안전·제어</p></section></article><article id="q15" data-frequency="하" data-source-pages="321–322" data-importance="B"><h2>Q15. 고온수(100℃ 이상)를 사용하는 난방 가압방식에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="321"><p class="frequency">기출 빈도: 하</p>
 <p>※ 부분 중복: 제1편 CH06 Q10·Q14·Q26.</p>
 <h3>1. 개요</h3>
-<p>고온수의 비등을 방지하기 위해 계통 각 지점의 절대압을 운전온도에서의 포화압 이상으로 유지하는 가압설비를 설 치함.</p>
+<p>고온수의 비등을 방지하기 위해 계통 각 지점의 절대압을 해당 지점의 수온에 대응하는 포화압보다 높게 유지한다. 압력이 낮아지면 끓을 수 있으므로 운전 중 압력 변동을 고려해 여유를 둔다.</p>
 <h3>2. 가압방식 분류</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p321-31" width="938" height="220" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:468.3px"></figure>
 <div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징</th></tr><tr><td><mark>정수두</mark>식</td><td>높은 위치 개방 팽창수조의 수두 이용, 단순하나 설치높이 제한</td></tr><tr><td><mark>증기가</mark>압식</td><td>팽창탱크 또는 보일러 상부 증기압 이용, 증기압·온도 관리</td></tr><tr><td><mark>가스가</mark>압식</td><td>질소/공기 압력으로 가압, 변압식·정압식·가스도피식, 가스 용해·보충 관리</td></tr><tr><td>펌프가압식</td><td>압력감지·보급펌프 및 배출 제어, 설정압 유지, 전원·제어 신뢰성</td></tr></table></div>
@@ -741,7 +741,7 @@
 <p>핵심 답안 흐름: 개요 → 구조·비교 → 회수식 → 운전·안전</p></section></article><article id="q26" data-frequency="미확인" data-source-pages="341–342" data-importance="A"><h2>Q26. 밀폐식 난방배관 회로에서의 압력분포를 검토하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="341"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 부분 중복: 제1편 CH06 Q05 밀폐회로·Q10 팽창탱크·Q15 가압.</p>
 <h3>1. 개요</h3>
-<p>밀폐 순환계통의 펌프 운전 시 압력분포는 팽창관 <mark>접속</mark>점(압력불변점) 및 각 구간의 높이·마찰·기기저항에 의해 결정 됨.</p>
+<p>밀폐 순환계통의 펌프 운전 시 압력분포는 팽창관 <mark>접속</mark>점이 펌프 기동 전후의 압력 변화가 거의 없는 기준점이다. 이 점을 기준으로 높이 차, 펌프의 압력 상승, 배관·기기의 압력손실을 반영해 각 지점의 압력을 구한다.</p>
 <h4>압력분포 계산 및 도식</h4>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 펌프 정지·운전의 압력선을 나눠 그린다. 팽창탱크 접속점을 기준으로 펌프 흡입·토출 압력이 어떻게 달라지는지 읽는다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p341-56" width="1032" height="1112" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:516.0px"></figure></section><section class="source-section" data-page="342"><figure class="study-figure original-block figure"><img class="original-figure" data-crop="p342-57" width="1032" height="144" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:516.0px"></figure>
