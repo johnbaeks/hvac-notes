@@ -217,7 +217,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>베르누이 정리는 정상상태의 비압축성·비점성 유체가 같은 유선을 따라 흐를 때 압력에너지, 운동에너지, 위치에너지의 합이 일정하다는 정리임.</p>
 <h3>2. 기본 공식</h3>
 <p>압력수두·속도수두·위치수두의 합이 일정함.</p>
-<p class="equation-label"><strong>베르누이 방정식 (수두형)</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> ① 같은 유선의 두 점 선정 → ② 압력·속도·높이 중 주어진 값 대입 → ③ 펌프·터빈·손실이 있으면 확장식 사용. 수두형에 ρg를 곱하면 압력형이므로 둘을 별개 공식처럼 외우지 않음.</p><p class="equation-label"><strong>베르누이 방정식 (수두형)</strong></p>
 <div class="equation formula-memory" data-source-page="15"><span class="math-text">\[\frac{p}{\rho g}+\frac{V^2}{2g}+z=H\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="253.00,259.67,341.67,282.00" data-p="15" role="img" style="--crop-w:88.67;--crop-h:22.33">원본 수식 불러오는 중</span></div>
 <p class="symbol">p : 압력 [Pa]</p>
 <p class="symbol">ρ : 유체 밀도 [kg/m³]</p>
@@ -317,7 +317,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="equation-label"><strong>복사 열전달률 계산식 (큰 등온 주변)</strong></p>
 <div class="equation formula-memory" data-source-page="19"><span class="math-text">\[q=\varepsilon\sigma A(T_s^4-T_{\mathrm{sur}}^4)\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="234.33,470.33,361.00,490.00" data-p="19" role="img" style="--crop-w:126.67;--crop-h:19.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">ε : 방사율(0~1) [무차원]</p>
-<p class="symbol">σ : Stefan–Boltzmann 상수, 5.670374419×10⁻⁸ [W/(m²·K⁴)]</p>
+<p class="symbol">σ : 슈테판–볼츠만 상수(5.670374419×10⁻⁸) [W/(m²·K⁴)]</p>
 <p class="symbol">\(T_{\mathrm{sur}}\) : 복사 주변 절대온도 [K]</p>
 
 <p>전자기파로 전달되는 열. 매질 불필요. 큰 등온 주변에 대한 단순식이며 실제 형상·교환계수 고려.</p>
@@ -347,7 +347,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>교재 열전도 저항·컨덕턴스는 면적 기준인지 전체 기준인지 확인함.</p>
 <h3>3. 직렬 열저항 및 온도구배</h3>
 <figure class="study-figure"><span aria-label="직렬 열저항·온도구배" class="source-crop figure" data-box="42.00,486.00,553.00,595.00" data-p="21" role="img" style="--crop-w:511.00;--crop-h:109.00">원본 도식 불러오는 중</span><figcaption>직렬 열저항·온도구배 — 직렬 열저항의 합으로 열관류율을 계산하며, 큰 열저항의 온도강하가 큼.</figcaption></figure>
-<p class="equation-label"><strong>면적 기준 열저항과 열관류율 계산식 (복합벽)</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 각 층 저항 L/k와 표면저항 합산 → 총 열저항 및 열관류율 → 벽체 열유속 → 열유속×각 층 저항으로 온도강하.</p><p class="equation-label"><strong>면적 기준 열저항과 열관류율 계산식 (복합벽)</strong></p>
 <div class="equation formula-memory" data-source-page="21"><span class="math-text">\[R_{\mathrm{tot}}=\frac1{h_i}+\sum_j\frac{L_j}{k_j}+\frac1{h_o},\qquad U=\frac1{R_{\mathrm{tot}}}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="160.33,605.00,435.00,638.67" data-p="21" role="img" style="--crop-w:274.67;--crop-h:33.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">\(h_i,h_o\) : 실내측·실외측 표면 열전달계수 [W/(m²·K)]</p>
 <p class="symbol">\(L_j\) : j번째 재료층 두께 [m]</p>
@@ -358,7 +358,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">\(T_i,T_o\) : 실내·실외 공기온도 [℃]</p>
 <p class="equation-label"><strong>직렬 열저항에서 각 층의 온도강하</strong></p>
 <div class="equation formula-memory" data-source-page="21"><span class="math-text">\[\Delta T_j=q^{\prime\prime}R_j=\frac{\Delta T_{\mathrm{tot}}R_j}{R_{\mathrm{tot}}}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="215.00,667.67,380.33,686.33" data-p="21" role="img" style="--crop-w:165.33;--crop-h:18.67">원본 수식 불러오는 중</span></div>
-<p class="symbol">q″ : 단위면적당 열전달률 [W/m²]</p><p class="symbol">R<sub>tot</sub>, R<sub>j</sub> : 벽체 전체 및 j번째 층의 단위면적 기준 열저항 [m²·K/W]</p><p class="symbol">ΔT<sub>j</sub>, ΔT<sub>tot</sub> : 각 층의 온도강하·전체 온도차 [K]</p><p>전체 열저항(K/W)은 면적 기준 R/A. 정상 1차원 조건.</p>
+<p class="symbol">q″ : 단위면적당 열전달률 [W/m²]</p><p class="symbol">R<sub>tot</sub>, R<sub>j</sub> : 전체·층별 면적 열저항 [m²·K/W]</p><p class="symbol">ΔT<sub>j</sub>, ΔT<sub>tot</sub> : 각 층의 온도강하·전체 온도차 [K]</p><p>전체 열저항(K/W)은 면적 기준 R/A. 정상 1차원 조건.</p>
 <p class="bullet">• 공기층이 있을 경우 밀폐 공기층의 등가 열저항 Ra를 직렬로 더함(단순 두께/공기 열전도율이 아니라 대류·복사 영향 고려).</p>
 <p class="bullet">• 열저항이 큰 층에서 온도강하가 큼. 실내 표면온도가 노점 미만이면 표면결로.</p></section><section class="source-section" data-page="22"><h3>4. 기술사 차별점 포인트</h3>
 <p>외피의 열교부는 평균 열관류율이 낮아도 국부 표면온도가 낮아져 결로가 발생할 수 있으므로, 표면온도와 열저항을 함께 검토함.</p>
@@ -389,9 +389,9 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 
 <h3>3. 상호관계</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 수분을 더하지 않고 공기만 데우면 절대습도는 그대로인데 포화수증기압이 높아져 상대습도는 낮아진다고 설명한다.</p>
-<p class="equation-label"><strong>상대습도에서 습도비로 변환</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 상대습도 → 습도비: p_ws는 현재 건구온도에서 찾고 p_v=(φ/100)p_ws로 환산 → 앞의 습도비 식에 대입. 반대로 습도비 → 상대습도: 상태식을 p_v에 대해 먼저 정리 → 상대습도 식에 대입.</p><p class="equation-label"><strong>습도비에서 구한 수증기 분압 (상대습도 환산 중간값)</strong></p><div class="equation"><span class="math-text">\[p_v=\frac{xP}{0.622+x}\]</span></div><p class="equation-label"><strong>상대습도에서 습도비로 변환</strong></p>
 <div class="equation formula-memory" data-source-page="23"><span class="math-text">\[f=\frac{\phi}{100},\qquad x=0.622\frac{fp_{ws}}{P-fp_{ws}}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="201.00,500.67,394.33,527.33" data-p="23" role="img" style="--crop-w:193.33;--crop-h:26.67">원본 수식 불러오는 중</span></div>
-<p class="symbol">\(f\) : 상대습도를 0∼1의 소수로 표시한 값 [무차원]</p>
+<p class="symbol">\(f\) : 상대습도(소수) [무차원]</p>
 <p class="equation-label"><strong>습도비에서 상대습도로 변환</strong></p>
 <div class="equation formula-memory" data-source-page="23"><span class="math-text">\[\phi=\frac{xP}{(0.622+x)p_{ws}}\times100\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="224.00,533.33,371.33,558.33" data-p="23" role="img" style="--crop-w:147.33;--crop-h:25.00">원본 수식 불러오는 중</span></div>
 <figure class="study-figure"><span aria-label="습도비와 상대습도의 변화" class="source-crop figure" data-box="42.00,560.00,553.00,672.00" data-p="23" role="img" style="--crop-w:511.00;--crop-h:112.00">원본 도식 불러오는 중</span><figcaption>습도비와 상대습도의 변화 — 습도비 일정에서 가열 시 상대습도 감소, 냉각 시 상대습도 증가, 노점 이하 냉각 시 응축.</figcaption></figure>
@@ -625,7 +625,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <div class="equation formula-memory" data-source-page="37"><span class="math-text">\[\kappa=\frac{c_p}{c_v}&gt;1,\qquad c_p-c_v=R\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="209.33,226.67,386.00,250.67" data-p="37" role="img" style="--crop-w:176.67;--crop-h:24.00">원본 수식 불러오는 중</span></div>
 <p class="symbol">c<sub>p</sub>, c<sub>v</sub> : 정압비열·정적비열 [kJ/(kg·K)]</p><p class="symbol">R : 기체상수 [kJ/(kg·K)]</p><p class="symbol">κ : 비열비 [무차원]</p><p>이상기체의 정압 과정에서는 팽창일이 필요하므로 c<sub>p</sub>&gt;c<sub>v</sub>임.</p>
 <h3>3. 가역 단열 관계(이상기체·일정 비열)</h3>
-<p class="equation-label"><strong>가역 단열과정의 압력–체적 관계</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 비열로 κ 계산 → 문제에서 주어진 상태량에 맞춰 p–V 또는 T–p 관계를 선택. 가역 단열·이상기체·일정 비열 조건이며, 실제 압축기 토출온도는 효율을 별도로 반영.</p><p class="equation-label"><strong>가역 단열과정의 압력–체적 관계</strong></p>
 <div class="equation formula-memory" data-source-page="37"><span class="math-text">\[p_1V_1^\kappa=p_2V_2^\kappa\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="255.33,316.33,340.00,334.00" data-p="37" role="img" style="--crop-w:84.67;--crop-h:17.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">p : 절대압력 [Pa 또는 kPa(같은 단위)]</p>
 <p class="symbol">V : 전체 체적 [m³]</p>
@@ -688,8 +688,8 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="equation-label"><strong>단위 질량당 유동 물리적 엑서지</strong></p>
 <div class="equation formula-memory" data-source-page="41"><span class="math-text">\[e_x=(h-h_0)-T_0(s-s_0)\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="178.00,269.00,417.00,287.00" data-p="41" role="img" style="--crop-w:239.00;--crop-h:18.00">원본 수식 불러오는 중</span></div>
 <p class="symbol">e<sub>x</sub> : 단위 질량당 유동 물리적 엑서지 [kJ/kg]</p>
-<p class="symbol">h, h<sub>0</sub> : 현재 상태 / 주변 기준 상태의 비엔탈피 [kJ/kg]</p>
-<p class="symbol">s, s<sub>0</sub> : 현재 상태 / 주변 기준 상태의 비엔트로피 [kJ/(kg·K)]</p>
+<p class="symbol">h, h<sub>0</sub> : 현재·기준 비엔탈피 [kJ/kg]</p>
+<p class="symbol">s, s<sub>0</sub> : 현재·기준 비엔트로피 [kJ/(kg·K)]</p>
 <p class="symbol">T<sub>0</sub> : 주변 환경의 절대온도 [K]</p>
 <p class="bullet">• 적용조건: 운동·위치에너지와 화학적 엑서지는 무시함.</p>
 <p class="bullet">• 엑서지 비: 기준 상태 대비 엔탈피 증가량 중 유용한 일로 얻을 수 있는 비율.</p>
