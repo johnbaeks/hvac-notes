@@ -15,7 +15,7 @@
 <p class="bullet">• 에너지원별 1차에너지·비용·탄소를 구분하여 비교. 빙·수축열과 대체냉방으로 피크 이전, 자연채광 및 축열벽 활 용.</p>
 <p class="bullet">• 중앙감시·BEMS·FCU 개별/통합제어·최적기동/정지·외기량 제어.</p>
 <p class="bullet">• 필터·코일·응축기·증발기·배관 청소, 부식·마모 기기 교체, 보일러·냉각수 수처리.</p>
-<p class="equation-label"><strong>시간에 따른 전력을 적분한 에너지 사용량</strong></p>
+<p class="equation-label"><strong>에너지 사용량 계산식 (전력의 시간 적분)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p164-1"><span class="math-text">\[E=\int P(t)\,dt\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p164-1" width="152" height="40" loading="lazy" alt="수식" style="--crop-width:76.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(P(t)\) : 시간 t의 입력전력 [kW]</p>
 <p class="symbol">\(t\) : 경과시간 [h]</p>
@@ -46,7 +46,7 @@
 <p class="bullet">• 설비: 외기댐퍼·열회수·CAV→<mark>VAV,</mark> 전공기→공기-수 방식, 페리미터 공조, 고효율 열원·태양열·축열.</p>
 <p class="bullet">• 자동제어: 중앙감시·<mark>스케줄·</mark>FCU 구역제어·BEMS·수요전력 제어.</p>
 <p class="bullet">• 기타: 노후기기 교환, 불필요한 조명 저감, 송풍·반송동력 개선, 필요 시 축열·대체냉방. 재열 정지는 제습·온습도 요구를 훼손하지 않는 범위.</p>
-<p class="equation-label"><strong>운전조건을 보정한 기준선 대비 에너지 절감량</strong></p>
+<p class="equation-label"><strong>에너지 절감량 계산식 (운전조건 보정 기준선 대비)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p166-2"><span class="math-text">\[S=E_{\mathrm{base,adj}}-E_{\mathrm{post}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p166-2" width="245" height="31" loading="lazy" alt="수식" style="--crop-width:122.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(S\) : 동일 기간의 에너지 절감량 [kWh]</p>
 <p class="symbol">\(E_{\mathrm{base,adj}}\) : 기상·재실 조건 등을 보정한 기준 사용량 [kWh]</p>
@@ -129,7 +129,7 @@
 <p class="symbol">\(m\) : 지지하는 기기의 질량 [kg]</p>
 <p class="symbol">\(r\) : 가진 진동수/고유진동수 [무차원]</p>
 
-<p class="equation-label"><strong>점성감쇠가 있는 단자유도 계의 힘 전달률</strong></p>
+<p class="equation-label"><strong>힘 전달률 계산식 (점성감쇠 단자유도계)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p172-7"><span class="math-text">\[T=\sqrt{\frac{1+(2\zeta r)^2}{(1-r^2)^2+(2\zeta r)^2}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p172-7" width="244" height="63" loading="lazy" alt="수식" style="--crop-width:121.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\zeta\) : 감쇠비 [무차원]</p>
 <p class="symbol">\(T\) : 전달력 크기/가진력 크기 [무차원]</p>
@@ -165,7 +165,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p175-9" width="647" height="110" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:323.0px"></figure>
 <div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리</th></tr><tr><td>Splitter/Cell</td><td>흡음재 분할 유로로 주로 중·고주파 소음 저감</td></tr><tr><td>공명형</td><td>공명기 또는 측분기 이용, 특정 저주파 대역</td></tr><tr><td>공동형</td><td>확대 공동의 반사·간섭 이용, 대상 주파수 설계</td></tr><tr><td class="marked">흡음 <mark>Chamber</mark></td><td>큰 체임버 내 흡음 및 방향전환</td></tr><tr><td>흡음 Duct</td><td>덕트 내면 흡음재, 길이에 따른 감쇠</td></tr></table></div>
 <h3>4. 소음 산정 및 선정</h3>
-<p class="equation-label"><strong>서로 독립인 소음원의 데시벨 합성</strong></p>
+<p class="equation-label"><strong>합성 소음레벨 계산식 (서로 독립인 소음원)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p175-10"><span class="math-text">\[L_{\mathrm{sum}}=10\log_{10}\left(\sum_i10^{L_i/10}\right)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p175-10" width="332" height="58" loading="lazy" alt="수식" style="--crop-width:165.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(L_{\mathrm{sum}}\) : 합성 소음 레벨 [dB]</p>
 <p class="symbol">\(L_i\) : i번 독립 소음원의 레벨(음압 또는 음향파워 중 같은 종류·기준으로 통일) [dB]</p>
@@ -289,7 +289,7 @@
 <p class="symbol">\(T_{w,r}\) : 환수 [℃]</p>
 <p class="symbol">\(T_{w,s}\) : 공급 냉수온도 [℃]</p>
 
-<p class="equation-label"><strong>표면 온도와 노점을 비교한 칠드빔 결로방지 조건</strong></p>
+<p class="equation-label"><strong>칠드빔 결로방지 조건 (표면온도·노점 비교)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p183-17"><span class="math-text">\[T_{\mathrm{surface}}&gt;T_{dp}+\Delta T_{\mathrm{margin}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p183-17" width="298" height="31" loading="lazy" alt="수식" style="--crop-width:148.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(T_{\mathrm{surface}}\) : 빔이나 배관의 실제 표면온도 [℃]</p>
 <p class="symbol">\(T_{dp}\) : 실내 공기의 노점온도 [℃]</p>
@@ -497,7 +497,7 @@
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p196-29" width="1394" height="463" loading="lazy" alt="대향류 직교류 밀폐식 증발형 · 공기 ↑ / 물 ↓ 공기 → / 물 ↓ 공기 ↑ / 물 ↓ 냉각수(주황) · 공기(청색) · 충진재 또는 밀폐 코일(중앙)" style="--crop-width:464.5px"></figure>
 
-<p class="equation-label"><strong>냉각탑 레인지와 어프로치</strong></p>
+<p class="equation-label"><strong>냉각탑 레인지·어프로치 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p196-31"><span class="math-text">\[R=T_{w,i}-T_{w,o},\qquad A=T_{w,o}-T_{wb,i}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p196-31" width="452" height="30" loading="lazy" alt="수식" style="--crop-width:226.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(R\) : 레인지(냉각수 입출구 온도차) [K]</p>
 <p class="symbol">\(A\) : 어프로치(출구 냉각수와 입구 공기 습구온도의 차) [K]</p>
@@ -505,7 +505,7 @@
 <p class="symbol">\(T_{w,o}\) : 출구 냉각수온도 [℃]</p>
 <p class="symbol">\(T_{wb,i}\) : 냉각탑 입구 공기 습구온도 [℃]</p>
 
-<p class="equation-label"><strong>냉각탑 온도효율과 냉각수 방열량률</strong></p>
+<p class="equation-label"><strong>냉각탑 온도효율·냉각수 방열량률 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p196-32"><span class="math-text">\[\eta_{\mathrm{CT}}=\frac{R}{R+A}\times100,\qquad Q=\dot m_w c_pR\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p196-32" width="422" height="40" loading="lazy" alt="수식" style="--crop-width:210.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_{\mathrm{CT}}\) : 온도 기준 냉각탑 효율 [%]</p>
 <p class="symbol">\(Q\) : 냉각수의 방열량률 [kW]</p>
@@ -569,17 +569,17 @@
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col"><mark>고정</mark>식(판형)</th><th scope="col"><mark>회전식(</mark>Rotor)</th></tr><tr><td>열교환</td><td>분리된 유로·투습막 등으로 현열/잠열 교환</td><td>허니컴 로터 회전에 의한 축열·수분 이동</td></tr><tr><td>특징</td><td>가동부 적음, 낮은 교차누설 가능, 덕트 배치 고려</td><td>대풍량·콤팩트 가능, 구동·Seal·Purge 및 오 염 이행</td></tr><tr><td>유의</td><td>결로·동결·압손, 기밀</td><td>회전수·압력차·Carryover·누설</td></tr></table></div>
 <p class="bullet">• 구성: 급기/배기팬·열교환소자·필터·댐퍼·제어. 필터는 입자·가스 종류 및 성능에 맞게 선정하며 오염이행을 필터만으로 완전히 제거한다고 보지 않음.</p>
 <h3>3. 효율 및 회수열량</h3>
-<p class="equation-label"><strong>현열 회수의 온도효율</strong></p>
+<p class="equation-label"><strong>현열 회수 온도효율 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p201-35"><span class="math-text">\[\eta_t=\frac{t_{SA}-t_{OA}}{t_{RA}-t_{OA}}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-35" width="223" height="44" loading="lazy" alt="수식" style="--crop-width:111.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_t\) : 온도 회수효율 [%]</p>
 <p class="symbol">\(t\) : 각 공기 상태의 온도 [℃]</p>
 
-<p class="equation-label"><strong>전열 회수의 엔탈피효율</strong></p>
+<p class="equation-label"><strong>전열 회수 엔탈피효율 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p201-36"><span class="math-text">\[\eta_h=\frac{h_{SA}-h_{OA}}{h_{RA}-h_{OA}}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-36" width="238" height="48" loading="lazy" alt="수식" style="--crop-width:118.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_h\) : 엔탈피 회수효율 [%]</p>
 <p class="symbol">\(h\) : 각 공기 상태의 비엔탈피 [kJ/kgDA]</p>
 
-<p class="equation-label"><strong>급기측에서 회수한 열량률</strong></p>
+<p class="equation-label"><strong>회수열량률 계산식 (급기 측 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p201-37"><span class="math-text">\[\dot Q_r=\dot m_{da}|h_{SA}-h_{OA}|\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p201-37" width="253" height="38" loading="lazy" alt="수식" style="--crop-width:126.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\dot m_{da}\) : 건공기 질량유량 [kgDA/s]</p>
 <p class="symbol">\(\dot Q_r\) : 회수 열량률 [kW]</p>
@@ -595,7 +595,7 @@
 <p>소각로 폐열 폐열보일러로 증기·온수, 발전·지역난방·공정열</p>
 <h3>5. 폐열회수형 환기 성능(교재 기준)</h3>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">교재 p.308 수치</th></tr><tr><td>유효환기량</td><td>표시용량의 <mark>90%</mark> 이상</td></tr><tr><td>유효전열교환효율</td><td>냉방 45% 이상, 난방 <mark>70%</mark> 이상</td></tr><tr><td>에너지계수(<mark>COE)</mark></td><td>냉방 8 이상, 난방 15 이상</td></tr><tr><td>소음/결로</td><td>창문형 40dB 이하, 결로 발생 없음</td></tr></table></div>
-<p class="equation-label"><strong>유효 전열 회수능력을 입력전력으로 나눈 에너지계수(COE)</strong></p>
+<p class="equation-label"><strong>에너지계수(COE) 계산식 (유효 전열 회수능력 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p202-38"><span class="math-text">\[COE=\frac{\rho_{da}\dot V_{SA}\eta_{h,e}|h_{OA}-h_{RA}|}{W}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p202-38" width="288" height="50" loading="lazy" alt="수식" style="--crop-width:143.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{COE}\) : 유효 전열 회수능력/정격 입력전력 [무차원]</p>
 <p class="symbol">\(\rho_{da}\) : 단위 공기 체적당 건공기 질량 [kgDA/m³]</p>
@@ -732,12 +732,12 @@
 <p class="bullet">• 전동기 입력을 구할 때는 축동력을 전동기 효율로 나눈다. 선정 시 동력 여유와 운전 범위를 확인한다.</p>
 <p class="bullet">• 교재: 양수량 누수 여유 2~15%, 관내 유속 1.5~3m/s 예시. 실제 설계에서 근거 없이 여유 중복 가산하지 않음.</p>
 <h3>3. <mark>상사법칙</mark></h3>
-<p class="equation-label"><strong>기하학적으로 상사인 펌프의 유량·양정 비</strong></p>
+<p class="equation-label"><strong>펌프 상사법칙 (유량비·양정비)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p210-49"><span class="math-text">\[\frac{Q_2}{Q_1}=\frac{N_2}{N_1}\left(\frac{D_2}{D_1}\right)^3,\quad\frac{H_2}{H_1}=\left(\frac{N_2}{N_1}\right)^2\left(\frac{D_2}{D_1}\right)^2\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-49" width="355" height="44" loading="lazy" alt="수식" style="--crop-width:177.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(N\) : 회전수 [rpm]</p>
 <p class="symbol">\(D_1,D_2\) : 상사 펌프의 임펠러 직경 [m]</p>
 
-<p class="equation-label"><strong>기하학적으로 상사인 펌프의 축동력 비</strong></p>
+<p class="equation-label"><strong>펌프 상사법칙 (축동력비)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p210-50"><span class="math-text">\[\frac{P_2}{P_1}=\left(\frac{N_2}{N_1}\right)^3\left(\frac{D_2}{D_1}\right)^5\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-50" width="172" height="43" loading="lazy" alt="수식" style="--crop-width:85.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(P\) : 축동력 [W]</p>
 
@@ -773,7 +773,7 @@
 <div class="table-wrap"><table><tr><th scope="col">원리</th><th scope="col">특징</th></tr><tr><td>관성충돌</td><td>큰 입자·높은 속도에서 관성으로 섬유 충돌</td></tr><tr><td>확산</td><td>미세입자 Brown 운동, 작은 입경·낮은 속도에서 유리</td></tr><tr><td>차단</td><td>유선을 따라가다가 입자 반경만큼 섬유에 접근하여 포집</td></tr><tr><td>중력</td><td>큰 입자 침강, 낮은 속도에서 유리</td></tr><tr><td>정전기</td><td>전하 및 전기적 인력. 전하 감소에 따른 성능 변화 고려</td></tr></table></div>
 <p>MPPS는 확산과 관성·차단 효과가 상대적으로 약한 중간 입경에서 나타남. 정전기의 효율을 일률적으로 최저라고 단 정하지 않음.</p>
 <h3>4. 성능과 시험</h3>
-<p class="equation-label"><strong>입구와 출구 농도로 구하는 여과효율</strong></p>
+<p class="equation-label"><strong>여과효율 계산식 (입구·출구 농도 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p212-55"><span class="math-text">\[\eta=(1-C_2/C_1)\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p212-55" width="269" height="28" loading="lazy" alt="수식" style="--crop-width:134.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta\) : 여과효율 [%]</p>
 <p class="symbol">\(C_1\) : 여과기 입구 농도(동일 입경·기준) [개/m³ 또는 mg/m³]</p>
@@ -836,7 +836,7 @@
 <div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리 및 특징</th></tr><tr><td><mark>냉각식</mark></td><td>노점 이하 냉각·응축. 일반 공조, 과냉·재열과 저온 착상 고려</td></tr><tr><td><mark>압축식</mark></td><td>압축 후 냉각하여 수분 응축·제거. 압축공기 설비에 적합, 동력 큼</td></tr><tr><td><mark>흡수식</mark></td><td>LiCl 등 액체 흡습제 수증기압차 이용, 대풍량 적용 가능, 비산·부식</td></tr><tr><td><mark>흡착식</mark></td><td>실리카겔·제올라이트·활성알루미나, 2탑/다탑/회전로터. 저노점, 재생열·압손</td></tr></table></div>
 <p>교재 고체 재생 150~200℃는 특정 흡착제 예시(저온재생 제품도 존재).</p>
 <h3>4. 습공기선도 및 제습효율</h3>
-<p class="equation-label"><strong>냉각감습에서 제거 잠열이 차지하는 비율</strong></p>
+<p class="equation-label"><strong>냉각감습의 제습효율 계산식 (제거열량 중 잠열 비율)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p216-59"><span class="math-text">\[\eta_d=\frac{(x_1-x_2)r}{h_1-h_2}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p216-59" width="229" height="46" loading="lazy" alt="수식" style="--crop-width:114.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_d\) : 냉각감습 중 제거한 잠열/전열의 비 [%]</p>
 <p class="symbol">\(x_1\) : 처리 전 [kg/kgDA]</p>
@@ -845,7 +845,7 @@
 <p class="symbol">\(h_2\) : 후 습공기 비엔탈피 [kJ/kgDA]</p>
 <p class="symbol">\(r\) : 물의 비증발잠열 [kJ/kg]</p>
 <p>냉각감습의 잠열 비율을 뜻하며 장치의 전력 효율이 아님. 재열이 포함될 때는 평가 경계에 주의.</p>
-<p class="equation-label"><strong>건공기 기준 제습량</strong></p>
+<p class="equation-label"><strong>제습량 계산식 (건공기 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p216-60"><span class="math-text">\[G_w=\dot m_{da}(x_1-x_2)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p216-60" width="224" height="31" loading="lazy" alt="수식" style="--crop-width:111.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(G_w\) : 제거 수분 질량유량 [kg/h]</p>
 <p class="symbol">\(\dot m_{da}\) : 건공기 질량유량 [kgDA/h]</p>
@@ -1045,21 +1045,21 @@
 <h3>1. 개요</h3>
 <p>발생 오염물질<mark>·현열·수분</mark>의 정상상태 수지로 필요 외기량을 계산하고 법정 최소환기량과 비교하여 결정함. 완전혼합· 정상상태·별도 제거 없음 가정.</p>
 <h3>2. 5가지 산정법</h3>
-<p class="equation-label"><strong>이산화탄소 농도 기준 환기량</strong></p>
+<p class="equation-label"><strong>이산화탄소 기준 환기량 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p230-74"><span class="math-text">\[Q_{\mathrm{CO_2}}=\frac{G_{\mathrm{CO_2}}}{C_i-C_o}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-74" width="152" height="46" loading="lazy" alt="수식" style="--crop-width:75.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_{\mathrm{CO_2}}\) : CO₂ 기준 필요 환기량 [m³/h]</p>
 <p class="symbol">\(G_{\mathrm{CO_2}}\) : CO₂ 체적 발생량 [m³/h]</p>
 <p class="symbol">\(C_i\) : 실내 목표 [무차원]</p>
 <p class="symbol">\(C_o\) : 외기 CO₂ 체적분율(ppm 값에 10⁻⁶ 곱함) [무차원]</p>
 
-<p class="equation-label"><strong>분진 농도 기준 환기량</strong></p>
+<p class="equation-label"><strong>분진 기준 환기량 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p230-75"><span class="math-text">\[Q_d=\frac{G_d}{P_i-P_o}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-75" width="125" height="45" loading="lazy" alt="수식" style="--crop-width:62.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_d\) : 분진 기준 필요 환기량 [m³/h]</p>
 <p class="symbol">\(G_d\) : 분진 발생량 [mg/h]</p>
 <p class="symbol">\(P_i\) : 실내 목표 [mg/m³]</p>
 <p class="symbol">\(P_o\) : 외기 분진 질량농도 [mg/m³]</p>
 
-<p class="equation-label"><strong>실내 현열 제거에 필요한 환기량</strong></p>
+<p class="equation-label"><strong>현열 제거 기준 환기량 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p230-76"><span class="math-text">\[Q_s=\frac{3.6H_s}{\rho c_p(t_i-t_s)}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-76" width="158" height="48" loading="lazy" alt="수식" style="--crop-width:78.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_s\) : 현열 제거에 필요한 환기량 [m³/h]</p>
 <p class="symbol">\(H_s\) : 환기로 제거할 현열부하 [W]</p>
@@ -1067,14 +1067,14 @@
 <p class="symbol">\(c_p\) : 공기 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(t_i\) : 실내 공기온도 [℃]</p>
 <p class="symbol">\(t_s\) : 공급 공기온도 [℃]</p>
-<p class="equation-label"><strong>수분 발생량과 습도비차 기준 환기량</strong></p>
+<p class="equation-label"><strong>수분 제거 기준 환기량 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p230-77"><span class="math-text">\[Q_w=\frac{G_w}{\rho_{da}(x_i-x_o)}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-77" width="170" height="45" loading="lazy" alt="수식" style="--crop-width:84.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_w\) : 수분 제거에 필요한 환기량 [m³/h]</p>
 <p class="symbol">\(x_i,x_o\) : 실내·실외 습도비 [kg/kgDA]</p>
 <p class="symbol">Gw : 수분 발생량 [kg/h]</p>
 <p>x: kg/kgDA</p>
 <p class="symbol">ρ<sub>da</sub> : 건공기 밀도 [kgDA/m³]</p>
-<p class="equation-label"><strong>일반 오염물질 희석에 필요한 환기량</strong></p>
+<p class="equation-label"><strong>일반 오염물질 희석 기준 환기량 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p230-78"><span class="math-text">\[Q_g=\frac{G_g}{C_i-C_o}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p230-78" width="128" height="46" loading="lazy" alt="수식" style="--crop-width:63.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(C_o\) : 외기 농도 [C와 같은 단위]</p>
 
@@ -1134,14 +1134,14 @@
 <p>※ 제1편 CH05 Q21·22 펌프, CH07 Q04 <mark>수격</mark></p>
 <h3>1. 개요</h3>
 <p>흡입부 압력이 부족하거나 계통 유량·압력이 불안정하면 <mark>공동</mark>현상, <mark>서징,</mark> <mark>베이퍼록</mark> 및 수격작용이 발생한다.</p>
-<h3>2. 유효흡입양정(NPSH)</h3>
+<h3>2. 유효흡입양정(유효흡입수두, NPSHₐ)</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 설비가 제공하는 NPSH와 펌프가 요구하는 NPSH를 먼저 구분하고, 흡입압 저하 → 기포 발생 → 고압부 붕괴 순서를 설명한다.</p>
-<p class="equation-label"><strong>개방 흡입수조 기준 유효흡입수두(NPSH)</strong></p>
+<p class="equation-label"><strong>유효흡입수두(NPSHₐ) 계산식 (개방 흡입수조)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p235-84"><span class="math-text">\[NPSH_a=\frac{p_{s,\mathrm{abs}}-p_v}{\rho g}+(z_s-z_p)-h_{fs}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-84" width="408" height="40" loading="lazy" alt="수식" style="--crop-width:203.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{NPSH}_a\) : 계통에서 확보되는 유효흡입수두 [m]</p>
 
 <p>개방 흡입수조 기준: \(p_{s,\mathrm{abs}}\) = 수면 절대압(Pa), \(p_v\) = 액체 포화증기압(Pa), ρ = 밀도(kg/m³), g = 중력가속도(m/s²), \(z_s,z_p\) = 수면 및 펌프 기준 표고(m), \(h_{fs}\) = 흡입 손실수두(m). 수조 유속은 무시한다.</p>
-<p class="equation-label"><strong>공동현상 회피를 위한 유효·필요흡입수두 비교</strong></p>
+<p class="equation-label"><strong>공동현상 방지 조건 (유효·필요흡입수두 비교)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p235-85"><span class="math-text">\[NPSH_a&gt;NPSH_r\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-85" width="198" height="27" loading="lazy" alt="수식" style="--crop-width:98.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{NPSH}_r\) : 제작사가 제시하는 필요흡입수두 [m]</p>
 
@@ -1150,11 +1150,11 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p235-83" width="1306" height="236" loading="lazy" alt="수면-펌프 표고차" style="--crop-width:435px"></figure>
 <h3>3. 이상현상과 방지</h3>
 <div class="table-wrap"><table><tr><th scope="col">현상</th><th scope="col">발생<mark>원인·</mark>특징</th><th scope="col">방지대책</th></tr><tr><td>공동현상</td><td>국부 압력＜증기압→기포 발생·붕괴, 소음·침 식·양정 저하</td><td>흡입양정 감소, 흡입관 확대, 손실 감소, 액온· 회전수 저감</td></tr><tr><td>서징</td><td>불안정한 H-Q 특성 및 계통 상호작용→압력· 유량 주기 변동</td><td>안정 운전점, 최소유량 확보, 배관·제어 개선</td></tr><tr><td>베이퍼록</td><td>흡입관 등에 증기가 연속적으로 체류하여 유 동 차단</td><td>흡입압 확보, 액온 저감, 증기 체류부 제거</td></tr><tr><td>수격</td><td>급격한 유속 변화에 의한 압력파</td><td>완폐쇄 밸브, 완만한 기동·정지, 서지탱크 등</td></tr></table></div>
-<p class="equation-label"><strong>급격한 유속 변화에 의한 수격 압력(Joukowsky 식)</strong></p>
+<p class="equation-label"><strong>수격압 계산식 (Joukowsky 식)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p235-86"><span class="math-text">\[\Delta p=\rho a\Delta v\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-86" width="133" height="28" loading="lazy" alt="수식" style="--crop-width:66.3px"><figcaption>수식</figcaption></figure></div>
 <p>a=압력파 전파속도(m/s), Δv=유속 변화(m/s), Δp=압력변화(Pa). 급변 조건의 근사식.</p>
 <h3>4. 공동현상 지표</h3>
-<p class="equation-label"><strong>펌프 흡입수두를 양정으로 나눈 토마 계수</strong></p>
+<p class="equation-label"><strong>토마 계수 계산식 (흡입수두/양정)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p235-87"><span class="math-text">\[\sigma=\frac{NPSH}{H}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p235-87" width="102" height="38" loading="lazy" alt="수식" style="--crop-width:50.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\sigma\) : 토마 계수 [무차원]</p>
 <p class="symbol">\(NPSH\) : 유효흡입수두 또는 필요흡입수두(평가 기준에 따라 구분) [m]</p>
@@ -1319,7 +1319,7 @@
 <p>고속덕트는 풍속을 높여 단면적을 줄이는 대신 마찰손실·소음·누기 및 구조강도 관리가 중요하다.</p>
 <h3>2. 구분 및 설계</h3>
 <p>교재 구분: 풍속 <mark>15m/</mark>s 초과, 정압 <mark>50mmAq</mark> 초과(약 490Pa). 실제시방의 압력등급은 별도 기준으로 판단한다.</p>
-<p class="equation-label"><strong>고속덕트의 연속식과 Darcy–Weisbach 마찰 압력손실</strong></p>
+<p class="equation-label"><strong>고속덕트 연속식·직관 마찰 압력손실식 (Darcy–Weisbach)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p247-101"><span class="math-text">\[Q=Av,\qquad\Delta p_f=f\frac{L}{D_h}\frac{\rho v^2}{2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p247-101" width="294" height="47" loading="lazy" alt="수식" style="--crop-width:146.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 풍량 [m³/s]</p>
 <p class="symbol">\(A\) : 덕트 단면적 [m²]</p>
@@ -1461,12 +1461,12 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p255-109" width="1379" height="391" loading="lazy" alt="병류 향류 / 입구/출구 양단 온도차 입구/출구 양단 온도차" style="--crop-width:459.5px"></figure>
 
 <h3>2. 관계식</h3>
-<p class="equation-label"><strong>열교환기 양단 온도차의 대수평균(LMTD)</strong></p>
+<p class="equation-label"><strong>대수평균온도차(LMTD) 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p255-110"><span class="math-text">\[\Delta T_{lm}=\frac{\Delta T_1-\Delta T_2}{\ln(\Delta T_1/\Delta T_2)}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p255-110" width="194" height="44" loading="lazy" alt="수식" style="--crop-width:97.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\Delta T_1,\Delta T_2\) : 열교환기 양단의 유체 간 온도차 [K]</p>
 <p class="symbol">\(\Delta T_{lm}\) : 대수평균온도차 [K]</p>
 
-<p class="equation-label"><strong>보정 대수평균온도차에 따른 열교환량률</strong></p>
+<p class="equation-label"><strong>열교환량률 계산식 (보정 대수평균온도차 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p255-111"><span class="math-text">\[Q=UAF\Delta T_{lm}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p255-111" width="162" height="26" loading="lazy" alt="수식" style="--crop-width:80.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 열교환량률 [W]</p>
 <p class="symbol">\(U\) : 총괄 열관류율 [W/(m²·K)]</p>
@@ -1501,7 +1501,7 @@
 <h3>3. 부하 및 공조계획</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 수면 증발이 잠열부하를 만든다고 설명하고, 제습과 차가운 외피 면 결로 대책의 역할을 각각 쓴다.</p>
 <p class="bullet">• 수면적·수온·활동도·기류·실내 수증기압차에 따른 증발부하.</p>
-<p class="equation-label"><strong>수면 증발로 인한 수영장 잠열부하</strong></p>
+<p class="equation-label"><strong>수영장 증발 잠열부하 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p257-112"><span class="math-text">\[Q_l=\dot m_wh_{fg}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p257-112" width="134" height="35" loading="lazy" alt="수식" style="--crop-width:67.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_l\) : 수면 증발에 따른 잠열부하 [W]</p>
 <p class="symbol">\(\dot m_w\) : 물의 증발 질량유량 [kg/s]</p>
@@ -1532,7 +1532,7 @@
 <p class="symbol">\(B\) : 농축수를 배출하는 블로다운량률 [m³/h]</p>
 <p class="symbol">\(D\) : 비산 및 기타 농축수 손실량률 [m³/h]</p>
 
-<p class="equation-label"><strong>냉각탑 농축배수와 필요 블로다운량</strong></p>
+<p class="equation-label"><strong>냉각탑 농축배수 및 블로다운량 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p259-115"><span class="math-text">\[C=\frac{M}{B+D},\qquad B=\frac{E}{C-1}-D\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p259-115" width="318" height="39" loading="lazy" alt="수식" style="--crop-width:158.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(C\) : 농축배수 [무차원]</p>
 
@@ -1804,7 +1804,7 @@
 <h3>1. 개요</h3>
 <p>펌프의 비속도는 최고효율점에서의 회전수·유량·양정을 조합한 지표로, 펌프 임펠러의 형상과 유동 방향을 선정하는 데 사용함.</p>
 <h3>2. 관계식</h3>
-<p class="equation-label"><strong>최고효율점에서 산정하는 펌프 비속도(단위 관례 적용)</strong></p>
+<p class="equation-label"><strong>펌프 비속도 계산식 (최고효율점·단위 관례 적용)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p280-128"><span class="math-text">\[N_s=\frac{N\sqrt Q}{H^{3/4}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p280-128" width="110" height="50" loading="lazy" alt="수식" style="--crop-width:54.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(N_s\) : 회전수·유량의 단위 관례에 의존하는 펌프 비속도 [사용 단위계에 따름]</p>
 <p class="symbol">\(N\) : 회전수 [rpm]</p>
@@ -1812,7 +1812,7 @@
 <p class="symbol">\(H\) : 최고효율점의 양정 [m]</p>
 
 <p>비속도의 수치를 비교할 때는 동일한 유량 단위 관례를 사용. 다단펌프는 단당 양정, 양흡입형은 적용 정의에 따른 유량으로 산정.</p>
-<p class="equation-label"><strong>중력가속도와 각속도를 이용한 무차원 비속도</strong></p>
+<p class="equation-label"><strong>펌프 무차원 비속도 계산식 (중력가속도·각속도 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p280-129"><span class="math-text">\[\Omega_s=\frac{\omega\sqrt Q}{(gH)^{3/4}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p280-129" width="126" height="53" loading="lazy" alt="수식" style="--crop-width:62.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\Omega_s\) : 무차원 비속도 [무차원]</p>
 <p class="symbol">\(\omega\) : 각속도 [rad/s]</p>
@@ -1846,7 +1846,7 @@
 <p class="symbol">\(\rho\) : 공기 밀도 [kg/m³]</p>
 <p class="symbol">\(v\) : 공기 유속 [m/s]</p>
 
-<p class="equation-label"><strong>전압손실과 동압 변화에 따른 정압 변화</strong></p>
+<p class="equation-label"><strong>정압 변화식 (동압 변화·전압손실을 반영한 정압 재취득 검토)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p282-133"><span class="math-text">\[\Delta p_s=p_{v1}-p_{v2}-\Delta p_{\mathrm{loss}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p282-133" width="290" height="28" loading="lazy" alt="수식" style="--crop-width:145.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\Delta p_s\) : 정압 변화량(후단 − 전단) [Pa]</p>
 <p class="symbol">\(\Delta p_{\mathrm{loss}}\) : 전압 손실량(전단 − 후단) [Pa]</p>
