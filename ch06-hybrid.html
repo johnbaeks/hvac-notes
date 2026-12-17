@@ -155,7 +155,7 @@
 <h3>3. 설계 및 시운전</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 저항이 작은 회로의 과유량 때문에 먼 분기가 유량 부족이 될 수 있다고 설명한다. 분기 설계유량이나 차압의 실측으로 마무리한다.</p>
 <p>부하→설계유량→회로 압손→최불리 회로→분기 저항 보정→펌프선정→TAB. 역환수는 동일 부하·관경·기기저항 조건에서 균등화에 유리하나 완전 밸런싱 보장은 아님.</p>
-<p class="equation-label"><strong>온수 순환유량과 배관 유량–차압 관계식</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 열부하와 공급·환수 온도차에서 Q를 계산 → 배관 저항계수 K와 같은 단위의 유량으로 맞춤 → Δp=KQ². 저항계수 K는 그 구간의 관경·밸브·기기 조건에 따라 달라짐.</p><p class="equation-label"><strong>온수 순환유량과 배관 유량–차압 관계식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p303-11"><span class="math-text">\[Q=\frac{q}{\rho c_p\Delta T},\qquad\Delta p=KQ^2\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p303-11" width="276" height="45" loading="lazy" alt="수식" style="--crop-width:137.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 온수 체적유량 [m³/s]</p>
 <p class="symbol">\(q\) : 열수송량률 [kW]</p>
@@ -163,7 +163,7 @@
 <p class="symbol">\(c_p\) : 물의 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(\Delta T\) : 온수 공급·환수의 온도차 [K]</p>
 <p class="symbol">\(\Delta p\) : 배관 구간 압력손실 [Pa]</p>
-<p class="symbol">\(K\) : 압력손실/유량 제곱으로 정의한 구간 저항계수 [Pa·s²/m⁶]</p>
+<p class="symbol">\(K\) : 구간 저항계수 [Pa·s²/m⁶]</p>
 <p class="bullet">• 밸런싱 시 과유량을 줄이고, 제어밸브의 과도한 차압에 따른 소음과 불필요한 펌프 동력을 피한다.</p></section><section class="source-section" data-page="304"><h3>4. 기술사 차별점 포인트</h3>
 <p>최불리 회로 기준으로 차압 설정값을 낮추고 분기별 설계유량을 TAB로 검증함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
@@ -271,13 +271,16 @@
 <div class="equation original-math formula-memory" data-source-crop="p311-20"><span class="math-text">\[V_{\mathrm{open}}=(2\sim2.5)\Delta V\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p311-20" width="252" height="32" loading="lazy" alt="수식" style="--crop-width:126.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(V_{\mathrm{open}}\) : 개방형 팽창탱크의 교재 선정 체적 [m³]</p>
 <p>교재 개방식 여유용량 경험계수. 실제 유효수위 및 넘침 검토.</p>
-<p class="equation-label"><strong>밀폐형 팽창탱크 용량 계산식 (기체 압축 반영)</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p311-21"><span class="math-text">\[V_t=\frac{\Delta V}{P_a(1/P_o-1/P_m)}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p311-21" width="202" height="42" loading="lazy" alt="수식" style="--crop-width:100.7px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(V_t\) : 밀폐형 팽창탱크 전체 용적 [m³]</p>
-<p class="symbol">\(\Delta V\) : 물의 체적팽창량 [m³]</p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 물의 팽창량 ΔV부터 구한 뒤 탱크 형식에 맞춰 선정. 밀폐형은 냉간·최고 운전 상태에서 가스부피가 얼마나 줄어드는지부터 구하고, 그 차가 물의 팽창량을 받아야 함.</p><p class="equation-label"><strong>보일 법칙으로 구하는 냉간·최고 운전 가스 체적</strong></p><div class="equation"><span class="math-text">\[V_{g,o}=\frac{P_aV_t}{P_o},\qquad V_{g,m}=\frac{P_aV_t}{P_m},\qquad \Delta V=V_{g,o}-V_{g,m}\]</span></div><p class="symbol">\(V_{g,o},V_{g,m}\) : 냉간·최고 운전 가스 체적 [m³]</p><p class="symbol">\(V_t\) : 밀폐형 팽창탱크 전체 용적 [m³]</p>
 <p class="symbol">\(P_a\) : 초기 가압 절대압 [kPa]</p>
 <p class="symbol">\(P_o\) : 냉간 충수 시 절대압 [kPa]</p>
-<p class="symbol">\(P_m\) : 최고 운전 절대압 [kPa]</p>
+<p class="symbol">\(P_m\) : 최고 운전 절대압 [kPa]</p><p>가스가 사전 가압 상태에서 탱크 유효 체적을 차지하고 등온 압축한다고 가정. 압력은 절대압으로 통일.</p><p class="equation-label"><strong>밀폐형 팽창탱크 용량 계산식 (기체 압축 반영)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p311-21"><span class="math-text">\[V_t=\frac{\Delta V}{P_a(1/P_o-1/P_m)}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p311-21" width="202" height="42" loading="lazy" alt="수식" style="--crop-width:100.7px"><figcaption>수식</figcaption></figure></div>
+
+
+
+
+
 
 </section><section class="source-section" data-page="312">
 
@@ -361,7 +364,7 @@
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 복사냉방의 표면온도가 실내 노점보다 낮아지면 결로가 생긴다고 설명한다. 냉수온도 제한과 제습이 각각 무엇을 바꾸는지도 쓴다.</p>
 <p class="equation-label"><strong>패널의 대류·복사 합계 열전달률</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p317-28"><span class="math-text">\[Q=A[h_c(T_s-T_a)+\varepsilon\sigma(T_s^4-T_r^4)]\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p317-28" width="410" height="35" loading="lazy" alt="수식" style="--crop-width:204.3px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q\) : 패널의 순 열전달률(실내로 방열할 때 양수) [W]</p>
+<p class="symbol">\(Q\) : 패널 순 열전달률(방열 +) [W]</p>
 <p class="symbol">\(A\) : 패널 유효 면적 [m²]</p>
 <p class="symbol">\(h_c\) : 대류 열전달계수 [W/(m²·K)]</p>
 <p class="symbol">\(\varepsilon\) : 패널 방사율 [무차원]</p>
@@ -429,7 +432,7 @@
 <p class="equation-label"><strong>포화압과 안전여유에 따른 고온수 최저 운전압력 조건</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p321-32"><span class="math-text">\[P_{\mathrm{abs,min}}&gt;P_{\mathrm{sat}}(T)+\Delta P_{\mathrm{margin}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p321-32" width="348" height="32" loading="lazy" alt="수식" style="--crop-width:174.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(P_{\mathrm{abs,min}}\) : 검토점의 최저 운전 절대압력 [kPa]</p>
-<p class="symbol">\(P_{\mathrm{sat}}(T)\) : 운전 물 온도 T에서의 포화 절대압력 [kPa]</p>
+<p class="symbol">\(P_{\mathrm{sat}}(T)\) : 운전 수온의 포화 절대압력 [kPa]</p>
 <p class="symbol">\(\Delta P_{\mathrm{margin}}\) : 안전 여유압력 [kPa]</p>
 <p>압력 단위 통일. 최고점·펌프 흡입부 <mark>최저</mark>압, 기기 최고허용압력, 팽창수량·안전밸브·NPSH 검토.</p>
 <p class="bullet">• 압력불변점 접속위치에 따라 펌프 운전 시 압력분포 달라짐. 정전·급정지·수격 및 비등 위험 검토. [HT]</p>
@@ -446,11 +449,11 @@
 <h3>1. 개요</h3>
 <p>보일러 효율은 <mark>연료</mark>가 공급한 에너지에 대한 <mark>증기</mark> 또는 <mark>온수</mark>의 유효 획득열량 비율임.</p>
 <h3>2. 증기보일러 효율</h3>
-<p class="equation-label"><strong>증기보일러 효율 계산식 (직접법·실제증발량)</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 직접법은 급수와 증기의 엔탈피차 × 증기량으로 출력부터 구해 연료 입력열량으로 나눔. 문제에서 상당증발량 기준을 요구하면 그 출력을 100℃ 표준 증발잠열로 환산한 뒤 같은 효율식에 넣음. 직접법과 간접법은 별도 방법.</p><p class="equation-label"><strong>증기보일러 효율 계산식 (직접법·실제증발량)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p323-34"><span class="math-text">\[\eta_s=\frac{G_s(h_2-h_1)}{G_fH_f}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-34" width="251" height="47" loading="lazy" alt="수식" style="--crop-width:125.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_s\) : 증기보일러 효율 [%]</p>
 <p class="symbol">\(G_s\) : 실제 증기 발생량 [kg/h]</p>
-<p class="symbol">\(G_f\) : 연료 소비량률(질량 또는 표준체적 기준) [kg/h 또는 Nm³/h]</p>
+<p class="symbol">\(G_f\) : 연료 소비량률(질량·표준체적) [kg/h 또는 Nm³/h]</p>
 <p class="symbol">\(H_f\) : 연료 발열량(연료량과 동일한 기준) [kJ/kg 또는 kJ/Nm³]</p>
 <p class="symbol">\(h_2\) : 출구 증기의 비엔탈피 [kJ/kg]</p>
 <p class="symbol">\(h_1\) : 급수의 비엔탈피 [kJ/kg]</p>
@@ -476,7 +479,7 @@
 <p class="equation-label"><strong>보일러 효율 계산식 (간접법·열손실 차감)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p323-38"><span class="math-text">\[\eta=100-\sum L_i\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-38" width="183" height="38" loading="lazy" alt="수식" style="--crop-width:91.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta\) : 열손실 차감으로 구한 효율 [%]</p>
-<p class="symbol">\(L_i\) : 연료 입력열량 대비 i번 손실의 비율 [%]</p>
+<p class="symbol">\(L_i\) : 항목별 열손실률 [%]</p>
 <p>배기·불완전연소·방열·블로다운 등의 손실을 반영. 직·간접법의 경계와 HHV/LHV 기준을 통일. 연료량·발열량, 급수·증기 유량·압력·건도 또는 온도, 온수 입출구·배기 O₂/CO 등을 계측.</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>증기 건도와 연료 고위/저위발열량 기준을 명시하고 동일 시스템 경계에서 효율을 비교함.</p>
@@ -553,7 +556,7 @@
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">구성</th></tr><tr><td><mark>정미</mark>출력</td><td>난방+급탕부하</td></tr><tr><td><mark>상용</mark>출력</td><td>정미+배관손실</td></tr><tr><td><mark>정격</mark>출력</td><td>상용+예열부하</td></tr><tr><td><mark>과부하</mark>출력</td><td>정격보다 증가한 단시간 출력(교재 10~20% 예시)</td></tr></table></div>
 <p>제조사 정격 및 허용 과부하 조건 우선.</p>
 <h3>3. 용량 환산식</h3>
-<p class="equation-label"><strong>증기보일러 열출력과 상당증발량</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 실제 증발량과 급수–증기 엔탈피차 → 보일러 열출력 → 상당증발량 → BHP. EDR은 같은 열출력을 표준방열량으로 나눈 면적이므로 BHP에서 바로 환산하지 않음.</p><p class="equation-label"><strong>증기보일러 열출력과 상당증발량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p328-44"><span class="math-text">\[Q=\frac{G(h_2-h_1)}{3600},\qquad G_e=\frac{3600Q}{2256.5}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p328-44" width="328" height="43" loading="lazy" alt="수식" style="--crop-width:163.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 보일러 열출력 [kW]</p>
 <p class="symbol">\(G\) : 실제 증발량 [kg/h]</p>
@@ -563,7 +566,7 @@
 
 <p class="equation-label"><strong>상당증발량을 보일러 마력(BHP)으로 환산</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p328-45"><span class="math-text">\[BHP=\frac{G_e}{15.65}\quad(1\,BHP\simeq9.81\,\mathrm{kW})\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p328-45" width="410" height="43" loading="lazy" alt="수식" style="--crop-width:204.7px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(\mathrm{BHP}\) : 보일러 마력(boiler horsepower) [BHP]</p>
+<p class="symbol">\(\mathrm{BHP}\) : 보일러 마력 [BHP]</p>
 <p class="equation-label"><strong>상당방열면적과 전열면적당 증발률</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p328-46"><span class="math-text">\[EDR=\frac{Q}{q_{\mathrm{std}}},\qquad e_s=\frac{G}{A}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p328-46" width="245" height="42" loading="lazy" alt="수식" style="--crop-width:122.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{EDR}\) : 상당방열면적 [m²]</p>
@@ -575,7 +578,7 @@
 <div class="equation original-math formula-memory" data-source-crop="p328-47"><span class="math-text">\[k_e=\frac{G_e}{G},\quad n_{\mathrm{actual}}=\frac{G}{G_f},\quad n_{\mathrm{eq}}=\frac{G_e}{G_f}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p328-47" width="402" height="46" loading="lazy" alt="수식" style="--crop-width:200.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(k_e\) : 상당증발량/실제증발량 [무차원]</p>
 <p class="symbol">\(n_{\mathrm{actual}},n_{\mathrm{eq}}\) : 연료 단위질량당 실제·상당 증발량 [kg/kg연료]</p>
-<p class="symbol">\(G_f\) : 연료 질량유량(체적 발열량 사용 시 체적 기준으로 통일) [kg/h]</p>
+<p class="symbol">\(G_f\) : 연료 질량유량 [kg/h]</p>
 <p>연료 질량 기준과 체적 기준을 구분.</p>
 <p class="bullet">• 교재 정격용량×<mark>2256.5</mark> 환산은 상당증발 기준일 때 적용. 실제 증기발생량은 실제 엔탈피차 사용.</p>
 <h3>4. 기술사 차별점 포인트</h3>
