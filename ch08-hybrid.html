@@ -9,19 +9,19 @@
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">실내 열교환기</th><th scope="col">실외 열교환기</th></tr><tr><td>냉방</td><td>증발기(흡열)</td><td>응축기(방열)</td></tr><tr><td>난방</td><td>응축기(방열)</td><td>증발기(흡열)</td></tr></table></div>
 <h3>3. 성적계수(<mark>COP)</mark></h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 같은 냉매순환에서 어느 쪽 열량을 유용하게 쓰는지에 따라 냉방·난방 COP가 다르다고 설명한다. 난방 출력은 옮긴 열과 입력동력의 합이라는 점도 쓴다.</p>
-<p class="equation-label"><strong>히트펌프 냉매 단위질량 기준 에너지수지</strong></p>
+<p class="equation-label"><strong>히트펌프 에너지수지식 (냉매 단위질량 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p375-2"><span class="math-text">\[q_H=q_L+w\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p375-2" width="156" height="26" loading="lazy" alt="수식" style="--crop-width:77.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(q_L\) : 냉매 단위질량당 증발기 흡열량 [kJ/kg]</p>
 <p class="symbol">\(q_H\) : 냉매 단위질량당 응축기 방열량 [kJ/kg]</p>
 <p class="symbol">\(w\) : 냉매 단위질량당 압축일 [kJ/kg]</p>
 
-<p class="equation-label"><strong>히트펌프의 냉방·난방 성적계수 관계</strong></p>
+<p class="equation-label"><strong>히트펌프 냉방·난방 성적계수(COP) 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p375-3"><span class="math-text">\[COP_R=\frac{q_L}{w},\qquad COP_H=\frac{q_H}{w}=COP_R+1\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p375-3" width="467" height="38" loading="lazy" alt="수식" style="--crop-width:233.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(COP_R\) : 냉방 성적계수 [무차원]</p>
 <p class="symbol">\(COP_H\) : 난방 성적계수 [무차원]</p>
 
 <p>같은 정상상태 사이클·경계 조건에서 성립함. 열량률로 계산할 경우 세 항에 동일한 질량유량을 곱하고 모두 kW로 통일함.</p>
-<p class="equation-label"><strong>카르노 히트펌프 난방 성적계수</strong></p>
+<p class="equation-label"><strong>카르노 히트펌프 난방 성적계수(COP) 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p375-4"><span class="math-text">\[COP_{H,\mathrm{Carnot}}=\frac{T_H}{T_H-T_L}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p375-4" width="254" height="45" loading="lazy" alt="수식" style="--crop-width:126.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(T_H,T_L\) : 고온·저온 열원의 절대온도 [K]</p>
 <p class="symbol">\(\mathrm{COP}_{H,\mathrm{Carnot}}\) : 카르노 난방 성적계수 [무차원]</p>
@@ -69,7 +69,7 @@
 <p class="symbol">\(c_p\) : 열매체 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(T_{\mathrm{in}},T_{\mathrm{out}}\) : 열매체 입구·출구온도 [℃]</p>
 
-<p class="equation-label"><strong>순환펌프와 보조전력을 포함한 시스템 성적계수</strong></p>
+<p class="equation-label"><strong>시스템 성적계수(COP) 계산식 (순환펌프·보조전력 포함)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p377-7"><span class="math-text">\[COP_{\mathrm{sys}}=\frac{\dot Q_{\mathrm{useful}}}{W_{HP}+W_{\mathrm{pump}}+W_{\mathrm{aux}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p377-7" width="320" height="57" loading="lazy" alt="수식" style="--crop-width:159.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\dot Q_{\mathrm{useful}}\) : 실제 유효 냉난방능력 [kW]</p>
 <p class="symbol">\(W_{HP},W_{\mathrm{pump}},W_{\mathrm{aux}}\) : 히트펌프 본체·펌프·기타 보조 전력 [kW]</p>
@@ -135,7 +135,7 @@
 <p class="symbol">\(h_3\) : 압축기 토출 [kJ/kg]</p>
 <p class="symbol">\(h_4\) : 응축기 출구의 비엔탈피 [kJ/kg]</p>
 
-<p class="equation-label"><strong>등엔탈피 교축과 압축식 냉동기의 성적계수</strong></p>
+<p class="equation-label"><strong>압축식 냉동기 성적계수(COP) 계산식과 등엔탈피 교축 조건</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p381-11"><span class="math-text">\[h_4=h_1,\qquad COP_R=\frac{h_2-h_1}{h_3-h_2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p381-11" width="316" height="49" loading="lazy" alt="수식" style="--crop-width:157.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{COP}_R\) : 냉동 성적계수 [무차원]</p>
 
@@ -165,14 +165,14 @@
 <p class="bullet">• NH₃-H₂O: 암모니아 냉매·물 흡수제, 저온냉동 가능, 정류기 등 필요.</p>
 <div class="table-wrap"><table><tr><th scope="col"><mark>기기</mark></th><th scope="col">기능</th></tr><tr><td>증발기</td><td>저압 냉매 증발, 냉수로부터 흡열</td></tr><tr><td>흡수기</td><td>냉매 증기를 농용액에 흡수, 흡수열을 냉각수로 방출</td></tr><tr><td>재생기(발생기)</td><td>희용액 가열→냉매 증기 분리, 농용액 재생</td></tr><tr><td>응축기</td><td>냉매 증기 응축, 냉각수로 방열</td></tr><tr><td>용액펌프·열교환기</td><td>희용액 승압 및 농·희용액 열회수, 교축으로 압력 저감</td></tr></table></div>
 <p>LiBr 농용액=흡수제 농도 높음. NH₃ 시스템의 강·약용액은 냉매 농도 기준일 수 있어 명칭 주의.</p>
-<p class="equation-label"><strong>재생열과 용액펌프 동력을 포함한 흡수식 냉동기 성적계수</strong></p>
+<p class="equation-label"><strong>흡수식 냉동기 성적계수(COP) 계산식 (재생열·용액펌프 동력 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p383-14"><span class="math-text">\[COP_{\mathrm{abs}}=\frac{Q_e}{Q_g+W_p}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p383-14" width="209" height="52" loading="lazy" alt="수식" style="--crop-width:104.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{COP}_{\mathrm{abs}}\) : 열과 펌프 입력을 합산한 흡수식 성적계수 [무차원]</p>
 <p class="symbol">\(Q_e\) : 증발기 흡열량률 [kW]</p>
 <p class="symbol">\(Q_g\) : 재생기 투입열량률 [kW]</p>
 <p class="symbol">\(W_p\) : 용액펌프 입력동력 [kW]</p>
 
-<p class="equation-label"><strong>흡수식 냉동기의 전체 에너지수지</strong></p>
+<p class="equation-label"><strong>흡수식 냉동기 에너지수지식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p383-15"><span class="math-text">\[Q_g+Q_e+W_p=Q_c+Q_a\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p383-15" width="317" height="32" loading="lazy" alt="수식" style="--crop-width:158.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_c\) : 응축기 방열량률 [kW]</p>
 <p class="symbol">\(Q_a\) : 흡수기 방열량률 [kW]</p>
@@ -261,7 +261,7 @@
 <p class="symbol">\(Q_c\) : 응축기 방열량률 [kW]</p>
 <p class="symbol">\(W\) : 구동 입력동력 [kW]</p>
 
-<p class="equation-label"><strong>역카르노 냉동기의 최대 이론 성적계수</strong></p>
+<p class="equation-label"><strong>역카르노 냉동기 성적계수(COP) 계산식 (이론 최댓값)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p389-21"><span class="math-text">\[COP_{R,\mathrm{Carnot}}=\frac{T_e}{T_c-T_e}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p389-21" width="251" height="46" loading="lazy" alt="수식" style="--crop-width:125.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{COP}_{R,\mathrm{Carnot}}\) : 역카르노 냉동 성적계수 [무차원]</p>
 <p class="symbol">\(T_e\) : 이상 사이클의 저온 [K]</p>
@@ -280,7 +280,7 @@
 <p>고정 배제용적에서는 질량유량이 증가할 수 있으나, 일정 냉동능력 기준 필요 질량유량은 감소할 수 있음.</p>
 <h3>5. 실측 성능지표</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 압축기만 본 COP와 펌프·팬을 포함한 성능을 비교할 때는 경계를 명시한다.</p>
-<p class="equation-label"><strong>보조동력을 포함한 냉동시스템 성적계수</strong></p>
+<p class="equation-label"><strong>냉동시스템 성적계수(COP) 계산식 (보조동력 포함)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p389-22"><span class="math-text">\[COP_{\mathrm{sys}}=\frac{\rho\dot V c_p\Delta T}{W_{\mathrm{total}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p389-22" width="200" height="56" loading="lazy" alt="수식" style="--crop-width:99.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\rho\dot V\) : 2차 유체의 밀도×체적유량(질량유량) [kg/s]</p>
 <p class="symbol">\(c_p\) : 2차 유체 정압비열 [kJ/(kg·K)]</p>
@@ -356,7 +356,7 @@
 <p class="symbol">\(h_3\) : 압축기 토출 [kJ/kg]</p>
 <p class="symbol">\(h_4\) : 응축기 출구 비엔탈피 [kJ/kg]</p>
 
-<p class="equation-label"><strong>등엔탈피 교축 조건 및 냉동 성적계수</strong></p>
+<p class="equation-label"><strong>냉동 성적계수(COP) 계산식과 등엔탈피 교축 조건</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p394-26"><span class="math-text">\[h_4=h_1,\qquad COP_R=\frac{q_e}{w}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p394-26" width="298" height="38" loading="lazy" alt="수식" style="--crop-width:148.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{COP}_R\) : 냉동 성적계수 [무차원]</p>
 
