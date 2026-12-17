@@ -21,7 +21,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="bullet">• 국제단위계를 정의하고 850 hPa를 mmHg・kgf/cm²・mAq・bar・psi로 환산하시오.</p>
 <p class="bullet">• 표준중력 9.80665 m/s², 물의 밀도 1,000 kg/m³ (기존 계산 가정).</p>
 <h3>6. 기술사 차별점 포인트</h3>
-<p>단위가 서로 다르면 설비용량과 동력 산정에 큰 오차가 발생하므로, 계산서의 물리량을 SI로 통일하고 절대압·절대온도·시간 단위를 명시함.</p>
+<p>환산식에 넣기 전에 계산서의 길이·압력·동력을 SI 단위로 맞춘다. 특히 상태방정식의 압력은 절대압력으로, 온도는 켈빈으로 바꿔 넣는다. 시간당 열량과 초당 열량도 혼용하지 않는다.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (공조 관련 5개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>90회</td><td>7개 기본 SI단위, 섭씨와 절대온도 관계, 이상 냉동사이클의 절대온도와 열량 관계</td></tr><tr><td>104회</td><td>힘, 에너지 및 동력을 정의하고 SI단위로 나타내시오.</td></tr><tr><td>125회</td><td>에너지·밀도·비중·열관류율·열용량·열량·비열·동력 설명</td></tr><tr><td>123회</td><td>국제단위계 정의 및 850hPa를 mmHg·kgf/cm²·mAq·bar·PSI로 환산</td></tr><tr><td>128회</td><td>압력 정의, 대기압·게이지압·절대압·진공압 설명 및 게이지압 계산</td></tr></table></div>
@@ -29,7 +29,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 7개 기본단위 및 유도단위 / 계산: 압력·일률·열량 환산.</p>
 <h3>8. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td class="marked">기본단위 7개와 N·Pa·J·W, μ·ν 단위</td><td>필수 암기</td></tr><tr><td>환산 암기</td><td class="marked">1 atm↔760 mmHg↔10.33 mAq, kgf・kcal/h 환산</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>SI 보조단위 분류 변경, 절대압과 게이지압</td><td>이해</td></tr><tr><td>참고</td><td>전기·광학 유도단위</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td class="marked">기본단위 7개와 N·Pa·J·W, μ·ν 단위</td><td>필수 암기</td></tr><tr><td>환산 암기</td><td class="marked">1 atm↔760 mmHg↔10.33 mAq, kgf・kcal/h 환산</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>SI 보조단위 분류 변경, 절대압과 게이지압</td><td>이해</td></tr><tr><td>참고</td><td>전기·광학 유도단위</td><td>참고</td></tr><tr><td>적용</td><td>압력·열량·동력을 각각 Pa·J·W로 먼저 맞춘다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 기본단위 → 각도 → 유도단위 → 환산</p></section></article>
 <article data-frequency="최상" id="q02" data-importance="A"><h2>Q02. 열역학 법칙에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="6"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q14 엔탈피·엔트로피(부분 중복), CH08 Q09 표준 냉동사이클(연계)</p>
@@ -38,7 +38,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <h3>2. 제0~제3법칙</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 제1법칙은 에너지 총량을, 제2법칙은 과정의 방향과 일로 바꿀 수 있는 한계를 설명한다. 열기관을 예로 두 법칙의 역할을 구분해 쓴다.</p>
 <div class="table-wrap"><table><tr><th scope="col">법칙</th><th scope="col">핵심 내용</th></tr><tr><td>제0법칙</td><td>A와 B, B와 C가 각각 <mark>열평형</mark>이면 A와 C도 열평형(온도 정의)</td></tr><tr><td>제1법칙</td><td><mark>에너지</mark> <mark>보존,</mark> 열과 일의 변환</td></tr><tr><td>제2법칙</td><td><mark>자연</mark> <mark>변화의</mark> <mark>방향</mark> 및 비가역성, 엔트로피 생성</td></tr><tr><td>제3법칙</td><td>완전결정의 엔트로피는 0 K에서 0에 접근, 유한 과정으로 0 K 도달 불가</td></tr></table></div>
-<figure class="study-figure"><span aria-label="제0~제3법칙 도식" class="source-crop figure" data-box="42.00,358.00,553.00,424.00" data-p="6" role="img" style="--crop-w:511.00;--crop-h:66.00">원본 도식 불러오는 중</span><figcaption>제0~제3법칙 도식 — 제0법칙: 열평형 / 제1법칙: 에너지 보존 / 제2법칙: 비가역성 / 제3법칙: 절대영도.</figcaption></figure>
+<figure class="study-figure"><span aria-label="제0~제3법칙 도식" class="source-crop figure" data-box="42.00,358.00,553.00,424.00" data-p="6" role="img" style="--crop-w:511.00;--crop-h:66.00">원본 도식 불러오는 중</span><figcaption>제0법칙으로 온도를 비교하고, 제1법칙으로 에너지의 출입을 계산한다. 제2법칙은 실제 변화가 진행되는 방향을, 제3법칙은 절대영도에서의 기준을 설명한다.</figcaption></figure>
 <h3>3. 제1법칙</h3>
 <p>계에 공급된 열량은 내부에너지 증가량과 계가 외부에 한 일의 합임(폐쇄계, 운동·위치에너지 변화 무시).</p>
 <p class="equation-label"><strong>폐쇄계의 열역학 제1법칙</strong></p>
@@ -46,6 +46,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">Q : 계에 공급한 열량 [kJ]</p>
 <p class="symbol">W : 계가 외부에 한 일 [kJ]</p>
 <p class="symbol">ΔU : 내부에너지 변화량 [kJ]</p>
+<p>열이 들어오면 Q를, 계가 외부에 한 일은 W를 양수로 둔다. 냉매가 장치를 드나들면 아래의 정상류 식으로 바꾼다.</p>
 <p>개방계는 유체가 경계를 드나드는 장치이고, 정상류는 각 위치의 압력·온도·유량 등이 시간에 따라 변하지 않는 흐름이다. 아래 식은 이 조건에서 유체 1 kg이 장치를 지나며 주고받는 에너지의 수지를 계산한다.</p>
 <p class="equation-label"><strong>정상류 에너지 방정식(단위 질량 기준)</strong></p>
 <div class="equation formula-memory" data-source-page="6"><span class="math-text">\[q-w_s=(h_2-h_1)+\frac{V_2^2-V_1^2}{2000}+\frac{g(z_2-z_1)}{1000}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="193.33,624.00,400.67,646.67" data-p="6" role="img" style="--crop-w:207.33;--crop-h:22.67">원본 수식 불러오는 중</span></div>
@@ -77,14 +78,14 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">\(\eta\) : 열효율 [무차원]</p>
 <p class="symbol">\(COP_R\) : 냉동 성적계수 [무차원]</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>비가역 과정에서 발생하는 엔트로피는 실제 냉동기의 효율을 낮추므로, 열량의 출입 관계와 함께 고온·저온 열원의 온도차 및 엔트로피 생성을 검토하여 COP 개선 지점을 찾음.</p>
+<p>냉동기의 입·출구 열량과 압축기 입력을 먼저 맞춰 에너지 수지를 확인한다. 다음으로 열원 간 온도차와 장치별 엔트로피 생성을 비교해, 온도차를 줄일지 손실이 큰 장치를 개선할지 정한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (공조 관련 8개 회차 확인; 교재・공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>122회</td><td>열역학 제2법칙과 Clausius·Kelvin–Planck 진술</td></tr><tr><td>134회</td><td>3교시 3번: 열과 관련하여 열역학 제0~제3법칙 및 열전달 메커니즘을 각각 설명(25점, 공개 전재 확인; 요지).</td></tr><tr><td>130회</td><td>팽창밸브 교축과정에 대한 열역학 제1법칙을 쓰고 설명</td></tr><tr><td>104회</td><td>열역학 제2법칙과 제2종 영구기관에 대하여 설명</td></tr><tr><td>117회</td><td>열역학 제0법칙, 제1법칙, 제2법칙에 대하여 각각 설명</td></tr><tr><td>126회</td><td>열역학 제2법칙 중 엔트로피에 대하여 설명</td></tr><tr><td>139회</td><td>가역과정과 비가역과정에서의 엔트로피 변화를 수식으로 표현</td></tr><tr><td>127회</td><td>엔트로피(Entropy)에 대하여 설명</td></tr></table></div>
 <p>타 종목·연계 기출: 97회 열역학 제1법칙과 열의 일당량·일의 열당량(건축용어) / 130회 열역학 0, 1, 2, 3법칙(건축용어)</p>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 법칙·영구기관 / 25점: 4법칙 및 냉동기 적용.</p></section><section class="source-section" data-page="8"><h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>전체 암기</td><td class="marked">0 열평형, 1 보존, 2 방향, 3 절대영도</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">ΔU=Q-W, Sgen≥0, Carnot η·COP</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>Clausius·Kelvin–Planck 및 비가역성</td><td>이해</td></tr><tr><td>참고</td><td>개방계 운동·위치에너지 항</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>전체 암기</td><td class="marked">0 열평형, 1 보존, 2 방향, 3 절대영도</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">ΔU=Q-W, Sgen≥0, Carnot η·COP</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>Clausius·Kelvin–Planck 및 비가역성</td><td>이해</td></tr><tr><td>참고</td><td>개방계 운동·위치에너지 항</td><td>참고</td></tr><tr><td>적용</td><td>제1법칙으로 에너지 수지를 쓰고 제2법칙으로 변화 방향을 설명한다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 4법칙 → 제1법칙 식 → 제2법칙 진술 → 냉동 적용</p></section></article>
 <article data-frequency="최상" id="q03" data-importance="A"><h2>Q03. 이상기체에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="9"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q16 비열비(연계)</p>
@@ -98,6 +99,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">\(P_1,P_2\) : 두 상태의 절대압력 [kPa]</p>
 <p class="symbol">\(V_1,V_2\) : 두 상태의 체적 [m³]</p>
 <p class="symbol">\(T_1,T_2\) : 두 상태의 절대온도 [K]</p>
+<p>기체의 질량이 같은 두 상태를 비교한다. 압력은 게이지압이 아닌 절대압력, 온도는 섭씨가 아닌 켈빈을 넣는다.</p>
 <p>보일·샤를의 법칙을 일정 질량의 이상기체에 적용한 두 상태 사이의 관계임.</p>
 <p class="equation-label"><strong>이상기체 상태방정식</strong></p>
 <div class="equation formula-memory" data-source-page="9"><span class="math-text">\[PV=nR_uT=mRT,\quad Pv=RT\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="213.67,419.67,382.00,433.67" data-p="9" role="img" style="--crop-w:168.33;--crop-h:14.00">원본 수식 불러오는 중</span></div>
@@ -154,7 +156,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">\(T\) : 절대온도 [K]</p>
 <p>압축성계수 Z는 같은 온도·압력에서 실제기체의 비체적을 이상기체의 비체적으로 나눈 값이다. Z=1이면 이상기체 상태식과 같다. 고압·포화 냉매의 실제 물성을 계산할 때는 물성표나 선도를 사용함.</p>
 <h3>6. 기술사 차별점 포인트</h3>
-<p>고압 또는 포화상태에 가까운 냉매는 이상기체와 엔탈피 등의 물성 차이가 커질 수 있으므로, 압축기 동력 및 토출온도 계산 시 실제 냉매 물성표나 P-h 선도를 사용하여 산정 오차를 줄임.</p>
+<p>포화에 가까운 냉매나 고압 냉매는 압력과 온도만 넣은 이상기체 식으로 엔탈피를 정확히 구하기 어렵다. 실제 냉매의 물성표나 P-h 선도에서 압축 전후 상태를 찾고, 그 엔탈피 차로 압축 일을 구한다.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (공조 관련 7개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>125회</td><td>이상기체 정의·조건·상태식·상태변화·가역/비가역 변화</td></tr><tr><td>126회</td><td>이상기체의 정의, 상태방정식, 가정</td></tr><tr><td>127회</td><td>이상기체의 분자운동에 대한 가정</td></tr><tr><td>130회</td><td>이상기체 상태방정식 및 적용 가능 조건</td></tr><tr><td>131회</td><td>열역학관계식(상태방정식의 유도) 등</td></tr><tr><td>134회</td><td>이상기체 거동의 조건(가정), Boyle·Charles·Avogadro 법칙으로 상태식 유도</td></tr><tr><td>108회</td><td>이상기체의 특성을 상태식과 물리적 성질 2가지로 설명</td></tr></table></div>
@@ -162,7 +164,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 정의·상태식 / 25점: 상태변화·P-V선도·실제기체.</p>
 <h3>8. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th class="marked" scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">\(PV=nR_uT=mRT,\quad c_p-c_v=R\), 가역단열 \(PV^\kappa=\text{일정}\)</td><td>필수 암기</td></tr><tr><td>표·그림</td><td class="marked"><mark>등압/등적/등온/가역단열의</mark> <mark>조건과</mark> <mark>P-V선</mark></td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>저압·고온에서 이상기체 근사, Z, 단열과 등엔트로피 구분</td><td>이해</td></tr></table></div></section><section class="source-section" data-page="12"><div class="table-wrap"><table><tr><td>참고</td><td>기본 열역학 관계식 및 실제 냉매 물성 계산</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th class="marked" scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">\(PV=nR_uT=mRT,\quad c_p-c_v=R\), 가역단열 \(PV^\kappa=\text{일정}\)</td><td>필수 암기</td></tr><tr><td>표·그림</td><td class="marked"><mark>등압/등적/등온/가역단열의</mark> <mark>조건과</mark> <mark>P-V선</mark></td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>저압·고온에서 이상기체 근사, Z, 단열과 등엔트로피 구분</td><td>이해</td></tr><tr><td>적용</td><td>등압·등적·등온 중 고정된 상태량부터 확인한다.</td><td>이해</td></tr></table></div></section><section class="source-section" data-page="12"><div class="table-wrap"><table><tr><td>참고</td><td>기본 열역학 관계식 및 실제 냉매 물성 계산</td><td>참고</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 4법칙 → 상태식 → 변화 과정 → 실제기체</p></section></article>
 <article data-frequency="최상" id="q04" data-importance="A"><h2>Q04. 무차원수에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="13"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q05 베르누이·Q06 점성·Q07 열전달(연계), CH07 Q13 Moody 선도(연계)</p>
@@ -170,7 +172,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>무차원수는 유동이나 열전달을 지배하는 효과의 크기를 단위 없이 비교한 값이다. 예를 들어 Reynolds 수는 관성과 점성, Prandtl 수는 운동량 확산과 열확산, Nusselt 수는 대류 열전달과 전도를 비교한다.</p>
 <h3>2. 주요 무차원수(교재 8종)</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 무차원수 이름만 나열하지 말고, 대표적으로 Re는 관성력과 점성력의 비라는 점과 관내 유동 판정에 쓰는 이유를 연결한다.</p>
-<div class="table-wrap"><table><tr><th scope="col">명칭</th><th class="marked" scope="col">정의식</th><th scope="col">물리적 의미</th><th scope="col">사용 목적</th></tr><tr><td>Reynolds (Re)</td><td class="marked">\(\rho VL/\mu=VL/\nu\)</td><td>관성력/점성력</td><td>층류·난류 판정</td></tr><tr><td>Nusselt (Nu)</td><td class="marked">\(hL/k_f\)</td><td>대류/유체 전도</td><td>대류열전달계수 h 산출</td></tr><tr><td>Grashof (Gr)</td><td class="marked">\(g\beta\Delta T L^3/\nu^2\)</td><td>부력/점성 효과</td><td>자연대류 영향 판단</td></tr><tr><td>Biot (Bi)</td><td class="marked">\(hL_c/k_s\)</td><td>내부 전도저항/외부 대류저항</td><td>고체 내부 온도 균일성 판단</td></tr><tr><td>Prandtl (Pr)</td><td class="marked">\(\nu/\alpha=\mu c_p/k_f\)</td><td>운동량/열 확산율</td><td>속도·온도 경계층 비교</td></tr><tr><td>Froude (Fr)</td><td class="marked">\(V/\sqrt{gL}\)</td><td>관성/중력 효과의 속도비</td><td>자유수면 유동 상사</td></tr><tr><td>Euler (Eu)</td><td class="marked">\(\Delta p/(\rho V^2/2)\)</td><td>압력/동압(교재 정의)</td><td>압력손실·유동 상사</td></tr><tr><td>Mach (Ma)</td><td class="marked">\(V/a\)</td><td>유속/음속</td><td>압축성 영향 판단</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">명칭</th><th class="marked" scope="col">정의식</th><th scope="col">물리적 의미</th><th scope="col">사용 목적</th></tr><tr><td>Reynolds (Re)</td><td class="marked">\(\rho VL/\mu=VL/\nu\)</td><td>관성력/점성력</td><td>층류·난류 판정</td></tr><tr><td>Nusselt (Nu)</td><td class="marked">\(hL/k_f\)</td><td>대류/유체 전도</td><td>대류열전달계수 h 산출</td></tr><tr><td>Grashof (Gr)</td><td class="marked">\(g\beta\Delta T L^3/\nu^2\)</td><td>부력/점성 효과</td><td>자연대류 영향 판단</td></tr><tr><td>Biot (Bi)</td><td class="marked">\(hL_c/k_s\)</td><td>내부 전도저항/외부 대류저항</td><td>고체 내부 온도 균일성 판단</td></tr><tr><td>Prandtl (Pr)</td><td class="marked">\(\nu/\alpha=\mu c_p/k_f\)</td><td>운동량/열 확산율</td><td>속도·온도 경계층 비교</td></tr><tr><td>Froude (Fr)</td><td class="marked">\(V/\sqrt{gL}\)</td><td>관성/중력 효과의 속도비</td><td>수로 모형에서 실제와 자유수면의 흐름을 맞출 때 쓴다.</td></tr><tr><td>Euler (Eu)</td><td class="marked">\(\Delta p/(\rho V^2/2)\)</td><td>압력/동압(교재 정의)</td><td>압력차가 흐름의 동압에 비해 얼마나 큰지 비교한다.</td></tr><tr><td>Mach (Ma)</td><td class="marked">\(V/a\)</td><td>유속/음속</td><td>유속을 음속과 비교해 밀도 변화의 영향을 판단한다.</td></tr></table></div>
 <p class="symbol">ρ : 밀도 [kg/m³]</p>
 <p class="symbol">\(V\) : 유속 [m/s]</p>
 <p class="symbol">\(a\) : 음속 [m/s]</p>
@@ -198,10 +200,11 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">\(h\) : 대류열전달계수 [W/(m²·K)]</p>
 <p class="symbol">\(k_f\) : 유체 열전도율 [W/(m·K)]</p>
 <p class="symbol">\(L\) : 대표 길이 [m]</p>
+<p>먼저 형상과 흐름 조건에 맞는 상관식으로 누셀트 수를 구한 뒤, 유체의 열전도율과 특성길이로 열전달계수를 구한다.</p>
 <p class="bullet">• Bi: Bi가 0.1 미만이면 고체 내부 온도차를 무시하여 온도를 균일하게 취급하는 집중열용량 근사를 검토함. Lc= 체적/표면적.</p>
 <p class="bullet">• Fr: 자유수면 유동, Ma: 압축성 판단, Eu: 압력손실 상사.</p>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>무차원수 상관식은 유동형태·형상·경계조건에 따라 적용범위가 다르므로, Re·Pr 등의 조건을 확인하여 열전달계수와 압력손실의 계산 오차를 줄임.</p>
+<p>관 지름과 유속으로 레이놀즈 수를 구해 유동을 분류한다. 그다음 관 형상·가열 조건과 무차원수 범위가 맞는 상관식을 골라 열전달계수나 마찰손실을 계산한다.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (공조 관련 7개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>131회</td><td>자연대류에 이용되는 중요한 무차원수</td></tr><tr><td>130회</td><td>Biot number와 Nusselt number의 정의·차이, 평판 온도 상승에 따른 Pr 변화(교재 목록)</td></tr><tr><td>90회</td><td>대류열전달계수 계산의 Re, Pr, Nu의 정의 및 물리적 의미</td></tr><tr><td>139회</td><td>대류열전달계수 계산의 Re, Pr, Nu의 정의 및 물리적 의미</td></tr><tr><td>108회</td><td>열전달 관련 Re, Pr, Nu</td></tr></table></div>
@@ -210,7 +213,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 무차원수 정의·물리적 의미 / 25점: 대류 상관식·적용.</p>
 <h3>6. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표·식 암기</td><td class="marked">Re·Nu·Gr·Bi·Pr·Fr·Eu·Ma의 식과 의미</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(Ra=Gr\,Pr,\quad h=\frac{Nu\,k_f}{L}\)</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>Bi vs Nu, 강제/자연대류, 특성길이</td><td>이해</td></tr><tr><td>참고</td><td>천이 Re의 적용조건·Eu 정의 관례</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표·식 암기</td><td class="marked">Re·Nu·Gr·Bi·Pr·Fr·Eu·Ma의 식과 의미</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(Ra=Gr\,Pr,\quad h=\frac{Nu\,k_f}{L}\)</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>Bi vs Nu, 강제/자연대류, 특성길이</td><td>이해</td></tr><tr><td>참고</td><td>천이 Re의 적용조건·Eu 정의 관례</td><td>참고</td></tr><tr><td>적용</td><td>Re로 흐름을 분류한 뒤 Nu로 대류계수를 구한다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 8종 표 → 유동·열전달 적용</p></section></article>
 <article data-frequency="상" id="q05" data-importance="A"><h2>Q05. 베르누이(Bernoulli) 정리를 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="15"><p class="frequency">기출 빈도: 상</p>
 <p>※ 관련·중복 표기: 제1편 CH07 Q05 마찰<mark>손실</mark>수두, CH05 Q58 덕트 압력변화(연계)</p>
@@ -250,7 +253,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="bullet">• 유량계수 = 실제 유량 / 이론 유량.</p>
 <p>유량계수는 유선의 수축과 마찰손실에 따른 실제 유량을 이상 유량에서 보정할 때 사용하는 계수다. 수면과 유출구의 압력이 같고 수면 속도를 무시할 수 있는 조건에서 적용하며, 문제의 유량계수를 우선 사용함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>덕트나 배관의 확대부에서는 유속 감소로 정압이 회복되지만 실제 마찰·국부손실도 발생하므로, 정압 회복량과 손실수두를 구분하여 송풍기·펌프의 필요 압력을 선정함.</p>
+<p>덕트가 넓어지면 유속이 낮아지면서 동압 일부가 정압으로 바뀔 수 있지만, 그 구간의 전압은 손실 때문에 감소한다. 정압이 얼마나 회복되는지와 실제로 잃는 압력을 나눠 팬이나 펌프의 필요 압력을 구한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (공조 관련 3개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>130회</td><td >2교시 3번: 베르누이방정식에 대하여 설명하시오(25점, 공개 전재 확인).</td></tr><tr><td>138회</td><td>1교시 3번: 베르누이 방정식의 수식을 작성하고, 이에 대하여 물리적 의미를 설명하시오(10점, 공개 전재 확인).</td></tr><tr><td>104회</td><td>직경 D1에서 D2로 변하는 수평관의 이론적 정압변화 P1-P2를 베르누이 법칙으로 유도</td></tr></table></div>
@@ -258,7 +261,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 식·가정 / 25점: 확장식·수두·덕트 적용 / 계산: 유출속도.</p>
 <h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">압력/속도/위치수두, 펌프·손실 포함 식, V=√2gh</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td class="marked">축소관과 에너지선, 정압·동압·전압</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>가정과 실제 손실, 연속방정식</td><td>이해</td></tr><tr><td>참고</td><td>유량계 유출계수</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">압력/속도/위치수두, 펌프·손실 포함 식, V=√2gh</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td class="marked">축소관과 에너지선, 정압·동압·전압</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>가정과 실제 손실, 연속방정식</td><td>이해</td></tr><tr><td>참고</td><td>유량계 유출계수</td><td>참고</td></tr><tr><td>적용</td><td>수두의 기준 높이를 잡고 실제 설비에는 손실 항을 넣는다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 개요 → 기본식 → 가정·수두 → 실제유동 → Torricelli</p></section></article>
 <article data-frequency="중" id="q06" data-importance="B"><h2>Q06. 유체의 점성에 대하여 기술하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="17"><p class="frequency">기출 빈도: 중</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q04 무차원수(부분 중복)</p>
@@ -269,18 +272,19 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="equation-label"><strong>점성계수: 뉴턴의 점성법칙</strong></p>
 <div class="equation formula-memory" data-source-page="17"><span class="math-text">\[\tau=\mu\frac{du}{dy},\qquad\mu=\frac{\tau}{du/dy}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="225.33,239.33,370.00,264.00" data-p="17" role="img" style="--crop-w:144.67;--crop-h:24.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">τ : 전단응력 [Pa]</p>
-<p class="symbol">μ : 점성계수 [Pa·s = N·s/m² = kg/(m·s)]</p><p class="symbol">du/dy : 속도구배 [s⁻¹]</p><p>점성계수 차원: \(ML^{-1}T^{-1}\).</p>
+<p class="symbol">μ : 점성계수 [Pa·s = N·s/m² = kg/(m·s)]</p><p class="symbol">du/dy : 속도구배 [s⁻¹]</p>
+<p>속도구배는 흐름에 직각인 방향으로 잰다. 같은 속도구배라면 점성계수가 큰 유체에 더 큰 전단응력이 생긴다.</p><p>점성계수 차원: \(ML^{-1}T^{-1}\).</p>
 <figure class="study-figure"><span aria-label="평행판 유체의 점성" class="source-crop figure" data-box="42.00,315.00,553.00,398.00" data-p="17" role="img" style="--crop-w:511.00;--crop-h:83.00">원본 도식 불러오는 중</span><figcaption><strong>그림 읽기.</strong> 윗판과 붙은 유체는 윗판의 속도 U로 움직이고, 정지한 아랫판에 붙은 유체는 속도가 0이다. 판 사이에서 속도가 얼마나 가파르게 바뀌는지(속도구배 du/dy)를 보면 점성 때문에 생기는 전단응력 τ를 구할 수 있다.</figcaption></figure>
 <h3>3. 동점성계수(Kinematic viscosity)</h3>
 <p class="equation-label"><strong>동점성계수 계산식 (점성계수·밀도 기준)</strong></p>
 <div class="equation formula-memory" data-source-page="17"><span class="math-text">\[\nu=\frac{\mu}{\rho}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="270.67,428.00,324.33,444.67" data-p="17" role="img" style="--crop-w:53.67;--crop-h:16.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">ν : 동점성계수 [m²/s]</p><p class="symbol">ρ : 밀도 [kg/m³]</p><p>동점성계수 차원: \(L^2T^{-1}\).</p>
-<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">점성 μ</th><th scope="col">동점성 ν</th></tr><tr><td>의미</td><td >전단에 대한 저항</td><td>밀도 대비 운동량 확산</td></tr><tr><td>SI</td><td>Pa·s</td><td>m²/s</td></tr><tr><td>CGS</td><td>1 P=0.1 Pa·s</td><td>1 St=10⁻⁴ m²/s</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">점성 μ</th><th scope="col">동점성 ν</th></tr><tr><td>의미</td><td >유체층이 서로 다른 속도로 움직일 때 생기는 마찰의 크기를 나타낸다.</td><td>밀도까지 반영해 한 층의 운동이 이웃 층에 얼마나 쉽게 전달되는지 나타낸다.</td></tr><tr><td>SI</td><td>Pa·s</td><td>m²/s</td></tr><tr><td>CGS</td><td>1 P=0.1 Pa·s</td><td>1 St=10⁻⁴ m²/s</td></tr></table></div>
 <h3>4. 온도와 유동의 관계</h3>
 <p class="bullet">• 액체는 온도가 오르면 분자가 서로의 인력을 더 쉽게 이겨 보통 점성이 작아진다. 기체는 온도가 오르면 분자운동이 활발해져 유체층 사이의 운동량 교환이 커지므로 보통 점성이 커진다.</p>
 <p class="bullet">• Re=VL/ν. 점성은 마찰손실, 펌프 및 냉동유 회수에 영향을 줌.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>냉수·브라인·냉동유의 점성은 온도에 따라 달라진다. 점성이 달라지면 배관 마찰손실도 달라지므로, 펌프 동력은 실제 운전온도의 물성으로 산정한다.</p>
+<p>브라인처럼 운전온도에 따라 점성이 달라지는 유체는 상온 물의 물성을 대신 쓰면 배관 손실이 어긋날 수 있다. 실제 운전온도에서 점성과 밀도를 구한 뒤 마찰손실과 펌프 동력을 산정한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 중 (공조 관련 2개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr></table></div></section><section class="source-section" data-page="18"><div class="table-wrap"><table><tr><td>132회</td><td>1교시 6번: 점도(점성계수)와 동점성계수에 대하여 SI단위와 공학단위를 각각 쓰고, 각각에 대하여 차 원식으로 나타내시오(10점, 공개 전재 확인).</td></tr><tr><td>98회</td><td>뉴턴 점성법칙의 공식 유도와 점성법칙 설명</td></tr></table></div>
@@ -288,7 +292,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 정의·단위·차원 / 계산: μ·ν·Re.</p>
 <h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">τ=μ du/dy, ν=μ/ρ</td><td>필수 암기</td></tr><tr><td>단위·차원</td><td class="marked">Pa·s, m²/s, P·St 환산</td><td>필수 암기</td></tr><tr><td>그림</td><td class="marked">평행판 속도구배 및 전단응력</td><td>필수 암기</td></tr><tr><td>이해</td><td>온도·Re·압력손실 관계</td><td>이해</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">τ=μ du/dy, ν=μ/ρ</td><td>필수 암기</td></tr><tr><td>단위·차원</td><td class="marked">Pa·s, m²/s, P·St 환산</td><td>필수 암기</td></tr><tr><td>그림</td><td class="marked">평행판 속도구배 및 전단응력</td><td>필수 암기</td></tr><tr><td>이해</td><td>온도·Re·압력손실 관계</td><td>이해</td></tr><tr><td>적용</td><td>점성계수가 주어져도 Re 계산에서는 밀도가 필요한지 확인한다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → Newton 법칙 → 동점성 → 단위 → 적용</p></section></article>
 <article data-frequency="하" id="q07" data-importance="B"><h2>Q07. 열이동의 프로세스에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="19"><p class="frequency">기출 빈도: 하</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q08 열전달 용어, CH02 Q04 단열재(연계)</p>
@@ -296,7 +300,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>열은 온도가 높은 곳에서 낮은 곳으로 이동한다. 고체 벽을 통과하는 전도, 흐르는 공기나 물과 표면 사이의 대류, 전자기파에 의한 복사가 하나의 벽에서도 함께 일어날 수 있다.</p>
 <h3>2. 열전달 3방식</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 벽체를 예로 실내 공기에서 벽 표면까지는 대류, 벽 속은 전도, 표면과 주변 사이에는 복사도 일어난다고 연결한다.</p>
-<figure class="study-figure"><span aria-label="열전달 3방식" class="source-crop figure" data-box="42.00,239.00,553.00,316.00" data-p="19" role="img" style="--crop-w:511.00;--crop-h:77.00">원본 도식 불러오는 중</span><figcaption>열전달 3방식 — 전도: 고체 내 온도구배 / 대류: 유체와 표면 / 복사: 전자기파 전달.</figcaption></figure>
+<figure class="study-figure"><span aria-label="열전달 3방식" class="source-crop figure" data-box="42.00,239.00,553.00,316.00" data-p="19" role="img" style="--crop-w:511.00;--crop-h:77.00">원본 도식 불러오는 중</span><figcaption>벽 속을 따라 흐르는 열은 전도, 벽과 움직이는 공기 사이에서 오가는 열은 대류다. 떨어진 두 표면은 전자기파로도 열을 주고받는데, 이것이 복사다.</figcaption></figure>
 <h4>1) 전도(Conduction)</h4>
 <p class="equation-label"><strong>전도 열전달률 계산식 (평판·정상 1차원)</strong></p>
 <div class="equation formula-memory" data-source-page="19"><span class="math-text">\[q=\frac{kA(T_1-T_2)}{L}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="237.33,344.33,358.00,361.00" data-p="19" role="img" style="--crop-w:120.67;--crop-h:16.67">원본 수식 불러오는 중</span></div>
@@ -305,6 +309,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">A : 열전달 면적 [m²]</p>
 <p class="symbol">L : 벽체 두께 [m]</p>
 <p class="symbol">T₁, T₂ : 전도 양쪽 온도 [K]</p>
+<p>판 양면 온도가 주어지면 그 차를 쓴다. 양쪽 공기 온도만 주어지면 표면 대류 저항이 빠지는 이 식만으로 계산하지 않는다.</p>
 
 <p>고체 또는 정지 유체의 온도구배에 따른 열전달.</p>
 <h4>2) 대류(Convection)</h4>
@@ -329,7 +334,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <div class="equation formula-memory" data-source-page="19"><span class="math-text">\[q=UA(T_i-T_o),\qquad U=\frac{1}{1/h_i+\sum_jL_j/k_j+1/h_o}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="174.33,578.67,421.00,607.67" data-p="19" role="img" style="--crop-w:246.67;--crop-h:29.00">원본 수식 불러오는 중</span></div>
 <p class="symbol">U : 열관류율 [W/(m²·K)]</p><p class="symbol">T<sub>i</sub>, T<sub>o</sub> : 실내·실외 온도 [K]</p><p class="symbol">h<sub>i</sub>, h<sub>o</sub> : 실내·실외 표면 열전달계수 [W/(m²·K)]</p><p class="symbol">L<sub>j</sub>, k<sub>j</sub> : j번째 재료층 두께·열전도율 [m, W/(m·K)]</p><p>정상 1차원, 평판·일정면적, 열교 무시. 실내 대류→벽체 전도→실외 대류의 직렬저항(표면 복사 효과는 필요 시 포함).</p>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>직렬로 연결된 열저항 중 큰 저항이 전체 열전달량을 제한하므로, 외피나 열교환기의 지배적인 열저항을 파악해 개선 대상을 선정함.</p>
+<p>직렬 열저항에서는 같은 열이 모든 층을 지나가므로 저항이 큰 층의 양 끝 온도차가 크다. 벽의 열손실을 줄일 때는 지배적인 저항을 더 키우고, 열교환기에서 열을 더 잘 옮길 때는 지배적인 저항을 줄이는 쪽을 먼저 검토한다.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 하 (공조 관련 1개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr></table></div></section><section class="source-section" data-page="20"><div class="table-wrap"><table><tr><td>120회</td><td >열전달 메커니즘의 3종류를 쓰고 각각 설명</td></tr></table></div>
@@ -337,7 +342,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 3방식 정의·식 / 25점: 복합 열전달 및 외피 열관류.</p>
 <h3>6. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·그림</td><td class="marked">전도/대류/복사, 벽체 온도분포</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(kA\Delta T/L,\ hA\Delta T,\ \varepsilon\sigma A(T_s^4-T_{\mathrm{sur}}^4),\ UA\Delta T\)</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>열저항 직렬합·표면 열전달</td><td>이해</td></tr><tr><td>참고</td><td>형태계수 및 복사 네트워크</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·그림</td><td class="marked">전도/대류/복사, 벽체 온도분포</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(kA\Delta T/L,\ hA\Delta T,\ \varepsilon\sigma A(T_s^4-T_{\mathrm{sur}}^4),\ UA\Delta T\)</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>열저항 직렬합·표면 열전달</td><td>이해</td></tr><tr><td>참고</td><td>형태계수 및 복사 네트워크</td><td>참고</td></tr><tr><td>적용</td><td>벽 속은 전도, 벽과 공기 사이에는 대류와 복사가 일어난다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 개요 → 전도 → 대류 → 복사 → 열관류</p></section></article>
 <article data-frequency="중" id="q08" data-importance="A"><h2>Q08. 열전달 관련 용어를 정의하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="21"><p class="frequency">기출 빈도: 중</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q07 열이동, CH02 Q13 U-value(부분 중복)</p>
@@ -363,7 +368,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">q″ : 단위면적당 열전달률 [W/m²]</p><p class="symbol">R<sub>tot</sub>, R<sub>j</sub> : 전체·층별 면적 열저항 [m²·K/W]</p><p class="symbol">ΔT<sub>j</sub>, ΔT<sub>tot</sub> : 각 층의 온도강하·전체 온도차 [K]</p><p>전체 열저항(K/W)은 면적 기준 R/A. 정상 1차원 조건.</p>
 <p class="bullet">• 밀폐 공기층에는 전도뿐 아니라 내부 공기의 대류와 양쪽 표면 사이의 복사도 생긴다. 따라서 단순히 두께를 공기의 열전도율로 나누지 말고, 이 열전달을 한꺼번에 반영한 등가 열저항 Ra를 나머지 층의 저항에 직렬로 더한다.</p>
 <p class="bullet">• 열저항이 큰 층에서 온도강하가 큼. 실내 표면온도가 노점 미만이면 표면결로.</p></section><section class="source-section" data-page="22"><h3>4. 기술사 차별점 포인트</h3>
-<p>외피의 열교부는 평균 열관류율이 낮아도 국부 표면온도가 낮아져 결로가 발생할 수 있으므로, 표면온도와 열저항을 함께 검토함.</p>
+<p>벽 전체의 열관류율이 낮아도 기둥·창틀 접합부는 열이 빠져나가기 쉬워 표면이 차가워질 수 있다. 그 부분의 실내 표면온도를 공기의 노점온도와 비교해, 결로 위험이 있으면 단열이 끊기는 부분을 먼저 보완한다.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 중 (공조 관련 2개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>132회</td><td>공기조화 외벽 열관류율의 개요·열저항식·계산</td></tr><tr><td>90회</td><td>열관류율과 열전도율의 정의 및 관계(공조용어)</td></tr></table></div>
@@ -371,7 +376,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 정의·단위 / 25점·계산: 복합벽 열저항 및 온도분포.</p>
 <h3>6. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td class="marked">k·1/k·L/k·k/L·G·U·q의 정의와 단위</td><td>필수 암기</td></tr><tr><td>식·그림</td><td class="marked">Rtot=ΣR, U=1/Rtot, ΔTj=ΔT·Rj/Rtot</td><td>필수 암기</td></tr><tr><td>이해</td><td>면적 기준 vs 전체 기준, 표면결로</td><td>이해</td></tr><tr><td>참고</td><td>열교 등 2·3차원 열전달</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td class="marked">k·1/k·L/k·k/L·G·U·q의 정의와 단위</td><td>필수 암기</td></tr><tr><td>식·그림</td><td class="marked">Rtot=ΣR, U=1/Rtot, ΔTj=ΔT·Rj/Rtot</td><td>필수 암기</td></tr><tr><td>이해</td><td>면적 기준 vs 전체 기준, 표면결로</td><td>이해</td></tr><tr><td>참고</td><td>열교 등 2·3차원 열전달</td><td>참고</td></tr><tr><td>적용</td><td>열전도율과 벽 전체 열관류율을 같은 값으로 쓰지 않는다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의표 → 저항 회로 → U → 온도강하 → 결로</p></section></article>
 <article data-frequency="최상" id="q09" data-importance="A"><h2>Q09. 절대습도와 상대습도를 정의하고, 상호연관성에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="23"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 관련·중복 표기: 제1편 CH04 Q04 습공기선도·Q17 습공기 엔탈피(부분 중복)</p>
@@ -397,19 +402,19 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">\(f\) : 상대습도(소수) [무차원]</p>
 <p class="equation-label"><strong>습도비에서 상대습도로 변환</strong></p>
 <div class="equation formula-memory" data-source-page="23"><span class="math-text">\[\phi=\frac{xP}{(0.622+x)p_{ws}}\times100\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="224.00,533.33,371.33,558.33" data-p="23" role="img" style="--crop-w:147.33;--crop-h:25.00">원본 수식 불러오는 중</span></div>
-<figure class="study-figure"><span aria-label="습도비와 상대습도의 변화" class="source-crop figure" data-box="42.00,560.00,553.00,672.00" data-p="23" role="img" style="--crop-w:511.00;--crop-h:112.00">원본 도식 불러오는 중</span><figcaption>습도비와 상대습도의 변화 — 습도비 일정에서 가열 시 상대습도 감소, 냉각 시 상대습도 증가, 노점 이하 냉각 시 응축.</figcaption></figure>
+<figure class="study-figure"><span aria-label="습도비와 상대습도의 변화" class="source-crop figure" data-box="42.00,560.00,553.00,672.00" data-p="23" role="img" style="--crop-w:511.00;--crop-h:112.00">원본 도식 불러오는 중</span><figcaption>수분을 보태거나 빼지 않고 공기만 데우면 상대습도가 내려간다. 식히면 상대습도가 올라가고, 노점보다 낮아지면 수증기 일부가 물로 바뀐다.</figcaption></figure>
 <p class="bullet">• 동일 습도비에서 가열 시 포화수증기압 증가 → 상대습도 감소.</p><p class="bullet">• 습도비에서 수증기 분압을 역산: <mark>\(p_v=xP/(0.622+x)\)</mark>. 여기서 습도비는 건공기 1 kg 기준임.</p>
 <p class="bullet">• 냉각하여 p<sub>v</sub>=p<sub>ws</sub>가 되는 온도가 노점온도이며, 추가 냉각 시 응축함.</p>
 <p class="bullet">• 실제 습도 계산에는 고도에 따른 전압력을 반영함.</p>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>상대습도는 온도만 변해도 달라지므로, 실제 제습 필요성과 결로 위험은 습도비·노점온도 및 표면온도를 함께 비교해 판단함.</p></section><section class="source-section" data-page="24"><h3>5. 기출 빈도 및 출제 유형</h3>
+<p>난방만으로 상대습도가 내려갔다고 물을 제거한 것은 아니다. 제습 여부는 처리 전후 습도비로, 창에 물이 맺힐지는 표면온도와 공기의 노점온도를 비교해 판단한다.</p></section><section class="source-section" data-page="24"><h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (공조 관련 5개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>90회</td><td >상대습도와 절대습도의 용어 설명</td></tr><tr><td>93회</td><td>1교시 4번: 절대습도와 상대습도의 차이(공개 전재 출제이력; 요지)</td></tr><tr><td>137회</td><td>1교시 1번: 절대습도와 상대습도를 비교 설명하시오(10점, 공개 전재 확인).</td></tr><tr><td>113회</td><td>1교시 2번: 상대습도와 절대습도 설명(공개 전재 출제이력; 요지)</td></tr><tr><td>130회</td><td>상대습도 정의와 대기압이 낮은 고산지대의 상대습도 계산방법</td></tr></table></div>
 <p>타 종목·연계 기출: 101회 절대습도·상대습도 정의 및 상호연관성(건축용어)</p>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 정의·상호관계 / 계산: RH·x·노점.</p>
 <h3>6. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">x=0.622pv/(P-pv), RH=pv/pws×100</td><td>필수 암기</td></tr><tr><td>식 유도</td><td class="marked">pv=xP/(0.622+x), RH↔x</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>가열 RH↓, 노점 및 응축, 압력 영향</td><td>이해</td></tr><tr><td>참고</td><td>절대습도 질량/체적 정의와 교재 용례 구분</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">x=0.622pv/(P-pv), RH=pv/pws×100</td><td>필수 암기</td></tr><tr><td>식 유도</td><td class="marked">pv=xP/(0.622+x), RH↔x</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>가열 RH↓, 노점 및 응축, 압력 영향</td><td>이해</td></tr><tr><td>참고</td><td>절대습도 질량/체적 정의와 교재 용례 구분</td><td>참고</td></tr><tr><td>적용</td><td>습도비를 그대로 두고 가열하면 상대습도만 내려간다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 두 식 → 상호변환 → 상태변화</p></section></article>
 <article data-frequency="하" id="q10" data-importance="B"><h2>Q10. 톰슨효과(Thomson Effect)와 줄-톰슨효과(Joule-Thomson Effect)를 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="25"><p class="frequency">기출 빈도: 하</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q13 및 제3편 CH01 Q11 열전냉동(부분 중복)</p>
@@ -424,6 +429,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">τ : 톰슨계수 [V/K]</p>
 <p class="symbol">I : 전류 [A]</p>
 <p class="symbol">ΔT : 도체 양쪽의 온도차 [K]</p>
+<p>전류 방향을 바꿨을 때 부호가 바뀌는 톰슨 열과, 방향을 바꿔도 항상 발생하는 줄열을 나눠 해석한다.</p>
 <p>부호는 온도차 및 전류 방향의 정의에 따름. 위 식은 톰슨계수가 일정한 근사식임.</p>
 <h3>3. 줄-톰슨효과(Joule–Thomson Effect)</h3>
 <p>팽창밸브 전후에서 외부와 열·일의 교환이 없고 운동·위치에너지 변화를 무시하면 엔탈피가 일정함(h₁=h₂). 줄-톰슨계수는 이 조건에서 압력 변화에 따른 온도 변화의 비임.</p>
@@ -432,14 +438,14 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <div class="equation formula-memory" data-source-page="25"><span class="math-text">\[\mu_{JT}=\left(\frac{\partial T}{\partial p}\right)_h\approx\frac{\Delta T}{\Delta p}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="273.67,570.67,320.33,589.67" data-p="25" role="img" style="--crop-w:46.67;--crop-h:19.00">원본 수식 불러오는 중</span></div>
 <p class="symbol">μ<sub>JT</sub> : 줄-톰슨계수 [K/kPa 또는 K/Pa]</p><p class="symbol">ΔT : 온도 변화량 [K]</p><p class="symbol">Δp : 압력 변화량 [kPa 또는 Pa]</p><p>정확한 정의는 일정 엔탈피에서의 온도-압력 변화율이며, ΔT/Δp는 작은 압력변화에서의 근사임. 압력 단위를 계수와 통일함.</p><p class="note">줄-톰슨계수의 정의: (∂T/∂p)<sub>h</sub> (엔탈피 일정) ≈ ΔT/Δp.</p>
 <div class="table-wrap"><table><tr><th class="marked" scope="col">줄-톰슨계수</th><th scope="col">압력을 낮출 때</th></tr><tr><td><mark>양수</mark> <mark>(μJT</mark> <mark>&gt;</mark> <mark>0)</mark></td><td>온도가 내려감(냉각)</td></tr><tr><td><mark>0</mark> <mark>(μJT</mark> <mark>=</mark> <mark>0)</mark></td><td>온도 변화 없음(냉각과 가열의 경계)</td></tr><tr><td><mark>음수</mark> <mark>(μJT</mark> <mark>&lt;</mark> <mark>0)</mark></td><td>온도가 올라감(가열)</td></tr></table></div>
-<figure class="study-figure"><span aria-label="교축밸브" class="source-crop figure" data-box="42.00,738.00,553.00,788.00" data-p="25" role="img" style="--crop-w:511.00;--crop-h:50.00">원본 도식 불러오는 중</span><figcaption>교축밸브 — 교축밸브 전후 상태: p₁,h₁ → p₂,h₂. 단열 교축에서 h₁=h₂, p₂&lt;p₁.</figcaption></figure></section><section class="source-section" data-page="26"><p>교축밸브의 교축은 유체를 좁은 통로로 지나게 해서 압력을 낮추는 과정이다. 외부와의 열교환, 축일, 운동·위치에너지 변화를 무시하면 밸브 전후 엔탈피는 일정하다(h1=h2, p2&lt;p1).</p>
+<figure class="study-figure"><span aria-label="교축밸브" class="source-crop figure" data-box="42.00,738.00,553.00,788.00" data-p="25" role="img" style="--crop-w:511.00;--crop-h:50.00">원본 도식 불러오는 중</span><figcaption>입구는 p₁,h₁, 출구는 p₂,h₂다. 단열 교축에서는 압력이 p₂&lt;p₁로 낮아지지만 h₁=h₂이므로, 같은 엔탈피에서 두 압력의 온도를 비교한다.</figcaption></figure></section><section class="source-section" data-page="26"><p>교축밸브의 교축은 유체를 좁은 통로로 지나게 해서 압력을 낮추는 과정이다. 외부와의 열교환, 축일, 운동·위치에너지 변화를 무시하면 밸브 전후 엔탈피는 일정하다(h1=h2, p2&lt;p1).</p>
 <p class="bullet">• 이상기체는 엔탈피가 온도만의 함수이므로 교축할 때 온도가 변하지 않음. 실제기체는 온도와 압력에 따라 계수의 부호가 달라짐.</p>
 <p class="bullet">• 수소와 헬륨은 상온에서 일반적인 교축 조건에서 줄-톰슨계수가 음수이므로 압력을 낮추면 오히려 온도가 상승함. 따라서 교축 전에 미리 냉각(예냉)하여 계수가 양수가 되는 조건을 확보해야 함.</p>
 <h3>4. 비교</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 도체에 전류가 흐를 때의 열효과와 유체가 교축할 때의 온도 변화를 구분하고, 교축이라고 항상 냉각되는 건 아니라는 점을 쓴다.</p>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">톰슨효과</th><th scope="col">줄-톰슨효과</th></tr><tr><td>대상</td><td>도체·전류·온도차</td><td>실제기체·압력차</td></tr><tr><td>성격</td><td>가역 열전효과</td><td>비가역 교축</td></tr><tr><td>적용</td><td>열전소자</td><td>팽창밸브·가스액화</td></tr></table></div>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>실제기체는 교축 시 줄-톰슨계수의 부호에 따라 냉각되거나 가열되므로, 냉매와 저온가스의 물성표에서 압력 변화에 따른 온도 변화를 확인하여 냉각 효과를 판단함.</p>
+<p>압력을 낮춘다고 모든 실제기체가 냉각되는 것은 아니다. 교축 전후를 같은 엔탈피로 놓고 물성표에서 온도를 읽는다. 압력 감소 구간에서 줄-톰슨계수가 양수면 온도가 내려간다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 하 (공조 관련 1개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>102회</td><td>줄-톰슨 계수 및 공기액화 관련 설명(공조용어)</td></tr></table></div>
@@ -447,7 +453,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 두 효과 정의와 차이 / 25점: 등엔탈피선·역전곡선 및 액화 적용.</p>
 <h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th class="marked" scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·표 암기</td><td class="marked"><mark>온도차</mark> <mark>있는</mark> <mark>도체의</mark> <mark>전류</mark> <mark>vs</mark> <mark>실제기체의</mark> <mark>압력강하</mark></td><td>필수 암기</td></tr><tr><td>식·표</td><td class="marked">\(\mu_{JT}=(\partial T/\partial p)_h\approx\Delta T/\Delta p\), 계수 부호에 따른 냉각·가열</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>줄열과 톰슨효과의 차이, 이상기체 온도변화 없음</td><td>원리 이해</td></tr><tr><td>참고</td><td>수소·헬륨 예냉의 이유</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th class="marked" scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·표 암기</td><td class="marked"><mark>온도차</mark> <mark>있는</mark> <mark>도체의</mark> <mark>전류</mark> <mark>vs</mark> <mark>실제기체의</mark> <mark>압력강하</mark></td><td>필수 암기</td></tr><tr><td>식·표</td><td class="marked">\(\mu_{JT}=(\partial T/\partial p)_h\approx\Delta T/\Delta p\), 계수 부호에 따른 냉각·가열</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>줄열과 톰슨효과의 차이, 이상기체 온도변화 없음</td><td>원리 이해</td></tr><tr><td>참고</td><td>수소·헬륨 예냉의 이유</td><td>참고</td></tr><tr><td>적용</td><td>도체에 전류를 흘리는 경우와 기체에 압력차를 주는 경우를 구분한다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 톰슨효과 → 줄-톰슨계수 → 비교 → 적용</p></section></article>
 <article data-frequency="최상" id="q11" data-importance="A"><h2>Q11. 냉동톤(RT)에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="27"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 관련·중복 표기: 제1편 CH08 Q07 냉동기 COP(연계)</p>
@@ -459,6 +465,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>물 1,000 kg을 24시간 동안 얼릴 때 필요한 잠열을 단위시간당 열량으로 환산함. 얼음 융해잠열은 333.5 kJ/kg 적용. [N2]</p>
 <p class="equation-label"><strong>MKS 냉동톤(일본 냉동톤)의 kW 환산</strong></p>
 <div class="equation formula-memory" data-source-page="27"><span class="math-text">\[1\ \mathrm{MKS\ RT}=\frac{1000\times333.5}{24\times3600}\approx3.86\ \mathrm{kW}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="200.00,382.67,396.00,402.33" data-p="27" role="img" style="--crop-w:196.00;--crop-h:19.67">원본 수식 불러오는 중</span></div>
+<p>얼음을 만드는 데 빼야 할 총 열량을 초로 환산한 24시간으로 나눈다. 그 결과는 냉동능력이며 소비전력이 아니다.</p>
 <p class="equation-label"><strong>미국 냉동톤(USRT)의 kW 환산</strong></p>
 <div class="equation formula-memory" data-source-page="27"><span class="math-text">\[1\ \mathrm{USRT}=12000\ \mathrm{Btu/h}\approx3.517\ \mathrm{kW}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="194.00,413.00,401.67,426.33" data-p="27" role="img" style="--crop-w:207.67;--crop-h:13.33">원본 수식 불러오는 중</span></div>
 <h3>3. 제빙능력 및 참고 기출문제</h3>
@@ -470,7 +477,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="bullet">• 30℃의 물로 하루 20톤의 0℃ 얼음을 생산하는 제빙시설의 냉동능력을 구하시오.</p>
 <p class="bullet">• 안전율 20%, 제빙시간 24시간.</p></section><section class="source-section" data-page="28"><p>제빙톤은 하루 제빙량(톤/일)이며 냉동톤(냉동능력)과 구분함. RT는 소비전력이 아니므로 전력 산정에는 COP를 적용함.</p>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>MKS 냉동톤과 미국 냉동톤의 기준 질량이 달라 환산값에 차이가 있으므로, 장비 발주 시 RT의 기준을 명시하고 냉동능력과 소비전력을 구분함.</p>
+<p>장비 사양의 냉동톤이 MKS 기준인지 미국 기준인지 확인한 뒤 냉동능력을 kW로 바꿔 비교한다. 전력은 이 냉동능력과 별개이며, 같은 운전조건의 냉동 성적계수로 산정한다.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (공조 관련 5개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>87회</td><td>제빙톤을 정의하고 냉동톤으로 환산</td></tr><tr><td>90회</td><td>30℃ 물을 사용하여 20톤/일 얼음을 생산하는 제빙시설의 냉동능력(안전율 20%)</td></tr><tr><td>92회</td><td>미국냉동톤과 MKS 냉동톤(일본냉동톤) 및 열량 유도</td></tr><tr><td>98회</td><td>1USRT를 BTU 및 lb 단위로 이용해 kcal/h로 계산</td></tr><tr><td>110회</td><td>냉동톤(RT)을 SI단위로 설명</td></tr></table></div>
@@ -478,13 +485,13 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 정의·환산 / 계산: 냉동능력↔USRT.</p>
 <h3>6. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th class="marked" scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·수치</td><td class="marked"><mark>MKS</mark> <mark>냉동톤</mark> <mark>3.86</mark> <mark>kW,</mark> <mark>미국</mark> <mark>냉동톤</mark> <mark>3.517</mark> <mark>kW·3,024</mark> <mark>kcal/h·12,000</mark> <mark>Btu/h</mark></td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(mL/(24\times3600)\), 현열+잠열, 냉동능력(kW)/3.51685</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>냉동능력과 소비전력, COP</td><td>원리 이해</td></tr><tr><td>참고</td><td>법정 냉동능력은 별도 법령 산정방식</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th class="marked" scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·수치</td><td class="marked"><mark>MKS</mark> <mark>냉동톤</mark> <mark>3.86</mark> <mark>kW,</mark> <mark>미국</mark> <mark>냉동톤</mark> <mark>3.517</mark> <mark>kW·3,024</mark> <mark>kcal/h·12,000</mark> <mark>Btu/h</mark></td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(mL/(24\times3600)\), 현열+잠열, 냉동능력(kW)/3.51685</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>냉동능력과 소비전력, COP</td><td>원리 이해</td></tr><tr><td>참고</td><td>법정 냉동능력은 별도 법령 산정방식</td><td>참고</td></tr><tr><td>적용</td><td>냉동톤의 종류를 먼저 확인하고 장비 소비전력과 구분한다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → MKS·미국 비교 → 환산 → 적용</p></section></article>
 <article data-frequency="하" id="q12" data-importance="B"><h2>Q12. 압력-온도(P-T)선도에서 물의 상평형 곡선과 삼중점·임계점을 도시하여 표시하고 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="29"><p class="frequency">기출 빈도: 하</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q17 물의 상태량 선도(연계)</p>
 <h3>1. 개요</h3>
 <p>물의 압력–온도 선도에서 각 곡선은 두 상이 평형인 조건을 잇는다. 세 곡선이 만나는 삼중점에서는 고체·액체·기체가 공존하고, 증발곡선 끝의 임계점을 넘으면 액체와 기체의 경계가 사라진다.</p>
-<figure class="study-figure"><span aria-label="물의 압력–온도 상평형 선도" class="source-crop figure" data-box="42.00,240.00,553.00,384.00" data-p="29" role="img" style="--crop-w:511.00;--crop-h:144.00">원본 도식 불러오는 중</span><figcaption>물의 압력–온도 상평형 선도 — 물의 융해곡선은 음의 기울기(일반 얼음), 삼중점 0.01℃·611.657 Pa, 임계점 373.946℃·22.064 MPa.</figcaption></figure>
+<figure class="study-figure"><span aria-label="물의 압력–온도 상평형 선도" class="source-crop figure" data-box="42.00,240.00,553.00,384.00" data-p="29" role="img" style="--crop-w:511.00;--crop-h:144.00">원본 도식 불러오는 중</span><figcaption>융해곡선은 일반 얼음에서 왼쪽으로 기운다. 세 곡선이 만나는 삼중점은 0.01℃·611.657 Pa, 액체와 기체의 경계가 끝나는 임계점은 373.946℃·22.064 MPa다.</figcaption></figure>
 <h3>2. 상평형곡선</h3>
 <p>상평형곡선은 물의 두 가지 상태가 동시에 존재할 수 있는 압력과 온도의 관계를 나타낸 곡선임.</p>
 <p>① 승화곡선(고체 ↔ 기체): 얼음이 물을 거치지 않고 수증기로 변하거나 수증기가 직접 얼음으로 변하는 압력과 온도의 관계를 나타냄. 삼중점에서 끝남.</p>
@@ -497,7 +504,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>임계온도보다 높은 온도에서는 압력만 높여 액화할 수 없음. 교재 반올림값(374℃, 22.1 MPa)과 구분함. [I]</p></section><section class="source-section" data-page="30"><h3>4. 공학적 적용</h3>
 <p>진공 동결건조는 삼중점 아래의 승화를 이용함. 증기 및 냉동시스템은 운전압력에 해당하는 포화온도와 냉매의 임계온도를 확인한다.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>임계온도보다 높은 기체는 압력만 높여 액화할 수 없으므로, 고압 냉동시스템에서는 실제 냉매의 임계온도와 포화 압력을 확인해 운전조건을 결정함.</p>
+<p>기체의 온도가 임계온도보다 높으면 압력을 올리는 것만으로 액화할 수 없다. 응축이 필요한 냉동사이클이라면 물 선도의 값을 옮겨 쓰지 말고, 실제 냉매에서 응축이 가능한 조건인지 확인한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 하 (공조 관련 1개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>89회</td><td>압력-온도(P-T)선도에서 기체-액체·고체-기체 상평형곡선, 삼중점·임계점 표시·설명</td></tr></table></div>
@@ -505,7 +512,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: P-T 선도 도시 / 25점: 상평형과 임계·삼중점 적용.</p>
 <h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">승화·융해(물 음기울기)·증발곡선, 3개 상 영역</td><td>필수 암기</td></tr><tr><td>수치 암기</td><td class="marked">삼중점 0.01℃·611.657 Pa, 임계점 374℃·22.064 MPa</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>임계점 이상 액화 및 삼중점 이하 승화</td><td>이해</td></tr><tr><td>참고</td><td>고압 얼음 다형은 일반 선도 범위 밖</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">승화·융해(물 음기울기)·증발곡선, 3개 상 영역</td><td>필수 암기</td></tr><tr><td>수치 암기</td><td class="marked">삼중점 0.01℃·611.657 Pa, 임계점 374℃·22.064 MPa</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>임계점 이상 액화 및 삼중점 이하 승화</td><td>이해</td></tr><tr><td>참고</td><td>고압 얼음 다형은 일반 선도 범위 밖</td><td>참고</td></tr><tr><td>적용</td><td>세 상의 경계가 만나는 곳과 증발곡선이 끝나는 곳을 표시한다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 선도 → 3곡선 → 특수점 → 적용</p></section></article>
 <article data-frequency="상" id="q13" data-importance="B"><h2>Q13. 열전냉동(Thermoelectric Refrigeration)을 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="31"><p class="frequency">기출 빈도: 상</p>
 <p>※ 관련·중복 표기: 중복 문제: 제3편 CH01 Q11 전자냉동(열전냉동). 부분 중복: 제1편 CH01 Q10 <mark>Thomson</mark> Effect.</p>
@@ -514,7 +521,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="bullet">• 약어: DC: 직류.</p>
 <h3>2. 구성 및 작동원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 전류를 흘리면 한쪽 접합부에서 열을 흡수하고 다른 쪽에서 방출한다고 설명한 뒤, 고온부 방열이 왜 필요한지 쓴다.</p>
-<figure class="study-figure"><span aria-label="열전냉동 원리" class="source-crop figure" data-box="42.00,262.00,553.00,380.00" data-p="31" role="img" style="--crop-w:511.00;--crop-h:118.00">원본 도식 불러오는 중</span><figcaption>열전냉동 원리 — P형·N형 열전재료의 전기 직렬·열 병렬 연결. 저온면 흡열, 고온면 방열, 정상상태의 에너지 보존 관계.</figcaption></figure>
+<figure class="study-figure"><span aria-label="열전냉동 원리" class="source-crop figure" data-box="42.00,262.00,553.00,380.00" data-p="31" role="img" style="--crop-w:511.00;--crop-h:118.00">원본 도식 불러오는 중</span><figcaption>P형·N형 열전재료는 전기적으로 직렬, 열적으로 병렬로 연결되어 있다. 저온면이 흡수한 열과 공급한 전력은 시간이 지나 상태가 일정해지면 고온면에서 방출하는 열과 같다.</figcaption></figure>
 <p class="bullet">• P/N 반도체는 전기적으로 직렬, 열적으로 병렬 연결.</p>
 <p class="bullet">• 전류가 흐르면 저온면은 열을 흡수하고 고온면은 열을 방출한다. 전류의 방향을 뒤집으면 두 면의 역할도 바뀐다.</p>
 <p class="bullet">• 방열판·팬 등으로 고온면 방열이 필요함.</p>
@@ -526,6 +533,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">R : 소자 전기저항 [Ω]</p>
 <p class="symbol">K : 소자 열컨덕턴스 [W/K]</p>
 <p class="symbol">Q̇<sub>c</sub> : 냉각능력(저온면 흡열률) [W]</p>
+<p>접합부에서 흡수하는 열에서 저항 발열의 일부와 고온면에서 되돌아오는 전도열을 뺀 값이 순흡열률이다.</p>
 
 <p class="equation-label"><strong>열전냉동기 성적계수(COP) 계산식</strong></p>
 <div class="equation formula-memory" data-source-page="31"><span class="math-text">\[COP=\frac{\dot Q_c}{\dot W_{in}}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="262.67,466.33,330.00,493.33" data-p="31" role="img" style="--crop-w:67.33;--crop-h:27.00">원본 수식 불러오는 중</span></div>
@@ -534,20 +542,20 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 
 <p>일정 물성의 단순 소자 모형(외부 보완 [TE]).</p>
 <h3>3. 열전<mark>효과</mark> 비교</h3>
-<div class="table-wrap"><table><tr><th scope="col">효과</th><th scope="col">현상</th></tr><tr><td>Seebeck</td><td>온도차 → 기전력</td></tr><tr><td>Peltier</td><td>이종 접합부 전류 → 가역 흡·발열</td></tr><tr><td>Thomson</td><td>단일 도체 온도구배+전류 → 가역 흡·발열</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">효과</th><th scope="col">현상</th></tr><tr><td>Seebeck</td><td>양 끝 온도가 다르면 전압이 생긴다.</td></tr><tr><td>Peltier</td><td>서로 다른 재료의 접합부에 전류가 흐르면 열을 흡수하거나 내놓는다. 전류 방향을 바꾸면 역할도 바뀐다.</td></tr><tr><td>Thomson</td><td>한 재료 안에서도 위치에 따라 온도가 다르고 전류가 흐르면 열을 흡수하거나 내놓을 수 있다.</td></tr></table></div>
 <h3>4. 장단점·적용</h3>
 <p class="bullet">• 장점: 냉매·압축기 불필요, 무진동·<mark>저소음,</mark> 소형·정밀제어, 냉온 전환.</p>
 <p class="bullet">• 단점: <mark>낮은</mark> <mark>COP</mark>, 큰 온도차·용량에 불리(대형화 시 전류·Joule 손실·<mark>방열면</mark>적 및 비용 증가), 고온부 방열에 민감.</p>
 <p class="bullet">• 적용: 소형 냉장고, 전자기기·센서 냉각, 정밀 항온.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>열전소자의 고온면에 열이 축적되면 냉각능력이 떨어지므로, 방열부 열저항과 공급전류를 함께 검토하여 냉동능력 및 COP를 확보함.</p></section><section class="source-section" data-page="32"><h3>6. 기출 빈도 및 출제 유형</h3>
+<p>전류를 늘리면 흡열 효과뿐 아니라 저항에 의한 발열도 커진다. 목표 냉각온도에서 고온면의 방열이 충분한지 먼저 확인한 뒤, 목표 냉각량을 내는 공급전류와 전력 소비를 함께 비교한다.</p></section><section class="source-section" data-page="32"><h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (공조 관련 4개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>130회</td><td>열전냉동의 원리와 열전 모듈을 대형화하기 어려운 이유</td></tr><tr><td>134회</td><td>3교시 4번: 열전현상에 대하여 Seebeck·Peltier·Thomson 효과를 각각 설명(25점, 공개 전재 확인; 요지).</td></tr><tr><td>133회</td><td>1교시 4번: 제백효과(Seebeck Effect)와 펠티어효과(Peltier Effect)에 대하여 설명하시오(10점, 공개 전재 확인).</td></tr><tr><td>137회</td><td>열전냉동기의 열전소자 구동원리 중 제백(Seebeck) 효과 설명</td></tr></table></div>
 <p>타 종목·연계 기출: 109회 열전냉동 설명(건축용어)</p>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 효과 정의 / 25점: 구조·원리·장단점 및 적용.</p>
 <h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">P/N 직렬, 흡열면·방열면·DC 전원</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">Seebeck/Peltier/Thomson 효과 구분</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">무냉매·저소음 vs 낮은 COP·방열</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>Peltier 흡열-Joule 발열-전도 열유입</td><td>이해</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">P/N 직렬, 흡열면·방열면·DC 전원</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">Seebeck/Peltier/Thomson 효과 구분</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">무냉매·저소음 vs 낮은 COP·방열</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>Peltier 흡열-Joule 발열-전도 열유입</td><td>이해</td></tr><tr><td>적용</td><td>전류 방향을 바꾸면 흡열면과 방열면도 바뀐다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 구성도 → 작동원리 → 효과 비교 → 장단점·적용</p></section></article>
 <article data-frequency="상" id="q14" data-importance="A"><h2>Q14. 엔탈피와 엔트로피에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="33"><p class="frequency">기출 빈도: 상</p>
 <p>※ 관련·중복 표기: 제1편 CH04 Q17 습공기 엔탈피(부분 중복), CH01 Q02 열역학 법칙(연계)</p>
@@ -561,6 +569,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">p : 압력 [kPa]</p>
 <p class="symbol">V : 체적 [m³]</p>
 <p class="symbol">v : 비체적 [m³/kg]</p>
+<p>기체 상태가 바뀌는 흐름에서는 비엔탈피를 비교하고, 질량유량을 곱하면 에너지 전달률이 된다.</p>
 <p class="bullet">• 정상류 열교환기의 열량은 운동·위치에너지와 회전축을 통한 일 무시 시 q=h2-h1.</p>
 <p class="bullet">• 포화혼합물: h=hf+xhfg (x: 건도, 습공기 습도비와 구분).</p>
 <h3>3. 엔트로피(Entropy)</h3>
@@ -577,7 +586,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <h3>4. 비교 및 활용</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 엔탈피는 코일·냉동기의 열수지, 엔트로피는 비가역성 판단에 쓰는 식으로 서로 다른 활용을 예로 든다.</p>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">엔탈피</th><th scope="col">엔트로피</th></tr><tr><td>용도</td><td>열전달량·압축기 및 터빈 일 계산</td><td>유용한 일의 손실과 상태변화 방향</td></tr><tr><td>선도</td><td><mark>P-h,</mark> h-s</td><td><mark>T-s,</mark> h-s</td></tr><tr><td>냉동 적용</td><td>냉동효과·압축일·응축열</td><td>등엔트로피 효율· 엑서지 손실</td></tr></table></div></section><section class="source-section" data-page="34"><h3>5. 기술사 차별점 포인트</h3>
-<p>비가역 과정에서 엔트로피가 생성되면 얻을 수 있는 유용한 일이 감소하므로, 열량의 출입과 엔트로피 생성량을 함께 분석해 압축기·팽창장치의 손실을 정량화함.</p>
+<p>장치에 들어오고 나가는 에너지는 엔탈피 차에 유량을 곱해 구한다. 같은 열을 전달해도 마찰이나 큰 온도차에서 엔트로피가 더 생길 수 있으므로, 어느 장치를 개선할지는 엔트로피 생성이나 엑서지 손실로 따로 비교한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (공조 관련 4개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>90회</td><td>엔탈피·엔트로피 설명 및 팽창밸브에서 두 상태량의 변화</td></tr><tr><td>111회</td><td>엔탈피와 엔트로피 설명(공조용어)</td></tr><tr><td>121회</td><td>엔탈피와 엔트로피 설명(공조용어)</td></tr><tr><td>130회</td><td>엔트로피 개념 및 엔탈피 관련 설명(공조용어)</td></tr></table></div>
@@ -585,7 +594,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 정의·단위 / 25점: 냉동선도에서 엔탈피·엔트로피 적용.</p>
 <h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·식</td><td class="marked">h=u+pv, dS=δQrev/T, Sgen≥0</td><td>필수 암기</td></tr><tr><td>비교표</td><td class="marked">에너지 양 vs 비가역성, P-h/T-s</td><td>필수 암기</td></tr><tr><td>이해</td><td>가역 단열과 실제 압축·교축</td><td>이해</td></tr><tr><td>참고</td><td>이상기체 Δs 적분식</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·식</td><td class="marked">h=u+pv, dS=δQrev/T, Sgen≥0</td><td>필수 암기</td></tr><tr><td>비교표</td><td class="marked">에너지 양 vs 비가역성, P-h/T-s</td><td>필수 암기</td></tr><tr><td>이해</td><td>가역 단열과 실제 압축·교축</td><td>이해</td></tr><tr><td>참고</td><td>이상기체 Δs 적분식</td><td>참고</td></tr><tr><td>적용</td><td>에너지 수지에는 엔탈피, 비가역 손실 판단에는 엔트로피를 쓴다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 엔탈피 → 엔트로피 → 비교 → 냉동 적용</p></section></article>
 <article data-frequency="상" id="q15" data-importance="B"><h2>Q15. 각종 온도에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="35"><p class="frequency">기출 빈도: 상</p>
 <p>※ 관련·중복 표기: 제1편 CH04 Q04 습공기선도<mark>(노점</mark>온도 연계)</p>
@@ -598,6 +607,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <div class="equation formula-memory" data-source-page="35"><span class="math-text">\[T_K=t_C+273.15\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="239.00,333.33,356.33,350.00" data-p="35" role="img" style="--crop-w:117.33;--crop-h:16.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">\(T_K\) : 켈빈 절대온도 [K]</p>
 <p class="symbol">\(t_C\) : 섭씨온도 [℃]</p>
+<p>실제 온도를 켈빈으로 바꿀 때는 273.15를 더한다. 온도차의 크기는 섭씨와 켈빈에서 같으므로 더하지 않는다.</p>
 
 <p class="equation-label"><strong>섭씨온도와 화씨온도 상호 환산</strong></p>
 <div class="equation formula-memory" data-source-page="35"><span class="math-text">\[t_F=\frac95t_C+32,\qquad t_C=\frac59(t_F-32)\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="187.33,356.33,408.00,378.67" data-p="35" role="img" style="--crop-w:220.67;--crop-h:22.33">원본 수식 불러오는 중</span></div>
@@ -613,14 +623,14 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="bullet">• 건구온도 25℃, 습도비 0.008 kg/kgDA, 절대압력 101.5 kPa인 습공기의 노점온도와 상대습도를 소수 첫째 자리까지 구하시오.</p>
 <p class="bullet">• 포화수증기압: 10℃에서 1.228 kPa, 15℃에서 1.706 kPa.</p>
 <p class="bullet">• 건공기 기체상수 0.2870, 수증기 기체상수 0.4615 kJ/(kg・K).</p></section><section class="source-section" data-page="36"><h3>4. 기술사 차별점 포인트</h3>
-<p>센서와 제어기의 온도 단위를 통일해야 같은 측정값을 같은 온도로 해석할 수 있다. 결로를 판단할 때는 공기의 노점온도와 실제 벽면의 표면온도를 비교한다.</p>
+<p>센서 표시 단위와 제어기 입력 단위를 맞춘다. 창이나 벽의 결로를 확인할 때는 방의 공기온도 대신 그 표면의 온도를 공기의 노점온도와 비교한다.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (공조 관련 4개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>104회</td><td>섭씨·화씨·켈빈·랭킨 온도의 정의</td></tr><tr><td>130회</td><td>27℃, RH 50%, 101.3 kPa 습공기의 노점온도(표·선형보간)</td></tr><tr><td>139회</td><td>1교시 7번: 25℃, x=0.008 kg/kgDA, 101.5 kPa 습공기의 노점온도와 RH를 소수 첫째 자리까지 산 정(10점, 공개 전재 확인; 요지).</td></tr><tr><td>136회</td><td>1교시 10번: 25℃, RH 50% 공기의 노점온도를 선형보간으로 구하고 선형보간법정의·특징 설명(공 개 전재 출제이력; 요지)</td></tr><tr><td>130회</td><td>열전쌍(Thermocouple)의 온도 측정 원리</td></tr></table></div>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 온도 4종 / 계산: 온도 환산 및 노점 보간.</p>
 <h3>6. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">K=℃+273.15, ℉=1.8℃+32, °R=℉+459.67</td><td>필수 암기</td></tr><tr><td>수치·그림</td><td class="marked">절대영도, 0℃·100℃ 기준</td><td>필수 암기</td></tr><tr><td>계산</td><td class="marked">pv 역산→포화압력 표→노점 선형보간</td><td>필수 암기</td></tr><tr><td>이해</td><td>온도차와 절대온도의 차이</td><td>이해</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">K=℃+273.15, ℉=1.8℃+32, °R=℉+459.67</td><td>필수 암기</td></tr><tr><td>수치·그림</td><td class="marked">절대영도, 0℃·100℃ 기준</td><td>필수 암기</td></tr><tr><td>계산</td><td class="marked">pv 역산→포화압력 표→노점 선형보간</td><td>필수 암기</td></tr><tr><td>이해</td><td>온도차와 절대온도의 차이</td><td>이해</td></tr><tr><td>적용</td><td>절대온도 환산과 온도차 환산을 구분한다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 4척도 → 환산식 → 기준점 → 노점 응용</p></section></article>
 <article data-frequency="상" id="q16" data-importance="B"><h2>Q16. 비열비(κ)에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="37"><p class="frequency">기출 빈도: 상</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q03 이상기체(부분 중복)</p>
@@ -648,13 +658,13 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="bullet">• CO₂: 상온 저압 약 1.29, 온도・압력에 따라 변동. 단원자 약 1.67, 이원자 약 1.40(상온).</p>
 <p class="bullet">• 액체・고체는 정압・정적비열 차가 작아 비열비가 대체로 1에 가까움. 실제 냉매는 물성값 사용.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>비열비는 온도와 압력에 따라 변할 수 있어 일정값으로 가정하면 토출온도와 압축일에 오차가 발생하므로, 실제 냉매 물성으로 압축조건을 검증함.</p>
+<p>일정 비열비를 쓴 가역 단열식은 토출온도 계산의 기준값이지 실제 압축기 측정값이 아니다. 압축비가 크거나 냉매가 포화에 가까우면 실제 물성으로 등엔트로피 상태점을 찾고 압축 효율을 별도로 반영한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (공조 관련 3개 회차 확인; 교재·공개 확인 범위)</p></section><section class="source-section" data-page="38"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>138회</td><td>정압비열과 정적비열</td></tr><tr><td>116회</td><td>정압비열이 정적비열보다 큰 이유와 기체·액체·고체의 비열비</td></tr><tr><td>128회</td><td>비열비(Ratio of Specific Heat) 설명</td></tr></table></div>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 정의·관계식 / 계산: 가역 단열 압축 토출온도.</p>
 <h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">κ=cp/cv, cp-cv=R, T2/T1 압력비식</td><td>필수 암기</td></tr><tr><td>수치</td><td class="marked">공기 1.4, 단원자 1.67</td><td>필수 암기</td></tr><tr><td>이해</td><td>정압비열이 큰 이유, 압축온도와 κ</td><td>이해</td></tr><tr><td>참고</td><td>냉매별 교재 수치는 상태 의존</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">κ=cp/cv, cp-cv=R, T2/T1 압력비식</td><td>필수 암기</td></tr><tr><td>수치</td><td class="marked">공기 1.4, 단원자 1.67</td><td>필수 암기</td></tr><tr><td>이해</td><td>정압비열이 큰 이유, 압축온도와 κ</td><td>이해</td></tr><tr><td>참고</td><td>냉매별 교재 수치는 상태 의존</td><td>참고</td></tr><tr><td>적용</td><td>압력비를 넣을 때는 가역 단열과 일정 비열 가정을 먼저 확인한다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 비열 관계 → 가역단열식 → 물성·적용</p></section></article>
 <article data-frequency="중" id="q17" data-importance="B"><h2>Q17. 물의 열역학적 상태량 선도를 그리시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="39"><p class="frequency">기출 빈도: 중</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q12 P-T선도, CH08 Q09 표준 냉동사이클(연계)</p>
@@ -674,15 +684,16 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="equation-label"><strong>기액 포화혼합물의 건도와 상태량</strong></p>
 <div class="equation formula-memory" data-source-page="39"><span class="math-text">\[y=y_f+x(y_g-y_f),\qquad y=v,h,s\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="186.33,643.33,409.00,662.00" data-p="39" role="img" style="--crop-w:222.67;--crop-h:18.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">x : 건도(증기 질량/전체 질량) [무차원]</p><p class="symbol">y : 상태량(v, h 또는 s) [m³/kg, kJ/kg 또는 kJ/(kg·K)]</p><p class="symbol">\(f\) : 포화액 상태를 나타내는 첨자 [무차원]</p>
-<p class="symbol">\(g\) : 포화증기 상태를 나타내는 첨자 [무차원]</p><p>건도에 따른 상태량 관계식은 포화 혼합영역에서만 적용함.</p>
+<p class="symbol">\(g\) : 포화증기 상태를 나타내는 첨자 [무차원]</p>
+<p>같은 포화 조건의 액체와 증기 상태량을 표에서 찾은 뒤 건도로 보간한다. 이미 과열증기인 상태에는 적용하지 않는다.</p><p>건도에 따른 상태량 관계식은 포화 혼합영역에서만 적용함.</p>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>과열·습증기·과냉각 영역의 물성은 서로 다르므로, 냉동기 및 증기설비의 상태점이 어느 영역인지 선도에서 확인하고 해당 물성을 적용하여 계산 오차를 줄임.</p>
+<p>같은 온도라도 압력과 상이 달라지면 물성값이 달라진다. 상태점을 먼저 포화선의 어느 쪽에 있는지 확인한 뒤, 혼합 영역에서만 건도를 적용하고 한 가지 상의 영역에서는 해당 물성표를 읽는다.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 중 (공조 관련 2개 회차 확인; 교재·공개 확인 범위)</p></section><section class="source-section" data-page="40"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>120회</td><td >물의 열역학적 상태량 선도(T-s, P-h, T-v, P-v, h-s) 도시(공조용어)</td></tr><tr><td>128회</td><td>물의 삼중점(P-T 선도)과 삼중선(P-v 선도)을 도시하고 설명</td></tr></table></div>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 5개 선도 도시 / 25점: 상태점·등압·등온선 및 열역학적 해석.</p>
 <h3>6. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 전체 암기</td><td class="marked">T-s, P-h, T-v, P-v, h-s의 축·포화선·임계점</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(y=y_f+x(y_g-y_f)\), 건도 정의</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>등압·등온·등엔탈피·등엔트로피 방향</td><td>이해</td></tr><tr><td>참고</td><td>정밀 값은 증기표·실제 물성선도</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 전체 암기</td><td class="marked">T-s, P-h, T-v, P-v, h-s의 축·포화선·임계점</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(y=y_f+x(y_g-y_f)\), 건도 정의</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>등압·등온·등엔탈피·등엔트로피 방향</td><td>이해</td></tr><tr><td>참고</td><td>정밀 값은 증기표·실제 물성선도</td><td>참고</td></tr><tr><td>적용</td><td>포화 경계 안에서만 건도를 적용한다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 개요 → 5개 선도 → 포화상태·건도 → 활용</p></section></article>
 <article data-frequency="미확인" id="q18" data-importance="B"><h2>Q18. 엑서지(Exergy)에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="41"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 관련·중복: CH01 Q02·Q14 열역학 및 엔트로피(연계)</p>
@@ -696,6 +707,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">h, h<sub>0</sub> : 현재·기준 비엔탈피 [kJ/kg]</p>
 <p class="symbol">s, s<sub>0</sub> : 현재·기준 비엔트로피 [kJ/(kg·K)]</p>
 <p class="symbol">T<sub>0</sub> : 주변 환경의 절대온도 [K]</p>
+<p>장치의 상태만으로 정하지 말고 주변 환경의 온도와 압력을 정한 뒤 비교한다.</p>
 <p class="bullet">• 적용조건: 운동·위치에너지와 화학적 엑서지는 무시함.</p>
 <p class="bullet">• 엑서지 비: 기준 상태 대비 엔탈피 증가량 중 유용한 일로 얻을 수 있는 비율.</p>
 <p class="equation-label"><strong>기준 상태 대비 엔탈피 증가량에 대한 엑서지 비</strong></p>
@@ -710,7 +722,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">E<sub>dest</sub> : 엑서지 손실량 [kJ]</p>
 <p class="symbol">S<sub>gen</sub> : 비가역 과정에서 생성된 엔트로피 [kJ/K]</p>
 <p class="bullet">• 마찰이나 유한한 온도차의 열전달로 엔트로피가 생성되면, 에너지는 보존되지만 그중 유용한 일로 바꿀 수 있는 양은 줄어든다.</p>
-<figure class="study-figure"><span aria-label="엑서지와 에너지의 관계" class="source-crop figure" data-box="42.00,595.00,553.00,710.00" data-p="41" role="img" style="--crop-w:511.00;--crop-h:115.00">원본 도식 불러오는 중</span><figcaption>엑서지와 에너지의 관계 — 투입 에너지는 가용 부분(엑서지)과 비가용 부분으로 구분됨. 비가역 과정에서 가용 부분이 감소하더라도 전체 에너지는 보존됨.</figcaption></figure></section><section class="source-section" data-page="42"><h3>4. 열의 엑서지 및 적용</h3>
+<figure class="study-figure"><span aria-label="엑서지와 에너지의 관계" class="source-crop figure" data-box="42.00,595.00,553.00,710.00" data-p="41" role="img" style="--crop-w:511.00;--crop-h:115.00">원본 도식 불러오는 중</span><figcaption>투입 에너지 중 주변 환경과 평형에 이를 때 일로 바꿀 수 있는 부분이 엑서지다. 손실이 생겨도 총에너지는 보존되지만, 얻을 수 있는 일은 줄어든다.</figcaption></figure></section><section class="source-section" data-page="42"><h3>4. 열의 엑서지 및 적용</h3>
 <p class="bullet">• 일정한 온도에서 전달되는 열 중 주변 환경의 온도를 기준으로 이론적으로 일로 바꿀 수 있는 최대량.</p>
 <p class="equation-label"><strong>일정한 경계온도에서 전달되는 열의 엑서지</strong></p>
 <div class="equation formula-memory" data-source-page="42"><span class="math-text">\[E_{x,Q}=Q\left(1-\frac{T_0}{T}\right)\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="178.00,88.00,417.00,107.00" data-p="42" role="img" style="--crop-w:239.00;--crop-h:19.00">원본 수식 불러오는 중</span></div>
@@ -719,13 +731,13 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">T : 열이 전달되는 경계의 절대온도 [K]</p>
 <p class="bullet">• 적용: 일정한 열전달 경계온도. 냉동기의 압축·팽창·열교환 과정에서 손실량을 비교하여 개선 대상을 결정함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p class="bullet">• 압축·교축·열교환 과정에서 엔트로피 생성으로 유용한 일이 감소하므로, 구성요소별 엑서지 손실량을 비교해 효율 개선 우선순위를 결정함.</p>
+<p class="bullet">• 압축기·교축밸브·열교환기별 엔트로피 생성을 같은 주변 온도 조건으로 비교한다. 엑서지를 가장 많이 잃는 장치부터 손실의 원인을 찾아 개선 우선순위를 정한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 미확인 (직접 공조 관련 0회 확인; 기존 확인 범위)</p>
 <p>타 종목·연계 기출: 131회 엑서지 개념·효율·응용방안(건축용어) / 139회 에너지와 엑서지 비교 및 건축물 열원설비의 엑서지 효율 향상 설계방향(건축용어).</p>
 <p>교재 목록 요지이며 공식 원문·교시·문항 번호 미확인. 예상: 정의·공식 / 손실 평가 및 효율 개선.</p>
 <h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th class="marked" scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·식</td><td class="marked"><mark>물리적</mark> <mark>엑서지</mark> <mark>및</mark> <mark>엔트로피</mark> <mark>생성에</mark> <mark>따른</mark> <mark>손실식</mark></td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked"><mark>엑서지</mark> <mark>비</mark> <mark>및</mark> <mark>열의</mark> <mark>엑서지</mark> <mark>식</mark></td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>에너지 보존과 유용한 일의 감소</td><td>이해</td></tr><tr><td>참고</td><td>주변 기준 상태 및 화학적 엑서지</td><td>참고</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th class="marked" scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·식</td><td class="marked"><mark>물리적</mark> <mark>엑서지</mark> <mark>및</mark> <mark>엔트로피</mark> <mark>생성에</mark> <mark>따른</mark> <mark>손실식</mark></td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked"><mark>엑서지</mark> <mark>비</mark> <mark>및</mark> <mark>열의</mark> <mark>엑서지</mark> <mark>식</mark></td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>에너지 보존과 유용한 일의 감소</td><td>이해</td></tr><tr><td>참고</td><td>주변 기준 상태 및 화학적 엑서지</td><td>참고</td></tr><tr><td>적용</td><td>에너지의 총량은 보존돼도 일을 얻을 수 있는 몫은 줄어든다.</td><td>이해</td></tr></table></div>
 <p>핵심 답안 흐름: 정의 → 엑서지 및 비율 → 손실량 → 설비 개선</p></section></article><footer><a href="index.html">전체 목차</a> · · CH01 학습판 (2026-12-12)</footer></main><script>
 (()=>{"use strict";const root=document.documentElement,d=document,$=s=>d.querySelector(s),all=s=>Array.from(d.querySelectorAll(s));const get=(k,v)=>{try{return localStorage.getItem(k)||v}catch{return v}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 let size=Number(get("hvac-font","16")),theme=get("hvac-theme","auto");const applyTheme=()=>{if(theme==="auto")delete root.dataset.theme;else root.dataset.theme=theme;$("#theme").textContent="화면: "+({auto:"자동",light:"밝게",dark:"어둡게"}[theme]);root.style.setProperty("--study-font",size+"px")};applyTheme();$("#smaller").onclick=()=>{size=Math.max(13,size-1);put("hvac-font",size);applyTheme()};$("#larger").onclick=()=>{size=Math.min(24,size+1);put("hvac-font",size);applyTheme()};$("#theme").onclick=()=>{theme=theme==="auto"?"light":theme==="light"?"dark":"auto";put("hvac-theme",theme);applyTheme()};
