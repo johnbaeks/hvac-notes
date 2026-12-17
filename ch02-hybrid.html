@@ -292,9 +292,10 @@
 <p class="bullet">• 입력 6요소: 기온·평균복사온도·습도·기류·착의량·활동량.</p>
 <div class="table-wrap"><table><tr><th scope="col">PMV</th><th scope="col">-3</th><th scope="col">-2</th><th scope="col">-1</th><th scope="col">0</th><th scope="col">+1</th><th scope="col">+2</th><th scope="col">+3</th></tr><tr><td>온열감</td><td>춥다</td><td>서늘</td><td>약간 서늘</td><td>중립</td><td>약간 따뜻</td><td>따뜻</td><td>덥다</td></tr></table></div>
 
-<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 환경 4요소와 활동량·착의량으로 인체 열부하 L을 구함 → PMV → 그 PMV를 PPD 식에 대입. L이 주어지지 않았다면 단순히 M과 W만 빼서 L로 사용하지 않음.</p><p class="equation-label"><strong>PMV(예상 평균 온열감) 산정식</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 환경 4요소와 활동량·착의량으로 인체 열부하 L을 구함 → PMV → 그 PMV를 PPD 식에 대입. L이 주어지지 않았다면 단순히 M과 W만 빼서 L로 사용하지 않음.</p><p class="term-note"><a href="https://www.kssn.net/search/stddetail.do?itemNo=K001010132218">KS A ISO 7730</a>의 표제에서는 PMV를 ‘예상 평균 한서감’, PPD를 ‘예상 불만족률’로 표기한다. ‘예상 평균 온열감’도 국내 문헌과 교재에서 쓰는 표현이다.</p>
+<p class="equation-label"><strong>PMV(예상 평균 온열감) 산정식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p59-50" style="border-bottom:2px solid #ed2439"><span class="math-text">\[\mathrm{PMV}=(0.303e^{-0.036M}+0.028)L\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p59-50" height="40" loading="lazy" style="--crop-width:216.7px" width="543"/><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(\mathrm{PMV}\) : 예상 평균 온열감 지수 [무차원]</p>
+<p class="symbol">\(\mathrm{PMV}\) : 예상 평균 온열감 [무차원]</p>
 <p class="symbol">\(M\) : 단위 체표면적당 대사율 [W/m²]</p>
 <p class="symbol">\(L\) : 인체 열부하 [W/m²]</p>
 
@@ -425,14 +426,15 @@
 
 
 
-<p>이 식에서 얻은 환기횟수 n은 아래 명목 환기시간의 입력으로 사용할 수 있음. 국소 공기연령은 한 지점의 두 시점 농도를 같은 식에 넣어 구하는 값이 아님.</p><p class="bullet">• 공기연령법: 공기<mark>연령</mark>(Age of Air)을 이용하여 신선한 공기가 평가점까지 얼마나 잘 도달하는지 판단함.</p><p class="equation-label"><strong>공기연령법: 국소 공기교환 유효도(ACE) 계산식</strong></p><div class="equation formula-memory"><span class="math-text">\[\mathrm{ACE}_p=\frac{\tau_N}{\tau_p}\]</span></div><p class="symbol">\(\mathrm{ACE}_p\) : 국소 공기교환 유효도 [무차원]</p><p class="symbol">\(\tau_N\) : 명목 환기시간 [h]</p><p class="symbol">\(\tau_p\) : 평균공기연령 [h]</p><p class="equation-where" style="margin:.35rem 0 .2rem;font-size:.94em"><strong>여기서</strong> 분자는 실 전체의 기준 시간, 분모는 거주역의 평가점에서 구한 시간.</p><p class="equation-label"><strong>① 명목 환기시간: 외기량 또는 앞의 환기횟수에서 구함</strong></p><div class="equation formula-memory"><span class="math-text">\[\tau_N=\frac{V}{Q}=\frac{1}{n}\qquad (n=Q/V)\]</span></div><p class="symbol">\(V\) : 평가 공간 체적 [m³]</p><p class="symbol">\(Q\) : 유효 외기량 [m³/h; 재순환량 제외]</p><p>외기량 Q가 주어졌으면 V/Q를 사용. 추적가스 시험으로 구한 n이 동일 공간 전체의 외기 교환을 대표할 때만 1/n 사용.</p><p class="equation-label"><strong>② 국소 평균공기연령: 평가점의 추적가스 감쇠곡선 면적</strong></p><div class="equation"><span class="math-text">\[\tau_p=\int_0^\infty \frac{C_p(t)-C_b}{C_p(0)-C_b}\,\mathrm dt\]</span></div><p class="symbol">\(C_p(t)\) : 추적가스 농도 [ppm 또는 mg/m³]</p><p class="symbol">\(C_p(0)\) : 초기 추적가스 농도 [\(C_p(t)\)와 같은 단위]</p><p class="symbol">\(C_b\) : 추적가스 배경농도 [같은 농도 단위]</p><p>감쇠법 예: 시험 시작 전 추적가스를 평가 공간에 균일하게 혼합하고, 주입 중지 후 평가점 농도를 시간별로 측정하여 정규화한 감쇠곡선의 면적을 구함. 곡선이 단일 지수라고 가정할 수 없는 국소 측정점에는 두 시점 기울기의 역수로 대신하지 않음.</p><p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 예: 실 체적 300 m³, 외기량 150 m³/h → 명목 환기시간 2 h. 평가점 감쇠곡선에서 평균공기연령 3 h → ACE = 2/3 ≈ 0.67. 이 점은 완전혼합 기준보다 신선한 공기가 늦게 도달함.</p><p>※ <a href="https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx">ASHRAE Handbook: 추적가스 시험·공기연령</a> · <a href="https://eta-publications.lbl.gov/sites/default/files/multizone_age_of_air.pdf#page=7">LBNL: 공기연령 계산</a>.</p><h3>3. 공기연령과 잔여체류시간</h3>
+<p>이 식에서 얻은 환기횟수 n은 아래 명목 환기시간의 입력으로 사용할 수 있음. 국소 공기연령은 한 지점의 두 시점 농도를 같은 식에 넣어 구하는 값이 아님.</p><p class="bullet">• 공기연령법: 공기<mark>연령</mark>(Age of Air)을 이용하여 신선한 공기가 평가점까지 얼마나 잘 도달하는지 판단함.</p><p class="term-note"><a href="https://www.auric.or.kr/User/rdoc/DocRdoc.aspx?dn=346075&amp;returnVal=RD_R">대한설비공학회 문헌</a>의 ‘국소적 환기효율(Local Air-Change Effectiveness)’을 줄여 ‘국소 환기효율(ACE)’로 표기한다.</p>
+<p class="equation-label"><strong>공기연령법: 국소 환기효율(ACE) 계산식</strong></p><div class="equation formula-memory"><span class="math-text">\[\mathrm{ACE}_p=\frac{\tau_N}{\tau_p}\]</span></div><p class="symbol">\(\mathrm{ACE}_p\) : 국소 환기효율 [무차원]</p><p class="symbol">\(\tau_N\) : 명목 환기시간 [h]</p><p class="symbol">\(\tau_p\) : 평균공기연령 [h]</p><p class="equation-where" style="margin:.35rem 0 .2rem;font-size:.94em"><strong>여기서</strong> 분자는 실 전체의 기준 시간, 분모는 거주역의 평가점에서 구한 시간.</p><p class="equation-label"><strong>① 명목 환기시간: 외기량 또는 앞의 환기횟수에서 구함</strong></p><div class="equation formula-memory"><span class="math-text">\[\tau_N=\frac{V}{Q}=\frac{1}{n}\qquad (n=Q/V)\]</span></div><p class="symbol">\(V\) : 평가 공간 체적 [m³]</p><p class="symbol">\(Q\) : 유효 외기량 [m³/h; 재순환량 제외]</p><p>외기량 Q가 주어졌으면 V/Q를 사용. 추적가스 시험으로 구한 n이 동일 공간 전체의 외기 교환을 대표할 때만 1/n 사용.</p><p class="equation-label"><strong>② 국소 평균공기연령: 평가점의 추적가스 감쇠곡선 면적</strong></p><div class="equation"><span class="math-text">\[\tau_p=\int_0^\infty \frac{C_p(t)-C_b}{C_p(0)-C_b}\,\mathrm dt\]</span></div><p class="symbol">\(C_p(t)\) : 추적가스 농도 [ppm 또는 mg/m³]</p><p class="symbol">\(C_p(0)\) : 초기 추적가스 농도 [\(C_p(t)\)와 같은 단위]</p><p class="symbol">\(C_b\) : 추적가스 배경농도 [같은 농도 단위]</p><p>감쇠법 예: 시험 시작 전 추적가스를 평가 공간에 균일하게 혼합하고, 주입 중지 후 평가점 농도를 시간별로 측정하여 정규화한 감쇠곡선의 면적을 구함. 곡선이 단일 지수라고 가정할 수 없는 국소 측정점에는 두 시점 기울기의 역수로 대신하지 않음.</p><p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 예: 실 체적 300 m³, 외기량 150 m³/h → 명목 환기시간 2 h. 평가점 감쇠곡선에서 평균공기연령 3 h → ACE = 2/3 ≈ 0.67. 이 점은 완전혼합 기준보다 신선한 공기가 늦게 도달함.</p><p>※ <a href="https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx">ASHRAE Handbook: 추적가스 시험·공기연령</a> · <a href="https://eta-publications.lbl.gov/sites/default/files/multizone_age_of_air.pdf#page=7">LBNL: 공기연령 계산</a>.</p><h3>3. 공기연령과 잔여체류시간</h3>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p65-73" width="1441" height="291" loading="lazy" alt="급기 배기 / 국소 평균 공기연령 잔여 체류시간" style="--crop-width:480px"></figure>
 
 <p>명목 환기시간 = 실 체적 / 외기량</p>
 <p class="bullet">• 공기연령: 입구부터 평가점까지 경과시간.</p>
 <p class="bullet">• 잔여체류시간: 평가점부터 배기될 때까지 평균시간.</p>
-<p class="bullet">• 총 체류시간: 두 시간의 합. 추적가스 농도감쇠·상승·펄스법 활용.</p></section><section class="source-section" data-page="66"><p class="bullet">• ACE는 완전혼합 국소 평균 1, 단락·정체는 낮아질 수 있음. 공기교환효율을 τN/(2×실평균연령)로 정의하는 체계에서는 완전혼합 50%이므로 지표의 분모·정의 구분. [T2]</p>
+<p class="bullet">• 총 체류시간: 두 시간의 합. 추적가스 농도감쇠·상승·펄스법 활용.</p></section><section class="source-section" data-page="66"><p class="bullet">• 국소 환기효율(ACE)은 완전혼합에서 1. 실 전체 평균공기연령을 써서 명목 환기시간을 그 두 배로 나누는 별도의 공기교환효율은 완전혼합에서 50%. 두 식을 구분함. [T2]</p>
 <h3>4. 기술사 차별점 포인트</h3>
 <p>단순 환기횟수 충족 여부와 별개로 거주역 공기연령과 오염물 제거효율을 계측·CFD로 확인함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
@@ -482,11 +484,11 @@
 <h3>1. 개요</h3>
 <p>창호의 열성능은 실내외 온도차에 의한 열전달(U값)과 일사 유입(SHGC)을 구분하여 평가함.</p>
 <h3>2. 주요 성능지표</h3>
-<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">정의 및 특징</th></tr><tr><td>U-value</td><td>단위면적·단위온도차당 열량률 W/(m²·K), 낮을수록 단열</td></tr><tr><td>SHGC(G-value)</td><td>입사 일사 중 실내로 유입되는 총 비율(직접투과+흡수 후 실내 유입)</td></tr><tr><td><mark>SC</mark></td><td>표준 3 mm 투명유리 대비 일사취득비, SHGC≈0.87 SC(관례 근사)</td></tr><tr><td><mark>VT/</mark>VLT</td><td>가시광 투과율, 채광·눈부심 평가</td></tr><tr><td><mark>LSG</mark></td><td><mark class="formula-memory-label">VT/SHGC</mark>, 높을수록 일사 대비 채광 유리</td></tr><tr><td>기밀성</td><td>차압에 의한 누기량, 창호 접합·창틀 영향</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">정의 및 특징</th></tr><tr><td>U-value</td><td>단위면적당·온도차 1 K당 열전달량 W/(m²·K), 낮을수록 단열</td></tr><tr><td>SHGC(G-value)</td><td>입사 일사 중 실내로 유입되는 총 비율(직접투과+흡수 후 실내 유입)</td></tr><tr><td><mark>SC</mark></td><td>표준 3 mm 투명유리 대비 일사취득비, SHGC≈0.87 SC(관례 근사)</td></tr><tr><td><mark>VT/</mark>VLT</td><td>가시광 투과율, 채광·눈부심 평가</td></tr><tr><td><mark>LSG</mark></td><td><mark class="formula-memory-label">VT/SHGC</mark>, 높을수록 일사 대비 채광 유리</td></tr><tr><td>기밀성</td><td>차압에 의한 누기량, 창호 접합·창틀 영향</td></tr></table></div>
 
 <p class="equation-label"><strong>창호의 관류 열취득과 일사 열취득의 합</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p69-89"><span class="math-text">\[q=UA\Delta T+\mathrm{SHGC}\cdot AI\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p69-89" height="36" loading="lazy" style="--crop-width:145.0px" width="363"/><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(q\) : 창호의 총 열취득률 [W]</p>
+<p class="symbol">\(q\) : 창호의 총 취득열량 [W]</p>
 <p class="symbol">\(U\) : 창호 열관류율 [W/(m²·K)]</p>
 <p class="symbol">\(A\) : 기준 창호 면적 [m²]</p>
 <p class="symbol">\(\Delta T\) : 실외–실내 온도차 [K]</p>
@@ -520,12 +522,13 @@
 <p class="bullet">• 원인: 창<mark>·냉벽</mark>에서 냉각된 <mark>하강기류</mark>, <mark>침기</mark>, 낮은 취출온도·과도 <mark>풍속,</mark> 흡입구 배치 불량.</p>
 <p class="bullet">• 대책: Low-E·복층·열교차단, 전실·<mark>기밀,</mark> 창하부 Convector/FCU, 바닥복사<mark>난방,</mark> 적정 취출온도·풍속·취출구 선정.</p>
 <h3>3. 유효 드래프트 온도(EDT)</h3>
-<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 거주역 측정점마다 온도·풍속으로 EDT 계산 → EDT와 풍속 기준을 모두 만족한 점의 수를 셈 → 전체 측정점 수로 나누어 ADPI 계산.</p><p class="equation-label"><strong>유효 드래프트 온도(EDT) 산정식</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 거주역 측정점마다 온도·풍속으로 EDT 계산 → EDT와 풍속 기준을 모두 만족한 점의 수를 셈 → 전체 측정점 수로 나누어 ADPI 계산.</p><p class="term-note">‘공기확산성능지수’와 교재의 ‘공기확산 성능계수’는 모두 ADPI를 가리킨다. <a href="https://www.auric.or.kr/User/Rdoc/DocRdoc.aspx?dn=436776&amp;returnVal=RD_R">대한설비공학회 용례</a>.</p>
+<p class="equation-label"><strong>유효 드래프트 온도(EDT) 산정식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p71-94"><span class="math-text">\[\mathrm{EDT}=(t_x-t_m)-8(V_x-0.15)\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p71-94" height="36" loading="lazy" style="--crop-width:201.3px" width="504"/><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(\mathrm{EDT}\) : 유효 드래프트 온도(온도차) [K]</p>
-<p class="symbol">\(t_x\) : 평가점 국소 공기온도 [℃]</p>
+<p class="symbol">\(\mathrm{EDT}\) : 유효 드래프트 온도 [K]</p>
+<p class="symbol">\(t_x\) : 측정점 공기온도 [℃]</p>
 <p class="symbol">\(t_m\) : 실내 평균 공기온도 [℃]</p>
-<p class="symbol">\(V_x\) : 평가점 국소 공기속도 [m/s]</p>
+<p class="symbol">\(V_x\) : 측정점 풍속 [m/s]</p>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p71-93" width="1339" height="397" loading="lazy" alt="V (m/s) / 0 / -4 -3 -2 -1 0 1 2 3 4 Δt(℃)" style="--crop-width:445.9px"></figure>
 
@@ -534,9 +537,9 @@
 <p class="bullet">• ASHRAE Applications 2023: 냉방 -1.7~+1.1 K, 난방 -2.2~+2 K, 허용속도 0.36 m/s 미만. 평가 기준 판본 을 명시. [T3]</p>
 <h3>4. ADPI</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 찬 기류가 불쾌감을 만드는 원인을 먼저 말하고, EDT는 측정점의 체감, ADPI는 기준을 만족하는 측정점의 비율로 연결한다.</p>
-<p class="equation-label"><strong>ADPI(공기확산 성능계수) 산정식</strong></p>
+<p class="equation-label"><strong>ADPI(공기확산성능지수) 산정식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p71-95"><span class="math-text">\[\mathrm{ADPI}=100\frac{N_{ok}}{N_{total}}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p71-95" height="36" loading="lazy" style="--crop-width:140.7px" width="352"/><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(\mathrm{ADPI}\) : 공기확산 성능계수 [%]</p>
+<p class="symbol">\(\mathrm{ADPI}\) : 공기확산성능지수 [%]</p>
 <p class="symbol">\(N_{ok}\) : EDT·풍속 기준 충족 점 수 [개]</p>
 <p class="symbol">\(N_{total}\) : 거주역 전체 측정점 수 [개]</p>
 
@@ -568,13 +571,13 @@
 <p class="symbol">\(I\) : 표면에 입사하는 단파 일사강도 [W/m²]</p>
 <p class="symbol">\(h_o\) : 실외측 표면 열전달계수 [W/(m²·K)]</p>
 
-<p class="equation-label"><strong>상당외기온도차를 이용한 관류 열취득률</strong></p>
+<p class="equation-label"><strong>상당외기온도차를 이용한 관류 열취득량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p73-104"><span class="math-text">\[\Delta t_e=t_e-t_i,\qquad q=UA\Delta t_e\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p73-104" height="36" loading="lazy" style="--crop-width:164.7px" width="413"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(t_i\) : 실내 공기온도 [℃]</p>
 <p class="symbol">\(\Delta t_e\) : 상당외기온도와 실내온도의 차 [K]</p>
 <p class="symbol">\(U\) : 열관류율 [W/(m²·K)]</p>
 <p class="symbol">\(A\) : 전열면적 [m²]</p>
-<p class="symbol">\(q\) : 관류 열취득률 [W]</p>
+<p class="symbol">\(q\) : 관류 열취득량 [W]</p>
 
 <p>장파복사를 포함한 일반식:</p>
 <p class="equation-label"><strong>상당외기온도 계산식 (장파복사 보정 포함)</strong></p>
