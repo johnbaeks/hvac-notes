@@ -10,7 +10,7 @@
 <p>공기측(Air-side Economizer) 외기·환기 댐퍼로 저온·저<mark>엔탈피</mark> 외기 직접 도입. 외기·배기덕트 용량 및 오염·습도 관리</p>
 <p>수측 직접(Water-side) 냉각탑 냉각수와 냉수계통 바이패스 연결. 열교환 접근온도 손실 작으나 오염·수질 관리 필요</p>
 <p>수측 간접(Water-side) 냉각수와 냉수 사이 판형 열교환기. 수질 분리, 접근온도 및 펌프동력 고려</p>
-<p class="bullet">• 냉각탑이 물을 얼마나 식힐 수 있는지는 외기 습구온도와 접근온도에 달려 있다. 간접 방식은 열교환기에서도 온도차가 필요하므로, 그 차까지 포함한 냉수온도로 부하를 감당할 수 있는지 판단한다.</p>
+<p class="bullet">• 냉각탑 접근온도는 냉각탑을 나온 물의 온도에서 외기 습구온도를 뺀 값이다. 예를 들어 외기 습구온도가 15℃이고 접근온도가 4℃라면 냉각탑을 나온 물은 약 19℃다. 간접 방식은 열교환기에서도 온도차가 필요하므로, 그 차까지 포함한 냉수온도로 부하를 감당할 수 있는지 판단한다.</p>
 <h3>3. 외기 제어 방식</h3>
 <div class="table-wrap"><table><tr><th scope="col">제어기준</th><th scope="col">도입 판단(교재 개념)</th></tr><tr><td><mark>건구</mark>온도</td><td>고정 상한 또는 외기/환기 건구온도 비교</td></tr><tr><td>엔탈피</td><td>\(h_{OA}&lt;h_{RA}\)</td></tr><tr><td>엔탈피+건구온도</td><td>\(h_{OA}&lt;h_{RA}\) 및 \(t_{OA}&lt;t_{RA}\)</td></tr><tr><td>엔탈피+<mark>노점</mark></td><td>\(h_{OA}&lt;h_{RA}\) 및 \(t_{dp,OA}&lt;t_{dp,RA}\)</td></tr><tr><td>엔탈피+건구+노점</td><td>세 기준 동시 만족</td></tr></table></div></section><section class="source-section" data-page="402">
 
@@ -31,7 +31,7 @@
 <div class="table-wrap"><table><tr><th scope="col">운전</th><th scope="col">팬</th><th scope="col">OA/EA 댐퍼</th><th scope="col">RA 댐퍼</th><th scope="col">냉난방밸브</th></tr><tr><td>정상</td><td>가동</td><td>최소외기~비례</td><td>비례</td><td>비례</td></tr><tr><td>정지</td><td>정지</td><td>닫힘</td><td>교재 열림</td><td>닫힘</td></tr><tr><td>예열</td><td>가동</td><td>닫힘(교재 예시)</td><td>열림</td><td>난방 열림</td></tr><tr><td>외기냉방</td><td>가동</td><td>증대/비례</td><td>감소~닫힘</td><td>완전냉방 시 냉방 닫힘</td></tr></table></div>
 <p class="bullet">• 표는 교재의 대표 운전 예시이며 실제 최소 환기량, 동결방지, 미세먼지, 결로, 혼합공기 최저온도 및 화재모드 제약을 우선. [A]</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>외기엔탈피·노점과 냉각탑 접근온도를 함께 평가하여 잠열부하 증가 및 동절기 동결 없이 냉동기 소비전력을 줄임.</p>
+<p>공기측 외기냉방은 외기 엔탈피로 냉방에 유리한지 보고, 노점으로 제습 부담이 커지지 않는지 본다. 수측 외기냉방은 냉각탑 접근온도를 반영해 필요한 냉수온도를 얻을 수 있는지 보고, 겨울에는 동결도 막는다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (직접 관련 공조 3개 회차; 확인 범위 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>89회</td><td>공조기(AHU)에서 외기냉방의 필요성과 제어방법에 대하여 설명하시오.</td></tr><tr><td>128회</td><td>우리나라 기후에서 공동주택의 외기냉방 가능성에 대하여 설명하시오.</td></tr><tr><td>126회</td><td>공조시스템에서 환절기 엔탈피제어(Enthalpy Control)의 목적과 최적의 운전조건 설명.</td></tr></table></div></section><section class="source-section" data-page="403"><p>타 종목·연계 기출: 건축 90·98·100·114·115·118·96·109·105회: 외기냉방 종류·엔탈피제어·직접/간접 방식. 건축용어 128회: 이코노마이저 사이클. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
@@ -41,7 +41,7 @@
 <p>핵심 답안 흐름: 개요 → 3방식 → 외기도입 조건 → 자동제어 → 고려사항</p></section></article><article id="q02" data-frequency="미확인" data-source-pages="404–405" data-importance="A"><h2>Q02. 외기전담시스템(Dedicated Outdoor Air System) 에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="404"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 부분 중복: 제1편 CH04 Q05·Q11 냉각감습, CH05 Q26 데시칸트 공조 및 Q32 환기량.</p>
 <h3>1. 개요</h3>
-<p>D<mark>OA</mark>S는 외기 환기량과 외기 <mark>잠열</mark>부하를 <mark>별도</mark> 외기<mark>처리</mark>장치에서 담당하고, 실내 <mark>현열</mark>부하는 FCU·칠드빔·복사패널 ·VRF 등 <mark>병렬</mark> 시스템에서 처리하는 <mark>방식</mark>임.</p>
+<p>외기전담시스템(D<mark>OA</mark>S)은 환기에 필요한 바깥 공기를 <mark>별도</mark> 외기<mark>처리</mark>장치로 처리한다. 이 장치는 외기의 수분을 제거하고(<mark>잠열</mark>부하), FCU·칠드빔·복사패널·VRF 같은 <mark>병렬</mark> 단말은 주로 실내 온도를 맞춘다(<mark>현열</mark>부하).</p>
 <h3>2. 구성과 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> DOAS는 외기량과 외기의 수분 부하를 담당하고, 실내 단말은 주로 실내 현열을 맡는다는 역할 분리를 먼저 쓴다.</p>
 
@@ -57,13 +57,13 @@
 <p class="symbol">\(\dot m_{da}\) : 급기의 건공기 질량유량 [kgDA/s]</p>
 <p class="symbol">\(h_{fg}\) : 물의 비증발잠열 [kJ/kg]</p>
 <p class="symbol">\(x_r,x_s\) : 실내·급기의 습도비 [kg/kgDA]</p>
-<p>실내 잠열을 처리하려면 급기 습도비를 충분히 낮춰야 함.</p>
+<p>급기 습도비는 공급 공기 속 건공기 1 kg당 들어 있는 수증기량이다. 급기 습도비를 실내보다 충분히 낮추면, 건조한 공기를 공급하고 습한 실내 공기를 내보내 실내에서 발생한 수분까지 제거할 수 있다.</p>
 <h3>3. DOAS 종류(교재 3방식)</h3>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">공급 경로·특징</th></tr><tr><td>Separately Ducted</td><td>외기전담 별도 덕트로 각 Zone 직접 공급. 외기량 확인 용이, 추가 덕트</td></tr><tr><td>Dual Path</td><td>외기·순환공기를 별도 처리 후 혼합상자에서 합류하여 공급. 잠열과 현열 제어 <mark>분리</mark></td></tr><tr><td>Preconditioning</td><td>전처리 외기를 각 공조기/단말에 연결. 기존 공조와 연계 용이, 풍량 분배·팬 연동 필요</td></tr></table></div>
 <h3>4. 장단점 및 적용</h3>
 <p class="bullet">• 구역마다 필요한 외기를 따로 공급하면 환기량과 습도를 관리하기 쉽다. 외기처리장치가 제습을 담당하면 실내 단말의 코일에 응축수가 생기지 않는 <mark>건코일</mark> 운전이 가능하다. 열회수와 반송동력 절감도 가능하다.</p>
 <p class="bullet">• 별도 외기처리장치와 덕트가 필요하다. 외기를 많이 제습하거나 다시 데우면 에너지가 들고, 열회수장치에서 배기가 외기 쪽으로 새지 않도록 관리해야 한다.</p>
-<p class="bullet">• 냉방부하·재실 변동, 환기 기준, 실내 노점 및 표면온도를 고려하여 DOAS 급기 상태·외기량과 단말 용량을 동시에 선정함.</p>
+<p class="bullet">• 환기 기준과 재실 인원으로 필요한 외기량을 정한다. 그 외기량으로 제습이 충분하도록 DOAS의 급기 상태를 정하고, 남은 온도 조절은 단말이 맡도록 용량을 고른다. 결로 위험이 있는 단말은 표면온도가 실내 노점보다 높은지도 확인한다.</p>
 <p class="bullet">• 중간기와 동절기에는 건물 안쪽과 바깥쪽 구역의 냉난방 수요가 다를 수 있다. 수요에 맞춰 외기조화기의 급기온도를 조정하면 불필요한 재열을 줄일 수 있다. [A2]</p></section><section class="source-section" data-page="405"><h3>5. 기술사 차별점 포인트</h3>
 <p>복사패널이나 칠드빔 표면온도가 실내 노점보다 낮으면 결로가 발생하므로, 외기전담시스템의 제습능력을 확보하고 냉수온도를 연동 제어함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
@@ -76,7 +76,7 @@
 <p>핵심 답안 흐름: 개요 → 계통도 → 3방식 → 잠열수지 → 장단점</p></section></article><article id="q03" data-frequency="상" data-source-pages="406–408" data-importance="B"><h2>Q03. 공조설비 자동제어 계획과 제어동작에 대하여 설명 하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="406"><p class="frequency">기출 빈도: 상</p>
 <p>※ 부분 중복: 제1편 CH09 Q04 VAV·Q09 자동제어밸브·Q15 DDC.</p>
 <h3>1. 개요</h3>
-<p>공조설비 자동제어는 센서로 온도·습도·압력 등의 실제 값을 측정하고, 설정값과 비교하여 밸브·댐퍼·송풍기 등을 조절하는 방식임.</p>
+<p>공조설비 자동제어는 센서로 잰 값을 목표값과 비교하고, 차이가 줄도록 설비를 스스로 조절하는 방식이다. 예를 들어 냉방 중 실내온도가 설정값보다 높으면 제어기가 냉수밸브를 더 열어 냉방을 늘린다.</p>
 <h3>2. 구성 및 제어방식</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p406-9" width="994" height="225" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:496.3px"></figure>
 <p class="bullet">• 센서가 실제 상태를 재면 조절기가 설정값과 비교한다. 조절기는 오차가 줄도록 밸브·댐퍼·인버터에 신호를 보낸다.</p>
@@ -109,7 +109,7 @@
 <p>DI는 접점의 켜짐·꺼짐 같은 상태를 받는 디지털 입력이다. DO는 기동·정지 같은 명령을 보내는 디지털 출력이다.</p>
 <p class="symbol">AI/AO: 온도·압력 등 연속값 및 비례조작. [B]</p>
 <h3>6. 기술사 차별점 포인트</h3>
-<p>제어루프별 응답속도·Dead Band 및 안전 인터록을 정의하고 기능시험으로 헌팅·동시 냉난방을 방지함.</p>
+<p>데드밴드(Dead Band)는 냉방과 난방을 모두 작동시키지 않는 설정 범위다. 안전 인터록은 특정 조건이 충족되지 않으면 설비가 작동하지 못하게 하는 장치나 제어 논리다. 기능시험에서는 제어가 지나치게 빠르거나 강해 밸브가 계속 열렸다 닫히는 헌팅과 동시 냉난방이 없는지 확인한다.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (직접 관련 공조 3개 회차; 확인 범위 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>131회</td><td>4교시 6번: 자동제어의 분류 및 특징에 대하여 설명하시오. (공개 문제지 전재 확인)</td></tr><tr><td>116회</td><td>시퀀스 회로의 종류와 구성, 시퀀스 제어와 피드백 제어의 특징을 설명하시오.</td></tr><tr><td>126회</td><td>피드백 제어의 구성도, 특징, 구성요소에 대하여 설명하시오.</td></tr></table></div>
@@ -119,12 +119,12 @@
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">Feedback 루프, Feedforward 외란 경로, AHU 제어점</td><td>필수 암기</td></tr><tr><td>표·식</td><td class="marked">P·I·D/PI/PD/PID, ON/OFF 및 PID식</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">센서·조절기·조작기, DI/DO/AI/AO, 인터록</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>잔류편차·응답지연·노이즈·Wind-up</td><td>이해</td></tr><tr><td>참고</td><td>교재의 신호수단별 가격 및 규모 예시</td><td>참고</td></tr></table></div></section><section class="source-section" data-page="408"><p>핵심 답안 흐름: 개요 → 구성 → 제어방식 → 동작 → 신호 → AHU 시퀀스</p></section></article><article id="q04" data-frequency="미확인" data-source-pages="409–410" data-importance="B"><h2>Q04. VAV 시스템(Variable Air Volume System) 자동 제어 방식의 특징에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="409"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 부분 중복: 제1편 CH05 가변풍량 공조, CH09 Q03 자동제어·Q14 인버터.</p>
 <h3>1. 개요</h3>
-<p>VAV는 급기온도를 기본적으로 일정하게 유지하면서 각 <mark>Zone</mark>의 부하에 따라 급기풍량을 변화시키는 공조방식임.</p>
+<p>가변풍량방식(VAV)은 급기온도를 기본적으로 일정하게 두고 각 구역(<mark>Zone</mark>)에 공급하는 공기의 양을 바꿔 온도를 맞춘다. 냉방 중에는 더운 구역에 찬 공기를 더 많이 보내고 덜 더운 구역에는 적게 보낸다.</p>
 <h3>2. 제어방식</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p409-13" width="992" height="257" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:495.3px"></figure>
 <p class="bullet">• 말단의 VAV <mark>댐퍼</mark>가 닫히면 <mark>덕트</mark> <mark>정압</mark>이 올라간다. 정압센서의 신호를 받은 DDC가 인버터로 급기팬 회전수를 낮춰 압력을 맞춘다.</p>
 <p class="bullet">• 공조기의 냉·온수 밸브로 급기온도를 맞춘다. 필요한 경우 급기온도 설정값을 바꾸어 말단에서 다시 데우는 일을 줄인다.</p>
-<p class="bullet">• 환기·배기: 급기량 변화에 맞추어 환기팬·배기팬 제어, 필요 <mark>외기량</mark>과 건물 양압 유지.</p>
+<p class="bullet">• 환기·배기 제어: 급기량을 낮출 때 내보내는 공기의 양을 그대로 두면 건물 압력이 내려갈 수 있다. 환기팬과 배기팬도 함께 조절해 필요한 <mark>외기량</mark>과 건물 양압을 유지한다.</p>
 <p class="bullet">• <mark>VAV 박스</mark>는 실내온도와 설정값의 차이로 필요한 풍량을 정한다. 풍량센서가 실제 풍량을 재고 댐퍼를 조절하므로 덕트 정압이 변해도 목표 풍량을 유지할 수 있다. 최소풍량은 환기·난방 요구와 취출기류의 확산을 고려해 정한다.</p>
 <h3>3. <mark>정압센서</mark> 및 FMS</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 구역 댐퍼가 닫힌 뒤 덕트 정압이 높아지고, 센서 신호로 팬 속도를 낮추는 흐름을 쓴다. 최소 외기량 조건은 별도로 확인한다.</p>
@@ -150,7 +150,7 @@
 <p class="symbol">\(\Delta p\) : 압력 상승량 [Pa]</p>
 <p class="symbol">\(P\) : 축동력 [W]</p></section><section class="source-section" data-page="410"><p>상사법칙은 같은 송풍기와 같은 공기 밀도에서 비교할 때의 관계다. 실제 절감량은 덕트 정압을 얼마나 유지해야 하는지와 송풍기 효율이 어떻게 변하는지에 따라 달라진다.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>말단 댐퍼 요구를 이용해 정압을 리셋하되 최소 환기량과 공기확산 성능을 만족하도록 풍량을 제어함.</p>
+<p>정압 리셋은 말단 댐퍼의 열림 정도를 보고 덕트 압력의 목표값을 바꾸는 제어다. 대부분의 댐퍼가 많이 닫혀 있으면 압력을 낮춰 팬 동력을 줄일 수 있다. 단, 각 구역의 최소 환기량과 공기가 필요한 곳까지 퍼질 정도의 풍량은 유지한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차; 확인 범위 기준)</p>
 <p>교재 목록에서 직접 공조기출을 확인하지 못함. 실제 빈도 미확정.</p>
@@ -182,7 +182,7 @@
 <p class="bullet">• 장비마다 통신규격이 다르면 데이터를 모으기 어렵다. 센서가 부정확하거나 분석 인력이 부족하면 데이터를 모아도 운전 개선으로 이어지지 않는다.</p>
 <p class="bullet">• 통신과 데이터 형식을 표준화하고, 필요한 센서와 분석 도구부터 설치한다. 운영 인력을 교육하고 개선 전후의 실적을 비교해 투자 효과를 확인한다.</p>
 <h3>6. 기술사 차별점 포인트</h3>
-<p>BEMS를 단순 모니터링에 그치지 않게 기상·재실 보정 기준선과 자동제어 연동으로 절감성과를 검증함.</p>
+<p>기준선은 개선하지 않았을 때 예상되는 에너지 사용량이다. 개선 후에는 개선 전과 날씨나 재실 인원이 다를 수 있으므로 그 조건을 보정한 기준선과 실제 사용량을 비교해 절감량을 확인한다. 분석 결과를 자동제어 설정에 반영하면 낭비가 반복되는 것도 줄일 수 있다.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차; 확인 범위 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>138회</td><td>2교시 2번: 공공기관 에너지이용 합리화 추진 규정에 따른 BEMS 의무설치(공개 문제지 전재 확인; 요 지).</td></tr><tr><td>137회</td><td>FMS와 BEMS의 설명.</td></tr></table></div>
@@ -193,7 +193,7 @@
 <p>핵심 답안 흐름: 정의 → 구성·기능 → 의무대상 → 9항목 → 효과·활성화</p></section></article><article id="q06" data-frequency="최상" data-source-pages="413–414" data-importance="A"><h2>Q06. TAB(Testing, Adjusting, Balancing)의 필요성 및 계통별 TAB 요소에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="413"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 부분 중복: 제1편 CH03 Q01 커미셔닝, CH09 Q07·Q08·Q10·Q11 계측·시험<mark>.</mark></p>
 <h3>1. 개요</h3>
-<p>TAB는 공기 및 물분배계통의 유량·압력 등 실제 성능을 시험(Testing)·조정(Adjusting)<mark>·균형(</mark>Balancing)하여 설계 의도와 성능을 확보하는 업무임.</p>
+<p>TAB는 실제 풍량과 수량, 압력을 재고(시험, Testing), 팬·펌프와 댐퍼·밸브를 조정해(Adjusting), 각 분기에 설계에 맞는 양이 나뉘도록 <mark>균형</mark>을 맞추는 작업(Balancing)이다.</p>
 <h3>2. 필요성 및 <mark>범위</mark></h3>
 <p class="bullet">• 실제 풍량과 유량을 설계값에 맞추면 각 실에 필요한 공기와 냉온수가 공급된다. 측정 결과를 남겨 두면 소음이나 과소·과다 유량이 생겼을 때 원인을 찾는 기준이 된다.</p>
 <p class="bullet">• <mark>공기계통:</mark> 송풍기, 덕트, 댐퍼, 취출·흡입구, 외기·배기.</p>
@@ -215,9 +215,9 @@
 <p>TAB는 유량을 시험·조정해 설계값에 맞추는 작업이다. 커미셔닝은 TAB 결과를 포함해 제어·안전·운전 기능까지 설계 의도대로 작동하는지 확인하는 더 넓은 과정이다. [C]</p></section><section class="source-section" data-page="414"><h3>5. 풍량·유량 부족 시</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 한 말단 풍량이 부족하면 댐퍼를 조정하기 전에 팬·필터·누기·분기 저항을 순서대로 확인한다고 설명한다.</p>
 <p class="bullet">• 먼저 설계값과 측정값이 맞는지 확인한다. 다음으로 팬·펌프의 운전점, 필터·코일·밸브의 막힘이나 저항, 누설이나 공기 혼입, 제어 설정과 유량 균형을 차례로 확인한다.</p>
-<p class="bullet">• 무조건 회전수를 높이지 않고 정압/양정 및 모터 여유를 검토.</p>
+<p class="bullet">• 풍량이나 유량이 부족하다고 곧바로 회전수를 높이지 않는다. 먼저 팬 정압이나 펌프 양정이 부족한지 확인하고, 속도를 높여야 한다면 모터가 늘어난 부하를 감당할 수 있는지 본다.</p>
 <h3>6. 기술사 차별점 포인트</h3>
-<p>가장 불리한 말단을 기준으로 비례균형하고 최저 정압·양정에서 목표 유량을 확보한 후 재검증함.</p>
+<p>가장 불리한 말단은 실제 유량을 설계 유량으로 나눈 비율이 가장 낮은 곳이다. 유량이 상대적으로 많은 분기를 조여 비례균형을 맞춘 뒤, 모든 말단의 필요한 유량을 유지하는 범위에서 팬 정압이나 펌프 양정을 낮추고 다시 잰다.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (직접 관련 공조 10개 회차; 확인 범위 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>90회</td><td>TAB 수행으로 얻는 기대효과를 5가지 설명하시오.</td></tr><tr><td>121회</td><td>공조설비 TAB의 시행 전 확인사항, 필요성과 기대효과, 발주시기, 활성화 대책.</td></tr><tr><td>131회</td><td>TAB 설계기준 및 점검항목.</td></tr><tr><td>126회</td><td>공기조화설비 TAB 용역 수행 시 목적·적용범위·관련규정·제출서류·종합보고서.</td></tr><tr><td>138회</td><td>공기조화기 TAB 결과 전체 설계풍량 부족원인과 설계풍량 만족대책.</td></tr><tr><td>139회</td><td>4교시 4번: 물분배계통 TAB 작업 시 유량측정방법 3가지(공개 문제지 전재 확인; 요지).</td></tr><tr><td>117회</td><td>TAB의 개념과 기대효과.</td></tr><tr><td>123회</td><td>TAB의 개념과 필요성.</td></tr><tr><td>127회</td><td>공기조화설비 TAB 용역수행 시 수행항목.</td></tr><tr><td>133회</td><td>TAB 최종보고서 검증 시 불합격 판정기준.</td></tr><tr><td>138회</td><td>TAB의 필요성(공조용어).</td></tr></table></div>
@@ -228,7 +228,7 @@
 <p>핵심 답안 흐름: 개요 → 필요·범위 → 절차 → Cx 비교 → 부족 원인</p></section></article><article id="q07" data-frequency="하" data-source-pages="415–416" data-importance="B"><h2>Q07. 유량계측기의 종류 및 특징을 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="415"><p class="frequency">기출 빈도: 하</p>
 <p>※ 부분 중복: 제1편 CH09 Q10 Pitot·Q11 초음파 유량계, CH07 배관 유동.</p>
 <h3>1. 개요</h3>
-<p>유량계는 유체의 체적유량 또는 질량유량을 압력차·속도·부피<mark>·전자</mark>기적 신호 등으로 측정하는 기기임.</p>
+<p>유량계는 배관을 일정 시간 동안 지나가는 유체의 양을 재는 기기다. 부피로 나타내면 체적유량(예: m³/h), 질량으로 나타내면 질량유량(예: kg/h)이다. 방식에 따라 압력차·유속·부피·<mark>전자</mark>기 신호 등을 측정에 이용한다.</p>
 <h3>2. 종류 및 특징</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p415-18" width="1376" height="193" loading="lazy" alt="Float" style="--crop-width:458.6px"></figure>
 
@@ -297,9 +297,9 @@
 <p>교재 등급별 허용 누기량 예시: 500 Pa에서 A 1.10, B 0.57 L/(s·m²); 1,000 Pa에서 B 0.89, C 0.45. 1,300 Pa에 서 C 0.53, D 0.26. 수치는 교재 표이며 DW143/EN 적용 판 및 시험 시방 확인.</p>
 <p class="bullet">• 계통의 누기율 기준과 덕트 기밀 등급 기준으로 허용 누기량을 각각 계산한다. 두 기준을 모두 만족하려면 둘 중 더 작은 값을 적용한다.</p>
 <h3>5. 판정 및 보수</h3>
-<p>측정 누기량이 허용 누기량 이하이면 적합. 불합격 시 플랜지·이음·댐퍼 접속·점검구 등 확인 후 기밀보수·재시험. 실제 시험압력은 덕트 강도를 초과하지 않도록 함.</p>
+<p>측정 누기량이 허용 누기량 이하이면 적합. 불합격 시 플랜지·이음·댐퍼 접속·점검구 등 확인 후 기밀보수·재시험. 시험압력을 너무 높이면 덕트가 변형될 수 있으므로 시험 시방과 덕트가 견딜 수 있는 압력을 먼저 확인한다.</p>
 <h3>6. 기술사 차별점 포인트</h3>
-<p>은폐·보온 전 구간별 기밀시험을 실시하고 실측 누기량을 반송동력 및 설계풍량 검증에 반영함.</p>
+<p>덕트를 천장 안에 가리거나 보온재를 덮기 전에 기밀시험을 한다. 그래야 이음부 등 새는 곳을 바로 보수할 수 있다. 실제 누기량은 말단의 설계풍량이 확보되는지, 팬 전력이 불필요하게 늘지 않는지 검토할 때 반영한다.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 확인 범위 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>129회</td><td>3교시 3번: DW143에 따른 덕트누기시험 목적·효과·방법(공개 문제지 전재 확인; 요지).</td></tr></table></div>
@@ -347,8 +347,8 @@
 <p class="symbol">\(\Delta p_{\mathrm{rest}}\) : 나머지 회로 압력손실 [Pa]</p>
 <p>밸브의 압력손실이 회로 전체에서 차지하는 비율이 너무 작으면 밸브를 움직일 때 밸브 전후 차압도 크게 변한다. 그 결과 설치 후 실제 유량 변화가 밸브 자체의 설계 특성과 달라진다.</p>
 <h3>4. 적용 유의</h3>
-<p class="bullet">• 2방 밸브 변유량 계통: 펌프 차압제어·최소유량 확보.</p>
-<p class="bullet">• 3방 밸브: 혼합/분류 포트 방향, 바이패스 밸런싱 및 정유량 구성.</p>
+<p class="bullet">• 2방 밸브를 쓰는 변유량 계통에서는 여러 밸브가 닫히면 전체 유량이 줄고 차압이 높아질 수 있다. 펌프 차압을 제어하고 열원기기 등이 요구하는 최소유량을 확보한다.</p>
+<p class="bullet">• 3방 밸브는 두 흐름을 합치는 혼합용과 한 흐름을 둘로 나누는 분류용의 포트 방향을 확인한다. 정유량으로 구성할 때는 코일을 지나는 길과 우회하는 길의 저항이 맞도록 바이패스 유량을 조정한다.</p>
 <p class="bullet">• 밸브의 최대 차압·<mark>닫힘차압,</mark> 정격 압력·온도, 구동력 및 정전 안전 위치 확인. [B]</p>
 <h3>5. 참고 기출문제 (건축 106회)</h3>
 <p class="bullet">• 열교환기 6,285 MJ/h, 공급/환수 392/332 K, 물의 비열 4.19 kJ/(kg・K), 밀도 1,000 kg/m³.</p>
@@ -366,7 +366,7 @@
 <p>핵심 답안 흐름: 개요 → 종류 → 밸브 구조 → 유량계수 → 선정 → 계산</p></section></article><article id="q10" data-frequency="중" data-source-pages="422–423" data-importance="B"><h2>Q10. 마노미터(Manometer)와 피토튜브(Pitot Tube)를 이용한 유량 측정방법에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="422"><p class="frequency">기출 빈도: 중</p>
 <p>※ 부분 중복: 제1편 CH01 Q05 베르누이, CH05 Q58 덕트압력, CH09 Q07 유량계.</p>
 <h3>1. 개요</h3>
-<p>마노미터는 압력차를 액주차 등으로 측정하며, 피토튜브는 <mark>전압</mark>과 <mark>정압</mark>의 차(동압)로 유속을 구하는 기기임.</p>
+<p>마노미터는 두 지점의 압력차를 재는 계기다. 액주식은 액체 기둥의 높이차로 압력차를 읽는다. 피토튜브는 흐름을 정면으로 받아 잰 <mark>전압</mark>에서 <mark>정압</mark>을 빼 동압을 얻고, 그 동압으로 유속을 계산한다.</p>
 <h3>2. 원리</h3>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p422-33" width="1277" height="326" loading="lazy" alt="pt / Δh" style="--crop-width:425.6px"></figure>
@@ -403,7 +403,7 @@
 <p class="symbol">\(A_i\) : i번 측정값의 대표 면적 [m²]</p>
 <p class="symbol">\(A\) : 전체 유로 단면적 [m²]</p>
 <p class="symbol">\(Q\) : 체적유량 [m³/s]</p>
-<p>동일 대표면적을 사용하는 경우 유속의 산술평균을 적용. 동압을 먼저 평균한 뒤 제곱근을 취하는 방식과 다름.</p>
+<p>각 측정점이 같은 면적을 대표한다면 지점별로 계산한 유속을 더해 측정점 수로 나눈다. 유속과 동압은 정비례하지 않으므로 동압을 먼저 평균하면 같은 결과가 나오지 않는다.</p>
 <p class="bullet">• 엘보·댐퍼·분기 근처는 기류가 치우치므로 충분한 직관 길이를 확보한다. 측정점과 피토튜브의 방향, 공기 밀도, 차압계 영점을 확인한다. 구체적인 직관 길이와 측정점 수는 적용 기준에 따른다. [D]</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>교란부와 저동압에서의 측정오차를 줄이기 위해 충분한 측점과 밀도보정 및 교정된 차압계를 사용함.</p>
@@ -443,7 +443,7 @@
 <h3>4. 측정 및 설치 주의</h3>
 <p class="bullet">• 관이 액체로 가득 차 있고 기포·침전물의 영향이 적은 곳을 고른다. 수평관에서는 위쪽의 기포와 아래쪽의 침전물을 피해 측면에 검출기를 설치하는 편이 좋다.</p>
 <p class="bullet">• 관의 외경·두께·재질, 라이닝과 유체 정보를 계기에 입력한다. 부착면을 청소하고 초음파가 잘 전달되도록 접촉매질(<mark>Couplant</mark>)을 바른다.</p>
-<p class="bullet">• 검출기 부착 방향·<mark>간격·</mark>음로(V/Z 방식 등) 확인, 상하류 직관부·밸브/펌프 교란 확인.</p></section><section class="source-section" data-page="425"><p class="bullet">• 신호강도·전파시간·영점·온도·케이블 연결 확인, 교정 및 비교 측정.</p>
+<p class="bullet">• 음로는 초음파가 두 검출기 사이를 지나가는 경로다. V 방식은 관 벽에서 반사시켜 같은 쪽에서 받고, Z 방식은 관을 가로질러 반대쪽에서 받는다. 선정한 방식에 맞춰 검출기 방향과 <mark>간격</mark>을 정하고, 유속 분포를 흐트러뜨리는 밸브나 펌프에서 충분히 떨어진 직관부에 설치한다.</p></section><section class="source-section" data-page="425"><p class="bullet">• 신호강도·전파시간·영점·온도·케이블 연결 확인, 교정 및 비교 측정.</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>현장 배관의 실제 외경·두께·라이닝과 신호품질을 확인하고 기준 유량과 대조해 비침습 계측오차를 줄임.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
@@ -468,7 +468,7 @@
 <h3>3. 주의사항</h3>
 <p class="bullet">• 스트로보는 실제 회전속도뿐 아니라 그 정수배나 정수분수에 맞춰 깜빡여도 표식이 멈춰 보일 수 있다. 깜빡임 주파수를 조금씩 바꾸면서 표식의 개수와 움직이는 방향을 확인한다.</p>
 <p class="bullet">• 비접촉식 우선, 반사테이프는 장비 정지 및 안전조치 후 부착. 회전 중 방호장치 해체·접촉 측정은 금지 또는 승인된 안전절차 적용.</p>
-<p class="bullet">• VFD 표시 주파수와 실제 축 회전수는 극수·슬립에 따라 다름.</p>
+<p class="bullet">• VFD(인버터)에 표시되는 주파수는 모터에 공급하는 전기의 주파수다. 모터의 극수에 따라 같은 주파수에서도 회전수가 다르고, 유도전동기에서는 슬립 때문에 실제 축 회전수가 동기 회전수보다 조금 낮다.</p>
 <h3>4. 기술사 차별점 포인트</h3>
 <p>회전수와 실측 풍량·양정·전력을 함께 기록하여 장비의 실제 운전점과 인버터 설정 적정성을 검증함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
@@ -484,7 +484,7 @@
 <p>핵심 답안 흐름: 정의 → 종류·원리 → 회전수식 → 유의</p></section></article><article id="q13" data-frequency="미확인" data-source-pages="428–429" data-importance="B"><h2>Q13. 건물에너지관리시스템(BEMS)에서 실내 환경관리 를 위한 관제점 선정방법에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="428"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 부분 중복: 제1편 CH09 Q05 BEMS·Q15 DDC, CH03 Q16 디지털트윈.</p>
 <h3>1. 개요</h3>
-<p>관제점(Point)은 <mark>설비·</mark>환경을 감시하거나 제어하는 최소 단위로, 실내환경 및 에너지관리 목표에 따라 측정·제어점을 체계적으로 선정함.</p>
+<p>관제점(Point)은 관리 화면에서 읽거나 제어기로 조작하는 개별 항목이다. 예를 들어 실내온도, 팬이 켜져 있는지, 밸브를 몇 % 열라는 명령은 각각 다른 관제점이다.</p>
 <h3>2. 선정 기준</h3>
 <p class="bullet">• 먼저 건물의 용도와 재실 시간, 공간별 온습도·실내공기질(IAQ) 기준을 확인한다. 제대로 관리되고 있는지 판단하는 데 필요한 값을 고른다.</p>
 <p class="bullet">• 공조 계통도와 운전 순서를 보고 온도·풍량 같은 계측값, 밸브 개도·팬 운전상태 같은 제어값 가운데 분석과 제어에 필요한 항목을 고른다.</p>
@@ -529,9 +529,9 @@
 <p>같은 원심 송풍기나 펌프가 비슷한 조건에서 운전한다면, 회전수를 80%로 낮출 때 이상적인 축동력은 0.8³ = 0.512배로 약 48.8% 줄어든다. 실제 절감량은 설비 효율, 유지해야 할 정압, 높이차로 필요한 수두에 따라 달라진다.</p>
 <p>압축기 소비전력에는 냉매 사이클·압축비·효율이 영향을 주므로 세제곱 법칙을 일괄 적용하지 않음.</p>
 <h3>3. 인버터 구성</h3>
-<p class="bullet">• Converter(<mark>정류</mark>부): AC→<mark>DC.</mark></p>
-<p class="bullet">• DC <mark>Link(</mark>평활부): 커패시터 등으로 DC 전압 안정.</p>
-<p class="bullet">• Inverter(역변환부): 반도체 스위칭 PWM으로 가변주파수·전압 AC 출력.</p>
+<p class="bullet">• <mark>정류</mark>부(Converter): 들어오는 교류(AC)를 직류(<mark>DC</mark>)로 바꾼다.</p>
+<p class="bullet">• 평활부(DC <mark>Link</mark>): 커패시터 등으로 정류한 직류 전압의 출렁임을 줄인다.</p>
+<p class="bullet">• 역변환부(Inverter): 반도체를 빠르게 켰다 끄는 PWM으로 직류를 다시 교류로 바꾼다. 출력 주파수와 전압을 조절해 모터 속도를 바꾼다.</p>
 <p class="bullet">• 제어부는 설정값과 센서 값을 받아 전압·주파수비(V/f) 또는 벡터제어 방식으로 모터를 조절한다. 가속·감속과 이상 시 보호동작도 담당한다.</p>
 <h3>4. 용량 선정 및 시공 유의</h3>
 <p class="bullet">• 정격 전압·상수·모터 정격<mark>전류·</mark>부하<mark>토크·</mark>과부하·기동특성 및 주위온도·고도에 따른 감액.</p>
@@ -549,15 +549,15 @@
 <p>핵심 답안 흐름: 개요 → 회전수·절감식 → 회로 → 선정·시공</p></section></article><article id="q15" data-frequency="미확인" data-source-pages="432–433" data-importance="B"><h2>Q15. DDC(Direct Digital Controller)에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="432"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 부분 중복: 제1편 CH09 Q03 자동제어·Q05 BEMS·Q13 관제점.</p>
 <h3>1. 개요</h3>
-<p>DDC는 마이크로프로세서와 프로그램을 이용해 <mark>센서</mark> 신호를 직접 연산하고 설비의 <mark>조작기·</mark>운전상태를 제어하는 디지털 제어장치임.</p>
+<p>DDC는 현장의 디지털 제어기다. <mark>센서</mark>가 잰 값과 목표값을 프로그램으로 비교하고 밸브·댐퍼 등의 <mark>조작기</mark>나 팬에 명령을 보낸다.</p>
 <h3>2. 제어계통과 구성</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p432-48" width="999" height="171" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:499.0px"></figure>
 <div class="table-wrap"><table><tr><th scope="col">구성</th><th scope="col">기능</th></tr><tr><td>CPU·메모리</td><td>연산·제어로직·설정값·기록</td></tr><tr><td>AI</td><td>온도·습도·압력 등 연속 입력(필요 시 A/D)</td></tr><tr><td>DI</td><td>운전·고장·접점 입력</td></tr><tr><td>AO</td><td>밸브·댐퍼·VFD 비례 출력(필요 시 D/A)</td></tr><tr><td>DO</td><td>릴레이·접촉기 기동/<mark>정지</mark> 출력</td></tr><tr><td>통신·전원</td><td>상위 BAS/BEMS 통신, 독립 운전 및 안전 전원</td></tr></table></div>
 <h3>3. 주요 기능</h3>
 <p class="bullet">• DDC는 간헐운전, <mark>최적기동·정지</mark>, 외기냉방 등을 수행할 수 있다. 부하가 바뀌면 설정값을 조정한다(<mark>Load Reset</mark>). 냉방과 난방이 모두 꺼지는 온도 범위(<mark>Zero Energy Band</mark>)를 두면 두 설비가 불필요하게 번갈아 작동하는 것을 줄인다.</p>
-<p class="bullet">• 야간 외기냉방(<mark><mark>Night</mark></mark> <mark>Purge)</mark>은 밤의 찬 공기로 건물에 쌓인 열을 빼는 운전이다. 야간 설정온도 완화는 비재실 시간대에 온도 허용범위를 넓히고, 그 범위를 벗어날 때만 설비를 가동하는 방식이다.</p>
+<p class="bullet">• 야간 외기냉방(<mark>Night</mark> <mark>Purge)</mark>은 밤의 찬 공기로 건물에 쌓인 열을 빼는 운전이다. 야간 설정온도 완화는 비재실 시간대에 온도 허용범위를 넓히고, 그 범위를 벗어날 때만 설비를 가동하는 방식이다.</p>
 <p class="bullet">• 현장의 DDC는 자체 프로그램으로 설비를 제어한다. 상위 시스템에서는 설정·운전일정·경보·측정값의 시간별 변화를 확인한다.</p>
-<p class="bullet">• 복합 시퀀스, 제어기 고장 시 안전동작, 수동 조작 및 재기동.</p>
+<p class="bullet">• 시퀀스는 설비가 어떤 조건에서 어떤 순서로 켜지고 꺼지는지 정한 운전 순서다. 정상 운전뿐 아니라 제어기 고장 시 안전동작, 수동 운전, 전원 복구 후 재기동 순서도 정한다.</p>
 <h3>4. 적용 유의</h3>
 <p class="bullet">• 입출력 신호 범위(0~10 V, 4~20 mA 등)·센서 정확도·통신 호환성 확인.</p>
 <p class="bullet">• 안전상 필요한 보호회로는 통신과 별도로 직접 배선한다. 상위 통신이 끊겨도 현장 제어와 안전동작이 유지되는지 확인한다.</p>
