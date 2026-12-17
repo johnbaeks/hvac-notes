@@ -359,13 +359,16 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">\(h_i,h_o\) : 실내측·실외측 표면 열전달계수 [W/(m²·K)]</p>
 <p class="symbol">\(L_j\) : j번째 재료층 두께 [m]</p>
 <p class="symbol">\(k_j\) : j번째 재료층 열전도율 [W/(m·K)]</p>
+<p class="symbol">\(R_{\mathrm{tot}}\) : 벽 전체의 면적 기준 열저항 [m²·K/W]</p>
 <p class="symbol">\(U\) : 열관류율 [W/(m²·K)]</p>
 <p class="equation-label"><strong>실내외 온도차에 따른 벽체 열유속</strong></p>
 <div class="equation formula-memory" data-source-page="21"><span class="math-text">\[q^{\prime\prime}=\frac{T_i-T_o}{R_{\mathrm{tot}}}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="276.33,644.67,317.67,661.00" data-p="21" role="img" style="--crop-w:41.33;--crop-h:16.33">원본 수식 불러오는 중</span></div>
+<p class="symbol">\(q^{\prime\prime}\) : 열유속, 벽 1 m²를 통과하는 단위시간당 열량 [W/m²]</p>
 <p class="symbol">\(T_i,T_o\) : 실내·실외 공기온도 [℃]</p>
+<p>열유속은 열이 움직이는 속도가 아니라 벽 1 m²당 지나가는 열의 양을 시간 기준으로 나타낸 값이다. 예를 들어 온도차가 20 K, 전체 열저항이 2 m²·K/W이면 열유속은 10 W/m²다. 벽 면적이 5 m²이면 벽 전체로 50 W가 흐른다.</p>
 <p class="equation-label"><strong>직렬 열저항에서 각 층의 온도강하</strong></p>
 <div class="equation formula-memory" data-source-page="21"><span class="math-text">\[\Delta T_j=q^{\prime\prime}R_j=\frac{\Delta T_{\mathrm{tot}}R_j}{R_{\mathrm{tot}}}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="215.00,667.67,380.33,686.33" data-p="21" role="img" style="--crop-w:165.33;--crop-h:18.67">원본 수식 불러오는 중</span></div>
-<p class="symbol">q″ : 단위면적당 열전달률 [W/m²]</p><p class="symbol">R<sub>tot</sub>, R<sub>j</sub> : 전체·층별 면적 열저항 [m²·K/W]</p><p class="symbol">ΔT<sub>j</sub>, ΔT<sub>tot</sub> : 각 층의 온도강하·전체 온도차 [K]</p><p>전체 열저항(K/W)은 면적 기준 R/A. 정상 1차원 조건.</p>
+<p class="symbol">\(R_j\) : 해당 층의 면적 기준 열저항 [m²·K/W]</p><p class="symbol">ΔT<sub>j</sub>, ΔT<sub>tot</sub> : 각 층의 온도강하·전체 온도차 [K]</p><p>전체 열저항(K/W)은 면적 기준 R/A. 정상 1차원 조건.</p>
 <p class="bullet">• 밀폐 공기층에는 전도뿐 아니라 내부 공기의 대류와 양쪽 표면 사이의 복사도 생긴다. 따라서 단순히 두께를 공기의 열전도율로 나누지 말고, 이 열전달을 한꺼번에 반영한 등가 열저항 Ra를 나머지 층의 저항에 직렬로 더한다.</p>
 <p class="bullet">• 열저항이 큰 층에서 온도강하가 큼. 실내 표면온도가 노점 미만이면 표면결로.</p></section><section class="source-section" data-page="22"><h3>4. 기술사 차별점 포인트</h3>
 <p>벽 전체의 열관류율이 낮아도 기둥·창틀 접합부는 열이 빠져나가기 쉬워 표면이 차가워질 수 있다. 그 부분의 실내 표면온도를 공기의 노점온도와 비교해, 결로 위험이 있으면 단열이 끊기는 부분을 먼저 보완한다.</p>
