@@ -3,9 +3,9 @@
 <h3>1. 개요</h3>
 <p>지하공간은 외기·직접 일사의 영향이 상대적으로 작고 <mark>내부</mark>발열과 <mark>외기부하</mark>의 비중이 큰 공간으로, 온습도·실내공기질·<mark>방재</mark>를 동시에 확보하도록 계획함.</p>
 <h3>2. 지하공간의 부하 <mark>특성</mark></h3>
-<p class="bullet">• 지중온도 안정, 직접 일사부하가 작음. 단, 지중 관류열 및 출입구 부하는 실제 조건에 따라 반영.</p>
-<p class="bullet">• 인체·조명·주방기기 발열과 외기부하가 큼. 교재 현열비 약 0.55 예시 → <mark>잠열</mark>처리 중요, 겨울철에도 냉방 가능.</p>
-<p class="bullet">• <mark>밀폐</mark>성 → 오염물질 축적, 고습·결로 및 화재 시 연기배출·피난 곤란.</p>
+<p class="bullet">• 지하 공간은 지중온도의 변화가 작고 직접 햇빛을 받는 면이 적어 일사부하가 작다. 다만 지중을 통한 열전달과 출입구로 들어오는 외기의 부하는 실제 조건에 맞춰 계산한다.</p>
+<p class="bullet">• 사람·조명·주방기기에서 열이 나고, 외기를 도입할 때도 부하가 생긴다. 교재 예시처럼 현열비가 약 0.55라면 수분을 제거하는 <mark>잠열</mark> 처리도 중요하다. 내부발열이 크면 겨울에도 냉방이 필요할 수 있다.</p>
+<p class="bullet">• <mark>밀폐</mark>된 지하 공간은 외기와 통하는 개구부가 적어 오염물질과 습기가 쌓이기 쉽다. 습기가 쌓이면 찬 표면에 결로가 생길 수 있고, 화재 때는 연기 배출과 피난이 어려울 수 있다.</p>
 <h3>3. 공조계획</h3>
 <p class="bullet">• 방식: 전공기 단일<mark>덕트</mark> 중심, 신선외기·Filter·<mark>제습</mark> 및 필요 시 재열.</p>
 <p class="bullet">• <mark>조닝:</mark> 점포별 제어, 주방 독립배기·보충급기, 공공통로와 점포 계통 분리.</p>
@@ -200,7 +200,7 @@
 <p>공조코일에서 BF(바이패스 팩터)는 공기가 코일과 충분히 열교환하지 못한 정도, CF(접촉계수)는 열교환한 정도이며, ADP(장치노점)는 코일의 냉각·제습 과정을 포화선까지 연장한 온도임.</p>
 <h3>2. 정의 및 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 습코일에서는 입·출구 상태를 잇는 선을 포화선까지 연장해 ADP를 잡고, BF가 작을수록 출구 상태가 ADP에 가까워진다고 설명한다.</p>
-<p class="bullet">• BF(Bypass Factor): 코일과 완전 열교환되지 않는 유효 미접촉비<mark>(</mark>물리적 우회량만의 의미는 아님).</p>
+<p class="bullet">• BF(Bypass Factor)는 코일을 지난 공기가 코일의 장치노점 상태에 얼마나 덜 가까워졌는지 나타내는 유효 미접촉비다<mark>(</mark>공기가 실제로 코일을 비켜 지나간 비율만 뜻하지는 않음).</p>
 <p class="bullet">• CF(Contact Factor): 유효 <mark>접촉비,</mark> <mark>CF=1-BF.</mark></p>
 <p class="bullet">• ADP(Apparatus Dew Point): 입구 I·출구 O의 냉각감습 과정선 연장과 <mark>포화곡선</mark>의 <mark>교점</mark> A.</p>
 
@@ -486,7 +486,7 @@
 <p>TAC는 설계 외기온도의 통계적 허용<mark>위험률</mark>을 반영하여 공조<mark>장비</mark>의 경제성 및 실내 쾌적성을 조화시키는 설계조건임(교재 Technical Advisory Committee).</p>
 <h3>2. 설정 이유 및 효과</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> TAC 위험률을 높이면 극단 조건을 더 많이 제외한다는 의미를 먼저 쓰고, 용량·비용과 설계조건을 벗어나는 시간의 타협이라고 설명한다.</p>
-<p class="bullet">• 극단 최고·최저 외기온도 사용 시 과대설계 → 투자비 증가 및 부분부하 효율 저하.</p>
+<p class="bullet">• 극단적인 최고·최저 외기온도를 설계에 그대로 쓰면 대부분의 시간에 필요한 것보다 큰 장비를 고를 수 있다. 초기 투자비가 커지고, 낮은 부하에서 운전할 때 효율이 떨어질 수 있다.</p>
 <p class="bullet">• <mark>냉방:</mark> 설계온도 <mark>초과</mark>시간 / <mark>난방:</mark> 설계온도 <mark>미달</mark>시간을 기준으로 함.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p139-46" width="1343" height="391" loading="lazy" alt="초과시간/대상시간 / = 허용위험률 / 시간 · 외기온도 점선: 설계온도" style="--crop-width:447.4px"></figure>
 
@@ -635,7 +635,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p145-62" width="1269" height="337" loading="lazy" alt="시간" style="--crop-width:422.6px"></figure>
 
 <h3>2. 실현방안</h3>
-<p class="bullet">• <mark>축열:</mark> 빙·수축열, 경부하 시간 냉열저장 → 피크 시간 방열.</p>
+<p class="bullet">• <mark>축열:</mark> 빙축열·수축열은 냉방부하가 작은 시간에 냉열을 저장하고, 부하가 큰 시간에 저장한 냉열을 사용해 냉동기의 피크 부하를 줄인다.</p>
 <p class="bullet">• 전력저장·신재생: <mark>ESS,</mark> 태양광·지열·폐열활용 및 전력수급 조정.</p>
 <p class="bullet">• 운전 최적화: 기동시간 분산, 열원 대수제어, 예냉·예열, DR<mark>·</mark>BEMS 연동.</p>
 <p class="bullet">• 전력피크 제어: 최대수요전력 감시, 불필요한 동시기동 방지.</p>
@@ -680,7 +680,7 @@
 <p class="bullet">• 정상상태에서는 축열량 변화율을 0으로 둔다.</p>
 <h3>3. 열취득·열손실 및 부하 구분</h3>
 <div class="table-wrap"><table><tr><th scope="col">용어</th><th scope="col">정의</th></tr><tr><td>열취득·열손실</td><td>실내로 유입·발생 또는 외부로 유출되는 순간 단위시간당 열량</td></tr><tr><td><mark>실부하</mark></td><td>실내 설정온습도 유지에 필요한 제거·공급열</td></tr><tr><td><mark>장치부하</mark></td><td>실부하+외기부하·장치 열손실/취득 등</td></tr><tr><td><mark>열원부하</mark></td><td>계통 동시부하와 열원·배관 측 손실 반영</td></tr></table></div>
-<p>축열 때문에 순간 열취득과 냉방부하의 크기·피크시각은 달라질 수 있음.</p>
+<p>벽체나 가구에 흡수된 열은 시간이 지난 뒤 실내 공기로 전달된다. 이 때문에 열이 들어오는 양이 가장 큰 시각과 냉방으로 제거해야 할 열량이 가장 큰 시각이 다를 수 있다.</p>
 <h3>4. 난방부하 산정</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 외피와 외기로 잃는 열에서 내부·일사 열취득을 빼고 필요한 난방량을 구한다는 말로 식의 부호를 설명한다.</p>
 <p class="equation-label"><strong>관류 열손실량 계산식 (외피)</strong></p>
