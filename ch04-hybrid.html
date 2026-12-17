@@ -30,7 +30,7 @@
 <p>기계환기설비 대상: 모든 지하역사, 연면적 2,000 m² 이상 지하도상가(합산 등 포함), 2,000 m² 이상 실내주차장( 기계식 제외). 예상 최대 이용인원 및 지자체 강화기준 검토.</p>
 <h3>6. 필요 환기량 산정</h3>
 <h4>1) CO 물질수지</h4>
-<p class="equation-label"><strong>CO 물질수지에 따른 필요 환기량 계산식 (정상상태)</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 먼저 아래 차량 주행·공회전 배출량을 같은 시간 기준으로 합쳐 M [g/h]을 구함 → 허용농도와 외기농도를 모두 [g/m³]로 통일 → 그 차로 M을 나눔. 환기횟수법·면적법은 별도 기준.</p><p class="equation-label"><strong>CO 물질수지에 따른 필요 환기량 계산식 (정상상태)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p117-3"><span class="math-text">\[Q=\frac{M}{C_d-C_o}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p117-3" width="125" height="42" loading="lazy" alt="수식" style="--crop-width:62.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 필요 환기량 [m³/h]</p>
 <p class="symbol">\(M\) : CO 발생량 [g/h]</p>
@@ -211,7 +211,7 @@
 
 <p>BF가 작을수록 출구 상태가 ADP에 가까워짐.</p>
 <h3>3. 핵심 공식 [A]</h3>
-<p class="equation-label"><strong>바이패스 팩터(BF) 계산식 (냉각코일)</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 입구온도·출구온도·코일 장치노점(ADP)을 먼저 확인 → 온도차 비로 BF → 1−BF로 CF. 온도가 없고 상태점이 있으면 습도비 또는 엔탈피 차의 비로 근사.</p><p class="equation-label"><strong>바이패스 팩터(BF) 계산식 (냉각코일)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p127-16"><span class="math-text">\[BF=\frac{t_o-t_A}{t_i-t_A}\simeq\frac{x_o-x_A}{x_i-x_A}\simeq\frac{h_o-h_A}{h_i-h_A}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p127-16" width="336" height="47" loading="lazy" alt="수식" style="--crop-width:167.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{BF}\) : 바이패스 팩터 [무차원]</p>
 <p class="symbol">\(t\) : 건구온도 [℃]</p>
@@ -248,7 +248,7 @@
 <p>※ 부분 중복: 제1편 CH04 Q04 습공기선도 / Q11 공기조화과정 / CH05 Q24 가습장치</p>
 <h3>1. 개요</h3>
 <p>열수분비(Heat and Moisture Ratio)는 공기의 엔탈피 변화량과 습도비 변화량의 비로, 공기조화<mark>과정</mark>선의 방향을 결정하는 지표임.</p>
-<p class="equation-label"><strong>습공기 상태 변화의 열수분비</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 상태점이 주어지면 엔탈피차/습도비차로 열수분비를 바로 구함. 공급수·열량이 주어지면 아래 수분수지와 에너지수지를 세운 뒤 에너지수지를 수분수지로 나누어 같은 열수분비를 얻음.</p><p class="equation-label"><strong>습공기 상태 변화의 열수분비</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p129-21"><span class="math-text">\[u=\frac{\Delta h}{\Delta x}=\frac{h_B-h_A}{x_B-x_A}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p129-21" width="182" height="43" loading="lazy" alt="수식" style="--crop-width:90.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(u\) : 열수분비 [kJ/kg수분]</p>
 <p class="symbol">\(h\) : 습공기 비엔탈피 [kJ/kgDA]</p>
@@ -270,7 +270,7 @@
 <h3>4. 가습량 및 <mark>에너지</mark> 평형</h3>
 <p class="equation-label"><strong>정상 가습 과정의 수분수지</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p130-23"><span class="math-text">\[G_w=G_{da}(x_2-x_1)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p130-23" width="227" height="28" loading="lazy" alt="수식" style="--crop-width:113.0px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(G_w\) : 공기에 공급되어 증발한 물의 질량유량 [kg/h]</p>
+<p class="symbol">\(G_w\) : 증발한 물의 질량유량 [kg/h]</p>
 <p class="symbol">\(G_{da}\) : 건공기 질량유량 [kgDA/h]</p>
 
 <p class="equation-label"><strong>정상 가습 과정의 에너지수지</strong></p>
@@ -305,7 +305,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p132-26" width="848" height="173" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:423.3px"></figure>
 <div class="table-wrap"><table><tr><th scope="col">발생원인</th><th scope="col">대책</th></tr><tr><td>창호·문틈 기밀 부족</td><td>기밀창호, 실링·이중창·이중문</td></tr><tr><td>풍압</td><td>풍향·풍속 고려 배치, 기밀 확보</td></tr><tr><td>연돌효과</td><td>전실·회전문, 샤프트 밀폐 및 층별 차압</td></tr><tr><td class="marked"><mark>급배기</mark> <mark>불균형</mark></td><td>보충급기, TAB 및 적정 실내압</td></tr><tr><td><mark>출입구</mark> 개방·냉기</td><td>Air Curtain, Convector·FCU(냉기 불쾌감 완화)</td></tr></table></div>
 <h3>3. 극간풍량 산정</h3>
-<p class="equation-label"><strong>환기횟수법·틈새길이법·면적법에 따른 침기량</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 환기횟수·틈새길이·면적 중 문제에서 주어진 기준으로 침기량 Q를 하나 구함 → 같은 Q를 현열과 잠열 식에 각각 대입. Q가 m³/h인 기존 식의 결과는 kJ/h이므로 kW가 필요하면 3,600으로 나눔.</p><p class="equation-label"><strong>환기횟수법·틈새길이법·면적법에 따른 침기량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p132-27"><span class="math-text">\[Q=nV,\qquad Q=Lq_L,\qquad Q=Aq_A\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p132-27" width="398" height="29" loading="lazy" alt="수식" style="--crop-width:198.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 침기 체적유량 [m³/h]</p>
 <p class="symbol">\(n\) : 환기횟수 [h−1]</p>
@@ -351,7 +351,7 @@
 <h3>2. 최대부하 계산법</h3>
 <h4>1) 난방부하</h4>
 <div class="table-wrap"><table><tr><th scope="col">부하 종류</th><th scope="col">산정 방법</th></tr><tr><td><mark>관류</mark>열손실</td><td>Σ<mark>UAΔT,</mark> 교재 방위보정 K&#x27;는 해당 조건 적용</td></tr><tr><td>극간풍·환기</td><td>현열·잠<mark>열(</mark>가습) 열손실</td></tr><tr><td>장치부하</td><td>덕트·배관 손실, 예열부하</td></tr><tr><td>내부·일사 취득</td><td>유효 취득열 공제 여부 검토(보수 설계 시 미공제 가능)</td></tr></table></div>
-<p class="equation-label"><strong>열관류에 의한 난방부하</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 외피 관류부하와 외기·침기부하를 각각 산정. 외기 전열부하는 엔탈피차법 또는 현열·잠열 합산 중 하나로 계산하고, 동일 부하를 중복 합산하지 않음. 기간 에너지는 별도로 난방도일 → 기간 난방열량 → 열원 효율 순으로 계산.</p><p class="equation-label"><strong>열관류에 의한 난방부하</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p134-33"><span class="math-text">\[q_{tr}=\frac{UA\Delta T}{1000}\]</span><figure class="study-figure original-block equation-source"><span class="corrected-equation-fallback">q<sub>tr</sub> = UAΔT / 1,000</span><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(q_{tr}\) : 관류열량률 [kW]</p>
 <p class="symbol">\(U\) : 열관류율 [W/(m²·K)]</p>
@@ -430,7 +430,7 @@
 <div class="equation original-math formula-memory" data-source-crop="p135-43"><span class="math-text">\[E_{\mathrm{vdd}}=\frac{BLC\cdot HDD_b\cdot24}{1000},\qquad E_{\mathrm{in}}=\frac{E_{\mathrm{vdd}}}{\eta}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p135-43" width="391" height="44" loading="lazy" alt="수식" style="--crop-width:195.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(E_{\mathrm{vdd}}\) : 가변도일법으로 구한 난방열량 [kWh]</p>
 <p class="symbol">\(E_{\mathrm{in}}\) : 계통에 필요한 기간 입력 에너지 [kWh]</p>
-<p class="symbol">\(\eta\) : 난방 열원 효율(히트펌프는 적용 경계의 기간 성적계수) [무차원]</p>
+<p class="symbol">\(\eta\) : 난방 열원 효율 [무차원]</p>
 <p>BPT(균형점 온도)는 내부발열만으로 건물 열손실을 상쇄하여 추가 난방이 필요하지 않게 되는 외기온도임. 건물별 균형점 온도를 기준으로 계산. η: 열원 효율(히트펌프는 계절 COP 적용). 교재 보정계수 k=0.55~0.65는 제시 조건의 예시로 일반화하지 않음.</p>
 <h4>4) <mark>BIN</mark> 및 수정 BIN법</h4>
 <p class="equation-label"><strong>BIN법: 온도 구간별 열량 합산식</strong></p>
@@ -583,17 +583,17 @@
 <p class="bullet">• 코일 과정선의 ADP·BF 검토, 필요 시 재열·가습 및 송풍기 발열 고려.</p>
 <h3>4. 핵심 공식(교재 p.201의 예냉 과정 번호 기준)</h3>
 <h4>1) 혼합공기 엔탈피·습도비</h4>
-<p class="equation-label"><strong>혼합공기의 엔탈피·습도비 계산식 (건공기 질량수지)</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 상태 5의 취출온도가 주어지면 아래 현열식에서 G를 먼저 구하고, G가 주어지면 반대로 취출온도를 구함. 그 뒤 외기·환기 질량수지 → 혼합점(4) → 코일 엔탈피차와 습도비차를 각각 적용.</p><p class="equation-label"><strong>혼합 전후 건공기 질량수지 (코일 풍량과 환기량 연결)</strong></p><div class="equation"><span class="math-text">\[G=G_o+G_r,\qquad G_r=G-G_o\]</span></div><p class="symbol">\(G\) : 전체 건공기 질량유량 [kgDA/h]</p><p class="symbol">\(G_o\) : 외기 건공기 질량유량 [kgDA/h]</p><p class="symbol">\(G_r\) : 환류 건공기 질량유량 [kgDA/h]</p><p class="equation-label"><strong>혼합공기의 엔탈피·습도비 계산식 (건공기 질량수지)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p143-57"><span class="math-text">\[h_4=\frac{G_oh_3+G_rh_2}{G_o+G_r},\qquad x_4=\frac{G_ox_3+G_rx_2}{G_o+G_r}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p143-57" width="400" height="47" loading="lazy" alt="수식" style="--crop-width:199.7px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(G_o\) : 외기 건공기 질량유량 [kgDA/h]</p>
-<p class="symbol">\(G_r\) : 환류공기 건공기 질량유량 [kgDA/h]</p>
+
+
 <p class="symbol">\(h\) : 습공기 비엔탈피 [kJ/kgDA]</p>
 <p class="symbol">\(x\) : 습도비 [kg/kgDA]</p>
 
 <h4>2) 최종·예냉 코일 부하</h4>
 <p class="equation-label"><strong>최종 냉각코일·예냉코일의 냉방부하 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p143-58"><span class="math-text">\[q_{cc}=G(h_4-h_5),\qquad q_{pc}=G_o(h_1-h_3)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p143-58" width="480" height="32" loading="lazy" alt="수식" style="--crop-width:239.7px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(G\) : 총 건공기 질량유량 [kgDA/h]</p>
+
 <p class="symbol">\(q_{cc}\) : 최종 냉각코일 냉방부하 [kJ/h]</p>
 <p class="symbol">\(q_{pc}\) : 외기 예냉코일 냉방부하 [kJ/h]</p>
 
@@ -738,7 +738,7 @@
 <div class="equation original-math formula-memory" data-source-crop="p149-72"><span class="math-text">\[CEC_i=\frac{E_{\mathrm{actual},i}}{E_{\mathrm{ref},i}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p149-72" width="161" height="47" loading="lazy" alt="수식" style="--crop-width:80.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{CEC}_i\) : i번 설비의 에너지소비계수 [무차원]</p>
 <p class="symbol">\(E_{\mathrm{actual},i}\) : i번 설비의 연간 에너지소비량 [kWh/년]</p>
-<p class="symbol">\(E_{\mathrm{ref},i}\) : i번 설비의 기준 연간 에너지량(평가 정의에 따름) [kWh/년]</p>
+<p class="symbol">\(E_{\mathrm{ref},i}\) : 설비별 기준 연간에너지 [kWh/년]</p>
 
 <div class="table-wrap"><table><tr><th scope="col">지표</th><th scope="col">분자 / 분모</th></tr><tr><td>CEC/<mark>AC</mark></td><td>연간 공조 에너지 / 가상 공조부하</td></tr><tr><td>CEC/V</td><td>연간 환기 에너지 / 가상 환기 에너지</td></tr><tr><td>CEC/L</td><td>연간 조명 에너지 / 가상 조명 에너지</td></tr><tr><td>CEC/<mark>HW</mark></td><td>연간 급탕 에너지 / 가상 급탕부하</td></tr><tr><td>CEC/<mark>EV</mark></td><td>연간 승강기 에너지 / 가상 승강기 에너지</td></tr></table></div>
 <p>교재 PAL 80·90 및 CEC/AC 1.6 등의 과거 평가 사례는 현행 법규 의무값으로 암기하지 않음. 교재 MW/year 표기 는 에너지 단위로 바로잡아 이해함.</p>
@@ -922,18 +922,18 @@
 <p class="bullet">• 외피 전도시간지연<mark>(CTS)</mark>, 실내 복사열의 축열·방열 지연(RTS) 구분.</p>
 <p class="bullet">• 대류 열취득은 즉시 부하, 복사 열취득은 시간지연. 직접 투과 일사에는 solar RTS, 그 밖에는 nonsolar RTS 적용.</p>
 <h3>3. 핵심 공식</h3>
-<p class="equation-label"><strong>전도시계열 계수로 구하는 시간별 외피 전도열취득</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 외피의 지연 전도열취득을 CTS로 계산 → 시간별 열취득을 대류와 복사로 구분 → 대류는 당시간, 복사만 RTS로 지연 반영 → 잠열을 더해 시간별 부하를 얻음. 구역별 개별 최대부하를 그대로 합치지 말고 같은 시각의 부하를 합산.</p><p class="equation-label"><strong>전도시계열 계수로 구하는 시간별 외피 전도열취득</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p158-92"><span class="math-text">\[q_{\mathrm{cond},t}=\sum_{j=0}^{23}c_j q_{\mathrm{input},t-j}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p158-92" width="289" height="80" loading="lazy" alt="수식" style="--crop-width:144.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(q_{\mathrm{cond},t}\) : 시간 t의 외피 전도 열취득률 [W]</p>
 <p class="symbol">\(q_{\mathrm{input},t-j}\) : j시간 전 외피 등가 열입력률 [W]</p>
 <p class="symbol">\(c_j\) : j시간 지연 전도시계열계수 [무차원]</p>
-<p class="symbol">\(j\) : 지연 시간 간격의 번호(간격 1시간) [무차원]</p>
+<p class="symbol">\(j\) : 지연 시간 번호(1시간 간격) [무차원]</p>
 
 <p class="equation-label"><strong>복사시계열 계수로 구하는 시간별 복사 냉방부하</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p158-93"><span class="math-text">\[q_{\mathrm{rad},t}=\sum_{j=0}^{23}r_j q_{\mathrm{rad,gain},t-j}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p158-93" width="303" height="80" loading="lazy" alt="수식" style="--crop-width:151.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(r_j\) : j시간 지연 복사시계열계수 [무차원]</p>
 <p class="symbol">\(q_{\mathrm{rad,gain},t-j}\) : j시간 전 복사 열취득률 [W]</p>
-<p class="symbol">\(q_{\mathrm{rad},t}\) : 복사 열취득이 시간 t에 전환된 냉방부하 [W]</p>
+<p class="symbol">\(q_{\mathrm{rad},t}\) : 시간 t의 복사 냉방부하 [W]</p>
 
 <p class="equation-label"><strong>대류·복사·잠열 성분을 합산한 시간별 냉방부하</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p158-94"><span class="math-text">\[q_{\mathrm{cool},t}=q_{\mathrm{conv},t}+q_{\mathrm{rad},t}+q_{\mathrm{latent},t}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p158-94" width="412" height="27" loading="lazy" alt="수식" style="--crop-width:205.3px"><figcaption>수식</figcaption></figure></div>
