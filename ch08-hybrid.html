@@ -1,6 +1,8 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CH08 냉동설비Ⅰ | 혼합형 학습판</title><link rel="stylesheet" href="notes.css?v=20261216-formula"><style>article .source-section>p{margin:7px 0;line-height:1.7}.bullet{padding-left:1.18em;text-indent:-1.18em}.symbol{padding-left:12px}.source-section h3{margin-top:22px}.source-section h4{font-size:1em}article .frequency{color:var(--accent);font-weight:700}.table-wrap{overflow:auto}table{min-width:300px!important}td,th{border:1px solid var(--line);padding:8px}.original-block img{display:block;max-width:100%;height:auto;margin:auto;background:white}.original-block.equation-source img{width:calc(var(--crop-width)*1.55);max-width:100%}.original-inline{width:calc(var(--crop-width)*1.32);height:auto;vertical-align:baseline;background:white}.original-block.figure img,.original-block.table-source img,.original-block.table-reference img,.original-block.page-reference img{width:100%}.table-original{margin:8px 0;font-size:.9em}.table-original summary{cursor:pointer;color:var(--sub)}.source-section sup,.source-section sub{font-size:.76em;line-height:0}.table-wrap td.marked{background:#fff0a7;color:#332900}.study-figure figcaption{font-size:.8em}.study-figure img:not([src]){min-height:24px}.source-section{scroll-margin-top:100px}@media(max-width:550px){.table-wrap td,.table-wrap th{padding:6px}}</style><script>window.MathJax={tex:{inlineMath:[[String.raw`\(`,String.raw`\)`]],displayMath:[[String.raw`\[`,String.raw`\]`]]},svg:{fontCache:"global"}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script><style id="unified-math-style">article .equation{font-size:1.08em;line-height:1.6;position:relative;text-align:center;min-height:34px;padding:9px 5px;overflow-x:auto;max-width:100%;box-sizing:border-box}article .equation .math-text{display:block}article .equation.original-math:not(.math-ready)>.math-text{visibility:hidden;position:absolute;width:0;height:0;overflow:hidden}article .equation.math-ready>.math-text{visibility:visible;position:static;width:auto;height:auto;overflow:visible}article .equation.math-ready>figure.equation-source,article .equation.math-ready>.formula-fallback{display:none!important}article .equation>figure.equation-source{margin:0!important}article .equation .math-text mjx-container{margin:.45em 0!important;max-width:none!important}article .equation mjx-container svg{overflow:visible}article .equation>figure.equation-source figcaption{display:none}</style></head><body><main><nav><a href="index.html">전체 목차</a><a href="constants.html">계산 암기노트</a></nav><h1>CH08 · 냉동설비Ⅰ — 혼합형 학습판</h1><p class="note">5차 개정본 기반 · 11문제. 본문과 일반 표는 편집 가능한 HTML, 독립 수식은 MathJax로 재조판했으며 그림과 복합표는 학습용 이미지로 보존했습니다. 기술적 내용 및 법규의 추가 검증이 필요합니다.</p><input id="search" type="search" placeholder="CH08 문제 검색"><div class="panel toc"><a href="#q01">Q01. 히트펌프 시스템에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q02">Q02. 지열 히트펌프 시스템에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q03">Q03. 가스엔진 구동 히트펌프(GHP)에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q04">Q04. 압축식 냉동기에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q05">Q05. 흡수식 냉동기에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q06">Q06. 축열 시스템에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q07">Q07. 냉동기 성적계수(COP)를 정의하고 COP 향상방안 을 설명하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q08">Q08. 냉매의 특징과 필수 구비조건에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q09">Q09. 표준 냉동 사이클을 설명하고 몰리에르 선도를 그려 도시하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q10">Q10. Heat Pipe의 기본구조 및 작동원리를 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q11">Q11. 흡수식 냉온수기의 시운전을 위한 흐름도를 작성하고, 시운전 시 유의사항에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a></div><article id="q01" data-frequency="최상" data-source-pages="375–376" data-importance="A"><h2>Q01. 히트펌프 시스템에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="375"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 부분 중복: 제1편 CH08 Q07 성적계수, Q09 표준 냉동사이클. 제3편 CH01 Q01 흡수식 히트펌프(연계).</p>
 <h3>1. 개요</h3>
+<p>성적계수(COP)는 투입 에너지 대비 유효 냉방·난방 효과를 나타낸다. 생애주기비용(LCC)은 설치비뿐 아니라 사용 기간의 에너지비·정비비 등을 함께 따져 설비 대안을 비교하는 비용이다.</p>
+
 <p>히트펌프는 압축기 등에 에너지를 써서 차가운 곳의 열을 따뜻한 곳으로 옮긴다. 냉방할 때는 실내의 열을 빼내고, <mark>난방</mark>할 때는 실내로 열을 내보낸다. 냉난방 겸용형은 냉매 흐름을 바꿔 실내외 열교환기의 역할을 뒤집는다.</p>
 <h3>2. 구성 및 원리</h3>
 
@@ -49,6 +51,8 @@
 <p>핵심 답안 흐름: 개요 → 4방밸브 계통도 → COP → 열원별 분류 → 선정</p></section></article><article id="q02" data-frequency="중" data-source-pages="377–378" data-importance="B"><h2>Q02. 지열 히트펌프 시스템에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="377"><p class="frequency">기출 빈도: 중</p>
 <p>※ 중복 문제: 제1편 CH10 Q12 지열 히트펌프 시스템(동일 주제). 부분 중복: CH08 Q01 히트펌프.</p>
 <h3>1. 개요</h3>
+<p>고밀도 폴리에틸렌(HDPE)은 지중 열매체가 흐르는 배관에 쓰는 플라스틱이다. 열응답시험(TRT)은 시험용 지중 배관에 열을 가하고 물의 온도 변화를 측정해 땅의 열전도 특성을 추정한다. 그 결과를 지중 열교환기의 길이와 배치 검토에 쓴다. 성적계수(COP)는 냉난방에 쓴 유효열을 투입 에너지와 비교한 값이다.</p>
+
 <p>지열 히트펌프는 지중이나 지하수를 열원으로 쓴다. 실외 공기보다 온도 변화가 작아 겨울에는 열을 얻고 여름에는 열을 버리기 유리하다. 밀폐형은 지중 배관을 순환하고, 개방형은 지하수를 취수하므로 지질·수질·수량을 함께 검토한다.</p>
 <h3>2. 구성 및 작동원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 지중에서 열을 뽑는 난방과 지중에 열을 버리는 냉방을 그림으로 구분하고, 장기간 열수지의 균형을 검토하는 이유를 쓴다.</p>
@@ -95,6 +99,8 @@
 <p>핵심 답안 흐름: 정의 → 구성도 → 방식 비교 → 장단점 → 설계·성능</p></section></article><article id="q03" data-frequency="상" data-source-pages="379–380" data-importance="B"><h2>Q03. 가스엔진 구동 히트펌프(GHP)에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="379"><p class="frequency">기출 빈도: 상</p>
 <p>※ 부분 중복: 제1편 CH08 Q01 히트펌프, Q04 압축식 냉동기.</p>
 <h3>1. 개요</h3>
+<p>전기식 히트펌프(EHP)는 전동기로, 가스엔진식 히트펌프(GHP)는 가스엔진으로 압축기를 돌린다. 성적계수(COP)는 투입 에너지 대비 냉난방 효과, 생애주기비용(LCC)은 설치부터 운전·정비까지의 비용 비교 지표다.</p>
+
 <p>GHP는 전동기 대신 가스엔진으로 냉매<mark>압축기</mark>를 돌리는 히트펌프다. 전력 피크를 줄일 수 있고, 난방할 때는 엔진 <mark>냉각수</mark>와 배기가스의 폐열도 활용할 수 있다. 도입할 때는 가스 공급·배기 경로와 엔진 정비비를 함께 검토한다.</p>
 <h3>2. 구성 및 작동원리</h3>
 
@@ -107,6 +113,7 @@
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">EHP</th><th scope="col">GHP</th></tr><tr><td>압축기 구동</td><td>전동기</td><td>가스엔진</td></tr><tr><td>에너지</td><td>전기(2차)</td><td>가스(연료)+보조 전력</td></tr><tr><td>동절기</td><td>저외기 능력·제상 검토</td><td>엔진 폐열로 보완 가능</td></tr><tr><td>전력 <mark>피크</mark></td><td>전력 사용 증가</td><td>전력 피크 저감 가 능</td></tr><tr><td>관리</td><td>모터·전장·냉매</td><td>엔진 오일·점화·배 기 추가</td></tr><tr><td><mark>경제성</mark></td><td>전력요금·계약전력</td><td>가스요금·엔진 정 비비</td></tr></table></div>
 <p><mark>COP</mark>는 에너지 경계(전기·연료 열량·1차에너지)를 일치시켜 비교하며 무조건 우열을 단정하지 않음.</p>
 <h3>4. 배출허용기준 [L]</h3>
+<p>배기가스의 ppm은 부피비로 백만 분율을 뜻한다. NOx는 질소산화물, CO는 일산화탄소, THC는 배출가스 속 총탄화수소를 나타낸다.</p>
 <p>대기환경보전법 시행규칙 별표 8(2026.11.4 개정본), 가스열펌프:</p></section><section class="source-section" data-page="380"><div class="table-wrap"><table><tr><th scope="col">오염물질</th><th scope="col">기준<mark>(ppm)</mark>, <mark>표준산소</mark>농도</th></tr><tr><td>질소산화물 <mark>NOx</mark></td><td>50(0) 이하</td></tr><tr><td>일산화탄소 CO</td><td>300(0) 이하</td></tr><tr><td>탄화수소 <mark>THC</mark></td><td>300(0) 이하</td></tr></table></div>
 <p>배출시설 적용대상·면제 및 저감장치 기준은 별표 3과 관련 고시를 별도 확인.</p>
 <h3>5. 선정·유지관리</h3>
@@ -126,6 +133,8 @@
 <p>핵심 답안 흐름: 정의 → 계통도 → EHP 비교 → 법규 → 안전·정비</p></section></article><article id="q04" data-frequency="중" data-source-pages="381–382" data-importance="A"><h2>Q04. 압축식 냉동기에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="381"><p class="frequency">기출 빈도: 중</p>
 <p>※ 부분 중복: 제1편 CH08 Q07 <mark>COP·</mark>Q09 표준 냉동사이클, 제3편 CH01 Q04 냉동시스템 이상현상·Q22 냉매압축기.</p>
 <h3>1. 개요</h3>
+<p>성적계수(COP)는 압축기에 투입한 일에 비해 증발기에서 얼마나 많은 열을 빼냈는지 나타낸다. 같은 냉동능력이라면 값이 큰 냉동기가 압축동력을 적게 쓴다.</p>
+
 <p>압축식 냉동기는 <mark>증발</mark>기에서 낮은 압력의 냉매를 증발시켜 냉각 대상의 열을 빼앗는다. 압축기로 냉매의 압력과 온도를 높이면 <mark>응축</mark>기에서 외부에 열을 버릴 수 있다. 냉매는 팽창장치에서 다시 저압이 되어 증발기로 돌아간다.</p>
 <h3>2. 냉동사이클 구성 및 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 네 장치의 명칭 뒤에 냉매의 압력·상태 변화와 열의 출입 방향을 한 문장씩 연결한다.</p>
@@ -164,6 +173,8 @@
 <p>핵심 답안 흐름: 정의 → 계통도 → 4기기기 기능 → 형식 → 성능</p></section></article><article id="q05" data-frequency="최상" data-source-pages="383–385" data-importance="A"><h2>Q05. 흡수식 냉동기에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="383"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 부분 중복: 제1편 CH08 Q11 흡수식 냉온수기 시운전, 제3편 CH01 Q06 듀링선도·Q42 가스버너 이상(심화 연계).</p>
 <h3>1. 개요</h3>
+<p>용액 열교환기(HX)는 재생기에서 돌아오는 뜨거운 용액의 열을 재생기로 가는 용액에 넘겨 필요한 외부 가열량을 줄인다. 흡수식의 성적계수(COP)는 이 설명의 계산 경계에서 재생기 투입열과 용액펌프 동력에 대한 냉동효과의 비다.</p>
+
 <p>흡수식 냉동기는 냉매 증기를 흡수제에 녹여 액체 용액으로 만든 뒤 펌프로 압력을 높인다. 재생기에 열을 가해 냉매를 다시 증기로 분리하므로 기계식 냉매 압축기 없이 순환시킬 수 있다. 증기나 폐열을 열원으로 쓸 수 있으며, 물–브롬화리튬 방식은 진공 유지와 결정 방지가 중요하다.</p>
 <h3>2. 냉매·흡수제 및 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 압축기 대신 흡수·용액펌프·재생 과정이 어떤 역할을 하는지 설명하고, 비교할 때 투입 열과 전력을 구분한다.</p>
@@ -215,6 +226,8 @@
 <p>핵심 답안 흐름: 정의 → 냉매/흡수제 → 계통도 → 효용수 → 비교 → 운전</p></section></article><article id="q06" data-frequency="최상" data-source-pages="386–388" data-importance="B"><h2>Q06. 축열 시스템에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="386"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 부분 중복: 제1편 CH04 Q12 부하평준화, CH08 Q02 축열형 지열.</p>
 <h3>1. 개요</h3>
+<p>상변화물질(PCM)은 녹거나 굳으면서 열을 저장하거나 내놓는 물질이다. 얼음 충전율(IPF)은 저장 매체 중 얼음이 차지하는 비율로, 얼음을 얼마나 담았는지 나타낼 때 기준이 질량인지 체적인지 명시한다. 미국냉난방공조학회(ASHRAE)의 제빙 계통 분류명은 교재 분류와 일대일로 대응하지 않을 수 있다. 성적계수(COP)는 투입 에너지 대비 냉동효과다.</p>
+
 <p>축열은 부하나 전기요금이 낮을 때 냉열·온열을 <mark>저장</mark>했다가 수요가 몰릴 때 꺼내 쓰는 방식이다. 물은 온도 변화로, 얼음은 녹을 때의 잠열로 냉열을 저장한다. 피크 전력은 줄일 수 있지만 저장 손실과 충전 효율에 따라 총에너지는 늘 수도 있다.</p>
 <h3>2. 피크 저감 및 운전<mark>방식</mark></h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 충전과 방전을 시간대별로 그려 피크를 옮기는 효과를 설명한다. 전기요금 절감과 총 에너지 절감은 따로 판단한다.</p>
@@ -314,6 +327,8 @@
 <p>핵심 답안 흐름: 정의 → 식 → 향상방안 → 증발압력 영향 → 실측</p></section></article><article id="q08" data-frequency="하" data-source-pages="391–392" data-importance="B"><h2>Q08. 냉매의 특징과 필수 구비조건에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="391"><p class="frequency">기출 빈도: 하</p>
 <p>※ 부분 중복: 제1편 CH02 Q17 오존층, 제3편 CH01 Q10 암모니아 냉매·Q12 친<mark>환경</mark> 냉매·Q19 냉매 번호표기.</p>
 <h3>1. 개요</h3>
+<p>오존층 파괴지수(ODP)는 기준 물질과 비교한 오존층 파괴 영향이고, 지구온난화지수(GWP)는 같은 질량의 이산화탄소와 비교한 일정 기간의 온난화 영향이다. 수소불화탄소(HFC)는 R-134a 같은 냉매 계열로, 오존층 파괴 여부와 별개로 온난화 영향을 확인한다. 미국냉난방공조학회(ASHRAE)의 표준 34는 냉매를 독성·가연성에 따라 분류한다. 생애주기비용(LCC)은 냉매와 장비의 초기비뿐 아니라 운전·정비·누설 관리 비용까지 비교하는 값이다.</p>
+
 <p>냉매는 증발기에서 열을 흡수하고 응축기에서 열을 방출하는 유체다. 사용 온도에서 압력이 적절하고 열을 잘 옮겨야 하며, 장비·윤활유와의 적합성, 누출 시 안전성, 환경 영향도 함께 따진다.</p>
 <h3>2. 필수 구비조건</h3>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">핵심 조건</th></tr><tr><td>열역학·<mark>물리</mark></td><td>적절한 비등점·응고점·임계온도, 큰 증발잠열, 작은 흡입비체적 및 압축비, 적정 운전 압력·토출온도, 낮은 점도·높은 열전도율</td></tr><tr><td><mark>화학</mark></td><td>안정성, 금속·윤활유·패킹과 적합, 부식·분해 최소, 전기절연(밀폐형)</td></tr><tr><td><mark>안전·</mark>생물</td><td>독성·인화성·폭발위험 낮음, 식품·인체 위해 최소, 누설검지 가능</td></tr><tr><td>환경</td><td>낮은 ODP 및 GWP, 회수·재생·처리 가능</td></tr><tr><td><mark>경제</mark></td><td>구입·공급성, 높은 시스템 효율, 유지비·누설비용</td></tr></table></div>
@@ -337,6 +352,8 @@
 <p>핵심 답안 흐름: 정의 → 5분류 → 안전등급 → 선정</p></section></article><article id="q09" data-frequency="최상" data-source-pages="393–395" data-importance="A"><h2>Q09. 표준 냉동 사이클을 설명하고 몰리에르 선도를 그려 도시하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="393"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 부분 중복: 제1편 CH08 Q04 압축식·Q07 COP, CH01 Q17 상태량 선도, 제3편 CH01 Q23 2단 압축·Q39 2원 냉동(연계).</p>
 <h3>1. 개요</h3>
+<p>냉동 성적계수(COP)는 단위 질량당 냉동효과를 같은 기준의 압축일로 나눈 값이다. 선도에서 각 장치 전후의 엔탈피 차를 읽으면, 같은 냉매 유량일 때 투입 일 대비 얼마나 열을 빼내는지 비교할 수 있다.</p>
+
 <p>표준 냉동사이클은 냉매와 운전 조건을 정해 냉동능력과 성적계수를 비교하는 기준이다. 이 예에서는 <mark>NH₃</mark>를 사용하고 팽창 전에 냉매액을 과냉각한다. P-h 선도에 1→2 증발, 2→3 압축, 3→4 고압부 방열, 4→1 팽창을 표시하면 냉동효과와 압축일을 각각의 엔탈피 차로 읽을 수 있다.</p>
 <h3>2. 기준조건(교재 p.553)</h3>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">조건</th></tr><tr><td>냉매</td><td>암모니아 NH₃(R-717)</td></tr><tr><td><mark>증발</mark>온도</td><td>-<mark>15℃(</mark>약 258 K)</td></tr><tr><td><mark>응축</mark>온도</td><td><mark>30℃(</mark>약 303 K)</td></tr><tr><td>압축기 <mark>흡입</mark></td><td>-15℃ 건조포화증기</td></tr><tr><td>팽창밸브 직전</td><td><mark>25℃</mark> <mark>과냉액(</mark>약 298 K)</td></tr></table></div>
