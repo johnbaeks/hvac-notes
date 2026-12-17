@@ -11,9 +11,9 @@
 <p class="bullet">• 열매체에 따라 증기·고온수, 관수에 따라 단관·복관·3관·4관 구성. 일반 지역난방은 공급/환수 복관.</p>
 <h3>3. 장단점 및 설계</h3>
 <p>장점: 대규모 열원의 효율·공해 집중 관리, 폐열 이용, 개별 보일러 공간 감소. 단점: 초기 배관 투자, 수송열손실·펌프 동력, 열원 장애 영향.</p>
-<p class="equation-label"><strong>지역난방 열수송량률과 순환펌프 동력</strong></p>
+<p class="equation-label"><strong>지역난방 열수송량과 순환펌프 동력</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p293-2"><span class="math-text">\[Q=\dot m c_p(T_s-T_r),\qquad P=\frac{\dot V\Delta p}{\eta}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p293-2" width="346" height="50" loading="lazy" alt="수식" style="--crop-width:172.3px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q\) : 지역난방 열수송량률 [kW]</p>
+<p class="symbol">\(Q\) : 지역난방 열수송량 [kW]</p>
 <p class="symbol">\(\dot m\) : 온수 질량유량 [kg/s]</p>
 <p class="symbol">\(c_p\) : 물의 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(T_s,T_r\) : 공급·환수 온도 [℃]</p>
@@ -48,13 +48,13 @@
 <h3>3. 효과 및 설계</h3>
 <p class="bullet">• 하절기 전력 피크 완화, CHP 하절기 <mark>배열</mark> 활용, 기기 집중관리 및 냉매 사용 합리화.</p>
 <p class="bullet">• 수용가 냉방부하·동시사용률, 공급/환수 온도·유량, 수송거리·열손실, 흡수식 열원조건과 COP, 냉각수 및 공간 고 려.</p>
-<p class="equation-label"><strong>지역냉방 열수송량률과 흡수식 냉동기 재생열 투입량률</strong></p>
+<p class="equation-label"><strong>지역냉방 열수송량과 흡수식 냉동기 재생기 투입열량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p295-4"><span class="math-text">\[Q_c=\dot m c_p\Delta T,\qquad Q_h=\frac{Q_c}{COP_{\mathrm{abs}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p295-4" width="328" height="46" loading="lazy" alt="수식" style="--crop-width:163.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_c\) : 냉방능력 [kW]</p>
 <p class="symbol">\(\dot m\) : 냉수 질량유량 [kg/s]</p>
 <p class="symbol">\(c_p\) : 물의 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(\Delta T\) : 냉수 환수와 공급의 온도차 [K]</p>
-<p class="symbol">\(Q_h\) : 재생기 공급열량률(펌프동력 무시) [kW]</p>
+<p class="symbol">\(Q_h\) : 재생기 공급열량(펌프동력 무시) [kW]</p>
 <p class="symbol">\(\mathrm{COP}_{\mathrm{abs}}\) : 재생열 기준 흡수식 성적계수 [무차원]</p>
 
 <p class="bullet">• 설치·설계보조금은 해당 시점 사업 공고의 대상·용량·기준 확인. 교재의 과거 제도를 현행 고정 금액으로 암기하 지 않음.</p>
@@ -158,7 +158,7 @@
 <p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 열부하와 공급·환수 온도차에서 Q를 계산 → 배관 저항계수 K와 같은 단위의 유량으로 맞춤 → Δp=KQ². 저항계수 K는 그 구간의 관경·밸브·기기 조건에 따라 달라짐.</p><p class="equation-label"><strong>온수 순환유량과 배관 유량–차압 관계식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p303-11"><span class="math-text">\[Q=\frac{q}{\rho c_p\Delta T},\qquad\Delta p=KQ^2\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p303-11" width="276" height="45" loading="lazy" alt="수식" style="--crop-width:137.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 온수 체적유량 [m³/s]</p>
-<p class="symbol">\(q\) : 열수송량률 [kW]</p>
+<p class="symbol">\(q\) : 열수송량 [kW]</p>
 <p class="symbol">\(\rho\) : 온수 밀도 [kg/m³]</p>
 <p class="symbol">\(c_p\) : 물의 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(\Delta T\) : 온수 공급·환수의 온도차 [K]</p>
@@ -187,9 +187,9 @@
 <p class="bullet">• <mark>Lift</mark> Fitting: 진공환수 등에서 응축수 상향 이송. 허용 상승높이·차압 확인.</p>
 <p class="bullet">• <mark>Hartford</mark> Connection: 보일러 수면 부근 환수배관 접속으로 환수측 누수 시 보일러 물의 과도 배출 방지. 저수위 안전장치 대체 불가.</p>
 <h3>4. 열수지</h3>
-<p class="equation-label"><strong>증기와 응축수의 엔탈피차에 의한 방열량률</strong></p>
+<p class="equation-label"><strong>증기와 응축수의 엔탈피차에 의한 방열량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p305-13"><span class="math-text">\[Q=\dot m_s(h_s-h_c)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p305-13" width="202" height="32" loading="lazy" alt="수식" style="--crop-width:100.7px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q\) : 증기 방열량률 [kW]</p>
+<p class="symbol">\(Q\) : 증기 방열량 [kW]</p>
 <p class="symbol">\(\dot m_s\) : 증기 질량유량 [kg/s]</p>
 <p class="symbol">\(h_s\) : 유입 증기 비엔탈피 [kJ/kg]</p>
 <p class="symbol">\(h_c\) : 유출 응축수 비엔탈피 [kJ/kg]</p>
@@ -271,7 +271,7 @@
 <div class="equation original-math formula-memory" data-source-crop="p311-20"><span class="math-text">\[V_{\mathrm{open}}=(2\sim2.5)\Delta V\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p311-20" width="252" height="32" loading="lazy" alt="수식" style="--crop-width:126.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(V_{\mathrm{open}}\) : 개방형 팽창탱크의 교재 선정 체적 [m³]</p>
 <p>교재 개방식 여유용량 경험계수. 실제 유효수위 및 넘침 검토.</p>
-<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 물의 팽창량 ΔV부터 구한 뒤 탱크 형식에 맞춰 선정. 밀폐형은 냉간·최고 운전 상태에서 가스부피가 얼마나 줄어드는지부터 구하고, 그 차가 물의 팽창량을 받아야 함.</p><p class="equation-label"><strong>보일 법칙으로 구하는 냉간·최고 운전 가스 체적</strong></p><div class="equation"><span class="math-text">\[V_{g,o}=\frac{P_aV_t}{P_o},\qquad V_{g,m}=\frac{P_aV_t}{P_m},\qquad \Delta V=V_{g,o}-V_{g,m}\]</span></div><p class="symbol">\(V_{g,o},V_{g,m}\) : 냉간·최고 운전 가스 체적 [m³]</p><p class="symbol">\(V_t\) : 밀폐형 팽창탱크 전체 용적 [m³]</p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 물의 팽창량 ΔV부터 구한 뒤 탱크 형식에 맞춰 선정. 밀폐형은 냉간·최고 운전 상태에서 가스부피가 얼마나 줄어드는지부터 구하고, 그 차가 물의 팽창량을 받아야 함.</p><p class="equation-label"><strong>보일 법칙으로 구하는 냉간·최고 운전 시 기체 체적</strong></p><div class="equation"><span class="math-text">\[V_{g,o}=\frac{P_aV_t}{P_o},\qquad V_{g,m}=\frac{P_aV_t}{P_m},\qquad \Delta V=V_{g,o}-V_{g,m}\]</span></div><p class="symbol">\(V_{g,o},V_{g,m}\) : 냉간·최고 운전 시 기체 체적 [m³]</p><p class="symbol">\(V_t\) : 밀폐형 팽창탱크 전체 용적 [m³]</p>
 <p class="symbol">\(P_a\) : 초기 가압 절대압 [kPa]</p>
 <p class="symbol">\(P_o\) : 냉간 충수 시 절대압 [kPa]</p>
 <p class="symbol">\(P_m\) : 최고 운전 절대압 [kPa]</p><p>가스가 사전 가압 상태에서 탱크 유효 체적을 차지하고 등온 압축한다고 가정. 압력은 절대압으로 통일.</p><p class="equation-label"><strong>밀폐형 팽창탱크 용량 계산식 (기체 압축 반영)</strong></p>
@@ -335,7 +335,7 @@
 <h3>3. 열량 및 설계</h3>
 <p class="equation-label"><strong>공급·환수 온도차와 순환유량에 따른 온수 난방능력</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p315-25"><span class="math-text">\[Q=\dot m c_p(T_s-T_r)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p315-25" width="214" height="34" loading="lazy" alt="수식" style="--crop-width:106.7px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q\) : 온수 난방 열량률 [kW]</p>
+<p class="symbol">\(Q\) : 온수 난방능력 [kW]</p>
 <p class="symbol">\(\dot m\) : 온수 질량유량 [kg/s]</p>
 <p class="symbol">\(c_p\) : 물의 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(T_s,T_r\) : 공급·환수 온도 [℃]</p>
@@ -453,7 +453,7 @@
 <div class="equation original-math formula-memory" data-source-crop="p323-34"><span class="math-text">\[\eta_s=\frac{G_s(h_2-h_1)}{G_fH_f}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-34" width="251" height="47" loading="lazy" alt="수식" style="--crop-width:125.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_s\) : 증기보일러 효율 [%]</p>
 <p class="symbol">\(G_s\) : 실제 증기 발생량 [kg/h]</p>
-<p class="symbol">\(G_f\) : 연료 소비량률(질량·표준체적) [kg/h 또는 Nm³/h]</p>
+<p class="symbol">\(G_f\) : 연료소비량(질량·표준체적) [kg/h 또는 Nm³/h]</p>
 <p class="symbol">\(H_f\) : 연료 발열량(연료량과 동일한 기준) [kJ/kg 또는 kJ/Nm³]</p>
 <p class="symbol">\(h_2\) : 출구 증기의 비엔탈피 [kJ/kg]</p>
 <p class="symbol">\(h_1\) : 급수의 비엔탈피 [kJ/kg]</p>
@@ -502,8 +502,8 @@
 <p class="equation-label"><strong>표준조건의 상당방열면적(EDR)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p325-40"><span class="math-text">\[EDR=\frac{Q}{q_{\mathrm{std}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p325-40" width="126" height="42" loading="lazy" alt="수식" style="--crop-width:62.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(EDR\) : 표준조건의 상당방열면적 [m²]</p>
-<p class="symbol">\(Q\) : 필요 방열량률 [kW]</p>
-<p class="symbol">\(q_{\mathrm{std}}\) : 표준조건 단위면적당 방열량률 [kW/m²]</p>
+<p class="symbol">\(Q\) : 필요 방열량 [kW]</p>
+<p class="symbol">\(q_{\mathrm{std}}\) : 표준조건 단위면적당 방열량 [kW/m²]</p>
 
 <p class="equation-label"><strong>실제 운전온도에서의 필요 방열면적 보정</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p325-41"><span class="math-text">\[C=\left(\frac{\Delta T_{\mathrm{std}}}{\Delta T_{\mathrm{actual}}}\right)^n,\qquad A=C\cdot EDR\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p325-41" width="347" height="45" loading="lazy" alt="수식" style="--crop-width:173.3px"><figcaption>수식</figcaption></figure></div>
@@ -513,7 +513,7 @@
 <p class="symbol">\(n\) : 방열기 특성에 따른 지수 [무차원]</p>
 <p class="symbol">\(A\) : 실제 필요 방열면적 [m²]</p>
 
-<p>상당방열면적은 필요한 열량률을 표준조건의 단위면적당 방열량률로 나눈 기준 면적임. 실제 온도차가 작아지면 필요한 설치 면적은 커짐.</p>
+<p>상당방열면적은 필요한 단위시간당 열량을 표준조건의 단위면적당 방열량로 나눈 기준 면적임. 실제 온도차가 작아지면 필요한 설치 면적은 커짐.</p>
 <p class="bullet">• 주철제 방열기의 방열특성 지수는 교재 예시에서 약 1.3이다. 실제 필요 방열면적은 표준방열량을 운전온도에 맞춰 보정해 산정한다.</p>
 <h3>4. 상당증발량</h3>
 <p class="equation-label"><strong>증기 발생량의 상당증발량 환산</strong></p>
@@ -570,7 +570,7 @@
 <p class="equation-label"><strong>상당방열면적과 전열면적당 증발률</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p328-46"><span class="math-text">\[EDR=\frac{Q}{q_{\mathrm{std}}},\qquad e_s=\frac{G}{A}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p328-46" width="245" height="42" loading="lazy" alt="수식" style="--crop-width:122.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{EDR}\) : 상당방열면적 [m²]</p>
-<p class="symbol">\(q_{\mathrm{std}}\) : 표준조건 단위면적당 방열량률 [kW/m²]</p>
+<p class="symbol">\(q_{\mathrm{std}}\) : 표준조건 단위면적당 방열량 [kW/m²]</p>
 <p class="symbol">\(e_s\) : 전열면적당 실제 증발률 [kg/(h·m²)]</p>
 <p class="symbol">\(A\) : 보일러 전열면적 [m²]</p>
 <p class="bullet">• 표준방열량: 교재 기준, 온수 0.523 kW/m², 증기 0.756 kW/m².</p>
@@ -599,9 +599,9 @@
 <p class="bullet">• 급수 흐름: 급수펌프 → 절탄기 → 보일러. 관형 또는 핀형 등, 세정·배수·바이패스 설계.</p>
 <p class="bullet">• 수직형/수평형, Block식 등 교재 분류. 과열기·재열기·공기예열기와 가열대상이 다름.</p>
 <h3>3. 회수열량</h3>
-<p class="equation-label"><strong>절탄기에서 급수가 회수하는 열량률</strong></p>
+<p class="equation-label"><strong>절탄기의 급수 회수열량 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p330-49"><span class="math-text">\[Q_r=\dot m_wc_p(T_{w,o}-T_{w,i})\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p330-49" width="289" height="34" loading="lazy" alt="수식" style="--crop-width:144.0px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q_r\) : 급수 회수열량률 [kW]</p>
+<p class="symbol">\(Q_r\) : 급수 회수열량 [kW]</p>
 <p class="symbol">\(\dot m_w\) : 급수 질량유량 [kg/s]</p>
 <p class="symbol">\(c_p\) : 물의 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(T_{w,o}\) : 급수 출구 [℃]</p>
@@ -718,9 +718,9 @@
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">일반 가스보일러</th><th scope="col">콘덴싱</th></tr><tr><td>회수열</td><td>주로 현열</td><td>현열+응축잠열</td></tr><tr><td>배기온도</td><td>상대적으로 높음</td><td>낮음</td></tr><tr><td>열교환기</td><td>일반 비응축</td><td><mark>내식</mark>성 응축 열교환부</td></tr><tr><td>응축수</td><td>정상 비응축 설계</td><td>배수·트랩·필요 시 중화</td></tr></table></div>
 <h3>3. 절감 원리 및 운전</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 배기가스 속 수증기가 응축할 때의 잠열까지 회수한다고 쓰고, 환수온도가 충분히 낮아야 응축이 잘 된다는 조건을 덧붙인다.</p>
-<p class="equation-label"><strong>콘덴싱보일러의 배기가스 현열·응축잠열 회수량률</strong></p>
+<p class="equation-label"><strong>콘덴싱보일러의 배기가스 현열·응축잠열 회수열량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p339-55"><span class="math-text">\[Q_r=\dot m_gc_p\Delta T+\dot m_{\mathrm{cond}}h_{fg}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p339-55" width="308" height="35" loading="lazy" alt="수식" style="--crop-width:153.7px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q_r\) : 현열과 잠열의 합계 회수열량률 [kW]</p>
+<p class="symbol">\(Q_r\) : 현열과 잠열의 합계 회수열량 [kW]</p>
 <p class="symbol">\(\dot m_g\) : 배기가스 질량유량 [kg/s]</p>
 <p class="symbol">\(c_p\) : 배기가스 평균 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(\Delta T\) : 배기가스의 냉각 온도차(입구−출구) [K]</p>
