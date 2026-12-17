@@ -273,11 +273,17 @@
 <p>교재 개방식 여유용량 경험계수. 실제 유효수위 및 넘침 검토.</p>
 <p class="equation-label"><strong>밀폐형 팽창탱크의 기체 압축을 고려한 필요 체적</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p311-21"><span class="math-text">\[V_t=\frac{\Delta V}{P_a(1/P_o-1/P_m)}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p311-21" width="202" height="42" loading="lazy" alt="수식" style="--crop-width:100.7px"><figcaption>수식</figcaption></figure></div>
-</section><section class="source-section" data-page="312"><p class="symbol">\(V_t\) : 밀폐형 팽창탱크 전체 용적 [m³]</p>
+<p class="symbol">\(V_t\) : 밀폐형 팽창탱크 전체 용적 [m³]</p>
 <p class="symbol">\(\Delta V\) : 물의 체적팽창량 [m³]</p>
 <p class="symbol">\(P_a\) : 초기 가압 절대압 [kPa]</p>
 <p class="symbol">\(P_o\) : 냉간 충수 시 절대압 [kPa]</p>
-<p class="symbol">\(P_m\) : 최고 운전 절대압 [kPa]</p><p>기체의 등온 압축과 \(P_a\leq P_o\lt P_m\)를 가정하며, 압력은 모두 절대압으로 통일함.</p>
+<p class="symbol">\(P_m\) : 최고 운전 절대압 [kPa]</p>
+
+</section><section class="source-section" data-page="312">
+
+
+
+<p>기체의 등온 압축과 \(P_a\leq P_o\lt P_m\)를 가정하며, 압력은 모두 절대압으로 통일함.</p>
 <h3>4. 설치 유의</h3>
 <p class="bullet">• 개방형은 교재 최상부 방열기보다 1m 이상 예시, 오버플로·동파방지. 팽창관 임의 차단 금지.</p>
 <p class="bullet">• 밀폐형은 일반적으로 순환펌프 <mark>흡입측</mark>의 압력불변점(팽창탱크 접속부의 압력이 펌프 가동 전후에 거의 변하지 않는 지점)에 접속, 프리차지·충전압·안전밸브·최고점 압력 및 기기 내압 검토. [H]</p>
@@ -387,7 +393,6 @@
 <h3>2. 접속방식</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 직접·혼합·간접 접속은 두 계통의 물이 서로 섞이는지부터 구분한다. 그림에 공급·환수와 열교환 또는 혼합 위치를 표시한다.</p>
 
-
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p319-29" width="1506" height="321" loading="lazy" alt="Bleed-in 1차 혼합부 2차 부하 · 직결 1차 2차 부하 · 간접" style="--crop-width:502px"></figure>
 
 <div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징</th></tr><tr><td>직결식</td><td>1·2차 물 직접 공유, 단순·열교환 손실 없음, 2차 내압·온도 제한</td></tr><tr><td>Bleed-in</td><td>1차 고온수 일부를 2차 환수와 혼합하여 공급온도 조절, 압력차·유량 및 혼합 제어 필요</td></tr><tr><td>열교환기식</td><td>1·2차 열교환기 분리, 2차 압력·수질·온도 <mark>독립,</mark> <mark>HX·</mark>펌프·접근온도 손실</td></tr></table></div>
@@ -443,17 +448,20 @@
 <h3>2. 증기보일러 효율</h3>
 <p class="equation-label"><strong>증기보일러 효율 직접법(실제증발량 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p323-34"><span class="math-text">\[\eta_s=\frac{G_s(h_2-h_1)}{G_fH_f}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-34" width="251" height="47" loading="lazy" alt="수식" style="--crop-width:125.3px"><figcaption>수식</figcaption></figure></div>
-<p class="equation-label"><strong>100℃ 기준 상당증발량</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p323-35"><span class="math-text">\[G_e=\frac{G_s(h_2-h_1)}{2256.5}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-35" width="171" height="44" loading="lazy" alt="수식" style="--crop-width:85.3px"><figcaption>수식</figcaption></figure></div>
-<p class="equation-label"><strong>증기보일러 효율 직접법(상당증발량 기준)</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p323-36"><span class="math-text">\[\eta_s=\frac{2256.5G_e}{G_fH_f}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-36" width="239" height="46" loading="lazy" alt="수식" style="--crop-width:119.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_s\) : 증기보일러 효율 [%]</p>
 <p class="symbol">\(G_s\) : 실제 증기 발생량 [kg/h]</p>
-<p class="symbol">\(G_e\) : 100℃ 기준 상당증발량 [kg/h]</p>
 <p class="symbol">\(G_f\) : 연료 소비량률(질량 또는 표준체적 기준) [kg/h 또는 Nm³/h]</p>
 <p class="symbol">\(H_f\) : 연료 발열량(연료량과 동일한 기준) [kJ/kg 또는 kJ/Nm³]</p>
 <p class="symbol">\(h_2\) : 출구 증기의 비엔탈피 [kJ/kg]</p>
 <p class="symbol">\(h_1\) : 급수의 비엔탈피 [kJ/kg]</p>
+
+<p class="equation-label"><strong>100℃ 기준 상당증발량</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p323-35"><span class="math-text">\[G_e=\frac{G_s(h_2-h_1)}{2256.5}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-35" width="171" height="44" loading="lazy" alt="수식" style="--crop-width:85.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(G_e\) : 100℃ 기준 상당증발량 [kg/h]</p>
+
+<p class="equation-label"><strong>증기보일러 효율 직접법(상당증발량 기준)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p323-36"><span class="math-text">\[\eta_s=\frac{2256.5G_e}{G_fH_f}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-36" width="239" height="46" loading="lazy" alt="수식" style="--crop-width:119.0px"><figcaption>수식</figcaption></figure></div>
+
 <h3>3. 온수보일러 효율</h3>
 <p class="equation-label"><strong>온수보일러 효율 직접법</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p323-37"><span class="math-text">\[\eta_w=\frac{G_wc_p(T_o-T_i)}{G_fH_f}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-37" width="275" height="48" loading="lazy" alt="수식" style="--crop-width:137.0px"><figcaption>수식</figcaption></figure></div>
@@ -490,16 +498,19 @@
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 표준방열량은 정해진 조건의 값이라고 쓰고, 실제 열매체와 실내의 온도차가 달라지면 왜 보정하는지 설명한다.</p>
 <p class="equation-label"><strong>표준조건의 상당방열면적(EDR)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p325-40"><span class="math-text">\[EDR=\frac{Q}{q_{\mathrm{std}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p325-40" width="126" height="42" loading="lazy" alt="수식" style="--crop-width:62.7px"><figcaption>수식</figcaption></figure></div>
-<p class="equation-label"><strong>실제 운전온도에서의 필요 방열면적 보정</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p325-41"><span class="math-text">\[C=\left(\frac{\Delta T_{\mathrm{std}}}{\Delta T_{\mathrm{actual}}}\right)^n,\qquad A=C\cdot EDR\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p325-41" width="347" height="45" loading="lazy" alt="수식" style="--crop-width:173.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(EDR\) : 표준조건의 상당방열면적 [m²]</p>
 <p class="symbol">\(Q\) : 필요 방열량률 [kW]</p>
 <p class="symbol">\(q_{\mathrm{std}}\) : 표준조건 단위면적당 방열량률 [kW/m²]</p>
+
+<p class="equation-label"><strong>실제 운전온도에서의 필요 방열면적 보정</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p325-41"><span class="math-text">\[C=\left(\frac{\Delta T_{\mathrm{std}}}{\Delta T_{\mathrm{actual}}}\right)^n,\qquad A=C\cdot EDR\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p325-41" width="347" height="45" loading="lazy" alt="수식" style="--crop-width:173.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(C\) : 실제 운전온도 보정계수 [무차원]</p>
 <p class="symbol">\(\Delta T_{\mathrm{std}}\) : 표준 열매체와 실내의 온도차 [K]</p>
 <p class="symbol">\(\Delta T_{\mathrm{actual}}\) : 실제 열매체와 실내의 온도차 [K]</p>
 <p class="symbol">\(n\) : 방열기 특성에 따른 지수 [무차원]</p>
-<p class="symbol">\(A\) : 실제 필요 방열면적 [m²]</p><p>상당방열면적은 필요한 열량률을 표준조건의 단위면적당 방열량률로 나눈 기준 면적임. 실제 온도차가 작아지면 필요한 설치 면적은 커짐.</p>
+<p class="symbol">\(A\) : 실제 필요 방열면적 [m²]</p>
+
+<p>상당방열면적은 필요한 열량률을 표준조건의 단위면적당 방열량률로 나눈 기준 면적임. 실제 온도차가 작아지면 필요한 설치 면적은 커짐.</p>
 <p class="bullet">• 주철제 방열기의 방열특성 지수는 교재 예시에서 약 1.3이다. 실제 필요 방열면적은 표준방열량을 운전온도에 맞춰 보정해 산정한다.</p>
 <h3>4. 상당증발량</h3>
 <p class="equation-label"><strong>증기 발생량의 상당증발량 환산</strong></p>
