@@ -79,7 +79,7 @@
 <p class="bullet">• <mark>비례</mark>제어(PWM 등): 부하에 맞는 연소량·공기량 조정.</p>
 <p class="bullet">• Cascade 제어: 상위 출구온도/압력 제어와 하위 버너·유량 제어 결합. 다대 보일러 순차 제어와 구분하되 병용 가능.</p>
 <h3>4. 성능 검증</h3>
-<p class="equation-label"><strong>연료 발열량 기준 보일러 효율</strong></p>
+<p class="equation-label"><strong>보일러 효율 계산식 (연료 발열량 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p297-5"><span class="math-text">\[\eta_b=\frac{Q_u}{\dot m_fH_f}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p297-5" width="194" height="49" loading="lazy" alt="수식" style="--crop-width:96.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_b\) : 보일러 효율 [%]</p>
 <p class="symbol">\(Q_u\) : 보일러 유효 열출력 [kW]</p>
@@ -155,7 +155,7 @@
 <h3>3. 설계 및 시운전</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 저항이 작은 회로의 과유량 때문에 먼 분기가 유량 부족이 될 수 있다고 설명한다. 분기 설계유량이나 차압의 실측으로 마무리한다.</p>
 <p>부하→설계유량→회로 압손→최불리 회로→분기 저항 보정→펌프선정→TAB. 역환수는 동일 부하·관경·기기저항 조건에서 균등화에 유리하나 완전 밸런싱 보장은 아님.</p>
-<p class="equation-label"><strong>온수 열부하에 필요한 유량과 난류 배관의 유량–차압 관계</strong></p>
+<p class="equation-label"><strong>온수 순환유량과 배관 유량–차압 관계식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p303-11"><span class="math-text">\[Q=\frac{q}{\rho c_p\Delta T},\qquad\Delta p=KQ^2\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p303-11" width="276" height="45" loading="lazy" alt="수식" style="--crop-width:137.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 온수 체적유량 [m³/s]</p>
 <p class="symbol">\(q\) : 열수송량률 [kW]</p>
@@ -258,7 +258,7 @@
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col"><mark>개방</mark>식</th><th scope="col">밀폐식</th></tr><tr><td>구조</td><td>대기 개방 수조</td><td>압력용기·기체 공간/격막</td></tr><tr><td>장점</td><td>구조 단순·기준수위 확인</td><td>증발·산소유입 감소, 위치 유연</td></tr><tr><td>한계</td><td>최상부 설치·부식·동파</td><td>압력·프리차지·격막 관리</td></tr></table></div>
 <h3>3. 용량 결정</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 온수 가열 → 체적 팽창 → 압력 상승을 이어 설명하고, 밀폐형 용량 계산의 초기 압력과 최대 운전압력이 어떤 역할인지 쓴다.</p>
-<p class="equation-label"><strong>온수 가열 시 팽창수 체적</strong></p>
+<p class="equation-label"><strong>팽창수 체적 계산식 (온수 가열)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p311-19"><span class="math-text">\[\Delta V=M(v_2-v_1)=V_1\left(\frac{\rho_1}{\rho_2}-1\right)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p311-19" width="368" height="41" loading="lazy" alt="수식" style="--crop-width:183.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(M\) : 계통 물의 질량 [kg]</p>
 <p class="symbol">\(v_1\) : 가열 전 비체적 [m³/kg]</p>
@@ -267,11 +267,11 @@
 <p class="symbol">\(\rho_1\) : 가열 전 물 밀도 [kg/m³]</p>
 <p class="symbol">\(\rho_2\) : 가열 후 물 밀도 [kg/m³]</p>
 
-<p class="equation-label"><strong>개방형 팽창탱크의 교재 경험 용량식</strong></p>
+<p class="equation-label"><strong>개방형 팽창탱크 용량 계산식 (교재 경험식)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p311-20"><span class="math-text">\[V_{\mathrm{open}}=(2\sim2.5)\Delta V\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p311-20" width="252" height="32" loading="lazy" alt="수식" style="--crop-width:126.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(V_{\mathrm{open}}\) : 개방형 팽창탱크의 교재 선정 체적 [m³]</p>
 <p>교재 개방식 여유용량 경험계수. 실제 유효수위 및 넘침 검토.</p>
-<p class="equation-label"><strong>밀폐형 팽창탱크의 기체 압축을 고려한 필요 체적</strong></p>
+<p class="equation-label"><strong>밀폐형 팽창탱크 용량 계산식 (기체 압축 반영)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p311-21"><span class="math-text">\[V_t=\frac{\Delta V}{P_a(1/P_o-1/P_m)}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p311-21" width="202" height="42" loading="lazy" alt="수식" style="--crop-width:100.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(V_t\) : 밀폐형 팽창탱크 전체 용적 [m³]</p>
 <p class="symbol">\(\Delta V\) : 물의 체적팽창량 [m³]</p>
@@ -446,7 +446,7 @@
 <h3>1. 개요</h3>
 <p>보일러 효율은 <mark>연료</mark>가 공급한 에너지에 대한 <mark>증기</mark> 또는 <mark>온수</mark>의 유효 획득열량 비율임.</p>
 <h3>2. 증기보일러 효율</h3>
-<p class="equation-label"><strong>증기보일러 효율 직접법(실제증발량 기준)</strong></p>
+<p class="equation-label"><strong>증기보일러 효율 계산식 (직접법·실제증발량)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p323-34"><span class="math-text">\[\eta_s=\frac{G_s(h_2-h_1)}{G_fH_f}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-34" width="251" height="47" loading="lazy" alt="수식" style="--crop-width:125.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_s\) : 증기보일러 효율 [%]</p>
 <p class="symbol">\(G_s\) : 실제 증기 발생량 [kg/h]</p>
@@ -455,15 +455,15 @@
 <p class="symbol">\(h_2\) : 출구 증기의 비엔탈피 [kJ/kg]</p>
 <p class="symbol">\(h_1\) : 급수의 비엔탈피 [kJ/kg]</p>
 
-<p class="equation-label"><strong>100℃ 기준 상당증발량</strong></p>
+<p class="equation-label"><strong>상당증발량 계산식 (100℃ 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p323-35"><span class="math-text">\[G_e=\frac{G_s(h_2-h_1)}{2256.5}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-35" width="171" height="44" loading="lazy" alt="수식" style="--crop-width:85.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(G_e\) : 100℃ 기준 상당증발량 [kg/h]</p>
 
-<p class="equation-label"><strong>증기보일러 효율 직접법(상당증발량 기준)</strong></p>
+<p class="equation-label"><strong>증기보일러 효율 계산식 (직접법·상당증발량)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p323-36"><span class="math-text">\[\eta_s=\frac{2256.5G_e}{G_fH_f}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-36" width="239" height="46" loading="lazy" alt="수식" style="--crop-width:119.0px"><figcaption>수식</figcaption></figure></div>
 
 <h3>3. 온수보일러 효율</h3>
-<p class="equation-label"><strong>온수보일러 효율 직접법</strong></p>
+<p class="equation-label"><strong>온수보일러 효율 계산식 (직접법)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p323-37"><span class="math-text">\[\eta_w=\frac{G_wc_p(T_o-T_i)}{G_fH_f}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-37" width="275" height="48" loading="lazy" alt="수식" style="--crop-width:137.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_w\) : 온수보일러 효율 [%]</p>
 <p class="symbol">\(G_w\) : 온수 질량유량 [kg/h]</p>
@@ -473,7 +473,7 @@
 <p>출구와 입구의 온도차는 K로 나타내며, 섭씨온도끼리 뺀 값과 수치가 같음.</p>
 <h3>4. 열손실법(보충) 및 계측</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 유효 출력과 연료 입력의 측정 기준을 먼저 쓰고, 발열량은 고위·저위 중 어느 쪽인지 명시한다.</p>
-<p class="equation-label"><strong>보일러 효율 간접법(열손실 차감)</strong></p>
+<p class="equation-label"><strong>보일러 효율 계산식 (간접법·열손실 차감)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p323-38"><span class="math-text">\[\eta=100-\sum L_i\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p323-38" width="183" height="38" loading="lazy" alt="수식" style="--crop-width:91.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta\) : 열손실 차감으로 구한 효율 [%]</p>
 <p class="symbol">\(L_i\) : 연료 입력열량 대비 i번 손실의 비율 [%]</p>
@@ -689,7 +689,7 @@
 <div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">특징</th></tr><tr><td>스위블</td><td>나사/엘보 등 회전변위 흡수, 누설·사용압력 주의</td></tr><tr><td>Loop/U Bend</td><td>배관 굽힘 탄성 이용, 신뢰성 높으나 공간·압손</td></tr><tr><td>슬리브(Sleeve)</td><td>관의 축방향 미끄럼, 패킹·누설·가이드 관리</td></tr><tr><td>벨로스(Bellows)</td><td>주름관 변형, 소형·변위 흡수, 압력추력·피로·좌굴 검토</td></tr><tr><td>볼 조인트</td><td>각변위·회전 조합, 밀봉 및 지지 검토</td></tr></table></div>
 <h3>3. 신축량 및 설계</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 배관이 늘어나는 방향을 그림으로 표시하고, 앵커는 기준점을 고정하며 가이드는 필요한 방향으로만 움직이게 한다고 설명한다.</p>
-<p class="equation-label"><strong>배관 온도변화에 따른 자유 신축량</strong></p>
+<p class="equation-label"><strong>배관 자유 열팽창량(신축량) 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p337-53"><span class="math-text">\[\Delta L=\alpha L\Delta T\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p337-53" width="137" height="24" loading="lazy" alt="수식" style="--crop-width:68.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\Delta L\) : 배관 자유 신축량 [m]</p>
 <p class="symbol">\(\alpha\) : 배관 재료의 선팽창계수 [1/K]</p>
