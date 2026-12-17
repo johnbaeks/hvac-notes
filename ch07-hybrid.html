@@ -87,9 +87,9 @@
 <p class="bullet">• 수전·자동밸브 급개폐, 펌프 기동/정지·정전, <mark>체크</mark>밸브 급닫힘, 공기혼입·수주분리 후 재결합.</p>
 <p class="bullet">• 배관·지지대·밸브 파손, 소음·진동, 압력급강하 및 공동·역류 위험.</p>
 <h3>3. 상승압력(Joukowsky)</h3>
-<p class="equation-label"><strong>수격압·수격수두 계산식 (Joukowsky 식)</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 밸브 폐쇄시간을 압력파 왕복시간 2L/a와 먼저 비교 → 급폐쇄이면 유속 변화량으로 Joukowsky 수격압 산정 → 수두가 필요하면 ρg로 나눔. 서서히 닫는 경우 이 급폐쇄 산정값을 그대로 적용하지 않음.</p><p class="equation-label"><strong>수격압·수격수두 계산식 (Joukowsky 식)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p350-8"><span class="math-text">\[\Delta p=\rho a\Delta V,\qquad\Delta H=\frac{a\Delta V}{g}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p350-8" width="319" height="40" loading="lazy" alt="수식" style="--crop-width:159.0px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(\Delta p\) : 급격한 유속 변화로 생긴 압력변화의 크기 [Pa]</p>
+<p class="symbol">\(\Delta p\) : 수격압의 크기 [Pa]</p>
 <p class="symbol">\(\rho\) : 관내 유체 밀도 [kg/m³]</p>
 <p class="symbol">\(a\) : 압력파 전파속도 [m/s]</p>
 <p class="symbol">\(\Delta V\) : 유속 변화의 크기 [m/s]</p>
@@ -126,7 +126,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p352-10" width="1341" height="279" loading="lazy" alt="직관 손실 fL/D / 엘보 국부손실 K · Δp 합산" style="--crop-width:447px"></figure>
 
 
-<p class="equation-label"><strong>직관 마찰손실 계산식 (Darcy–Weisbach, 수두·압력)</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> Q와 관 단면적 → 평균유속 V → Re와 상대조도 → Darcy 마찰계수 f 선정 → 직관·국부 손실수두 합산. Hazen–Williams 식은 해당 조건의 물 배관에 쓰는 별도 계산법.</p><p class="equation-label"><strong>풀이 시작: 관 단면적과 평균유속</strong></p><div class="equation"><span class="math-text">\[A=\frac{\pi D^2}{4},\qquad V=\frac{Q}{A}\]</span></div><p class="symbol">\(A\) : 관 단면적 [m²]</p><p class="symbol">\(Q\) : 체적유량 [m³/s]</p><p class="equation-label"><strong>직관 마찰손실 계산식 (Darcy–Weisbach, 수두·압력)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p352-12"><span class="math-text">\[h_f=f\frac{L}{D}\frac{V^2}{2g},\qquad\Delta p_f=f\frac{L}{D}\frac{\rho V^2}{2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p352-12" width="294" height="50" loading="lazy" alt="수식" style="--crop-width:146.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(h_f\) : 직관 마찰손실수두 [m]</p>
 <p class="symbol">\(\Delta p_f\) : 직관 마찰 압력손실 [Pa]</p>
@@ -162,7 +162,7 @@
 <p class="equation-label"><strong>Hazen–Williams 물 배관 손실수두식(SI)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p353-17"><span class="math-text">\[h_f=10.67\frac{LQ^{1.852}}{C^{1.852}D^{4.87}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p353-17" width="237" height="49" loading="lazy" alt="수식" style="--crop-width:118.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 물 체적유량(SI 경험식) [m³/s]</p>
-<p class="symbol">\(C\) : Hazen–Williams 유량계수(이 규약의 경험계수) [무차원]</p>
+<p class="symbol">\(C\) : Hazen–Williams 유량계수 [무차원]</p>
 <p>물의 일반 배관 경험식. 점도·유체 변경을 반영하려면 Darcy 식을 사용.</p>
 <p class="bullet">• 직관: 관벽·점성·난류. 국부: 엘보·축소/확대·밸브 등. 펌프양정 산정 시 기기 압손 포함, 정수두는 개방/밀폐 계통 구분.</p>
 <h3>5. 기술사 차별점 포인트</h3>
@@ -268,7 +268,7 @@
 <p class="equation-label"><strong>액체 유량 계산식 (밸브 유량계수·차압 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p360-25"><span class="math-text">\[Q=K_v\sqrt{\frac{\Delta p_{\mathrm{bar}}}{SG}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p360-25" width="172" height="53" loading="lazy" alt="수식" style="--crop-width:85.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 체적유량 [m³/h]</p>
-<p class="symbol">\(K_v\) : 물 기준 차압 1 bar에서의 유량계수 [m³/h]</p>
+<p class="symbol">\(K_v\) : 유량계수(물·1 bar 기준) [m³/h]</p>
 <p class="symbol">\(\Delta p_{\mathrm{bar}}\) : 밸브 전후 차압 [bar]</p>
 <p class="symbol">\(SG\) : 유체의 비중(물 기준) [무차원]</p>
 
@@ -330,7 +330,7 @@
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 수력직경은 젖은둘레를 기준으로 유동식을 적용하기 위한 값, 덕트의 등가직경은 같은 마찰손실 조건으로 환산한 값이라고 구분한다.</p>
 <p class="equation-label"><strong>등가직경 계산식 (장방형 덕트, 동일 유량·마찰손실)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p364-28"><span class="math-text">\[D_e=1.30\frac{(ab)^{0.625}}{(a+b)^{0.25}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p364-28" width="221" height="51" loading="lazy" alt="수식" style="--crop-width:110.3px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(D_e\) : 동일 유량·마찰손실 기준의 원형 등가직경 [a,b와 같은 길이 단위]</p>
+<p class="symbol">\(D_e\) : 원형 등가직경 [a,b와 같은 길이 단위]</p>
 <p class="symbol">\(a,b\) : 장방형 덕트 양 변 길이 [m 또는 mm]</p>
 <p>장방형 덕트 등가 원형직경은 교재 경험식.</p>
 <p class="bullet">• 수력직경은 단면적/윤변에 따른 특성길이, 등가직경은 일정 유량·마찰조건의 환산직경으로 서로 다름.</p>
@@ -393,7 +393,7 @@
 <p class="bullet">• 층류(약 Re 2,300 이하): f=64/Re, 조도 영향 작음.</p>
 <p class="bullet">• 천이(약 2,300~4,000): 불안정·교란에 민감. 난류: Re 및 상대조도에 따라 f 변화. 완전 거친 난류에서는 Re 영향 감소.</p>
 <h3>3. 산정식</h3>
-<p class="equation-label"><strong>난류 Darcy 마찰계수의 Colebrook 식</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 유량과 관경으로 V → Re와 상대조도 ε/D → Colebrook 식에서 f를 반복 계산 → 아래 Darcy–Weisbach 식에 대입.</p><p class="equation-label"><strong>Colebrook 식에 넣는 레이놀즈 수와 상대조도</strong></p><div class="equation"><span class="math-text">\[V=\frac{4Q}{\pi D^2},\qquad Re=\frac{VD}{\nu},\qquad \text{상대조도}=\frac{\varepsilon}{D}\]</span></div><p class="symbol">\(Q\) : 체적유량 [m³/s]</p><p class="symbol">\(V\) : 평균유속 [m/s]</p><p class="symbol">\(\nu\) : 동점성계수 [m²/s]</p><p class="equation-label"><strong>난류 Darcy 마찰계수의 Colebrook 식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p368-33"><span class="math-text">\[\frac{1}{\sqrt f}=-2\log_{10}\left(\frac{\varepsilon/D}{3.7}+\frac{2.51}{Re\sqrt f}\right)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p368-33" width="318" height="49" loading="lazy" alt="수식" style="--crop-width:158.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(f\) : Darcy 마찰계수 [무차원]</p>
 <p class="symbol">\(\varepsilon\) : 관 내면 절대조도 [m]</p>
@@ -463,11 +463,11 @@
 <p class="bullet">• 배수구 역류방지밸브, 집수정·<mark>배수펌프</mark> 설치, 이물질 유입 우려 시 침사조.</p>
 <p class="bullet">• 배수펌프 예비기 1대 이상 확보(교재 권장), 수위감지·경보·<mark>비상전원</mark> 및 전기설비 침수 방지.</p>
 <p class="bullet">• 지하다층은 배수양정과 집수량을 고려한 다단 배수 또는 구역별 집수·배수.</p>
-<p class="equation-label"><strong>유입량과 일시 저류량을 고려한 펌프 배수용량</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 목표 배수시간 동안 사용할 수 있는 저류량으로 펌핑을 얼마나 늦출 수 있는지 먼저 구함. 저류가 꽉 찬 뒤에는 그만큼 차감할 수 없으므로 지속 유입과 실양정을 별도 검토.</p><p class="equation-label"><strong>사용 가능 저류량을 시간당 유량으로 환산</strong></p><div class="equation"><span class="math-text">\[Q_{\mathrm{storage}}=\frac{V_{\mathrm{avail}}}{t_{\mathrm{target}}}\]</span></div><p class="symbol">\(V_{\mathrm{avail}}\) : 사용 가능 저류량 [m³]</p><p class="symbol">\(t_{\mathrm{target}}\) : 목표시간 [h]</p><p class="equation-label"><strong>유입량과 일시 저류량을 고려한 펌프 배수용량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p372-36"><span class="math-text">\[Q_{\mathrm{pump}}\ge Q_{\mathrm{in}}-Q_{\mathrm{storage}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p372-36" width="276" height="32" loading="lazy" alt="수식" style="--crop-width:137.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_{\mathrm{pump}}\) : 필요 펌프 배수량률 [m³/h]</p>
 <p class="symbol">\(Q_{\mathrm{in}}\) : 설계 유입량률 [m³/h]</p>
-<p class="symbol">\(Q_{\mathrm{storage}}\) : 목표시간 동안 사용 가능한 저류체적을 시간으로 나눈 값 [m³/h]</p>
+<p class="symbol">\(Q_{\mathrm{storage}}\) : 시간당 저류량 [m³/h]</p>
 <p>허용 저장량과 목표시간을 이용한 개념식. 피크유입과 펌프 실양정·예비 용량도 검토.</p>
 <h3>4. 관련 법규 [L1,L2]</h3>
 <p class="bullet">• 건축물의 설비기준 등에 관한 규칙 제17조의2(2026.8.24 시행본): 규정된 침수위험 지역에서 신축하는 건축물 의 지하층·1층 출입구<mark>(</mark>주차장 포함)에 물막이설비 설치. 고시의 예상 침수높이 이상으로 출입구 설치 시 물막이설 비 설치로 간주.</p>
