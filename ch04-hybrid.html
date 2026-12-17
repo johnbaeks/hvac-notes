@@ -27,7 +27,7 @@
 <h3>5. 법규 및 필요 환기량 [L1, L2, L3]</h3>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">지하역사·지하도상가</th><th scope="col">실내주차장</th></tr><tr><td>PM10 (μg/m³)</td><td>100 이하</td><td>200 이하</td></tr><tr><td>PM2.5 (μg/m³)</td><td>50 이하</td><td>기준 없음</td></tr><tr><td>CO₂ (ppm)</td><td>1,000 이하</td><td>1,000 이하</td></tr><tr><td>HCHO (μg/m³)</td><td>100 이하</td><td>100 이하</td></tr><tr><td>CO (ppm)</td><td>10 이하</td><td>25 이하</td></tr></table></div>
 <div class="table-wrap"><table><tr><th scope="col">시설</th><th scope="col">필요 환기량(최소)</th></tr><tr><td>지하역사</td><td>25 m³/(인·h)</td></tr><tr><td>지하도상가</td><td>36 m³/(인·h), 매장 기준</td></tr><tr><td>실내주차장</td><td>27 m³/(m²·h)</td></tr></table></div>
-<p>기계환기설비 대상: 모든 지하역사, 연면적 2,000 m² 이상 지하도상가(합산 등 포함), 2,000 m² 이상 실내주차장( 기계식 제외). 예상 최대 이용인원 및 지자체 강화기준 검토.</p>
+<p>기계환기설비 대상: 모든 지하역사, 연면적 2,000 m² 이상 지하도상가(합산 등 포함), 2,000 m² 이상 실내주차장(기계식 제외). 예상 최대 이용인원 및 지자체 강화기준 검토.</p>
 <h3>6. 필요 환기량 산정</h3>
 <h4>1) CO 물질수지</h4>
 <p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 먼저 아래 차량 주행·공회전 배출량을 같은 시간 기준으로 합쳐 M [g/h]을 구함 → 허용농도와 외기농도를 모두 [g/m³]로 통일 → 그 차로 M을 나눔. 환기횟수법·면적법은 별도 기준.</p><p class="equation-label"><strong>CO 물질수지에 따른 필요 환기량 계산식 (정상상태)</strong></p>
@@ -142,7 +142,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p124-8" width="1321" height="562" loading="lazy" alt="x / DB DB (℃)" style="--crop-width:440.1px"></figure>
 
 <div class="table-wrap"><table><tr><th scope="col">상태량</th><th scope="col">정의 및 선도 판독</th></tr><tr><td>DB (℃)</td><td>건구온도, 수직 하강하여 t축</td></tr><tr><td>WB (℃)</td><td>습구온도, 습구선을 따라 <mark>포화곡선</mark>까지</td></tr><tr><td>DP (℃)</td><td>같은 x에서 포화되는 온도, 수평 좌향</td></tr><tr><td>RH (%)</td><td>수증기 <mark>분압/</mark>포화수증기압, RH 곡선</td></tr><tr><td>x (kg/kgDA)</td><td>건공기 1 kg당 수증기량, 수평 투영</td></tr><tr><td>h (kJ/kgDA)</td><td>건공기 1 kg 기준 엔탈피, 사선</td></tr><tr><td>v (m³/kgDA)</td><td>건공기 1 kg 기준 습공기 체적, <mark>등비체적선</mark></td></tr><tr><td>pv (kPa)</td><td>수증기 분압, 우측 눈금(또는 x로 환산)</td></tr></table></div>
-<p>불포화 상태에서 DB ≥ WB ≥ DP, 포화 시 DB=WB=DP. WB선과 등엔탈피선은 유사하나 엄밀히 동일하지 않음.</p>
+<p>공기가 포화되지 않았을 때는 건구온도(DB), 습구온도(WB), 노점온도(DP) 순으로 높다(DB ≥ WB ≥ DP). 포화되면 세 온도가 같아진다. 습구온도가 같은 선과 엔탈피가 같은 선은 비슷하게 보이지만 같은 선은 아니다.</p>
 <h3>3. 핵심 공식 [A]</h3>
 <p class="equation-label"><strong>상대습도와 습도비 계산식 (습공기)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p124-9"><span class="math-text">\[\phi=\frac{p_v}{p_{ws}}\times100,\qquad x=\frac{0.622p_v}{P-p_v}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p124-9" width="349" height="47" loading="lazy" alt="수식" style="--crop-width:174.0px"><figcaption>수식</figcaption></figure></div>
@@ -223,7 +223,7 @@
 <p class="symbol">\(\mathrm{CF}\) : 접촉계수 [무차원]</p>
 
 <p class="bullet">• 첨자 i: 코일 입구, o: 코일 출구, A: 장치노점(ADP).</p>
-<p class="bullet">• <mark>습코일</mark>의 직선 과정 근사. 건코일에서는 온도비 중심.</p>
+<p class="bullet">• 응축수가 생기는 <mark>습코일</mark>은 선도에서 입구와 출구 상태를 직선으로 잇는 근사를 쓴다. 건코일은 제습이 없으므로 온도차의 비로 본다.</p>
 <h3>4. <mark>BF</mark> <mark>저감</mark> 및 건·습코일</h3>
 <p class="bullet">• 코일 열수(Row)·유효 전열면적 증가, 통과풍속 감소, 적정 핀 간격 및 오염관리.</p>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">건코일</th><th scope="col">습코일</th></tr><tr><td>코일 표면온도</td><td>노점 이상</td><td>노점 미만인 부분 존재</td></tr><tr><td>과정</td><td>현열냉각</td><td>냉각감습</td></tr><tr><td><mark>습도비·</mark>응축수</td><td>일정·없음</td><td>감소·발생</td></tr></table></div>
@@ -395,7 +395,7 @@
 <h4>4) 냉방부하</h4>
 <p class="bullet">• 외부: 외피 관류(UA·CLTD 등), 창 일사(A·I·SHGC, 시간지연 및 차양 반영), 침기.</p>
 <p class="bullet">• 내부: 인체(현열·잠열), 조명·기기 발열.</p>
-<p class="bullet">• 장치: 팬 발열·덕트 취득 및 외기도입 부하. 실부하→장치부하→열원 동시최대부하 구분.</p>
+<p class="bullet">• 장치: 팬 발열·덕트 취득 및 외기도입 부하가 장치부하에 영향을 준다. 먼저 실 내부에서 제거할 열을 구하고, 공조기와 열원은 장비에서 추가되는 부하와 실제로 겹치는 피크 시각을 구분해 선정한다.</p>
 <h3>3. 기간부하 계산법</h3>
 <h4>1) 도일법(<mark>DD)</mark></h4>
 <p class="equation-label"><strong>난방도일(HDD) 계산식 (기준온도 적용)</strong></p>
@@ -453,7 +453,7 @@
 <p>핵심 답안 흐름: 최대부하(난방·냉방) → 기간부하(DD/VDD/BIN) → 비교</p></section></article><article id="q09" data-frequency="하" data-source-pages="137–138" data-importance="B"><h2>Q09. 건물 에너지 해석에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="137"><p class="frequency">기출 빈도: 하</p>
 <p>※ 연계: 제1편 CH03 Q02 에너지절약 / CH09 Q05 BEMS</p>
 <h3>1. 개요</h3>
-<p>건물 에너지 해석은 <mark>건축·</mark>설비·운영조건에 따른 기간별 에너지소비량을 예측하고 절감대안 및 경제성을 <mark>평가</mark>하는 과 정임.</p>
+<p>건물 에너지 해석은 <mark>건축·</mark>설비·운영조건에 따른 기간별 에너지 사용량을 예측하고, 어떤 대안이 사용량을 얼마나 줄이는지와 비용 대비 효과가 있는지를 <mark>평가</mark>하는 과정이다.</p>
 <h3>2. 해석 영향요소</h3>
 <div class="table-wrap"><table><tr><th scope="col">분류</th><th scope="col">입력요소</th></tr><tr><td>건축</td><td><mark>용도·</mark>조닝·형상·방위·U값·SHGC·기밀</td></tr><tr><td><mark>내부</mark></td><td>인체·조명·기기·가동 및 재실 스케줄</td></tr><tr><td>외부</td><td>기상·일사·습도·침기·환기량</td></tr><tr><td>시스템</td><td>공조방식·열원·급탕·반송·효율·제어</td></tr></table></div>
 <h3>3. 해석 절차</h3>
@@ -575,7 +575,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p143-56" width="1474" height="438" loading="lazy" alt="공조기 계통도 습공기선도 (동일 상태점) / x / OA 1 / PHC 예열, PCC 예냉, RHC 재열 DB (℃)" style="--crop-width:491px"></figure>
 
 
-<p>저현열비 공간은 충분히 감습한 후 취출온도까지 재열함.</p>
+<p>수분 제거 비중이 큰 공간에서는 공기를 낮은 온도까지 냉각해 제습하고, 너무 찬 공기가 실내로 들어가지 않도록 필요한 취출온도까지 다시 데운다.</p>
 <h3>3. 선도 작도 순서</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 선도에 상태점 번호와 화살표를 표시하고, 혼합·냉각제습·재열 중 각 구간에서 건구온도와 습도비가 어느 방향으로 변하는지 적는다.</p>
 <p class="bullet">• 외기·실내 상태점 표시 → 외기 예냉(해당 시) → <mark>질량</mark>비에 따른 혼합점.</p>
@@ -649,7 +649,7 @@
 
 <p>피크 저감(kW)과 총 에너지 절감(kWh)을 구분함. 축열 저온운전 COP, 저장손실·시간별 요금·초기비 검토.</p>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>시간대별 요금과 축열손실·냉동기 COP를 함께 고려하여 충·방열 스케줄을 최적화함.</p>
+<p>시간대별 전기요금만 보고 냉열을 저장할 시간을 정하면 안 된다. 저장 중 열손실과 시간대별 냉동기 COP도 고려해 언제 저장하고 언제 쓸지 정한다.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 미확인 | 조사 범위 내 직접 공조기록 없음</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
