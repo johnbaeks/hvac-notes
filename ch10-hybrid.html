@@ -181,16 +181,16 @@
 <p class="bullet">• 이용부: 급탕·난방코일 또는 흡수식 냉동기, 부족열은 <mark>보조열원</mark> 공급.</p>
 <p class="bullet">• <mark>제어</mark>부: 집열기/축열조 온도차 제어, 과열·동결 방지, 펌프·팽창탱크·안전밸브.</p>
 <h3>3. 집열 및 축열</h3>
-<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 열매체 질량유량×정압비열×입출구 온도차 → 유효 집열량률. 같은 시각의 일사강도×집열면적 → 입사량률. 유효량/입사량으로 집열효율을 구함.</p><p class="equation-label"><strong>태양열 집열기의 유효 열량률과 순간 집열효율</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 열매체 질량유량×정압비열×입출구 온도차 → 유효 집열량. 같은 시각의 일사강도×집열면적 → 입사 일사량. 유효량/입사량으로 집열효율을 구함.</p><p class="equation-label"><strong>유효 집열량과 순간 집열효율 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p445-18"><span class="math-text">\[Q_u=\dot m c_p(T_o-T_i),\qquad\eta_c=\frac{Q_u}{GA_c}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p445-18" width="366" height="46" loading="lazy" alt="수식" style="--crop-width:182.7px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q_u\) : 집열기의 유효 열량률 [kW]</p>
+<p class="symbol">\(Q_u\) : 유효 집열량 [kW]</p>
 <p class="symbol">\(\dot m\) : 열매체 질량유량 [kg/s]</p>
 <p class="symbol">\(c_p\) : 열매체 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(T_o\) : 집열기 출구온도 [℃]</p>
 <p class="symbol">\(T_i\) : 집열기 입구온도 [℃]</p>
 <p class="symbol">\(G\) : 집열면에 입사하는 일사강도 [kW/m²]</p>
 <p class="symbol">\(A_c\) : 집열면적 [m²]</p>
-<p class="symbol">\(\eta_c\) : 집열효율 [무차원]</p><p>유효 집열량률을 입사 일사에너지율로 나눈 값이 집열효율임. 정상상태에서 산정하며 동일 시간기준을 적용함.</p>
+<p class="symbol">\(\eta_c\) : 집열효율 [무차원]</p><p>유효 집열량을 집열면에 들어오는 단위시간당 일사에너지로 나눈 값이 집열효율임. 정상상태에서 산정하며 동일 시간기준을 적용함.</p>
 <p class="bullet">• 현열축열 \(Q_s=mc_p\Delta T\), 잠열축열 \(Q_l=mL\). 열량 Qₛ·Qₗ는 kJ, 축열재 질량 m은 kg, 비열 cₚ는 kJ/(kg·K), 잠열 L은 kJ/kg임. 축열손실 및 유효 온도범위 고려.</p>
 <h3>4. 특징 및 설계</h3>
 <p class="bullet">• 장점: 재생열 이용, 급탕·난방 연료 절감. 단점: 일사 변동, 집열면적·축열·보조열원 필요, 동파·과열 위험.</p>
@@ -297,7 +297,7 @@
 <div class="equation original-math formula-memory" data-source-crop="p451-29"><span class="math-text">\[\eta_e=\frac{W_{\mathrm{net}}}{Q_{\mathrm{geo}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p451-29" width="107" height="47" loading="lazy" alt="수식" style="--crop-width:53.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_e\) : 지열발전 순전기효율 [무차원]</p>
 <p class="symbol">\(W_{\mathrm{net}}\) : 보조동력을 뺀 순발전 출력 [kW]</p>
-<p class="symbol">\(Q_{\mathrm{geo}}\) : 지열 열입력률 [kW]</p>
+<p class="symbol">\(Q_{\mathrm{geo}}\) : 지열 공급열량 [kW]</p>
 
 <h3>4. 특징 및 대책</h3>
 <p>장점: 연중 안정적 공급 가능, 연료비 낮음, 기저전원. 한계: 자원 입지·탐사/시추비·부식·스케일·가스 배출, 지하수 및 유발지진 관리. 재주입으로 자원수지와 환경영향 관리.</p>
@@ -317,9 +317,9 @@
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p453-30" width="1501" height="238" loading="lazy" alt="지표면" style="--crop-width:500px"></figure>
 <p class="bullet">• 흡입구·필터 → 지중 튜브 → 응축수 집수·배수 → 송풍기 → 공조기/실내. 겨울에는 이중외피 등과 연계 가능.</p>
-<p class="equation-label"><strong>쿨 튜브를 통과하는 공기의 현열 변화율</strong></p>
+<p class="equation-label"><strong>쿨 튜브를 통과하는 공기의 현열량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p453-31"><span class="math-text">\[Q=\dot m c_p(T_{\mathrm{out}}-T_{\mathrm{in}})\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p453-31" width="245" height="35" loading="lazy" alt="수식" style="--crop-width:122.0px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q\) : 공기 현열 변화율(가열 +) [kW]</p>
+<p class="symbol">\(Q\) : 공기 현열량(가열 +) [kW]</p>
 <p class="symbol">\(\dot m\) : 공기 질량유량 [kg/s]</p>
 <p class="symbol">\(c_p\) : 공기 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(T_{\mathrm{out}},T_{\mathrm{in}}\) : 출구·입구 공기온도 [℃]</p>
@@ -354,8 +354,8 @@
 <div class="equation original-math formula-memory" data-source-crop="p455-33"><span class="math-text">\[\eta_e=\frac{W_e}{Q_f},\quad\eta_h=\frac{Q_u}{Q_f},\quad\eta_{\mathrm{CHP}}=\eta_e+\eta_h\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p455-33" width="445" height="45" loading="lazy" alt="수식" style="--crop-width:222.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_e,\eta_h,\eta_{\mathrm{CHP}}\) : 전기·열이용·총효율 [무차원]</p>
 <p class="symbol">\(W_e\) : 순전기 출력 [kW]</p>
-<p class="symbol">\(Q_u\) : 실제로 이용한 회수열량률 [kW]</p>
-<p class="symbol">\(Q_f\) : 연료 열입력률(LHV·HHV 구분) [kW]</p>
+<p class="symbol">\(Q_u\) : 실제로 이용한 회수열량 [kW]</p>
+<p class="symbol">\(Q_f\) : 연료 투입열량(LHV·HHV 구분) [kW]</p>
 
 <p class="bullet">• 총효율은 회수 가능한 열이 아닌 실제 이용한 열을 적용. 교재의 약 70~80%는 운전 예시.</p>
 <h3>4. 특징 및 설계</h3>
@@ -384,9 +384,9 @@
 <div class="table-wrap"><table><tr><th scope="col">형식</th><th scope="col">특징</th></tr><tr><td>밀폐형 수직</td><td>시추공 U-tube·Grouting, 작은 부지, 시추비</td></tr><tr><td>밀폐형 수평·Slinky</td><td>얕은 지중 매설, 넓은 부지·계절변화</td></tr><tr><td>밀폐형 수중</td><td>수체 내 코일, 열교환·고정·생태 영향</td></tr><tr><td>개방형</td><td>지하수 취수·열교환·환수, 수질·취수량 및 허가</td></tr><tr><td><mark>SCW</mark></td><td>Standing Column Well, 동일 관정 순환·열교환, 수리지질·Bleed 관리</td></tr></table></div>
 <p class="bullet">• <mark>직접</mark>팽창식은 냉매가 지중 열교환기 순환, <mark>간접</mark>식은 물·브라인의 2차회로. 교재의 수직·수평·지하수·연못 분류와 함께 정리.</p>
 <h3>4. 성능 및 계산</h3>
-<p class="equation-label"><strong>지중 열교환량률·냉난방 성적계수(COP) 계산식</strong></p>
+<p class="equation-label"><strong>지중 열교환량·냉난방 성적계수(COP) 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p457-35"><span class="math-text">\[Q_g=\dot m c_p\Delta T,\quad COP_h=\frac{Q_h}{W},\quad COP_c=\frac{Q_c}{W}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p457-35" width="492" height="43" loading="lazy" alt="수식" style="--crop-width:245.7px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q_g\) : 지중 열교환량률 [kW]</p>
+<p class="symbol">\(Q_g\) : 지중 열교환량 [kW]</p>
 <p class="symbol">\(\dot m\) : 열매체 질량유량 [kg/s]</p>
 <p class="symbol">\(c_p\) : 열매체 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(\Delta T\) : 지중 열교환기 입출구 온도차의 크기 [K]</p>
@@ -396,10 +396,10 @@
 <p class="symbol">\(\mathrm{COP}_h,COP_c\) : 난방·냉방 성적계수 [무차원]</p>
 
 
-<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 난방은 부하에 전달한 난방열에서 압축기 입력을 빼면 지중 채열. 냉방은 실내에서 제거한 열에 압축기 입력을 더하면 지중 방열. 같은 기준 경계에서 열량률·동력 단위를 모두 kW로 맞춤.</p><p class="equation-label"><strong>난방 시 지중 채열량률과 냉방 시 지중 방열량률</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 난방은 부하에 전달한 난방열에서 압축기 입력을 빼면 지중 채열. 냉방은 실내에서 제거한 열에 압축기 입력을 더하면 지중 방열. 같은 기준 경계에서 단위시간당 열량·동력 단위를 모두 kW로 맞춤.</p><p class="equation-label"><strong>난방 시 지중 채열량과 냉방 시 지중 방열량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p457-36"><span class="math-text">\[Q_{g,h}=Q_h-W,\qquad Q_{g,c}=Q_c+W\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p457-36" width="432" height="32" loading="lazy" alt="수식" style="--crop-width:215.3px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q_{g,h}\) : 난방 시 지중에서 가져오는 열량률 [kW]</p>
-<p class="symbol">\(Q_{g,c}\) : 냉방 시 지중으로 버리는 열량률 [kW]</p>
+<p class="symbol">\(Q_{g,h}\) : 난방 시 지중에서 가져오는 열량 [kW]</p>
+<p class="symbol">\(Q_{g,c}\) : 냉방 시 지중으로 버리는 열량 [kW]</p>
 
 
 <p>압축기동력만 포함한 단순 <mark>열수지.</mark> 실제시스템 <mark>COP</mark>에는 순환펌프 등 보조동력 포함.</p>
@@ -429,9 +429,9 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p459-37" width="1498" height="242" loading="lazy" alt="열원측 순환·환수" style="--crop-width:499px"></figure>
 
 <p class="bullet">• 수열원 취수 → 여과·열교환기 → 열원 회로 → 히트펌프 → 냉온수 및 부하, 수열원 환수. 냉방은 수열원으로 열방 출, 난방은 열취득.</p>
-<p class="equation-label"><strong>열원수 열교환량률과 보조동력을 포함한 시스템 성적계수</strong></p>
+<p class="equation-label"><strong>열원수 열교환량과 보조동력을 포함한 시스템 성적계수</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p459-38"><span class="math-text">\[Q_s=\dot m c_p|\Delta T|,\quad COP_{\mathrm{sys}}=\frac{Q_{\mathrm{load}}}{W_{\mathrm{comp}}+W_{\mathrm{pump}}+W_{\mathrm{aux}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p459-38" width="539" height="48" loading="lazy" alt="수식" style="--crop-width:269.3px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q_s\) : 수열원 열교환량률 [kW]</p>
+<p class="symbol">\(Q_s\) : 수열원 열교환량 [kW]</p>
 <p class="symbol">\(\dot m\) : 열원수 질량유량 [kg/s]</p>
 <p class="symbol">\(c_p\) : 물의 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(\Delta T\) : 열원수 입출구 온도차 [K]</p>
