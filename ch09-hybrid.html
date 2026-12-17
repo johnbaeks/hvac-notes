@@ -45,7 +45,6 @@
 <h3>2. 구성과 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> DOAS는 외기량과 외기의 수분 부하를 담당하고, 실내 단말은 주로 실내 현열을 맡는다는 역할 분리를 먼저 쓴다.</p>
 
-
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p404-7" width="1511" height="503" loading="lazy" alt="OA / 청색: 외기 경로 / 청록: 재순환 또는 처리공기 · Separately Ducted · Dual Path · Preconditioning" style="--crop-width:503.5px"></figure>
 
 
@@ -87,11 +86,12 @@
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 센서 → 제어기 → 조작기 → 설비의 흐름을 그리고, 예를 들어 온도 편차가 댐퍼나 밸브에 전달되는 과정을 쓴다.</p>
 <p class="equation-label"><strong>설정값과 측정값 사이의 제어 편차</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p406-10"><span class="math-text">\[e(t)=r(t)-y(t)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p406-10" width="206" height="29" loading="lazy" alt="수식" style="--crop-width:102.3px"><figcaption>수식</figcaption></figure></div>
-<p class="equation-label"><strong>비례·적분·미분(PID) 제어 출력</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p406-11"><span class="math-text">\[u(t)=K_Pe(t)+K_I\int_0^t e(\xi)\,d\xi+K_D\frac{de(t)}{dt}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p406-11" width="449" height="54" loading="lazy" alt="수식" style="--crop-width:224.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(e(t)\) : 설정값에서 측정값을 뺀 편차 [입력 신호 단위]</p>
 <p class="symbol">\(r(t)\) : 설정값 [입력 신호 단위]</p>
 <p class="symbol">\(y(t)\) : 측정값 [입력 신호 단위]</p>
+
+<p class="equation-label"><strong>비례·적분·미분(PID) 제어 출력</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p406-11"><span class="math-text">\[u(t)=K_Pe(t)+K_I\int_0^t e(\xi)\,d\xi+K_D\frac{de(t)}{dt}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p406-11" width="449" height="54" loading="lazy" alt="수식" style="--crop-width:224.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(u(t)\) : 제어기의 조작 출력 [출력 신호 단위]</p>
 <p class="symbol">\(t\) : 현재 시각 [s]</p>
 <p class="symbol">\(\xi\) : 적분에서 쓰는 시간 변수 [s]</p>
@@ -378,7 +378,6 @@
 <p class="symbol">\(g\) : 중력가속도 [m/s²]</p>
 <p class="symbol">\(\Delta h\) : 액주 높이차 [m]</p>
 
-
 <p>같은 높이의 압력취출점을 가정.</p>
 <p class="equation-label"><strong>피토튜브 전압·정압 관계와 유속</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p422-36"><span class="math-text">\[p_t=p_s+p_v,\qquad V=C\sqrt{\frac{2(p_t-p_s)}{\rho}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p422-36" width="389" height="53" loading="lazy" alt="수식" style="--crop-width:194.0px"><figcaption>수식</figcaption></figure></div>
@@ -424,16 +423,18 @@
 <div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">원리·적용</th></tr><tr><td class="marked"><mark>전파시간차(</mark>Transit-time)</td><td>순·역방향 전파시간차를 측정. 비교적 깨끗한 액체, 냉온수·급수</td></tr><tr><td><mark>Doppler</mark></td><td>부유물·<mark>기포</mark>에 의해 반사된 초음파 주파수 변화 측정. 반사체가 필요한 오염수·슬러 리 등</td></tr></table></div>
 <p class="equation-label"><strong>초음파의 순방향·역방향 전파시간</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p424-41"><span class="math-text">\[t_d=\frac{L}{c+V\cos\theta},\qquad t_u=\frac{L}{c-V\cos\theta}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p424-41" width="345" height="39" loading="lazy" alt="수식" style="--crop-width:172.3px"><figcaption>수식</figcaption></figure></div>
-<p class="equation-label"><strong>전파시간차로 구하는 평균 유속과 체적유량</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p424-42"><span class="math-text">\[V=\frac{L}{2\cos\theta}\left(\frac{1}{t_d}-\frac{1}{t_u}\right),\qquad Q=AV\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p424-42" width="344" height="42" loading="lazy" alt="수식" style="--crop-width:171.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(t_d\) : 순방향 초음파 전파시간 [s]</p>
 <p class="symbol">\(t_u\) : 역방향 초음파 전파시간 [s]</p>
 <p class="symbol">\(L\) : 유체 내 초음파 전파 거리 [m]</p>
 <p class="symbol">\(c\) : 유체 내 음속 [m/s]</p>
 <p class="symbol">\(V\) : 경로 기반 환산 유속(체적유량 산정 시 단면 평균 기준) [m/s]</p>
 <p class="symbol">\(\theta\) : 초음파 경로와 유동 방향 사이의 각 [°]</p>
+
+<p class="equation-label"><strong>전파시간차로 구하는 평균 유속과 체적유량</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p424-42"><span class="math-text">\[V=\frac{L}{2\cos\theta}\left(\frac{1}{t_d}-\frac{1}{t_u}\right),\qquad Q=AV\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p424-42" width="344" height="42" loading="lazy" alt="수식" style="--crop-width:171.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(A\) : 유로 단면적 [m²]</p>
 <p class="symbol">\(Q\) : 체적유량 [m³/s]</p>
+
 <p class="bullet">• 초음파 경로 평균유속을 단면 평균유속으로 환산할 때 필요에 따라 유속분포 보정을 적용한다.</p>
 <h3>3. 특징</h3>
 <p class="bullet">• Clamp-on: 배관 절단 없이 설치, 압력손실 거의 없음, 운전 중 계측 용이.</p>
@@ -508,7 +509,6 @@
 <p>인버터(VFD)는 전동기에 공급하는 전압·주파수를 변화시켜 회전수를 조절하는 장치임. 냉난방기는 압축기 속도를 부하에 맞춰 제어하여 ON/OFF 반복을 줄임.</p>
 <h3>2. 원리 및 기본식</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 주파수를 바꿔 회전수를 제어하는 원리와, 회전수를 줄여 에너지를 절감하는 적용 조건을 구분한다.</p>
-
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p430-44" width="1518" height="300" loading="lazy" alt="교류 → 직류 → 평활 → 가변전압·주파수 교류 · AC 전원 Converter DC Link Inverter Motor" style="--crop-width:506px"></figure>
 <p class="equation-label"><strong>유도전동기 동기속도와 슬립을 반영한 실제 회전수</strong></p>
