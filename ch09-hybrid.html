@@ -84,13 +84,13 @@
 <p class="bullet">• 제어목적: 설정값 일정 유지(정치제어), 설정값 변화에 추종(추치제어).</p>
 <h3>3. 제어동작</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 센서 → 제어기 → 조작기 → 설비의 흐름을 그리고, 예를 들어 온도 편차가 댐퍼나 밸브에 전달되는 과정을 쓴다.</p>
-<p class="equation-label"><strong>설정값과 측정값 사이의 제어 편차</strong></p>
+<p class="equation-label"><strong>제어 편차 계산식 (설정값 − 측정값)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p406-10"><span class="math-text">\[e(t)=r(t)-y(t)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p406-10" width="206" height="29" loading="lazy" alt="수식" style="--crop-width:102.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(e(t)\) : 설정값에서 측정값을 뺀 편차 [입력 신호 단위]</p>
 <p class="symbol">\(r(t)\) : 설정값 [입력 신호 단위]</p>
 <p class="symbol">\(y(t)\) : 측정값 [입력 신호 단위]</p>
 
-<p class="equation-label"><strong>비례·적분·미분(PID) 제어 출력</strong></p>
+<p class="equation-label"><strong>PID 제어 출력식 (비례·적분·미분)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p406-11"><span class="math-text">\[u(t)=K_Pe(t)+K_I\int_0^t e(\xi)\,d\xi+K_D\frac{de(t)}{dt}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p406-11" width="449" height="54" loading="lazy" alt="수식" style="--crop-width:224.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(u(t)\) : 제어기의 조작 출력 [출력 신호 단위]</p>
 <p class="symbol">\(t\) : 현재 시각 [s]</p>
@@ -203,7 +203,7 @@
 <p>계측 결과 및 설정값 기록</p>
 <div class="table-wrap"><table><tr><th scope="col">단계</th><th scope="col">공기계통</th><th scope="col">물계통</th></tr><tr><td>사전 검토</td><td>도면·팬·덕트·누기·필터·댐퍼·측정구</td><td>배관 세척·공기빼기·스트레이너·밸브·펌프 회전</td></tr><tr><td>시험</td><td>총풍량·정압·회전수·전류, 말단풍량</td><td>총유량·양정·전류·온도·차압, 분기유량</td></tr><tr><td>조정·균형</td><td>분기/말단 <mark>비례균형,</mark> 팬 회전수 조정</td><td>밸런싱밸브·차압제어·펌프 속도 조정</td></tr><tr><td>최종</td><td>재측정·운전점·오차 확인</td><td>유량·차압·열량 확인, 설정값 기록</td></tr></table></div>
 <p class="bullet">• 비례균형: 각 분기 측정유량/설계유량의 비율을 이용하여 상대적으로 균형 조정 후 총량을 맞춤. 임계 분기 과도 조임 방지.</p>
-<p class="equation-label"><strong>TAB 측정유량의 설계 대비 비율과 오차율</strong></p>
+<p class="equation-label"><strong>TAB 유량비·오차율 계산식 (설계유량 대비)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p413-17"><span class="math-text">\[R_i=\frac{Q_{i,\mathrm{meas}}}{Q_{i,\mathrm{design}}},\qquad E_i=\frac{Q_{i,\mathrm{meas}}-Q_{i,\mathrm{design}}}{Q_{i,\mathrm{design}}}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p413-17" width="471" height="52" loading="lazy" alt="수식" style="--crop-width:235.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(R_i\) : i번 측정유량을 설계유량으로 나눈 비 [무차원]</p>
 <p class="symbol">\(E_i\) : i번 설계 대비 유량 오차율 [%]</p>
@@ -323,7 +323,7 @@
 <h3>3. 선정방법</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 설계유량과 차압으로 밸브를 고른 뒤, 너무 큰 밸브가 작은 개도에 제어를 몰아 불안정해질 수 있는 이유를 덧붙인다.</p>
 <p class="bullet">• <mark>유체·</mark>온도·압력·부식 → 필요 유량 및 밸브 차압 → Cv/Kv → 개도·제어특성/Authority → 밸브 몸체·액추에이터 <mark>·Fail</mark> <mark>Position</mark> → 소음·캐비테이션 검토.</p>
-<p class="equation-label"><strong>밸브 액체 유량식과 유량계수 K_v·C_v 환산</strong></p>
+<p class="equation-label"><strong>액체 유량 계산식 및 밸브 유량계수 Kᵥ·Cᵥ 환산</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p419-30"><span class="math-text">\[Q_{\mathrm{m^3/h}}=K_v\sqrt{\frac{\Delta p_{\mathrm{bar}}}{SG}},\qquad C_v\simeq1.156K_v\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p419-30" width="428" height="54" loading="lazy" alt="수식" style="--crop-width:213.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_{\mathrm{m^3/h}}\) : 밸브 체적유량 [m³/h]</p>
 <p class="symbol">\(K_v\) : 물 기준 차압 1 bar에서의 유량계수 [m³/h]</p>
@@ -339,7 +339,7 @@
 <p class="symbol">\(\Delta p_{\mathrm{Pa}}\) : 밸브 전후 차압 [Pa]</p></section><section class="source-section" data-page="420">
 
 <p>IEC 계수 정의 및 제조사 자료 확인.</p>
-<p class="equation-label"><strong>설계 운전점에서의 밸브 권한도</strong></p>
+<p class="equation-label"><strong>밸브 권한도(Authority) 계산식 (설계 운전점 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p420-32"><span class="math-text">\[a=\frac{\Delta p_v}{\Delta p_v+\Delta p_{\mathrm{rest}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p420-32" width="161" height="46" loading="lazy" alt="수식" style="--crop-width:80.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(a\) : 대표 분기 설계조건의 밸브 권한도 [무차원]</p>
 <p class="symbol">\(\Delta p_v\) : 설계유량에서 전개 밸브의 압력손실 [Pa]</p>
@@ -379,7 +379,7 @@
 <p class="symbol">\(\Delta h\) : 액주 높이차 [m]</p>
 
 <p>같은 높이의 압력취출점을 가정.</p>
-<p class="equation-label"><strong>피토튜브 전압·정압 관계와 유속</strong></p>
+<p class="equation-label"><strong>피토튜브 유속 계산식 (전압−정압 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p422-36"><span class="math-text">\[p_t=p_s+p_v,\qquad V=C\sqrt{\frac{2(p_t-p_s)}{\rho}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p422-36" width="389" height="53" loading="lazy" alt="수식" style="--crop-width:194.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(p_t,p_s,p_v\) : 전압·정압·동압 [Pa]</p>
 <p class="symbol">\(V\) : 측정점의 유속 [m/s]</p>
@@ -459,7 +459,7 @@
 <p>타코미터(Tachometer)는 회전체의 단위시간당 회전수를 측정하는 장비로, 팬·펌프·모터 등의 회전수 및 설계 운전점 확인에 사용함.</p>
 <h3>2. 종류 및 측정법</h3>
 <div class="table-wrap"><table><tr><th scope="col">교재 종류</th><th scope="col">측정 원리</th></tr><tr><td class="marked"><mark>스트로보</mark>스코프식</td><td>주기적 섬광과 회전주기를 동기화하여 정지상처럼 보이는 주파수 측정</td></tr><tr><td><mark>접촉식</mark></td><td>축에 접촉하는 팁/롤러의 회전수 측정</td></tr><tr><td><mark>광학식</mark></td><td>반사테이프 또는 표식의 광펄스 검출</td></tr><tr><td>스트로보스코프+타코미터</td><td>비접촉 섬광과 회전수 측정 기능 복합</td></tr><tr><td>복합식</td><td>접촉·비접촉 측정 가능 장치</td></tr></table></div>
-<p class="equation-label"><strong>검출 펄스주파수를 회전수로 변환</strong></p>
+<p class="equation-label"><strong>회전수 계산식 (검출 펄스주파수 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p426-43"><span class="math-text">\[N=\frac{60f}{n_p}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p426-43" width="89" height="42" loading="lazy" alt="수식" style="--crop-width:44.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">N : 회전수 [rpm]</p>
 <p class="symbol">\(f\) : 검출 펄스주파수 [Hz]</p>
