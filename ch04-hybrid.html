@@ -4,7 +4,7 @@
 <p>지하공간은 햇빛이 바로 닿는 면이 적어 일사부하는 대체로 작다. 대신 사람·조명·장비의 <mark>내부</mark>발열과, 환기나 출입으로 들어오는 외기를 처리하는 <mark>외기부하</mark>가 중요해질 수 있다. 온습도와 실내공기질뿐 아니라 화재 시 <mark>방재</mark>도 함께 계획한다.</p>
 <h3>2. 지하공간의 부하 <mark>특성</mark></h3>
 <p class="bullet">• 지하 공간은 지중온도의 변화가 작고 직접 햇빛을 받는 면이 적어 일사부하가 작다. 다만 지중을 통한 열전달과 출입구로 들어오는 외기의 부하는 실제 조건에 맞춰 계산한다.</p>
-<p class="bullet">• 사람·조명·주방기기에서 열이 나고, 외기를 도입할 때도 부하가 생긴다. 교재 예시처럼 현열비가 약 0.55라면 수분을 제거하는 <mark>잠열</mark> 처리도 중요하다. 내부발열이 크면 겨울에도 냉방이 필요할 수 있다.</p>
+<p class="bullet">• 사람·조명·주방기기에서 열이 나고, 외기를 도입할 때도 부하가 생긴다. 현열비는 전체 냉방부하 중 온도를 낮추는 데 쓰이는 몫이다. 교재 예시처럼 0.55라면 나머지 0.45에 해당하는 수분 제거(<mark>잠열</mark> 처리)도 중요하다. 내부발열이 크면 겨울에도 냉방이 필요할 수 있다.</p>
 <p class="bullet">• <mark>밀폐</mark>된 지하 공간은 외기와 통하는 개구부가 적어 오염물질과 습기가 쌓이기 쉽다. 습기가 쌓이면 찬 표면에 결로가 생길 수 있고, 화재 때는 연기 배출과 피난이 어려울 수 있다.</p>
 <h3>3. 공조계획</h3>
 <p class="bullet">• 방식: 전공기 단일<mark>덕트</mark> 중심, 신선외기·Filter·<mark>제습</mark> 및 필요 시 재열.</p>
@@ -87,7 +87,7 @@
 <p class="bullet">• <mark>객실</mark> <mark>FCU</mark>는 실내부하, 외기덕트는 환기부하를 분담. 침대 근처 불쾌기류, 층간 소음·진동 방지.</p>
 <p class="bullet">• 급탕은 시간별 피크가 커 냉난방 동시부하와 열회수 가능성을 검토.</p>
 <h3>3. <mark>열원</mark> 및 에너지 절약계획</h3>
-<p class="bullet">• 열원: 객실·공용부·사무실 계통 분리, 대수분할(교재 3대 예시), 고효율 부분부하 운전, 축열·신재생·응축폐열 급탕 활용.</p>
+<p class="bullet">• 열원: 객실·공용부·사무실 계통을 분리한다. 대수분할은 큰 장비 한 대 대신 여러 대(교재 3대 예시)를 두고, 부하가 작으면 필요한 대수만 운전하는 방식이다. 축열은 냉·온열을 저장해 나중에 쓰는 방식이고, 응축폐열 급탕은 냉동기가 응축기에서 버리는 열로 급탕용 물을 데우는 방식이다. 신재생에너지 활용도 검토한다.</p>
 <p class="bullet">• 공조: 방위·용도·시간대별 조닝, 중간기 외기냉방, 변풍량 및 대온도차.</p>
 <p class="bullet">• <mark>반송:</mark> 펌프 대수·변유량 제어, 배관·덕트 마찰손실 최소화.</p>
 <p class="bullet">• 환기·제어: 최소 외기 확보, 전열교환, 재실·CO₂ 농도 연동, 주차장 CO 제어. 참고: 객실 외기량 50~150 m³/h는 교재 설계 예시. 실제 재실·법규·배기보충량에 따라 선정.</p>
@@ -351,7 +351,7 @@
 <h3>2. 최대부하 계산법</h3>
 <h4>1) 난방부하</h4>
 <div class="table-wrap"><table><tr><th scope="col">부하 종류</th><th scope="col">산정 방법</th></tr><tr><td><mark>관류</mark>열손실</td><td>Σ<mark>UAΔT,</mark> 교재 방위보정 K&#x27;는 해당 조건 적용</td></tr><tr><td>극간풍·환기</td><td>현열·잠<mark>열(</mark>가습) 열손실</td></tr><tr><td>장치부하</td><td>덕트·배관 손실, 예열부하</td></tr><tr><td>내부·일사 취득</td><td>유효 취득열 공제 여부 검토(보수 설계 시 미공제 가능)</td></tr></table></div>
-<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 외피 관류부하와 외기·침기부하를 각각 산정. 외기 전열부하는 엔탈피차법 또는 현열·잠열 합산 중 하나로 계산하고, 동일 부하를 중복 합산하지 않음. 기간 에너지는 별도로 난방도일 → 기간 난방열량 → 열원 효율 순으로 계산.</p><p class="equation-label"><strong>열관류에 의한 난방부하</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 외피 관류부하와 외기·침기부하를 각각 산정. 외기 전열부하는 엔탈피차법 또는 현열·잠열 합산 중 하나로 계산하고, 동일 부하를 중복 합산하지 않음. 기간 에너지는 난방도일부터 계산한다. 난방도일은 일평균 외기온도가 기준온도보다 낮은 날만 골라 그 온도 차이를 더한 값이다. 이 값으로 기간 난방열량을 구하고 열원 효율을 반영해 필요한 에너지를 계산한다.</p><p class="equation-label"><strong>열관류에 의한 난방부하</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p134-33"><span class="math-text">\[q_{tr}=\frac{UA\Delta T}{1000}\]</span><figure class="study-figure original-block equation-source"><span class="corrected-equation-fallback">q<sub>tr</sub> = UAΔT / 1,000</span><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(q_{tr}\) : 관류 열량 [kW]</p>
 <p class="symbol">\(U\) : 열관류율 [W/(m²·K)]</p>
@@ -631,7 +631,7 @@
 <p>핵심 답안 흐름: 계통도 → 상태점 → 선도 → 혼합·열수지 → 풍량/감습</p></section></article><article id="q12" data-frequency="미확인" data-source-pages="145–146" data-importance="B"><h2>Q12. 건축물에서 부하평준화의 개요 및 구체적 실현방 안을 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="145"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 부분 중복: 제1편 CH08 Q06 축열 시스템 / CH03 Q07 스마트그리드</p>
 <h3>1. 개요</h3>
-<p>부하평준화(Load Leveling)는 <mark>피크</mark>부하를 줄이고 경부하 시간의 이용을 늘려 부하<mark>곡선</mark>을 평탄하게 하는 기술임. 부하</p>
+<p>전력이나 냉난방 수요가 몰리는 시간(<mark>피크</mark>부하 시간)에 쓰던 에너지 일부를 수요가 적은 시간(경부하 시간)으로 옮기는 것을 부하평준화(Load Leveling)라고 한다. 시간대별 수요를 그린 부하<mark>곡선</mark>의 높낮이 차이를 줄이는 것이 목적이다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p145-62" width="1269" height="337" loading="lazy" alt="시간" style="--crop-width:422.6px"></figure>
 
 <h3>2. 실현방안</h3>
@@ -921,7 +921,7 @@
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 복사 열취득은 표면에 저장됐다가 나중에 냉방부하로 나타난다는 점을 쓴다. 그래서 일사 피크와 냉방 피크가 같지 않을 수 있다.</p>
 <p class="bullet">• 실내온도 일정, 설계일의 기상·운전조건이 24시간 주기로 반복.</p>
 <p class="bullet">• 외피 전도시간지연<mark>(CTS)</mark>, 실내 복사열의 축열·방열 지연(RTS) 구분.</p>
-<p class="bullet">• 대류 열취득은 공기를 바로 데우므로 즉시 냉방부하에 들어간다. 복사 열취득은 바닥·벽 등에 먼저 흡수됐다가 공기를 데우므로 시간지연이 생긴다. 창을 직접 통과한 일사에는 solar RTS, 그 밖의 복사 취득에는 nonsolar RTS를 적용한다.</p>
+<p class="bullet">• 대류 열취득은 공기를 바로 데우므로 즉시 냉방부하에 들어간다. 복사 열취득은 바닥·벽 등에 먼저 흡수됐다가 공기를 데우므로 시간지연이 생긴다. 시계열 계수는 이렇게 흡수된 열 중 얼마가 바로 냉방부하가 되고 얼마가 몇 시간 뒤에 부하가 되는지 나누어 계산할 때 쓴다. 창을 직접 통과한 일사에는 solar RTS, 그 밖의 복사 취득에는 nonsolar RTS를 적용한다.</p>
 <h3>3. 핵심 공식</h3>
 <p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 외피의 지연 전도열취득을 CTS로 계산 → 시간별 열취득을 대류와 복사로 구분 → 대류는 당시간, 복사만 RTS로 지연 반영 → 잠열을 더해 시간별 부하를 얻음. 구역별 개별 최대부하를 그대로 합치지 말고 같은 시각의 부하를 합산.</p><p class="equation-label"><strong>전도시계열 계수로 구하는 시간별 외피 전도열취득</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p158-92"><span class="math-text">\[q_{\mathrm{cond},t}=\sum_{j=0}^{23}c_j q_{\mathrm{input},t-j}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p158-92" width="289" height="80" loading="lazy" alt="수식" style="--crop-width:144.0px"><figcaption>수식</figcaption></figure></div>
