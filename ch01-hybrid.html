@@ -247,7 +247,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">Q : 실제 유량 [m³/s]</p>
 <p class="symbol">C<sub>d</sub> : 유량계수 [무차원]</p>
 <p class="bullet">• 유량계수 = 실제 유량 / 이론 유량.</p>
-<p>유량계수는 유선의 수축과 마찰손실에 따른 실제 유량 감소를 보정하는 계수임. 수면과 유출구의 압력이 같고 수면 속도를 무시할 수 있는 조건에서 적용하며, 문제의 유량계수를 우선 사용함.</p>
+<p>유량계수는 유선의 수축과 마찰손실에 따른 실제 유량을 이상 유량에서 보정할 때 사용하는 계수다. 수면과 유출구의 압력이 같고 수면 속도를 무시할 수 있는 조건에서 적용하며, 문제의 유량계수를 우선 사용함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>덕트나 배관의 확대부에서는 유속 감소로 정압이 회복되지만 실제 마찰·국부손실도 발생하므로, 정압 회복량과 손실수두를 구분하여 송풍기·펌프의 필요 압력을 선정함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
@@ -262,7 +262,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <article data-frequency="중" id="q06" data-importance="B"><h2>Q06. 유체의 점성에 대하여 기술하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="17"><p class="frequency">기출 빈도: 중</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q04 무차원수(부분 중복)</p>
 <h3>1. 개요</h3>
-<p>점성은 서로 다른 속도로 움직이는 유체층 사이에 생기는 내부마찰 성질임. 뉴턴유체에서는 이 마찰에 의한 전단응 력이 유체층의 속도 변화율에 비례함.</p>
+<p>점성은 서로 다른 속도로 흐르는 유체층이 서로의 운동을 방해하는 성질이다. 뉴턴유체에서는 이때 생기는 전단응력이 층에 수직한 방향의 속도 변화율에 비례한다.</p>
 <h3>2. 점성계수(Dynamic viscosity)</h3>
 <p class="equation-label"><strong>점성계수: 뉴턴의 점성법칙</strong></p>
 <div class="equation formula-memory" data-source-page="17"><span class="math-text">\[\tau=\mu\frac{du}{dy},\qquad\mu=\frac{\tau}{du/dy}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="225.33,239.33,370.00,264.00" data-p="17" role="img" style="--crop-w:144.67;--crop-h:24.67">원본 수식 불러오는 중</span></div>
@@ -320,7 +320,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">σ : 슈테판–볼츠만 상수(5.670374419×10⁻⁸) [W/(m²·K⁴)]</p>
 <p class="symbol">\(T_{\mathrm{sur}}\) : 복사 주변 절대온도 [K]</p>
 
-<p>전자기파로 전달되는 열. 매질 불필요. 큰 등온 주변에 대한 단순식이며 실제 형상·교환계수 고려.</p>
+<p>복사는 열이 전자기파로 전달되는 현상으로, 공기 같은 매질이 없어도 일어난다. 아래 식은 물체를 둘러싼 표면이 충분히 크고 온도가 균일하다고 본 근사식이다. 실제 설비는 표면 형상과 복사 교환을 함께 고려한다.</p>
 <p>복사식의 온도는 절대온도(K)를 사용함. 두 절대온도의 4제곱 차이며, 온도차의 4제곱이 아님.</p>
 <h3>3. 열관류</h3>
 <p class="equation-label"><strong>열관류율과 열관류 열량 계산식</strong></p>
@@ -413,7 +413,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <h3>1. 개요</h3>
 <p>톰슨효과는 같은 재질의 도체 양쪽에 온도차가 있는 상태에서 전류를 흘리면, 전류 방향과 도체의 재질에 따라 열을 흡수하거나 방출하는 현상임. 줄-톰슨효과는 실제기체가 팽창밸브 등을 통과하며 엔탈피가 일정한 상태에서 압력이 낮아질 때 온도가 내려가거나 올라가는 현상임.</p>
 <h3>2. 톰슨효과(Thomson Effect)</h3>
-<p class="bullet">• 같은 재질의 도체에 온도차와 전류가 존재할 때 열을 흡수하거나 방출함. 전류 방향을 바꾸면 톰슨열의 방향도 바 뀜. 2</p>
+<p class="bullet">• 같은 재질의 도체에 온도차와 전류가 존재할 때 열을 흡수하거나 방출함. 전류 방향을 바꾸면 열을 흡수하던 쪽에서는 방출이, 방출하던 쪽에서는 흡수가 일어난다.</p>
 <p class="bullet">• 톰슨 열은 온도차가 있는 도체에 전류가 흐를 때 발생하거나 흡수되는 열임. 줄열(Joule 발열, I²R)은 이와 달리 전류 방향과 무관한 비가역적 발열임.</p>
 <p class="equation-label"><strong>톰슨 열 발생률 계산식 (줄열과 구분)</strong></p>
 <div class="equation formula-memory" data-source-page="25"><span class="math-text">\[\dot Q_{Th}=\tau I\Delta T\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="264.67,336.67,331.00,354.67" data-p="25" role="img" style="--crop-w:66.33;--crop-h:18.00">원본 수식 불러오는 중</span></div>
@@ -485,13 +485,13 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p>상평형곡선은 물의 두 가지 상태가 동시에 존재할 수 있는 압력과 온도의 관계를 나타낸 곡선임.</p>
 <p>① 승화곡선(고체 ↔ 기체): 얼음이 물을 거치지 않고 수증기로 변하거나 수증기가 직접 얼음으로 변하는 압력과 온도의 관계를 나타냄. 삼중점에서 끝남.</p>
 <p>② 융해곡선(고체 ↔ 액체): 얼음이 물로 녹거나 물이 얼음으로 응고하는 압력과 온도의 관계를 나타냄. 일반적인 얼 음은 물보다 밀도가 작으므로 압력이 증가하면 융해온도가 낮아져 음(-)의 기울기를 가짐.</p>
-<p>③ 증발곡선(액체 ↔ 기체): 물이 수증기로 증발하거나 수증기가 물로 응축하는 압력과 온도의 관계를 나타냄. 압력 이 높아질수록 물의 비등온도가 상승하며 임계점에서 끝남.</p>
+<p>③ 증발곡선(액체 ↔ 기체): 물이 수증기로 증발하거나 수증기가 물로 응축하는 압력과 온도의 관계를 나타냄. 압력이 높아질수록 물의 비등온도가 상승하며 임계점에서 끝남.</p>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">상태변화</th><th scope="col">주요 특징</th></tr><tr><td>승화곡선</td><td>고체 ↔ 기체</td><td>삼중점에서 끝남</td></tr><tr><td>융해곡선</td><td>고체 ↔ 액체</td><td>일반 얼음에서 음(-)의 기울기</td></tr><tr><td>증발곡선</td><td>액체 ↔ 기체</td><td>삼중점에서 임계점까지 연결</td></tr></table></div>
 <h3>3. 삼중점과 임계점</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 가로·세로축과 세 상을 먼저 표시한다. 삼중점에서는 세 상이 공존하지만 임계점 너머에서는 액체와 기체의 경계가 없어진다는 차이를 쓴다.</p>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">의미</th><th class="marked" scope="col">물의 값</th></tr><tr><td>삼중점</td><td>고체·액체·기체 세 상태가 공존하는 점</td><td><mark>0.01℃,</mark> <mark>611.657</mark> <mark>Pa</mark></td></tr><tr><td>임계점</td><td>액체와 기체의 구분이 없어지는 점</td><td><mark>373.946℃,</mark> <mark>22.064</mark> <mark>MPa</mark></td></tr></table></div>
 <p>임계온도보다 높은 온도에서는 압력만 높여 액화할 수 없음. 교재 반올림값(374℃, 22.1 MPa)과 구분함. [I]</p></section><section class="source-section" data-page="30"><h3>4. 공학적 적용</h3>
-<p>진공 동결건조는 삼중점 아래의 승화를 이용함. 증기 및 냉동시스템은 운전압력에 해당하는 포화온도와 냉매의 임 계온도를 확인함.</p>
+<p>진공 동결건조는 삼중점 아래의 승화를 이용함. 증기 및 냉동시스템은 운전압력에 해당하는 포화온도와 냉매의 임계온도를 확인한다.</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>임계온도보다 높은 기체는 압력만 높여 액화할 수 없으므로, 고압 냉동시스템에서는 실제 냉매의 임계온도와 포화 압력을 확인해 운전조건을 결정함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
@@ -607,7 +607,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="bullet">• 건구온도 25℃, 습도비 0.008 kg/kgDA, 절대압력 101.5 kPa인 습공기의 노점온도와 상대습도를 소수 첫째 자리까지 구하시오.</p>
 <p class="bullet">• 포화수증기압: 10℃에서 1.228 kPa, 15℃에서 1.706 kPa.</p>
 <p class="bullet">• 건공기 기체상수 0.2870, 수증기 기체상수 0.4615 kJ/(kg・K).</p></section><section class="source-section" data-page="36"><h3>4. 기술사 차별점 포인트</h3>
-<p>온도센서와 제어기의 단위가 다르면 제어 오차가 발생하고 노점 이하 표면에서는 결로가 발생하므로, 온도 단위를 통일하고 노점온도와 표면온도를 비교함.</p>
+<p>센서와 제어기의 온도 단위를 통일해야 같은 측정값을 같은 온도로 해석할 수 있다. 결로를 판단할 때는 공기의 노점온도와 실제 벽면의 표면온도를 비교한다.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (공조 관련 4개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>104회</td><td>섭씨·화씨·켈빈·랭킨 온도의 정의</td></tr><tr><td>130회</td><td>27℃, RH 50%, 101.3 kPa 습공기의 노점온도(표·선형보간)</td></tr><tr><td>139회</td><td>1교시 7번: 25℃, x=0.008 kg/kgDA, 101.5 kPa 습공기의 노점온도와 RH를 소수 첫째 자리까지 산 정(10점, 공개 전재 확인; 요지).</td></tr><tr><td>136회</td><td>1교시 10번: 25℃, RH 50% 공기의 노점온도를 선형보간으로 구하고 선형보간법정의·특징 설명(공 개 전재 출제이력; 요지)</td></tr><tr><td>130회</td><td>열전쌍(Thermocouple)의 온도 측정 원리</td></tr></table></div>
