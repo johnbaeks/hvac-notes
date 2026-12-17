@@ -6,7 +6,7 @@
 <h3>2. 건축 및 공조부하 측면</h3>
 <p class="bullet">• 건축: 고단열·고기밀·고성능 창호·이중외피, 일사차폐, 옥상녹화, 전실·회전문·틈새 밀폐, 자연채광 및 조명제어.</p>
 <p class="bullet">• 설계조건: 현행 에너지절약설계기준 제8조 <mark>외기</mark> <mark>위험률</mark> <mark>2.5%(</mark>냉·난방기 분리) <mark>또는</mark> 1%(연간) 또는 <mark>별표7.</mark> 제9조 <mark>권장</mark> 실내 설계온도 난방 20℃·냉방 <mark>28℃(</mark>목욕장·수영장 제외, 용도별 범위 고려). [L]</p>
-<p class="bullet">• 필요 <mark>외기</mark>량은 확보하되 CO₂ 기반 수요제어환기(DCV)로 과잉 외기 저감. 과열·과랭·과가습 방지 및 Zone별 제어.</p>
+<p class="bullet">• 필요 <mark>외기</mark>량은 확보하되 CO₂ 기반 실내 CO₂ 등으로 필요한 외기량을 판단해 환기량을 조절(수요제어환기, DCV)로 과잉 외기 저감. 과열·과랭·과가습 방지 및 Zone별 제어.</p>
 <h3>3. 공조 시스템 및 <mark>기기</mark> 측면</h3>
 <p>부하 저감 고효율 열원 반송 절감 최적 제어 성과 검증</p>
 <p>부하·열원·반송·제어·유지관리 통합</p>
@@ -14,7 +14,7 @@
 <p class="bullet">• 열회수 장치는 외기냉방 등 회수 불필요 시 Bypass. 과대용량을 피하고 부분부하 운전점 검토.</p>
 <h3>4. <mark>에너지사용·자동제어·유지보수</mark></h3>
 <p class="bullet">• 에너지원별 1차에너지·비용·탄소를 구분하여 비교. 빙·수축열은 전력 사용이 적은 시간대에 냉열을 저장하고 피크 시간대에 사용해 냉동기 전력수요를 줄인다. 건축적으로는 자연채광과 축열벽을 활용한다.</p>
-<p class="bullet">• 중앙감시·BEMS·FCU 개별/통합제어·최적기동/정지·외기량 제어.</p>
+<p class="bullet">• 중앙감시·에너지 사용을 계측하고 운전을 관리하는 시스템(BEMS)·팬으로 공기를 냉온수 코일에 통과시키는 말단기기(FCU) 개별/통합제어·최적기동/정지·외기량 제어.</p>
 <p class="bullet">• 필터·코일·응축기·증발기·배관 청소, 부식·마모 기기 교체, 보일러·냉각수 수처리.</p>
 <p class="equation-label"><strong>에너지 사용량 계산식 (전력의 시간 적분)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p164-1"><span class="math-text">\[E=\int P(t)\,dt\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p164-1" width="152" height="40" loading="lazy" alt="수식" style="--crop-width:76.0px"><figcaption>수식</figcaption></figure></div>
@@ -38,7 +38,7 @@
 <h3>2. 운전제어에 의한 방법</h3>
 <p class="bullet">• 실내온습도·가동시간·야간 설정온도 조정, 예열·예냉 최적기동, 사용시간별 조닝.</p>
 <p class="bullet">• 필요<mark>외기</mark>량 준수, DCV·외기댐퍼·Free Cooling, 과열·과랭·가습 및 재열 제어 개선.</p>
-<p class="bullet">• 적절한 열원 분담·대수제어, 냉동기의 증발·응축온도, 송풍기·펌프 가변속, 냉난방 동시운전 억제.</p>
+<p class="bullet">• 적절한 열원 분담·필요한 장비만 골라 켜는 제어(대수제어), 냉동기의 증발·응축온도, 송풍기·펌프 가변속, 냉난방 동시운전 억제.</p>
 <h3>3. 보수·관리</h3>
 <div class="table-wrap"><table><tr><th scope="col">대상</th><th scope="col">조치</th></tr><tr><td>공기측</td><td><mark>필터</mark> 차압 점검·교체, 코일/덕트 청소, 누기 보수</td></tr><tr><td>물측</td><td>응축기·증발기 <mark>세관,</mark> 배관 플러싱·<mark>수처리,</mark> 밸런싱</td></tr><tr><td>장비</td><td>부식·마모·벨트·베어링 점검, 효율 저하 장비 교환</td></tr></table></div>
 <h3>4. 시스템 개조</h3>
@@ -78,7 +78,7 @@
 <p class="bullet">• 외주부: 외기온습도·일사·관류 영향. 동측 오전, 서측 오후 일사 피크. 내주부: 인체·조명·기기 발열 중심, 겨울에도 냉방 가능.</p>
 <p class="bullet">• 공기청정도 및 차압요구가 다른 공간은 필요 시 계통 자체를 분리. 국소배기와 환기량은 재실밀도·오염원에 맞춤.</p>
 <h3>4. 제어 및 경제성</h3>
-<p class="bullet">• 공조기별 Zone 분리 또는 단일 AHU+VAV/이중덕트·FCU 등 말단 개별제어. 지나친 세분화는 초기비·정비점 증가.</p>
+<p class="bullet">• 공조기별 Zone 분리 또는 단일 공기를 여과·냉난방해 공급하는 공기조화기(AHU)+VAV/이중덕트·FCU 등 말단 개별제어. 지나친 세분화는 초기비·정비점 증가.</p>
 <p class="bullet">• 외주부 부하를 감소시키는 Air Flow Window 등은 별도 외주부 시스템 필요성을 재검토할 수 있으나 부하·결로· 기밀 검증 필요.</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>최대부하만이 아니라 시간별 부하패턴·현열비·운전시간·압력요구의 동시성을 검토해 Zone을 설정함.</p></section><section class="source-section" data-page="169"><h3>6. 기출 빈도 및 출제 유형</h3>
@@ -102,7 +102,7 @@
 <p class="bullet">• 기간부하: 연간 에너지·부분부하·경제성. 계약전력은 기간 해석의 시간대별 최대 전력 및 계약조건으로 검토하며 연간 kWh만으로 정하지 않음.</p>
 <h3>4. 성능 및 안전 검증</h3>
 <p class="bullet">• 열원·공조·반송·제어를 통합 선정하고 환기·공기질·소음·결로·방재·예비용량·정비접근성을 반영.</p>
-<p class="bullet">• 설계도서에 TAB 및 기능성능시험(FPT), 계측점·설정값·시운전 판정조건 포함.</p>
+<p class="bullet">• 설계도서에 시험·조정·평형: 실제 풍량·유량을 재고 설계값에 맞추는 작업(TAB) 및 기능성능시험(FPT), 계측점·설정값·시운전 판정조건 포함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>발주자 요구조건을 정량화하고 대안별 LCC와 시운전 판정기준까지 계획단계에서 확정함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
@@ -175,7 +175,7 @@
 <p class="symbol">\(L_{\mathrm{sum}}\) : 합성 소음 레벨 [dB]</p>
 <p class="symbol">\(L_i\) : 소음원별 레벨(종류·기준 통일) [dB]</p>
 </section><section class="source-section" data-page="176"><p>Lsum: 합성 레벨. 단순 산술합 금지.</p>
-<p class="bullet">• 주파수대별 송풍기 음향파워→덕트·엘보·소음기 감쇠 및 재생소음→취출구→실내 NC/NR 목표 검토.</p>
+<p class="bullet">• 주파수대별 송풍기 음향파워→덕트·엘보·소음기 감쇠 및 재생소음→취출구→실내 주파수대별 실내소음의 허용 수준을 비교하는 평가곡선(NC/NR) 목표 검토.</p>
 <p class="bullet">• 소음기 삽입손실(Insertion Loss)뿐 아니라 압력손실·자체 발생소음·필터/흡음재 위생 및 정비성 확인. [S,A]</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>소음기의 삽입손실과 압손·재생소음까지 포함한 음향계산으로 실내 목표 소음도를 만족시킴.</p>
@@ -237,7 +237,7 @@
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 부하 감소 → 말단 댐퍼 조절 → 필요한 송풍량 감소 순서를 설명한다. 풍량을 줄여도 최소 외기를 확보한다는 조건을 덧붙인다.</p>
 <p>정압 리셋은 덕트 정압 목표를 고정하지 않고 가장 많이 열린 말단 댐퍼가 필요한 풍량을 받을 정도로 맞추는 것이다. 댐퍼가 대부분 닫혀 있다면 팬 압력을 낮춰도 풍량이 나올 수 있어 에너지를 줄일 수 있다.</p>
 <p class="bullet">• 덕트 <mark>정압센서</mark> 기반 또는 VAV 유닛의 개도/요구풍량 기반 정압 리셋. 실내온도→Zone 풍량설정→유량센서·댐퍼 제어.</p>
-<p class="bullet">• 최소풍량: 법정/설계 외기량과 최소 환기·확산·난방요구 확보, 저유량 서징·소음 및 Cold Draft 방지.</p>
+<p class="bullet">• 최소풍량: 법정/설계 외기량과 최소 환기·확산·난방요구 확보, 저유량 서징·소음 및 사람이 춥고 불쾌하게 느끼는 찬 기류(Cold Draft) 방지.</p>
 <p class="bullet">• 예열(Warming up)·예랭(Pull down)·야간설정 완화(Night setback) 및 외기냉방과 연계. [A]</p>
 <h3>6. 기술사 차별점 포인트</h3>
 <p>말단 요구풍량과 댐퍼 개도로 정압을 리셋하고 최소외기 및 취출기류 성능을 확보함.</p>
@@ -302,7 +302,7 @@
 <p class="symbol">\(T_{\mathrm{surface}}\) : 빔이나 배관의 실제 표면온도 [℃]</p>
 <p class="symbol">\(T_{dp}\) : 실내 공기의 노점온도 [℃]</p>
 <p class="symbol">\(\Delta T_{\mathrm{margin}}\) : 결로방지 온도 여유 [K]</p>
-<p>여유온도는 설계조건에 따름. DOAS로 외기·실내 잠열을 처리하고, 칠드빔은 건코일로 운전.</p>
+<p>여유온도는 설계조건에 따름. 전용 외기 공조시스템: 외기를 별도로 여과·냉각·제습해 공급(DOAS)로 외기·실내 잠열을 처리하고, 칠드빔은 건코일로 운전.</p>
 <p class="bullet">• 저온 냉수(외기조화기 제습용)와 고온 냉수(칠드빔 현열용) 분리 또는 혼합·열교환 계통. 노점 센서·혼합밸브·차단 및 기밀·차압 관리. [D]</p></section><section class="source-section" data-page="184"><h3>5. 기술사 차별점 포인트</h3>
 <p>칠드빔 표면이 실내 공기의 노점보다 차가워지면 물방울이 맺힌다. 외기전담장치로 실내 노점을 낮추고, 공급 냉수온도도 표면에 결로가 생기지 않는 수준으로 제어한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
@@ -341,7 +341,7 @@
 <p class="bullet">• 장점: 덕트·팬·배관 축소, 층고·기계실 및 반송동력 감소 가능, 제습능력 증가. 단점: 냉동기 증발온도 저하에 따른 COP 감소, Cold Draft, 취출구/덕트 누기 결로.</p>
 <p class="bullet">• 교재 부하조건: 실내온도 약 1℃ 상향 예시, 침기·투습 잠열 및 덕트·팬 열취득 반영.</p>
 <p class="bullet">• 코일 선정: 출구공기보다 입구 열매체 약 3℃ 낮게, 정면풍속 1.5~2.3m/s(교재 예시). p.271의 8~10열과 p.272의 8열 이하 권장은 예시 및 압손·청소 고려의 차이로, 성능선정 시 제조사 계산 적용.</p>
-<p class="bullet">• 저온 브라인 물성·동결·펌프동력, <mark>방습</mark>층 연속·누기·표면온도, 취출기류 유인·혼합·EDT(Effective Draft Temperature), 필요시 팬부착 혼합터미널. [T,A]</p>
+<p class="bullet">• 물보다 낮은 온도에서도 얼지 않도록 만든 열운반용 용액(저온 브라인) 물성·동결·펌프동력, <mark>방습</mark>층 연속·누기·표면온도, 취출기류 유인·혼합·공기의 온도와 속도를 함께 고려한 기류 체감 지표(EDT, Effective Draft Temperature), 필요시 팬부착 혼합터미널. [T,A]</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>저온화에 따른 열원 COP 감소와 반송동력 절감을 연간 비교하고 최소외기·결로·기류 쾌적성을 동시에 검증함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
@@ -368,8 +368,8 @@
 
 <div class="table-wrap"><table><tr><th scope="col">방식(교재)</th><th scope="col">구성 및 특성</th></tr><tr><td>Clean 덕트 컨벤션</td><td>기계실 AHU→천장 덕트·말단 HEPA, 혼합기류</td></tr><tr><td>패키지 컨벤션</td><td>실내/인접 공간 패키지, Up/Down Blow, 소규모</td></tr><tr><td>실내 덕트</td><td>패키지+실내 덕트, 배치 및 분포 확보</td></tr></table></div></section><section class="source-section" data-page="188"><div class="table-wrap"><table><tr><th scope="col">방식(교재)</th><th scope="col">구성 및 특성</th></tr><tr><td>패키지 상부 FFU</td><td>AHU 온습도, FFU 청정 순환, 모듈 증설</td></tr><tr><td>수직 일방향류</td><td>천장 전면급기·바닥/하부 환기, 높은 청정성</td></tr><tr><td>수평 일방향류</td><td>한쪽 벽 급기·반대편 회수, 공정 배치·오염 하류 검토</td></tr></table></div>
 <h3>5. FFU 및 유지관리</h3>
-<p class="bullet">• FFU(Fan Filter Unit): 안전망·벨마우스·팬/모터·제어기·케이싱·개스킷·고성능필터·공기유도부. 천장 분산형 팬/ 필터, 대수·회전수제어·모듈화 가능.</p>
-<p class="bullet">• HEPA/ULPA는 실제 지정 등급 및 MPPS 시험조건 기준. 교재의 0.1μm 99.9995% 및 누설 5개 판정 예시는 제 품/과거 시방의 조건이며 일률 적용하지 않음.</p>
+<p class="bullet">• 팬과 필터를 하나로 묶어 공기를 직접 걸러 보내는 장치(FFU, Fan Filter Unit): 안전망·벨마우스·팬/모터·제어기·케이싱·개스킷·고성능필터·공기유도부. 천장 분산형 팬/ 필터, 대수·회전수제어·모듈화 가능.</p>
+<p class="bullet">• HEPA/ULPA는 실제 지정 등급 및 필터를 가장 잘 통과하는 입자 크기(MPPS) 시험조건 기준. 교재의 0.1μm 99.9995% 및 누설 5개 판정 예시는 제 품/과거 시방의 조건이며 일률 적용하지 않음.</p>
 <p class="bullet">• 필터차압·풍량/풍속·설치 누설(Scanning)·입자농도·차압·온습도 정기검증. HEPA 교체는 최종 허용압손·누설·성능 및 시방 기준.</p>
 <h3>6. 청정도 분류</h3>
 <p class="equation-label"><strong>ISO 등급과 지정 입경에 따른 입자농도 상한 산정식</strong></p>
@@ -404,7 +404,7 @@
 <p>핵심 답안 흐름: 개요 → 3종 → 4원칙 → 6방식 → FFU·ISO → 유지·절감</p></section></article><article id="q13" data-frequency="하" data-source-pages="190–191" data-importance="B"><h2>Q13. 초고층 건축물의 공조계획에 대하여 기술하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="190"><p class="frequency">기출 빈도: 하</p>
 <p>※ 부분 중복: 제1편 CH02 연돌효과, CH05 Q03 조닝, CH07 Q01 급수조닝·Q07 배관변위.</p>
 <h3>1. 개요</h3>
-<p>초고층 건축물은 건축법 시행령 제2조상 <mark>50층</mark> <mark>이상</mark> <mark>또는</mark> <mark>높이</mark> <mark>200m</mark> <mark>이상</mark>인 건축물임. <mark>높이</mark>에 따른 <mark>정수압·풍압·</mark>연돌효과 및 배관변위를 고려한 공조계획이 필요함. [B]</p>
+<p>초고층 건축물은 건축법 시행령 제2조상 <mark>50층</mark> <mark>이상</mark> <mark>또는</mark> <mark>높이</mark> <mark>200m</mark> <mark>이상</mark>인 건축물임. <mark>높이</mark>에 따른 <mark>정수압·풍압·</mark>안팎의 공기 밀도차로 높이별 압력차와 수직 기류가 생기는 현상(연돌효과) 및 배관변위를 고려한 공조계획이 필요함. [B]</p>
 <h3>2. 부하특성</h3>
 <p class="bullet">• 높은 창면적비로 관류·일사부하, 높이에 따른 풍압과 침기 증가.</p>
 <p class="bullet">• 방위 및 내주부/외주부 부하 차이, 사무실·호텔·판매 등 복합용도·사용시간별 부하.</p>
@@ -530,11 +530,11 @@
 <h3>3. 종류</h3>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">원리·특징</th></tr><tr><td>개<mark>방식</mark> 대기/자연통풍</td><td>외기 직접 접촉, 자연풍/부력, 팬동력 적고 기상·공간 영향</td></tr><tr><td>개방식 강제/유인통풍</td><td>팬으로 공기유동, 대향류·직교류·평행류. 대향류는 상하 반대, 직교류는 수평 공기와 하 강수</td></tr><tr><td>밀폐식 증발형</td><td>열매체는 코일 내 순환, 외부 살수·공기와 교환, 계통 수질 분리</td></tr></table></div></section><section class="source-section" data-page="197"><p>건식 Dry Cooler 공기 현열교환, 증발수 절감, 외기 건구온도에 제한</p>
 <h3>4. 설치·용량 및 수온제어</h3>
-<p class="bullet">• 통풍·토출 재순환, 옥상 운전중량·내진·풍하중, 소음/진동·비산·동절기 동파, 수질 및 정비공간.</p>
+<p class="bullet">• 통풍·토출 재순환, 옥상 운전중량·내진·풍하중, 소음/진동·증발하지 않은 물방울이 공기 흐름을 타고 밖으로 나가는 현상(비산)·동절기 동파, 수질 및 정비공간.</p>
 <p class="bullet">• 물량 조정(2방·분류/혼합 3방밸브·Bypass), 팬 ON/OFF·가변속, Cell 분할/대수제어. 최저유량·살수균일·냉동기 최소 응축압·동결 방지.</p>
 <h3>5. 이상현상 및 대책</h3>
 <div class="table-wrap"><table><tr><th scope="col">현상</th><th scope="col">원인 및 대책</th></tr><tr><td>출구수온 상승</td><td>과부하·과유량·재순환·충진재 막힘·팬/산수 이상 → 설계조건·통풍·세척·풍량 확인</td></tr><tr><td>냉각수량 감소</td><td>스트레이너·산수구 막힘, 보급수·펌프 이상 → 청소·수위·유량 회복</td></tr><tr><td>이상음/진동·과전류</td><td>팬 접촉·축/감속기·볼트·전압·과부하 → 점검·정렬·수리</td></tr><tr><td>비산</td><td>엘리미네이터·과풍량·과유량 → 비산방지장치 및 운전조정</td></tr></table></div>
-<p class="bullet">• 인증: 교재 기계통풍식 냉각탑 단체표준, 해외 CTI 성능인증. 실제 제품의 인증 조건/시험점 확인.</p>
+<p class="bullet">• 인증: 교재 기계통풍식 냉각탑 단체표준, 해외 정해진 시험조건에서 냉각탑의 열성능을 검증하는 인증(CTI 성능인증). 실제 제품의 인증 조건/시험점 확인.</p>
 <h3>6. 기술사 차별점 포인트</h3>
 <p>외기 습구 및 냉동기 최소 응축압을 고려한 냉각수온도 리셋으로 열원과 팬의 총동력을 최소화함.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
@@ -1246,7 +1246,7 @@
 <h3>4. 특징</h3>
 <p class="bullet">• 초기 설계의 실제 풍량 불균형 예측, 조정 및 에너지비 비교에 유리.</p>
 <p class="bullet">• 교재의 20~30% 경제효과는 사례성 수치이며 보장값이 아니다.</p>
-<p class="bullet">• 복잡한 형상 내부의 국부 기류는 3차원 CFD나 시험으로 보완한다.</p>
+<p class="bullet">• 복잡한 형상 내부의 국부 기류는 3차원 공기 흐름을 컴퓨터로 해석하는 전산유체역학(CFD)나 시험으로 보완한다.</p>
 <h3>5. 기술사 차별점 포인트</h3>
 <p>초기비뿐 아니라 팬 에너지·밸런싱 비용을 포함한 생애주기비용으로 대안을 평가한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
@@ -1336,7 +1336,7 @@
 
 <p>첨자 1, 2는 변경 전후 상태임. 기하학적으로 상사인 송풍기이며 효율이 같다고 가정함.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p245-97" width="1032" height="262" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:516.0px"></figure></section><section class="source-section" data-page="246"><h3>5. 기술사 차별점 포인트</h3>
-<p>VFD 적용 시 정압 설정값 리셋, 최저풍량 및 모터 냉각 한계를 함께 검토한다.</p>
+<p>가변주파수 구동장치: 팬이나 펌프의 회전속도를 조절(VFD) 적용 시 정압 설정값 리셋, 최저풍량 및 모터 냉각 한계를 함께 검토한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (직접 관련 공조 10개 회차, 확인 범위 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>139회</td><td>공조 3교시 4번: 송풍기의 풍량제어 방법에 대하여 설명하시오 (공개 전재 확인)</td></tr><tr><td>92회</td><td>회전수 변화에 따른 풍량 계산</td></tr><tr><td>98회</td><td>송풍기 풍량제어</td></tr><tr><td>101회</td><td>풍량 조절</td></tr><tr><td>105회</td><td>풍량제어</td></tr><tr><td>137회</td><td>송풍기 풍량제어</td></tr><tr><td>138회</td><td>풍량제어</td></tr><tr><td>108회</td><td>풍량제어</td></tr><tr><td>134회</td><td>풍량제어 5종</td></tr><tr><td>116회</td><td>상사법칙에 따른 풍량·압력 계산</td></tr></table></div>
@@ -1422,7 +1422,7 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p250-105" width="944" height="56" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:471.7px"></figure>
 <div class="table-wrap"><table><tr><th scope="col">범위</th><th scope="col">방식 및 교재 밀도 예시</th></tr><tr><td>Room</td><td>실 전체, 바닥·측면·천장 급기, 5kW/rack 이하</td></tr><tr><td>Row</td><td>In-row 장비, 5~15kW/rack</td></tr><tr><td>Rack</td><td>랙 후면 열교환기 등, 15~30kW/rack</td></tr><tr><td>Chip</td><td>직접액냉 cold plate 등, 30kW/rack 이상</td></tr></table></div>
 <p>밀도는 교재의 분류 예시이며 실제 전환점은 장비 허용온도·열제거능력·전력밀도에 따라 달라진다. 침지냉각과 직접 칩 냉각은 별개 방식이다.</p>
-<p>CRAC: 일반적으로 DX 냉각 CRAH: 냉수 코일. 냉·온통로 분리(CACS/HACS), 블랭킹패널, 케이블 개구부 밀폐.</p>
+<p>CRAC: 일반적으로 DX 냉각 CRAH: 냉수 코일. 냉·온통로 분리(CACS/HACS), 랙의 빈 곳을 막아 냉기와 열기의 혼합을 줄이는 판(블랭킹패널), 케이블 개구부 밀폐.</p>
 <p class="bullet">• ASHRAE 권장 범위(A1~A4 공랭 IT장비의 대표 입구 건구온도 18~27℃). 습도·노점, 장비 등급·제조사 및 오염 환경에 따라 확인.</p>
 <h3>4. 가용성(<mark>Tier)</mark></h3>
 <div class="table-wrap"><table><tr><th scope="col">등급</th><th scope="col">핵심 개념</th></tr><tr><td>I</td><td>기본 용량·단일 경로</td></tr><tr><td>II</td><td>예비 용량 구성요소</td></tr><tr><td>III</td><td>동시 유지보수 가능</td></tr><tr><td>IV</td><td>내결함성</td></tr></table></div></section><section class="source-section" data-page="251"><p>Tier는 특정 N+1/2N 숫자나 연간 정지시간만으로 인증되는 것이 아니다. 실제 배치·경로·장애영향을 평가한다.</p>
@@ -1642,7 +1642,7 @@
 <h3>2. 시공도 확인사항</h3>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">세부 확인</th></tr><tr><td><mark>경로</mark></td><td>최단경로 검토, 작업·반입공간</td></tr><tr><td><mark>치수</mark></td><td>단면·풍량·취출구 위치 및 형식, 장애물 여유</td></tr><tr><td><mark>피팅</mark></td><td>분기·변형·곡관 및 장비 접속</td></tr><tr><td><mark>댐퍼</mark></td><td>VD/FD/SD, 조작·점검 공간</td></tr><tr><td>타 공종</td><td>배관, 전기, 조명, 스프링클러, 구조 간섭</td></tr><tr><td><mark>환경</mark></td><td>보온·도장·기밀, 소음·진동</td></tr><tr><td><mark>기류</mark></td><td>취출·흡입구 및 실내 기류분포</td></tr><tr><td>접속</td><td>캔버스/플렉시블 <mark>이음,</mark> 방진 및 지지</td></tr></table></div>
 <h3>3. 검증 및 시공</h3>
-<p>제작 전 <mark>종합도(</mark>BIM 등) 간섭검토→<mark>승인</mark>→현장 치수 확인→제작·설치→누기<mark>시험</mark> 및 TAB.</p>
+<p>제작 전 <mark>종합도(</mark>구조와 설비 배치를 함께 확인하는 건축정보모델(BIM) 등) 간섭검토→<mark>승인</mark>→현장 치수 확인→제작·설치→누기<mark>시험</mark> 및 TAB.</p>
 <p class="bullet">• 플렉시블 덕트의 과도한 굴곡·압축, 방화구획 관통부 처리, 점검구 및 보온재 두께를 확인한다.</p>
 <h3>4. 기술사 차별점 포인트</h3>
 <p>BIM 간섭검토 후에도 보온 두께와 댐퍼 점검 동선까지 현장 검증한다.</p>
