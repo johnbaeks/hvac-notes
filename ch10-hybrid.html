@@ -10,9 +10,9 @@
 <h3>3. 특징</h3>
 <div class="table-wrap"><table><tr><th scope="col">장점</th><th scope="col">한계</th></tr><tr><td>화석연료 대체·온실가스 저감</td><td>입지·자연조건 및 변동성</td></tr><tr><td>분산형 에너지·공급 다양화</td><td>초기투자·계통연계</td></tr><tr><td>장기 운영비 절감 가능</td><td>저장·보조열원 및 유지관리 필요</td></tr></table></div>
 <h3>4. 공공건축물 재생에너지 공급의무</h3>
-<p class="equation-label"><strong>신재생에너지 공급의무 비율 계산식 (예상 사용량 대비)</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 신재생에너지 공급비율이 최종 목표. 아래 두 식에서 예상 사용량과 설비별 환산 생산량을 먼저 구한 후, 같은 에너지 단위로 비율식에 대입.</p><p class="equation-label"><strong>신재생에너지 공급의무 비율 계산식 (예상 사용량 대비)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p435-2"><span class="math-text">\[R=\frac{E_r}{E_d}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p435-2" width="162" height="45" loading="lazy" alt="수식" style="--crop-width:80.7px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(R\) : 예상 사용량 대비 신재생에너지 공급 비율 [%]</p>
+<p class="symbol">\(R\) : 신재생에너지 공급 비율 [%]</p>
 <p class="symbol">\(E_d\) : 예상 연간 에너지사용량 [kWh/년]</p>
 <p class="symbol">\(E_r\) : 보정 후 신재생에너지 연간 생산량 [kWh/년]</p>
 
@@ -22,7 +22,7 @@
 <p class="symbol">\(e_d\) : 용도별 단위면적당 에너지사용량 [kWh/(m²·년)]</p>
 <p class="symbol">\(k_r\) : 지역 보정계수 [무차원]</p>
 <p class="symbol">\(C_i\) : i번 에너지원의 설치용량 [해당 설비 기준 단위]</p>
-<p class="symbol">\(e_i\) : i번 에너지원의 용량 단위당 연간 생산량 [kWh/(설비용량 단위·년)]</p>
+<p class="symbol">\(e_i\) : 용량당 연간 생산량 [kWh/(설비용량 단위·년)]</p>
 <p class="symbol">\(k_i\) : i번 에너지원별 보정계수 [무차원]</p>
 
 </section><section class="source-section" data-page="436"><p>\(e_i\) : 에너지원별 단위 생산량(설비용량 단위에 따라 적용 단위가 달라짐).</p>
@@ -90,9 +90,9 @@
 <div class="equation original-math formula-memory" data-source-crop="p439-10"><span class="math-text">\[E\simeq AG_{\mathrm{yr}}\eta PR\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p439-10" width="161" height="32" loading="lazy" alt="수식" style="--crop-width:80.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(E\) : 연간 발전량 추정치 [kWh/년]</p>
 <p class="symbol">\(A\) : 유효 모듈 면적 [m²]</p>
-<p class="symbol">\(G_{\mathrm{yr}}\) : 모듈 경사면의 단위면적당 연간 일사에너지 [kWh/(m²·년)]</p>
+<p class="symbol">\(G_{\mathrm{yr}}\) : 경사면 연간 일사에너지 [kWh/(m²·년)]</p>
 <p class="symbol">\(\eta\) : 기준 모듈 변환효율 [무차원]</p>
-<p class="symbol">\(\mathrm{PR}\) : 기준 효율 외의 시스템 손실을 반영한 성능비 [무차원]</p>
+<p class="symbol">\(\mathrm{PR}\) : 시스템 성능비 [무차원]</p>
 
 <h3>4. 기술사 차별점 포인트</h3>
 <p>외피의 방수·기밀·화재안전 성능과 연간 발전량을 통합 검증하여 건축부재 대체 효과를 평가함.</p></section><section class="source-section" data-page="440"><h3>5. 기출 빈도 및 출제 유형</h3>
@@ -116,13 +116,13 @@
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">계통연계형</th><th scope="col">독립형</th></tr><tr><td>구성</td><td>모듈·계통연계 인버터·보호·계량</td><td>모듈·충전제어기·축전지·독립 인버터</td></tr><tr><td><mark>부족전</mark>력</td><td>상용 계통 공급</td><td>축전지·보조전원</td></tr><tr><td><mark>잉여전력</mark></td><td>역송 또는 저장·출력제한</td><td>충전 또는 출력제한</td></tr><tr><td>특징</td><td>배터리 없이 가능, 계통연계 규정 적용</td><td>고립지역 적용, 자립시간·저장용량 <mark>필요</mark></td></tr></table></div>
 <p class="bullet">• Hybrid: 태양광과 다른 발전원 또는 저장장치 조합. 계통연계·독립 운전 모두 설계 가능.</p>
 <h3>3. 설계 및 안전</h3>
-<p class="equation-label"><strong>무일조 자립일수를 반영한 독립형 태양광 배터리 필요 에너지용량</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 하루 사용량×무일조 자립일수로 필요한 사용 가능 에너지를 먼저 구한 뒤, 허용 방전깊이와 효율로 나눠 배터리 명목 kWh를 산정.</p><p class="equation-label"><strong>무일조 자립일수를 반영한 독립형 태양광 배터리 필요 에너지용량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p441-13"><span class="math-text">\[C_{\mathrm{bat}}=\frac{E_dn}{DOD\,\eta_b}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p441-13" width="155" height="47" loading="lazy" alt="수식" style="--crop-width:77.0px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(C_{\mathrm{bat}}\) : 배터리 필요 에너지용량(Ah가 아님) [kWh]</p>
+<p class="symbol">\(C_{\mathrm{bat}}\) : 배터리 필요 에너지용량 [kWh]</p>
 <p class="symbol">\(E_d\) : 하루에 필요한 부하 전기에너지 [kWh/일]</p>
 <p class="symbol">\(n\) : 무일조 자립일수 [일]</p>
 <p class="symbol">\(\mathrm{DOD}\) : 허용 방전깊이(소수) [무차원]</p>
-<p class="symbol">\(\eta_b\) : 계산에 적용한 배터리 유효 효율 [무차원]</p>
+<p class="symbol">\(\eta_b\) : 계산에 적용한 배터리 유효 효율 [무차원]</p><p class="equation-label"><strong>배터리 명목 에너지용량을 Ah로 환산</strong></p><div class="equation"><span class="math-text">\[C_{\mathrm{Ah}}=\frac{1000\,C_{\mathrm{bat}}}{V_{\mathrm{nom}}}\]</span></div><p class="symbol">\(C_{\mathrm{Ah}}\) : 배터리 전하용량 [Ah]</p><p class="symbol">\(V_{\mathrm{nom}}\) : 배터리 뱅크 공칭전압 [V]</p><p>예: 명목 에너지용량 4.8 kWh, 공칭전압 48 V → 100 Ah. 실제 제품 선정에서는 최대전류·인버터 및 제조사 허용 방전 조건을 별도로 확인.</p>
 
 <p class="bullet">• 계통연계: 동기화, 단독운전 방지, 전압·주파수 및 보호협조. 일반 계통연계 인버터는 정전 때 자동 정지함.</p>
 <p class="bullet">• 독립형: 일사 변동·부하 피크·충방전 및 배터리 온도·수명 검토.</p></section><section class="source-section" data-page="442"><h3>4. 기술사 차별점 포인트</h3>
@@ -147,7 +147,7 @@
 <h3>3. 태양전지 종류</h3>
 <div class="table-wrap"><table><tr><th scope="col">세대</th><th scope="col">종류·특징</th></tr><tr><td>1세대 <mark>결정형</mark></td><td>단결정·다결정 Si, 상용화·내구성, 단결정은 면적당 효율 우수</td></tr><tr><td>2세대 <mark>박막</mark>형</td><td>비정질 Si, CdTe, CIGS 등, 소재 사용량 저감·제품별 성능 차이</td></tr><tr><td>3세대 <mark>신형</mark></td><td>염료감응형·유기·페로브스카이트 등, 연구·상용화 수준 상이</td></tr></table></div>
 <h3>4. 발전량과 영향인자</h3>
-<p class="equation-label"><strong>일사강도에 따른 태양광 출력과 최대전력점 효율</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 일사강도×모듈 면적으로 입사전력 계산 → 효율을 곱해 전기출력. 시험에서 최대전력점 전압과 전류가 주어지면 두 값의 곱을 먼저 구해 효율 분자에 넣음.</p><p class="equation-label"><strong>최대전력점의 출력</strong></p><div class="equation"><span class="math-text">\[P_{\max}=V_{\mathrm{mp}}I_{\mathrm{mp}}\]</span></div><p class="symbol">\(V_{\mathrm{mp}}\) : 최대전력점 전압 [V]</p><p class="symbol">\(I_{\mathrm{mp}}\) : 최대전력점 전류 [A]</p><p class="equation-label"><strong>일사강도에 따른 태양광 출력과 최대전력점 효율</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p443-16"><span class="math-text">\[P=GA\eta,\qquad \eta=\frac{P_{\max}}{GA}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p443-16" width="241" height="42" loading="lazy" alt="수식" style="--crop-width:120.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(P\) : 일사강도와 효율로 추정하는 전력 [W]</p>
 <p class="symbol">\(P_{\max}\) : 최대전력점의 출력 [W]</p>
@@ -181,7 +181,7 @@
 <p class="bullet">• 이용부: 급탕·난방코일 또는 흡수식 냉동기, 부족열은 <mark>보조열원</mark> 공급.</p>
 <p class="bullet">• <mark>제어</mark>부: 집열기/축열조 온도차 제어, 과열·동결 방지, 펌프·팽창탱크·안전밸브.</p>
 <h3>3. 집열 및 축열</h3>
-<p class="equation-label"><strong>태양열 집열기의 유효 열량률과 순간 집열효율</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 열매체 질량유량×정압비열×입출구 온도차 → 유효 집열량률. 같은 시각의 일사강도×집열면적 → 입사량률. 유효량/입사량으로 집열효율을 구함.</p><p class="equation-label"><strong>태양열 집열기의 유효 열량률과 순간 집열효율</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p445-18"><span class="math-text">\[Q_u=\dot m c_p(T_o-T_i),\qquad\eta_c=\frac{Q_u}{GA_c}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p445-18" width="366" height="46" loading="lazy" alt="수식" style="--crop-width:182.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_u\) : 집열기의 유효 열량률 [kW]</p>
 <p class="symbol">\(\dot m\) : 열매체 질량유량 [kg/s]</p>
@@ -319,7 +319,7 @@
 <p class="bullet">• 흡입구·필터 → 지중 튜브 → 응축수 집수·배수 → 송풍기 → 공조기/실내. 겨울에는 이중외피 등과 연계 가능.</p>
 <p class="equation-label"><strong>쿨 튜브를 통과하는 공기의 현열 변화율</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p453-31"><span class="math-text">\[Q=\dot m c_p(T_{\mathrm{out}}-T_{\mathrm{in}})\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p453-31" width="245" height="35" loading="lazy" alt="수식" style="--crop-width:122.0px"><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(Q\) : 공기의 현열 변화율(가열 양수, 냉각 음수) [kW]</p>
+<p class="symbol">\(Q\) : 공기 현열 변화율(가열 +) [kW]</p>
 <p class="symbol">\(\dot m\) : 공기 질량유량 [kg/s]</p>
 <p class="symbol">\(c_p\) : 공기 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(T_{\mathrm{out}},T_{\mathrm{in}}\) : 출구·입구 공기온도 [℃]</p>
@@ -355,7 +355,7 @@
 <p class="symbol">\(\eta_e,\eta_h,\eta_{\mathrm{CHP}}\) : 전기·열이용·총효율 [무차원]</p>
 <p class="symbol">\(W_e\) : 순전기 출력 [kW]</p>
 <p class="symbol">\(Q_u\) : 실제로 이용한 회수열량률 [kW]</p>
-<p class="symbol">\(Q_f\) : 연료 열입력률(LHV/HHV 기준 통일) [kW]</p>
+<p class="symbol">\(Q_f\) : 연료 열입력률(LHV·HHV 구분) [kW]</p>
 
 <p class="bullet">• 총효율은 회수 가능한 열이 아닌 실제 이용한 열을 적용. 교재의 약 70~80%는 운전 예시.</p>
 <h3>4. 특징 및 설계</h3>
@@ -392,11 +392,11 @@
 <p class="symbol">\(\Delta T\) : 지중 열교환기 입출구 온도차의 크기 [K]</p>
 <p class="symbol">\(Q_h\) : 히트펌프 난방 [kW]</p>
 <p class="symbol">\(Q_c\) : 냉방능력 [kW]</p>
-<p class="symbol">\(W\) : 표시한 열수지 경계 내 히트펌프 입력동력 [kW]</p>
+<p class="symbol">\(W\) : 히트펌프 입력동력 [kW]</p>
 <p class="symbol">\(\mathrm{COP}_h,COP_c\) : 난방·냉방 성적계수 [무차원]</p>
 
 
-<p class="equation-label"><strong>난방 시 지중 채열량률과 냉방 시 지중 방열량률</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 난방은 부하에 전달한 난방열에서 압축기 입력을 빼면 지중 채열. 냉방은 실내에서 제거한 열에 압축기 입력을 더하면 지중 방열. 같은 기준 경계에서 열량률·동력 단위를 모두 kW로 맞춤.</p><p class="equation-label"><strong>난방 시 지중 채열량률과 냉방 시 지중 방열량률</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p457-36"><span class="math-text">\[Q_{g,h}=Q_h-W,\qquad Q_{g,c}=Q_c+W\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p457-36" width="432" height="32" loading="lazy" alt="수식" style="--crop-width:215.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_{g,h}\) : 난방 시 지중에서 가져오는 열량률 [kW]</p>
 <p class="symbol">\(Q_{g,c}\) : 냉방 시 지중으로 버리는 열량률 [kW]</p>
