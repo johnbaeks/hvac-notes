@@ -711,7 +711,7 @@
 <p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 열부하와 온도차로 유량 Q → 최불리 회로의 마찰·국부·기기 손실과 순 정수두로 H → Q·H로 수동력 → 펌프 효율로 나눠 축동력. 밀폐회로는 왕복 정수두를 더하지 않음.</p><p class="equation-label"><strong>열수송에 필요한 유량과 펌프 전양정</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p210-47"><span class="math-text">\[Q=\frac{q}{\rho c_p\Delta T},\quad H=H_{\mathrm{static}}+\sum h_f+\sum h_m+\sum h_e\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-47" width="526" height="46" loading="lazy" alt="수식" style="--crop-width:263.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 체적유량 [m³/s]</p>
-<p class="symbol">\(q\) : 운반할 열량 [kW]</p>
+<p class="symbol">\(q\) : 열수송량 [kW]</p>
 <p class="symbol">\(\rho\) : 유체 밀도 [kg/m³]</p>
 <p class="symbol">\(c_p\) : 유체 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(\Delta T\) : 열매체 온도차 [K]</p>
@@ -1689,14 +1689,14 @@
 <p class="symbol">\(c_{pw}\) : 물의 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(T_{wi}\) : 냉수 입구온도 [℃]</p>
 <p class="symbol">\(T_{wo}\) : 냉수 출구온도 [℃]</p><p>냉각코일의 정상상태 열평형으로 외부 열손실 및 응축수의 반출 엔탈피를 무시한 근사임.</p>
-<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 코일 처리단위시간당 열량을 공기 측 또는 냉수 측 열수지로 계산 → 양단 온도차로 LMTD 및 유동형식 보정 F 적용 → 전열면적과 필요 열 수. 열 수는 다음 정수로 올리고 실제 코일 선정표에서 다시 확인.</p><p class="equation-label"><strong>코일 전열면적 계산의 중간값: 대수평균온도차</strong></p><div class="equation"><span class="math-text">\[\Delta T_{lm}=\frac{\Delta T_1-\Delta T_2}{\ln(\Delta T_1/\Delta T_2)}\]</span></div><p class="symbol">\(\Delta T_1,\Delta T_2\) : 코일 양단의 온도차 [K]</p><p class="equation-label"><strong>대수평균온도차법으로 구하는 코일 전열면적과 열수</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 코일 열교환량을 공기 측 또는 냉수 측 열수지로 계산 → 양단 온도차로 LMTD 및 유동형식 보정 F 적용 → 전열면적과 필요 열 수. 열 수는 다음 정수로 올리고 실제 코일 선정표에서 다시 확인.</p><p class="equation-label"><strong>코일 전열면적 계산의 중간값: 대수평균온도차</strong></p><div class="equation"><span class="math-text">\[\Delta T_{lm}=\frac{\Delta T_1-\Delta T_2}{\ln(\Delta T_1/\Delta T_2)}\]</span></div><p class="symbol">\(\Delta T_1,\Delta T_2\) : 코일 양단의 온도차 [K]</p><p class="equation-label"><strong>대수평균온도차법으로 구하는 코일 전열면적과 열수</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p270-123"><span class="math-text">\[A=\frac{1000\dot Q}{UF\Delta T_{lm}},\qquad N=\frac{A}{A_{\mathrm{row}}}\]</span><figure class="study-figure original-block equation-source"><span class="corrected-equation-fallback">A = 1,000 Q̇ / (UFΔT<sub>lm</sub>), N = A / A<sub>row</sub></span><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(A\) : 전열면적 [m²]</p>
 <p class="symbol">\(U\) : 열관류율 [W/(m²·K)]</p>
 <p class="symbol">\(F\) : 온도차 보정계수 [무차원]</p>
 <p class="symbol">\(\Delta T_{lm}\) : 대수평균온도차 [K]</p>
 <p class="symbol">\(N\) : 코일 열수 [열]</p>
-<p class="symbol">\(A_{\mathrm{row}}\) : 1열당 기준 전열면적 [m²]</p><p>건코일의 개략식이며, 단위시간당 열량 kW를 W로 환산하기 위해 1,000을 곱함. 실제 습코일은 엔탈피차 해석 및 제작사 선정자료로 열수·회로를 결정함.</p>
+<p class="symbol">\(A_{\mathrm{row}}\) : 1열당 기준 전열면적 [m²]</p><p>건코일의 개략식이며, 열교환량의 단위를 kW에서 W로 바꾸기 위해 1,000을 곱함. 실제 습코일은 엔탈피차 해석 및 제작사 선정자료로 열수·회로를 결정함.</p>
 <h3>5. 설치</h3>
 <p>향류에 가까운 배치, 에어벤트·드레인·스트레이너·밸브, 코일 인출 및 세정 공간, 동파방지 제어를 확보한다.</p>
 <h3>6. 기술사 차별점 포인트</h3>
