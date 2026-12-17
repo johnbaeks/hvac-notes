@@ -45,7 +45,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">Q : 계에 공급한 열량 [kJ]</p>
 <p class="symbol">W : 계가 외부에 한 일 [kJ]</p>
 <p class="symbol">ΔU : 내부에너지 변화량 [kJ]</p>
-<p>정상류 개방계에서 단위질량 기준 에너지 보존:</p>
+<p>개방계는 유체가 경계를 드나드는 장치이고, 정상류는 각 위치의 압력·온도·유량 등이 시간에 따라 변하지 않는 흐름이다. 아래 식은 이 조건에서 유체 1 kg이 장치를 지나며 주고받는 에너지의 수지를 계산한다.</p>
 <p class="equation-label"><strong>정상류 에너지 방정식(단위 질량 기준)</strong></p>
 <div class="equation formula-memory" data-source-page="6"><span class="math-text">\[q-w_s=(h_2-h_1)+\frac{V_2^2-V_1^2}{2000}+\frac{g(z_2-z_1)}{1000}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="193.33,624.00,400.67,646.67" data-p="6" role="img" style="--crop-w:207.33;--crop-h:22.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">\(q\) : 단위 질량당 공급열량 [kJ/kg]</p>
@@ -151,7 +151,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">\(v\) : 비체적 [m³/kg]</p>
 <p class="symbol">\(R\) : 기체상수 [kJ/(kg·K)]</p>
 <p class="symbol">\(T\) : 절대온도 [K]</p>
-<p>Z는 압축성계수로, Z=1이면 이상기체 상태식과 같음. 고압·포화 냉매의 실제 물성을 계산할 때는 물성표나 선도를 사용함.</p>
+<p>압축성계수 Z는 같은 온도·압력에서 실제기체의 비체적을 이상기체의 비체적으로 나눈 값이다. Z=1이면 이상기체 상태식과 같다. 고압·포화 냉매의 실제 물성을 계산할 때는 물성표나 선도를 사용함.</p>
 <h3>6. 기술사 차별점 포인트</h3>
 <p>고압 또는 포화상태에 가까운 냉매는 이상기체와 엔탈피 등의 물성 차이가 커질 수 있으므로, 압축기 동력 및 토출온도 계산 시 실제 냉매 물성표나 P-h 선도를 사용하여 산정 오차를 줄임.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
@@ -187,7 +187,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">\(c_p\) : 정압비열 [J/(kg·K)]</p>
 <p class="symbol">g : 중력가속도 [m/s²]</p>
 <h3>3. 적용</h3>
-<p class="bullet">• 레이놀즈 수(Re)는 관성과 점성 중 어느 쪽이 흐름을 더 지배하는지 비교한다. 원형관에서는 약 2,100~2,300 이하를 층류로 보며, 천이 범위를 지나면 난류가 된다. 경계는 기준과 교란에 따라 달라지고, 비원형 덕트에서는 대표 길이로 수력직경을 쓴다.</p>
+<p class="bullet">• 레이놀즈 수(Re)는 관성과 점성 중 어느 쪽이 흐름을 더 지배하는지 비교한다. 원형관에서는 약 2,100~2,300 이하를 층류로 보며, 천이 범위를 지나면 난류가 된다. 경계는 기준과 교란에 따라 달라지고, 비원형 덕트에서는 유로 단면적의 4배를 유체와 맞닿는 둘레로 나눈 수력직경을 대표 길이로 쓴다.</p>
 <p class="bullet">• Nu: 대류열전달계수 산정. 강제대류 Nu=f(Re, Pr), 자연대류 Nu=f(Gr, Pr) 또는 f(Ra).</p></section><section class="source-section" data-page="14"><p class="equation-label"><strong>레일리 수와 대류열전달계수 계산식 (누셀트 수 적용)</strong></p>
 <div class="equation formula-memory" data-source-page="14"><span class="math-text">\[Ra=Gr\cdot Pr,\qquad h=\frac{Nu\,k_f}{L}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="231.67,42.33,362.33,62.67" data-p="14" role="img" style="--crop-w:130.67;--crop-h:20.33">원본 수식 불러오는 중</span></div>
 <p class="symbol">\(Ra\) : 레일리 수 [무차원]</p>
@@ -238,7 +238,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">H<sub>p</sub> : 펌프수두 [m]</p>
 <p class="symbol">H<sub>t</sub> : 터빈수두 [m]</p>
 <p class="symbol">h<sub>L</sub> : 손실수두 [m]</p>
-<p>속도분포 보정계수는 필요시 적용함. 연속방정식 AV=일정(비압축성): 축소관에서는 유속이 증가하고 동일 높이·무손실이면 정압이 감소함. 덕트에서 위치항을 무시하면 전압=정압+동압이며 실제 전압은 저항으로 감소함.</p></section><section class="source-section" data-page="16"><h3>4. 토리첼리 정리</h3>
+<p>속도분포 보정계수는 필요할 때 적용한다. 밀도 변화가 거의 없는 흐름(비압축성)에서는 어느 단면에서나 체적유량 AV가 같다. 따라서 좁은 관에서 유속이 빨라지고, 높이 차와 손실이 없다면 정압이 낮아진다. 덕트에서 위치항을 무시하면 전압=정압+동압이며 실제 전압은 저항으로 감소함.</p></section><section class="source-section" data-page="16"><h3>4. 토리첼리 정리</h3>
 <p>수면과 유출구 사이의 위치에너지가 운동에너지로 전환되어 유체가 유출되는 속도를 구하는 정리임.</p>
 <p class="equation-label"><strong>토리첼리 유출속도와 실제 유량</strong></p>
 <div class="equation formula-memory" data-source-page="16"><span class="math-text">\[V=\sqrt{2gh},\qquad Q=C_dA\sqrt{2gh}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="211.67,88.33,384.00,106.67" data-p="16" role="img" style="--crop-w:172.33;--crop-h:18.33">원본 수식 불러오는 중</span></div>
@@ -374,7 +374,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <article data-frequency="최상" id="q09" data-importance="A"><h2>Q09. 절대습도와 상대습도를 정의하고, 상호연관성에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="23"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 관련·중복 표기: 제1편 CH04 Q04 습공기선도·Q17 습공기 엔탈피(부분 중복)</p>
 <h3>1. 개요</h3>
-<p>습공기의 수분량은 절대습도와 상대습도로 표현함. 이 문제에서 절대습도는 건공기 1 kg에 포함된 수증기의 질량(습도비), 상대습도는 현재 공기에 들어 있는 수증기의 분압을 같은 온도에서의 포화수증기압으로 나눈 값이다.</p>
+<p>습공기의 수분량은 절대습도와 상대습도로 표현함. 이 문제에서 절대습도는 건공기 1 kg에 섞인 수증기의 질량(습도비)이다. 상대습도는 전체 압력 중 수증기가 차지하는 압력(수증기 분압)을 같은 온도에서 수증기가 포화될 때의 압력(포화수증기압)으로 나눈 비율이다.</p>
 <h3>2. 정의</h3>
 <p class="equation-label"><strong>습도비 계산식 (수증기 분압 기준)</strong></p>
 <div class="equation formula-memory" data-source-page="23"><span class="math-text">\[x=0.622\frac{p_v}{P-p_v}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="246.67,264.33,348.33,289.00" data-p="23" role="img" style="--crop-w:101.67;--crop-h:24.67">원본 수식 불러오는 중</span></div>
@@ -429,7 +429,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <div class="equation formula-memory" data-source-page="25"><span class="math-text">\[\mu_{JT}=\left(\frac{\partial T}{\partial p}\right)_h\approx\frac{\Delta T}{\Delta p}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="273.67,570.67,320.33,589.67" data-p="25" role="img" style="--crop-w:46.67;--crop-h:19.00">원본 수식 불러오는 중</span></div>
 <p class="symbol">μ<sub>JT</sub> : 줄-톰슨계수 [K/kPa 또는 K/Pa]</p><p class="symbol">ΔT : 온도 변화량 [K]</p><p class="symbol">Δp : 압력 변화량 [kPa 또는 Pa]</p><p>정확한 정의는 일정 엔탈피에서의 온도-압력 변화율이며, ΔT/Δp는 작은 압력변화에서의 근사임. 압력 단위를 계수와 통일함.</p><p class="note">줄-톰슨계수의 정의: (∂T/∂p)<sub>h</sub> (엔탈피 일정) ≈ ΔT/Δp.</p>
 <div class="table-wrap"><table><tr><th class="marked" scope="col">줄-톰슨계수</th><th scope="col">압력을 낮출 때</th></tr><tr><td><mark>양수</mark> <mark>(μJT</mark> <mark>&gt;</mark> <mark>0)</mark></td><td>온도가 내려감(냉각)</td></tr><tr><td><mark>0</mark> <mark>(μJT</mark> <mark>=</mark> <mark>0)</mark></td><td>온도 변화 없음(냉각과 가열의 경계)</td></tr><tr><td><mark>음수</mark> <mark>(μJT</mark> <mark>&lt;</mark> <mark>0)</mark></td><td>온도가 올라감(가열)</td></tr></table></div>
-<figure class="study-figure"><span aria-label="교축밸브" class="source-crop figure" data-box="42.00,738.00,553.00,788.00" data-p="25" role="img" style="--crop-w:511.00;--crop-h:50.00">원본 도식 불러오는 중</span><figcaption>교축밸브 — 교축밸브 전후 상태: p₁,h₁ → p₂,h₂. 단열 교축에서 h₁=h₂, p₂&lt;p₁.</figcaption></figure></section><section class="source-section" data-page="26"><p>교축밸브: h1=h2, p2&lt;p1</p>
+<figure class="study-figure"><span aria-label="교축밸브" class="source-crop figure" data-box="42.00,738.00,553.00,788.00" data-p="25" role="img" style="--crop-w:511.00;--crop-h:50.00">원본 도식 불러오는 중</span><figcaption>교축밸브 — 교축밸브 전후 상태: p₁,h₁ → p₂,h₂. 단열 교축에서 h₁=h₂, p₂&lt;p₁.</figcaption></figure></section><section class="source-section" data-page="26"><p>교축밸브의 교축은 유체를 좁은 통로로 지나게 해서 압력을 낮추는 과정이다. 외부와의 열교환, 축일, 운동·위치에너지 변화를 무시하면 밸브 전후 엔탈피는 일정하다(h1=h2, p2&lt;p1).</p>
 <p class="bullet">• 이상기체는 엔탈피가 온도만의 함수이므로 교축할 때 온도가 변하지 않음. 실제기체는 온도와 압력에 따라 계수의 부호가 달라짐.</p>
 <p class="bullet">• 수소와 헬륨은 상온에서 일반적인 교축 조건에서 줄-톰슨계수가 음수이므로 압력을 낮추면 오히려 온도가 상승함. 따라서 교축 전에 미리 냉각(예냉)하여 계수가 양수가 되는 조건을 확보해야 함.</p>
 <h3>4. 비교</h3>
