@@ -144,7 +144,7 @@
 <p class="symbol">\(L\) : 단열층 두께 [m]</p>
 <p class="symbol">\(k\) : 단열재 열전도율 [W/(m·K)]</p>
 <p class="symbol">\(U\) : 부재 전체의 열관류율 [W/(m²·K)]</p>
-<p class="symbol">\(\sum R\) : 실내외 표면과 각 층의 면적 기준 열저항 합계 [m²·K/W]</p></section><section class="source-section" data-page="52"><h3>5. 기술사 차별점 포인트</h3>
+<p class="symbol">\(\sum R\) : 면적 기준 총 열저항 [m²·K/W]</p></section><section class="source-section" data-page="52"><h3>5. 기술사 차별점 포인트</h3>
 <p>초기 열전도율만 보지 않고, 사용 중 단열 성능 변화·수증기 통과·화재 성능·관통부 열교를 함께 확인한다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (공조 관련 6개 회차 확인; 확인 범위 기준)</p>
@@ -166,14 +166,15 @@
 <p class="bullet">• 표면결로: 표면온도 Ts가 실내공기 노점 Tdp 이하에 도달(미만 시 응축).</p>
 <p class="bullet">• 내부결로: 벽체 각 층 수증기분압 pv가 해당 온도의 포화수증기압 <mark>pws</mark>보다 높을 때 발생.</p>
 <p class="bullet">• 정상 1차원 온도·수증기압 분포로 판정, 실제는 <mark>열교·</mark>침기·흡방습·비정상조건 고려.</p>
-<p class="equation-label"><strong>표면결로 판정용 열유속·실내측 표면온도 계산식</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> ① 벽체 각 층과 실내외 표면의 열저항 합산 → ② 열유속 → ③ 실내측 표면온도 → ④ 실내공기의 노점과 비교.</p><p class="equation-label"><strong>선행 계산: 벽체의 면적 기준 전체 열저항</strong></p><div class="equation"><span class="math-text">\[R_{\mathrm{tot}}=R_{si}+\sum_j \frac{L_j}{k_j}+R_{so}\]</span></div><p class="symbol">\(L_j\) : 벽체 \(j\)층의 두께 [m]</p><p class="symbol">\(k_j\) : 벽체 \(j\)층의 열전도율 [W/(m·K)]</p><p class="symbol">\(R_{so}\) : 실외측 표면 열저항 [m²·K/W]</p><p class="symbol">\(R_{\mathrm{tot}}\) : 면적 기준 총 열저항 [m²·K/W]</p>
+<p class="symbol">\(R_{si}\) : 실내측 표면의 단위면적당 열저항 [m²·K/W]</p><p>노점은 실내 건구온도·상대습도로 습공기선도에서 읽거나, 수증기 분압과 포화수증기압이 같아지는 온도를 찾음. 내부결로 판정은 실내 노점 하나를 벽체 전 구간에 적용하지 않음.</p><p class="equation-label"><strong>표면결로 판정용 열유속·실내측 표면온도 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p53-28"><span class="math-text">\[q^{\prime\prime}=\frac{T_i-T_o}{R_{\mathrm{tot}}},\qquad T_s=T_i-q^{\prime\prime}R_{si}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p53-28" height="38" loading="lazy" style="--crop-width:229.7px" width="575"/><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(q^{\prime\prime}\) : 벽체의 단위면적당 열전달률(실내 → 실외 방향이 양수) [W/m²]</p>
+<p class="symbol">\(q^{\prime\prime}\) : 벽체 열유속(실내→실외 +) [W/m²]</p>
 <p class="symbol">\(T_i\) : 실내 공기온도 [℃]</p>
 <p class="symbol">\(T_o\) : 실외 공기온도 [℃]</p>
 <p class="symbol">\(T_s\) : 벽체의 실내측 표면온도 [℃]</p>
-<p class="symbol">\(R_{\mathrm{tot}}\) : 벽체 각 층과 실내·실외측 표면 열저항을 합한 단위면적당 총 열저항 [m²·K/W]</p>
-<p class="symbol">\(R_{si}\) : 실내측 표면의 단위면적당 열저항 [m²·K/W]</p>
+
+
 <p class="symbol">\(T_{\mathrm{dp}}\) : 실내 공기의 노점온도 [℃]</p>
 <p><strong>판정:</strong> 계산한 \(T_s\)를 \(T_{\mathrm{dp}}\)와 비교. \(T_s=T_{\mathrm{dp}}\)이면 표면 포화, \(T_s&lt;T_{\mathrm{dp}}\)이면 표면결로 발생.</p>
 <h3>3. 원인 및 방지대책</h3>
@@ -291,11 +292,11 @@
 <p class="bullet">• 입력 6요소: 기온·평균복사온도·습도·기류·착의량·활동량.</p>
 <div class="table-wrap"><table><tr><th scope="col">PMV</th><th scope="col">-3</th><th scope="col">-2</th><th scope="col">-1</th><th scope="col">0</th><th scope="col">+1</th><th scope="col">+2</th><th scope="col">+3</th></tr><tr><td>온열감</td><td>춥다</td><td>서늘</td><td>약간 서늘</td><td>중립</td><td>약간 따뜻</td><td>따뜻</td><td>덥다</td></tr></table></div>
 
-<p class="equation-label"><strong>PMV(예상 평균 온열감) 산정식</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 환경 4요소와 활동량·착의량으로 인체 열부하 L을 구함 → PMV → 그 PMV를 PPD 식에 대입. L이 주어지지 않았다면 단순히 M과 W만 빼서 L로 사용하지 않음.</p><p class="equation-label"><strong>PMV(예상 평균 온열감) 산정식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p59-50" style="border-bottom:2px solid #ed2439"><span class="math-text">\[\mathrm{PMV}=(0.303e^{-0.036M}+0.028)L\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p59-50" height="40" loading="lazy" style="--crop-width:216.7px" width="543"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{PMV}\) : 예상 평균 온열감 지수 [무차원]</p>
 <p class="symbol">\(M\) : 단위 체표면적당 대사율 [W/m²]</p>
-<p class="symbol">\(L\) : 인체 열부하(대사·외부일과 열손실의 불균형) [W/m²]</p>
+<p class="symbol">\(L\) : 인체 열부하 [W/m²]</p>
 
 <h3>3. PPD</h3>
 <p class="equation-label"><strong>PPD(예상 불만족률) 산정식 (PMV 기준)</strong></p>
@@ -324,7 +325,7 @@
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 정의·쾌적범위 / 25점: 산정식·6요소·상관그래프.</p>
 <h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림·수치</td><td class="marked">PMV -3~+3, PPD U자곡선, 0→5%, ±0.5→약 10%</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">PMV=(0.303e<sup>0.036M</sup>+0.028)L, PPD식</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">환경4+개인2 및 계측→계산→검증</td><td>필수 암기</td></tr><tr><td>이해</td><td>국부 불쾌감과 개인차</td><td>이해</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림·수치</td><td class="marked">PMV -3~+3, PPD U자곡선, 0→5%, ±0.5→약 10%</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">PMV=(0.303e<sup>−0.036M</sup>+0.028)L, PPD식</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">환경4+개인2 및 계측→계산→검증</td><td>필수 암기</td></tr><tr><td>이해</td><td>국부 불쾌감과 개인차</td><td>이해</td></tr></table></div>
 
 <p>핵심 답안 흐름: 개요 → PMV 척도·식 → PPD 식·그래프 → 적용</p></section></article><article data-frequency="하" data-source-pages="61–62" id="q09" data-importance="B"><h2>Q09. 아트리움의 열적 특성, 공조방식 및 설계 시 고려사항을 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="61"><p class="frequency">기출 빈도: 하</p>
 <p>※ 부분 중복: 제1편 CH02 Q06 <mark>연돌</mark>효과, CH05 Q09 바닥<mark>취출·</mark>Q33 저속치환공조.</p>
@@ -360,12 +361,12 @@
 <h3>1. 개요</h3>
 <p>환기는 실내 오염공기를 외기로 교환하는 방법이며 자연환기(<mark>풍압·</mark>온도차)와 기계환기(송풍기)로 구분함.</p>
 <h3>2. 자연환기</h3>
-<p class="equation-label"><strong>개구부 자연환기량 계산식 (차압 기준)</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 작용 원인으로 풍압·중력 차압을 먼저 구한 뒤 개구부 유량식의 ΔP에 넣음. 같은 두 지점이면 차압의 기준 방향을 통일해 합산한 뒤 유량과 방향을 판단. 두 원인으로 따로 계산한 풍량을 그대로 더하지 않음.</p><p class="equation-label"><strong>개구부 자연환기량 계산식 (차압 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p63-64"><span class="math-text">\[Q=C_dA_{\mathrm{eff}}\sqrt{\frac{2\Delta P}{\rho}}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p63-64" height="49" loading="lazy" style="--crop-width:122.0px" width="306"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 개구부 체적유량 [m³/s]</p>
 <p class="symbol">\(C_d\) : 유량계수 [무차원]</p>
 <p class="symbol">\(A_{\mathrm{eff}}\) : 개구부 유효면적 [m²]</p>
-<p class="symbol">\(\Delta P\) : 개구부를 통한 유동을 일으키는 차압의 크기 [Pa]</p>
+<p class="symbol">\(\Delta P\) : 개구부 차압의 크기 [Pa]</p>
 <p class="symbol">\(\rho\) : 공기 밀도 [kg/m³]</p>
 <p class="equation-label"><strong>풍압차 계산식 (두 개구부 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p63-65" style="border-bottom:2px solid #ed2439"><span class="math-text">\[\Delta P_w=\frac12\rho V^2(C_{p1}-C_{p2})\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p63-65" height="51" loading="lazy" style="--crop-width:150.7px" width="377"/><figcaption>수식</figcaption></figure></div>
@@ -373,11 +374,11 @@
 <p class="symbol">\(C_{p1},C_{p2}\) : 두 지점의 풍압계수 [무차원]</p>
 <p class="symbol">\(\Delta P_w\) : 두 지점의 풍압차 [Pa]</p>
 <p class="equation-label"><strong>중력환기 차압 계산식 (실내외 온도차 기준)</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p63-66"><span class="math-text">\[\Delta P_s\simeq\rho gH\frac{T_i-T_o}{T_i}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p63-66" height="58" loading="lazy" style="--crop-width:101.0px" width="254"/><figcaption>수식</figcaption></figure></div>
+<div class="equation original-math formula-memory" data-source-crop="p63-66"><span class="math-text">\[\Delta P_s\simeq\rho_o gH\frac{T_i-T_o}{T_i}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p63-66" height="58" loading="lazy" style="--crop-width:101.0px" width="254"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\Delta P_s\) : 온도차에 의한 중력환기 차압 [Pa]</p>
 <p class="symbol">\(g\) : 중력가속도 [m/s²]</p>
 <p class="symbol">\(H\) : 평가점 사이의 유효 높이차 [m]</p>
-<p class="symbol">\(T_i,T_o\) : 실내·실외 공기의 절대온도 [K]</p>
+<p class="symbol">\(T_i,T_o\) : 실내·실외 공기의 절대온도 [K]</p><p class="symbol">\(\rho_o\) : 외기 밀도(절대온도 근사식의 기준) [kg/m³]</p><p>밀도차 원식은 \(\Delta P_s=gH(\rho_o-\rho_i)\). 실내외 압력이 거의 같고 공기를 이상기체로 보면 \(\rho_i\simeq\rho_o T_o/T_i\)가 되어 위 식을 얻음.</p>
 <p class="bullet">• 실제 유동 방향은 개구부 양쪽의 압력이 높은 쪽에서 낮은 쪽으로 정한다.</p>
 <p class="bullet">• 풍력환기: 풍압차 이용. 중력환기: 실내외 온도차와 높이차 이용.</p>
 <p class="bullet">• 장점: 반송동력 절약 / 단점: 외기·풍향 변동, 정밀 풍량·여과·차압제어 곤란.</p>
@@ -412,30 +413,19 @@
 <p class="equation-label"><strong>농도비(오염물질 제거효율) 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p65-74"><span class="math-text">\[\varepsilon_c=\frac{C_e-C_s}{C_z-C_s}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p65-74" height="37" loading="lazy" style="--crop-width:152.7px" width="383"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\varepsilon_c\) : 농도비(오염물질 제거효율) [무차원]</p>
-<p class="symbol">\(C_e\) : 배기 농도 [동일 농도 단위: ppm 또는 mg/m³]</p>
-<p class="symbol">\(C_s\) : 공급공기 농도 [동일 농도 단위: ppm 또는 mg/m³]</p>
-<p class="symbol">\(C_z\) : 거주역 농도 [동일 농도 단위: ppm 또는 mg/m³]</p>
+<p class="symbol">\(C_e\) : 배기 농도 [ppm 또는 mg/m³]</p>
+<p class="symbol">\(C_s\) : 공급공기 농도 [ppm 또는 mg/m³]</p>
+<p class="symbol">\(C_z\) : 거주역 농도 [ppm 또는 mg/m³]</p>
 
 <p class="bullet">• 농도감쇠법: 추적가스 투입을 멈춘 뒤 농도가 줄어드는 속도로 환기횟수를 구하는 방법.</p>
-<p class="equation-label"><strong>농도감쇠법: 환기횟수 계산식</strong></p>
+<p class="equation-label"><strong>농도감쇠법: 배경농도를 뺀 농도의 시간 변화</strong></p><div class="equation"><span class="math-text">\[C_t-C_s=(C_0-C_s)e^{-nt}\]</span></div><p class="symbol">\(C_0,C_t\) : 초기·경과 후 농도 [\(C_s\)와 같은 단위]</p><p class="symbol">\(n\) : 환기횟수 [h⁻¹]</p><p class="symbol">\(t\) : 감쇠 경과시간 [h]</p><p>추적가스 주입·실내 발생이 없고 공급농도와 환기량이 일정한 단일 완전혼합 공간을 가정. 두 농도에서 같은 배경농도를 뺀 뒤 자연로그를 취해 환기횟수를 구함.</p><p class="equation-label"><strong>농도감쇠법: 환기횟수 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p65-75"><span class="math-text">\[n=\frac{\ln[(C_0-C_s)/(C_t-C_s)]}{t}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p65-75" height="56" loading="lazy" style="--crop-width:129.0px" width="323"/><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(C_0\) : 감쇠시험 시작 시 농도 [동일 농도 단위: ppm 또는 mg/m³]</p>
-<p class="symbol">\(C_t\) : 시간 t 경과 후 농도 [동일 농도 단위: ppm 또는 mg/m³]</p>
-<p class="symbol">\(n\) : 환기횟수 [h⁻¹]</p>
-<p class="symbol">\(t\) : 감쇠 경과시간 [h]</p>
 
-<p class="bullet">• 공기연령법: 공기<mark>연령</mark>(Age of Air)은 외기가 실내 평가점까지 도달하는 데 걸리는 평균시간. 명목 환기시간과 비교해 국소 공기교환 유효도(ACE)를 구함.</p>
-<p class="equation-label"><strong>공기연령법: 명목 환기시간·국소 공기교환 유효도(ACE) 계산식</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p65-76"><span class="math-text">\[\tau_N=\frac VQ,\qquad \mathrm{ACE}=\frac{\tau_N}{\tau_p}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p65-76" height="40" loading="lazy" style="--crop-width:173.7px" width="435"/><figcaption>수식</figcaption></figure></div>
-<p class="symbol">\(V\) : 실 체적 [m³]</p>
-<p class="symbol">\(Q\) : 외기 체적유량 [m³/h]</p>
-<p class="symbol">\(\tau_N\) : 명목 환기시간 [h]</p>
-<p class="symbol">\(\tau_p\) : 평가점의 국소 평균공기연령 [h]</p>
-<p class="symbol">\(ACE\) : 국소 공기교환 유효도 [무차원]</p>
 
-<p>농도는 모두 같은 단위로 사용함. 감쇠식은 실내 오염물질 발생이 중지되고 공급농도가 일정한 완전혼합 조건에서 적용함.</p>
 
-<h3>3. 공기연령과 잔여체류시간</h3>
+
+
+<p>이 식에서 얻은 환기횟수 n은 아래 명목 환기시간의 입력으로 사용할 수 있음. 국소 공기연령은 한 지점의 두 시점 농도를 같은 식에 넣어 구하는 값이 아님.</p><p class="bullet">• 공기연령법: 공기<mark>연령</mark>(Age of Air)을 이용하여 신선한 공기가 평가점까지 얼마나 잘 도달하는지 판단함.</p><p class="equation-label"><strong>공기연령법: 국소 공기교환 유효도(ACE) 계산식</strong></p><div class="equation formula-memory"><span class="math-text">\[\mathrm{ACE}_p=\frac{\tau_N}{\tau_p}\]</span></div><p class="symbol">\(\mathrm{ACE}_p\) : 국소 공기교환 유효도 [무차원]</p><p class="symbol">\(\tau_N\) : 명목 환기시간 [h]</p><p class="symbol">\(\tau_p\) : 평균공기연령 [h]</p><p class="equation-where" style="margin:.35rem 0 .2rem;font-size:.94em"><strong>여기서</strong> 분자는 실 전체의 기준 시간, 분모는 거주역의 평가점에서 구한 시간.</p><p class="equation-label"><strong>① 명목 환기시간: 외기량 또는 앞의 환기횟수에서 구함</strong></p><div class="equation formula-memory"><span class="math-text">\[\tau_N=\frac{V}{Q}=\frac{1}{n}\qquad (n=Q/V)\]</span></div><p class="symbol">\(V\) : 평가 공간 체적 [m³]</p><p class="symbol">\(Q\) : 유효 외기량 [m³/h; 재순환량 제외]</p><p>외기량 Q가 주어졌으면 V/Q를 사용. 추적가스 시험으로 구한 n이 동일 공간 전체의 외기 교환을 대표할 때만 1/n 사용.</p><p class="equation-label"><strong>② 국소 평균공기연령: 평가점의 추적가스 감쇠곡선 면적</strong></p><div class="equation"><span class="math-text">\[\tau_p=\int_0^\infty \frac{C_p(t)-C_b}{C_p(0)-C_b}\,\mathrm dt\]</span></div><p class="symbol">\(C_p(t)\) : 추적가스 농도 [ppm 또는 mg/m³]</p><p class="symbol">\(C_p(0)\) : 초기 추적가스 농도 [\(C_p(t)\)와 같은 단위]</p><p class="symbol">\(C_b\) : 추적가스 배경농도 [같은 농도 단위]</p><p>감쇠법 예: 시험 시작 전 추적가스를 평가 공간에 균일하게 혼합하고, 주입 중지 후 평가점 농도를 시간별로 측정하여 정규화한 감쇠곡선의 면적을 구함. 곡선이 단일 지수라고 가정할 수 없는 국소 측정점에는 두 시점 기울기의 역수로 대신하지 않음.</p><p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 예: 실 체적 300 m³, 외기량 150 m³/h → 명목 환기시간 2 h. 평가점 감쇠곡선에서 평균공기연령 3 h → ACE = 2/3 ≈ 0.67. 이 점은 완전혼합 기준보다 신선한 공기가 늦게 도달함.</p><p>※ <a href="https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx">ASHRAE Handbook: 추적가스 시험·공기연령</a> · <a href="https://eta-publications.lbl.gov/sites/default/files/multizone_age_of_air.pdf#page=7">LBNL: 공기연령 계산</a>.</p><h3>3. 공기연령과 잔여체류시간</h3>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p65-73" width="1441" height="291" loading="lazy" alt="급기 배기 / 국소 평균 공기연령 잔여 체류시간" style="--crop-width:480px"></figure>
 
@@ -499,7 +489,7 @@
 <p class="symbol">\(q\) : 창호의 총 열취득률 [W]</p>
 <p class="symbol">\(U\) : 창호 열관류율 [W/(m²·K)]</p>
 <p class="symbol">\(A\) : 기준 창호 면적 [m²]</p>
-<p class="symbol">\(\Delta T\) : 관류 열취득 계산에 쓰는 실외–실내 온도차 [K]</p>
+<p class="symbol">\(\Delta T\) : 실외–실내 온도차 [K]</p>
 <p class="symbol">\(\mathrm{SHGC}\) : 일사열취득계수 [무차원]</p>
 <p class="symbol">\(I\) : 창호 면에 입사하는 일사강도 [W/m²]</p>
 <p class="bullet">• 실제 창호 부하 계산에는 시간에 따른 입사 일사량과 차양 효과를 반영한다.</p>
@@ -530,7 +520,7 @@
 <p class="bullet">• 원인: 창<mark>·냉벽</mark>에서 냉각된 <mark>하강기류</mark>, <mark>침기</mark>, 낮은 취출온도·과도 <mark>풍속,</mark> 흡입구 배치 불량.</p>
 <p class="bullet">• 대책: Low-E·복층·열교차단, 전실·<mark>기밀,</mark> 창하부 Convector/FCU, 바닥복사<mark>난방,</mark> 적정 취출온도·풍속·취출구 선정.</p>
 <h3>3. 유효 드래프트 온도(EDT)</h3>
-<p class="equation-label"><strong>유효 드래프트 온도(EDT) 산정식</strong></p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 거주역 측정점마다 온도·풍속으로 EDT 계산 → EDT와 풍속 기준을 모두 만족한 점의 수를 셈 → 전체 측정점 수로 나누어 ADPI 계산.</p><p class="equation-label"><strong>유효 드래프트 온도(EDT) 산정식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p71-94"><span class="math-text">\[\mathrm{EDT}=(t_x-t_m)-8(V_x-0.15)\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p71-94" height="36" loading="lazy" style="--crop-width:201.3px" width="504"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{EDT}\) : 유효 드래프트 온도(온도차) [K]</p>
 <p class="symbol">\(t_x\) : 평가점 국소 공기온도 [℃]</p>
@@ -547,7 +537,7 @@
 <p class="equation-label"><strong>ADPI(공기확산 성능계수) 산정식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p71-95"><span class="math-text">\[\mathrm{ADPI}=100\frac{N_{ok}}{N_{total}}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p71-95" height="36" loading="lazy" style="--crop-width:140.7px" width="352"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{ADPI}\) : 공기확산 성능계수 [%]</p>
-<p class="symbol">\(N_{ok}\) : EDT와 풍속 기준을 모두 만족한 측정점 수 [개]</p>
+<p class="symbol">\(N_{ok}\) : EDT·풍속 기준 충족 점 수 [개]</p>
 <p class="symbol">\(N_{total}\) : 거주역 전체 측정점 수 [개]</p>
 
 <p>취출구 종류·배치·도달거리·실길이·부하 및 풍량의 영향을 받음. 교재 일반 취출구 최대 85~95%는 설계 예시.</p>
@@ -590,7 +580,7 @@
 <p class="equation-label"><strong>상당외기온도 계산식 (장파복사 보정 포함)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p73-105"><span class="math-text">\[t_e=t_o+\frac{\alpha I-\varepsilon\Delta R}{h_o}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p73-105" height="57" loading="lazy" style="--crop-width:99.3px" width="249"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\varepsilon\) : 외표면 장파 방사율 [무차원]</p>
-<p class="symbol">\(\Delta R\) : 장파 복사 보정항(양수면 외표면 방열 방향) [W/m²]</p>
+<p class="symbol">\(\Delta R\) : 장파복사 보정항(방열 +) [W/m²]</p>
 
 <h3>3. 적용</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 일사에 데워진 외표면의 영향을 외기온도에 더해 관류부하 계산에 반영한다고 풀어 쓴다. 실제 기상 외기온도와 같지 않다는 점도 쓴다.</p>
