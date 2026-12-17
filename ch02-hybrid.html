@@ -208,17 +208,21 @@
 <p class="bullet">• 중성대(Neutral Plane): 실내외 정압차가 0인 높이. <span class="recall-gap" style="text-decoration:underline;text-decoration-color:#ed2439;text-decoration-thickness:2px;text-underline-offset:.18em"><mark>개구</mark>부 위치·면적</span> 및 기계환기로 이동.</p>
 <p class="equation-label"><strong>실내외 정압차 계산식 (공기 밀도차 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p55-36"><span class="math-text">\[\Delta P=g(\rho_o-\rho_i)(z-z_n)\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p55-36" height="37" loading="lazy" style="--crop-width:148.7px" width="373"/><figcaption>수식</figcaption></figure></div>
-<p class="equation-label"><strong>실내외 정압차 근사식 (실내외 절대온도 기준)</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p55-37"><span class="math-text">\[\Delta P\simeq3460(z-z_n)\left(\frac{1}{T_o}-\frac{1}{T_i}\right)\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p55-37" height="36" loading="lazy" style="--crop-width:202.3px" width="506"/><figcaption>수식</figcaption></figure></div>
-<p>계수 \(3460 \simeq gP/R\) (표준대기압 \(P=101\,325\,\mathrm{Pa}\), 건조공기의 기체상수 \(R=287\,\mathrm{J/(kg\cdot K)}\) 기준).</p>
 <p class="symbol">\(\Delta P\) : 실내외 정압차(실내−실외) [Pa]</p>
 <p class="symbol">\(g\) : 중력가속도 [m/s²]</p>
 <p class="symbol">\(\rho_o\) : 외기 밀도 [kg/m³]</p>
 <p class="symbol">\(\rho_i\) : 실내공기 밀도 [kg/m³]</p>
 <p class="symbol">\(z\) : 평가점 높이 [m]</p>
 <p class="symbol">\(z_n\) : 중성대 높이 [m]</p>
+
+<p class="equation-label"><strong>실내외 정압차 근사식 (실내외 절대온도 기준)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p55-37"><span class="math-text">\[\Delta P\simeq3460(z-z_n)\left(\frac{1}{T_o}-\frac{1}{T_i}\right)\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p55-37" height="36" loading="lazy" style="--crop-width:202.3px" width="506"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(T_o\) : 외기 절대온도 [K]</p>
-<p class="symbol">\(T_i\) : 실내 절대온도 [K]</p><p>표준대기압에서 이상기체로 근사한 식이며, 풍압과 기계환기 압력의 영향은 별도 고려함.</p>
+<p class="symbol">\(T_i\) : 실내 절대온도 [K]</p>
+
+<p>계수 \(3460 \simeq gP/R\) (표준대기압 \(P=101\,325\,\mathrm{Pa}\), 건조공기의 기체상수 \(R=287\,\mathrm{J/(kg\cdot K)}\) 기준).</p>
+
+<p>표준대기압에서 이상기체로 근사한 식이며, 풍압과 기계환기 압력의 영향은 별도 고려함.</p>
 <h3>3. <mark>문제</mark>점</h3>
 <p><strong>겨울철 중성대 상·하부 영향</strong> (실내가 외기보다 따뜻한 경우)</p>
 <div class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">중성대 하부</th><th scope="col">중성대 상부</th></tr></thead><tbody><tr><th scope="row"><span class="recall-gap" style="text-decoration:underline;text-decoration-color:#ed2439;text-decoration-thickness:2px;text-underline-offset:.18em">실내 압력</span></th><td><span class="recall-gap" style="text-decoration:underline;text-decoration-color:#ed2439;text-decoration-thickness:2px;text-underline-offset:.18em">음압 (실내 &lt; 실외)</span></td><td><span class="recall-gap" style="text-decoration:underline;text-decoration-color:#ed2439;text-decoration-thickness:2px;text-underline-offset:.18em">양압 (실내 &gt; 실외)</span></td></tr><tr><th scope="row">공기 이동</th><td>외기 → 실내 (침기)</td><td>실내 → 외기 (유출)</td></tr><tr><th scope="row">문 개폐</th><td>바깥으로 여는 문이 열리기 어려움</td><td>안쪽으로 여는 문이 열리기 어려움</td></tr><tr><th scope="row">문제점</th><td>찬 외기 유입 → 외풍·저층 난방부하 증가</td><td>따뜻한 실내공기 유출 → 열손실·외피 결로 우려</td></tr><tr><th scope="row">공통 문제점</th><td colspan="2">층별 온도 편차, 차압에 따른 엘리베이터 문 작동 장애·틈새 소음, 샤프트를 통한 냄새·오염물질·화재 연기 확산</td></tr></tbody></table></div>
@@ -256,13 +260,15 @@
 <h3>4. 인체 열수지</h3>
 <p class="equation-label"><strong>인체 열수지식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p57-43"><span class="math-text">\[M-W=C+R+E+S\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p57-43" height="31" loading="lazy" style="--crop-width:149.3px" width="375"/><figcaption>수식</figcaption></figure></div>
-<p>부호 기준: \(S\)(인체 축열률)를 계산할 때, \(C, R, E\)는 인체에서 외부로 나가는 열(방열)을 양(+)으로 정의한다. \(S&gt;0\)은 인체에 열이 쌓임을 뜻한다.</p>
 <p class="symbol">\(M\) : 단위 체표면적당 대사열 발생률 [W/m²]</p>
 <p class="symbol">\(W\) : 단위 체표면적당 외부 기계일률 [W/m²]</p>
 <p class="symbol">\(C\) : 대류 열손실률 [W/m²]</p>
 <p class="symbol">\(R\) : 복사 열손실률 [W/m²]</p>
 <p class="symbol">\(E\) : 증발 열손실률 [W/m²]</p>
 <p class="symbol">\(S\) : 인체 축열률 [W/m²]</p>
+
+<p>부호 기준: \(S\)(인체 축열률)를 계산할 때, \(C, R, E\)는 인체에서 외부로 나가는 열(방열)을 양(+)으로 정의한다. \(S&gt;0\)은 인체에 열이 쌓임을 뜻한다.</p>
+
 <p>이 간략식에서는 호흡의 현열·잠열 손실을 각각 대류항과 증발항에 포함하며, 별도 항으로 둘 때는 중복 계산하지 않는다.</p><p>열평형(S≈0)만으로 쾌적한 것은 아니다. <span class="recall-gap" style="text-decoration:underline;text-decoration-color:#ed2439;text-decoration-thickness:2px;text-underline-offset:.18em">피부온도·발한량</span>도 함께 본다.</p>
 <div class="table-wrap"><table><thead><tr><th scope="col">환경</th><th scope="col">인체 반응</th><th scope="col">열평형</th><th scope="col">온열감</th></tr></thead><tbody><tr><th scope="row">더운 환경</th><td>피부혈관 확장·발한 ↑</td><td>방열이 충분하면 S≈0<br>방열이 부족하면 S&gt;0</td><td>덥다</td></tr><tr><th scope="row">쾌적한 환경</th><td>체온 조절 부담이 적음</td><td>S≈0 (열평형)</td><td>덥지도 춥지도 않다</td></tr><tr><th scope="row">추운 환경</th><td>피부혈관 수축·떨림</td><td>열손실을 보상하면 S≈0<br>보상이 부족하면 S&lt;0</td><td>춥다</td></tr></tbody></table></div>
 <p>교재 권장 온도·습도·풍속은 일반 예시이고 법정 조건과는 구분한다.</p>
@@ -405,25 +411,29 @@
 <p class="bullet">• <mark>농도비(</mark>오염물질 제거효율): <mark>배기</mark>농도와 거주역 농도의 차이를 공급농도 기준으로 비교.</p>
 <p class="equation-label"><strong>공급농도 기준 오염물질 제거효율</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p65-74"><span class="math-text">\[\varepsilon_c=\frac{C_e-C_s}{C_z-C_s}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p65-74" height="37" loading="lazy" style="--crop-width:152.7px" width="383"/><figcaption>수식</figcaption></figure></div>
-<p class="bullet">• 농도감쇠율: 추적가스 투입 중지 후 농도 감소로 환기횟수·제거 성능 평가.</p>
-<p class="equation-label"><strong>추적가스 농도감쇠법에 의한 환기횟수</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p65-75"><span class="math-text">\[n=\frac{\ln[(C_0-C_s)/(C_t-C_s)]}{t}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p65-75" height="56" loading="lazy" style="--crop-width:129.0px" width="323"/><figcaption>수식</figcaption></figure></div>
-<p class="bullet">• 공기<mark>연령(</mark>Age of Air): 외기가 실내 해당점에 도달할 때까지의 평균시간.</p>
-<p class="equation-label"><strong>명목 환기시간과 공기교환 효율</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p65-76"><span class="math-text">\[\tau_N=\frac VQ,\qquad \mathrm{ACE}=\frac{\tau_N}{\tau_p}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p65-76" height="40" loading="lazy" style="--crop-width:173.7px" width="435"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\varepsilon_c\) : 오염물질 제거효율(농도비) [무차원]</p>
 <p class="symbol">\(C_e\) : 배기 농도 [동일 농도 단위: ppm 또는 mg/m³]</p>
 <p class="symbol">\(C_s\) : 공급공기 농도 [동일 농도 단위: ppm 또는 mg/m³]</p>
 <p class="symbol">\(C_z\) : 거주역 농도 [동일 농도 단위: ppm 또는 mg/m³]</p>
+
+<p class="bullet">• 농도감쇠율: 추적가스 투입 중지 후 농도 감소로 환기횟수·제거 성능 평가.</p>
+<p class="equation-label"><strong>추적가스 농도감쇠법에 의한 환기횟수</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p65-75"><span class="math-text">\[n=\frac{\ln[(C_0-C_s)/(C_t-C_s)]}{t}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p65-75" height="56" loading="lazy" style="--crop-width:129.0px" width="323"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(C_0\) : 감쇠시험 시작 시 농도 [동일 농도 단위: ppm 또는 mg/m³]</p>
 <p class="symbol">\(C_t\) : 시간 t 경과 후 농도 [동일 농도 단위: ppm 또는 mg/m³]</p>
 <p class="symbol">\(n\) : 환기횟수 [h⁻¹]</p>
 <p class="symbol">\(t\) : 감쇠 경과시간 [h]</p>
+
+<p class="bullet">• 공기<mark>연령(</mark>Age of Air): 외기가 실내 해당점에 도달할 때까지의 평균시간.</p>
+<p class="equation-label"><strong>명목 환기시간과 공기교환 효율</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p65-76"><span class="math-text">\[\tau_N=\frac VQ,\qquad \mathrm{ACE}=\frac{\tau_N}{\tau_p}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p65-76" height="40" loading="lazy" style="--crop-width:173.7px" width="435"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(V\) : 실 체적 [m³]</p>
 <p class="symbol">\(Q\) : 외기 체적유량 [m³/h]</p>
 <p class="symbol">\(\tau_N\) : 명목 환기시간 [h]</p>
 <p class="symbol">\(\tau_p\) : 평가점의 국소 평균공기연령 [h]</p>
-<p class="symbol">\(ACE\) : 국소 공기교환 유효도 [무차원]</p><p>농도는 모두 같은 단위로 사용함. 감쇠식은 실내 오염물질 발생이 중지되고 공급농도가 일정한 완전혼합 조건에서 적용함.</p>
+<p class="symbol">\(ACE\) : 국소 공기교환 유효도 [무차원]</p>
+
+<p>농도는 모두 같은 단위로 사용함. 감쇠식은 실내 오염물질 발생이 중지되고 공급농도가 일정한 완전혼합 조건에서 적용함.</p>
 
 <h3>3. 공기연령과 잔여체류시간</h3>
 
@@ -527,7 +537,6 @@
 <p class="symbol">\(t_m\) : 실내 평균 공기온도 [℃]</p>
 <p class="symbol">\(V_x\) : 평가점 국소 공기속도 [m/s]</p>
 
-
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p71-93" width="1339" height="397" loading="lazy" alt="V (m/s) / 0 / -4 -3 -2 -1 0 1 2 3 4 Δt(℃)" style="--crop-width:445.9px"></figure>
 
 
@@ -563,24 +572,25 @@
 <h3>2. 산출식</h3>
 <p class="equation-label"><strong>단파 일사를 반영한 상당외기온도</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p73-103"><span class="math-text">\[t_e=t_o+\frac{\alpha I}{h_o}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p73-103" height="57" loading="lazy" style="--crop-width:70.0px" width="176"/><figcaption>수식</figcaption></figure></div>
-<p class="equation-label"><strong>상당외기온도차를 이용한 관류 열취득률</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p73-104"><span class="math-text">\[\Delta t_e=t_e-t_i,\qquad q=UA\Delta t_e\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p73-104" height="36" loading="lazy" style="--crop-width:164.7px" width="413"/><figcaption>수식</figcaption></figure></div>
-
-<p>장파복사를 포함한 일반식:</p>
-<p class="equation-label"><strong>장파복사 보정을 포함한 상당외기온도</strong></p>
-<div class="equation original-math formula-memory" data-source-crop="p73-105"><span class="math-text">\[t_e=t_o+\frac{\alpha I-\varepsilon\Delta R}{h_o}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p73-105" height="57" loading="lazy" style="--crop-width:99.3px" width="249"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(t_e\) : 상당외기온도 [℃]</p>
-<p class="symbol">\(t_o,t_i\) : 실외·실내 공기온도 [℃]</p>
+<p class="symbol">\(t_o\) : 실외 공기온도 [℃]</p>
 <p class="symbol">\(\alpha\) : 외표면 단파 일사 흡수율 [무차원]</p>
 <p class="symbol">\(I\) : 표면에 입사하는 단파 일사강도 [W/m²]</p>
 <p class="symbol">\(h_o\) : 실외측 표면 열전달계수 [W/(m²·K)]</p>
+
+<p class="equation-label"><strong>상당외기온도차를 이용한 관류 열취득률</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p73-104"><span class="math-text">\[\Delta t_e=t_e-t_i,\qquad q=UA\Delta t_e\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p73-104" height="36" loading="lazy" style="--crop-width:164.7px" width="413"/><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(t_i\) : 실내 공기온도 [℃]</p>
 <p class="symbol">\(\Delta t_e\) : 상당외기온도와 실내온도의 차 [K]</p>
 <p class="symbol">\(U\) : 열관류율 [W/(m²·K)]</p>
 <p class="symbol">\(A\) : 전열면적 [m²]</p>
 <p class="symbol">\(q\) : 관류 열취득률 [W]</p>
+
+<p>장파복사를 포함한 일반식:</p>
+<p class="equation-label"><strong>장파복사 보정을 포함한 상당외기온도</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p73-105"><span class="math-text">\[t_e=t_o+\frac{\alpha I-\varepsilon\Delta R}{h_o}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p73-105" height="57" loading="lazy" style="--crop-width:99.3px" width="249"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\varepsilon\) : 외표면 장파 방사율 [무차원]</p>
 <p class="symbol">\(\Delta R\) : 장파 복사 보정항(양수면 외표면 방열 방향) [W/m²]</p>
-
 
 <h3>3. 적용</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 일사에 데워진 외표면의 영향을 외기온도에 더해 관류부하 계산에 반영한다고 풀어 쓴다. 실제 기상 외기온도와 같지 않다는 점도 쓴다.</p>
@@ -612,7 +622,6 @@
 <p class="symbol">\(h_r,h_c\) : 복사·대류 열전달계수 [W/(m²·K)]</p>
 <p class="symbol">\(\mathrm{MRT}\) : 평균복사온도 [℃]</p>
 <p class="symbol">\(t_a\) : 실내 공기온도 [℃]</p>
-
 
 <p class="equation-label"><strong>건구·습구온도를 이용한 불쾌지수(DI)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p75-113"><span class="math-text">\[\mathrm{DI}=0.72(t_{db}+t_{wb})+40.6\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p75-113" height="36" loading="lazy" style="--crop-width:176.7px" width="443"/><figcaption>수식</figcaption></figure></div>
