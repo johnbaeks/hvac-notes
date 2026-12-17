@@ -2,6 +2,7 @@
 <p>※ 부분 중복: 제1편 CH08 Q07 성적계수, Q09 표준 냉동사이클. 제3편 CH01 Q01 흡수식 히트펌프(연계).</p>
 <h3>1. 개요</h3>
 <p>히트펌프(Heat Pump)는 외부 에너지를 이용해 저온 열원의 열을 고온 측으로 이동시키는 장치임. 냉방은 저온 측 흡열, <mark>난방</mark>은 고온 측 방열을 이용함.</p>
+<p>열은 저절로는 뜨거운 쪽에서 차가운 쪽으로 흐른다. 히트펌프는 압축기 등에 에너지를 써서 반대로 열을 옮긴다. 냉방과 난방의 차이는 이 과정에서 어느 쪽의 열을 이용하는지다.</p>
 <h3>2. 구성 및 원리</h3>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p375-1" width="1502" height="509" loading="lazy" alt="그림·도식 또는 복합표 · 냉방 운전 난방 운전" style="--crop-width:500.5px"></figure>
@@ -21,6 +22,7 @@
 <p class="symbol">\(COP_H\) : 난방 성적계수 [무차원]</p>
 
 <p>같은 정상상태 사이클·경계 조건에서 성립함. 열전달률과 동력으로 계산할 때는 단위질량당 열량과 압축일에 동일한 냉매 질량유량을 곱해 모두 kW로 맞춘다.</p>
+<p>카르노 COP는 손실이 없는 이상 장치에서 가능하다고 보는 상한이다. 실제 장치 선정에는 이 식의 결과 대신 해당 운전조건의 제조사 성능을 사용한다.</p>
 <p class="equation-label"><strong>카르노 히트펌프 난방 성적계수(COP) 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p375-4"><span class="math-text">\[COP_{H,\mathrm{Carnot}}=\frac{T_H}{T_H-T_L}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p375-4" width="254" height="45" loading="lazy" alt="수식" style="--crop-width:126.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(T_H,T_L\) : 고온·저온 열원의 절대온도 [K]</p>
@@ -30,6 +32,7 @@
 <div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징</th></tr><tr><td class="marked"><mark>공기-공기</mark></td><td>직접팽창식, 설치 간편, 저외기 난방능력 감소·제상</td></tr><tr><td><mark>물-물</mark></td><td>수열원에서 열을 취해 냉온수 공급, 수질·동결 관리</td></tr><tr><td><mark>물-공기</mark></td><td>수열원 열교환 후 실내공기 직접 처리</td></tr></table></div></section><section class="source-section" data-page="376"><p><mark>지열</mark>: 온도 변동이 비교적 작은 지중·지하수와 열을 주고받는다. 천공비와 장기간 땅으로 드나드는 열의 균형을 검토한다.</p>
 <p><mark>태양열</mark>: 집열기로 모은 열을 이용한다. 일사가 부족한 시간에 대비해 축열이나 보조열원을 검토한다.</p>
 <h3>5. 선정·운전 고려</h3>
+<p>제상은 난방 중 실외 열교환기에 낀 서리를 녹이는 운전이다. 서리를 제거하는 동안 실내에 전달되는 열이 줄 수 있어, 한랭 시 용량을 판단할 때 제상 시간까지 고려한다.</p>
 <p class="bullet">• 난방 설계외기에서 가용능력과 제상 손실, 균형점 온도(히트펌프 가용 난방능력과 건물 난방부하가 같아지는 외기온도) 및 보조열원 검토.</p>
 <p class="bullet">• 직접팽창식: <mark>냉매</mark> 직접 공급. 간접팽창식: 냉온수 등 2차 유체 공급.</p>
 <p class="bullet">• 교재의 장점: 높은 성적계수, 냉난방 겸용, 연소 없는 전기식의 현장 배출 저감. 전력·가스 공급과 LCC, 냉매 안전, 소음, 정비성 검토. [A,B]</p>
@@ -47,6 +50,7 @@
 <p>※ 중복 문제: 제1편 CH10 Q12 지열 히트펌프 시스템(동일 주제). 부분 중복: CH08 Q01 히트펌프.</p>
 <h3>1. 개요</h3>
 <p>지열 히트펌프는 외기보다 온도 변화가 작은 지중 또는 지하수와 열교환하여 건물의 냉난방에 필요한 열을 공급하거나 건물에서 제거한 열을 지중 또는 지하수로 방출하는 시스템이다.</p>
+<p>지중열교환기는 땅과 열을 주고받는 배관부이고, 히트펌프는 그 열을 건물에서 쓸 수 있는 온도로 옮기는 기계다. 여름에는 건물에서 빼낸 열을 지중으로 보내고, 겨울에는 지중에서 열을 얻는다.</p>
 <h3>2. 구성 및 작동원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 지중에서 열을 뽑는 난방과 지중에 열을 버리는 냉방을 그림으로 구분하고, 장기간 열수지의 균형을 검토하는 이유를 쓴다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p377-5" width="1471" height="301" loading="lazy" alt="난방: 지중 → 건물 / 냉방: 건물 → 지중" style="--crop-width:490px"></figure>
@@ -75,7 +79,8 @@
 <p class="symbol">\(W_{HP},W_{\mathrm{pump}},W_{\mathrm{aux}}\) : 히트펌프 본체·펌프·기타 보조 전력 [kW]</p>
 <p class="symbol">\(\mathrm{COP}_{\mathrm{sys}}\) : 계통 전체 성적계수 [무차원]</p>
 
-</section><section class="source-section" data-page="378"><p class="bullet">• EWT/LWT: 히트펌프 입구/출구 수온(열원·부하 측 명시). Desuperheater: 토출 과열가스 폐열을 이용한 급탕 예열.</p>
+</section><section class="source-section" data-page="378"><p>EWT와 LWT는 기기 기준으로 들어오는 물의 온도와 나가는 물의 온도다. 지중 배관과 건물 배관에 각각 입구·출구가 있으므로 어느 쪽의 값인지 반드시 함께 적는다.</p>
+<p class="bullet">• EWT/LWT: 히트펌프 입구/출구 수온(열원·부하 측 명시). Desuperheater: 토출 과열가스 폐열을 이용한 급탕 예열.</p>
 <p class="bullet">• 계측: 외기·실내 온습도, 냉온수·지중수 입출구온도, 유량, 전력, 가동시간. 정격 COP와 시스템 계절성능 구분. [B]</p>
 <h3>6. 기술사 차별점 포인트</h3>
 <p>오랫동안 땅에서 가져가는 열이 더 많으면 지중온도가 낮아져 난방에, 반대로 땅에 버리는 열이 더 많으면 지중온도가 높아져 냉방에 불리해질 수 있다. 연간 열수지와 천공 간격을 함께 검토한다.</p>
@@ -91,6 +96,7 @@
 <p>※ 부분 중복: 제1편 CH08 Q01 히트펌프, Q04 압축식 냉동기.</p>
 <h3>1. 개요</h3>
 <p>GHP(Gas Engine Heat Pump)는 가스엔진의 축동력으로 냉매<mark>압축기</mark>를 구동하는 히트펌프임. 엔진 <mark>냉각수</mark> 및 배기가스 폐열을 회수할 수 있음.</p>
+<p>GHP와 EHP는 압축기가 냉매를 순환시킨다는 점이 같다. GHP는 가스엔진, EHP는 전동기로 압축기를 돌린다. 엔진이 있는 GHP에서는 냉각수와 배기에서 나오는 열을 추가로 활용할 수 있다.</p>
 <h3>2. 구성 및 작동원리</h3>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p379-8" width="1472" height="351" loading="lazy" alt="연료 에너지 → 기계적 일 + 회수 가능 열 + 손실" style="--crop-width:490.5px"></figure>
@@ -121,6 +127,7 @@
 <p>※ 부분 중복: 제1편 CH08 Q07 <mark>COP·</mark>Q09 표준 냉동사이클, 제3편 CH01 Q04 냉동시스템 이상현상·Q22 냉매압축기.</p>
 <h3>1. 개요</h3>
 <p>증기압축식 냉동기는 압축기의 외부 일을 이용하여 <mark>증발</mark>기에서 냉매가 열을 흡수하고 <mark>응축</mark>기에서 이를 방출하는 장치임.</p>
+<p>압축하면 냉매의 압력과 온도가 올라가 외부로 열을 버릴 수 있다. 반대로 팽창장치에서 압력을 낮추면 냉매가 낮은 온도에서 증발해 냉각 대상의 열을 빼앗을 수 있다.</p>
 <h3>2. 냉동사이클 구성 및 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 네 장치의 명칭 뒤에 냉매의 압력·상태 변화와 열의 출입 방향을 한 문장씩 연결한다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p381-9" width="942" height="215" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:470.3px"></figure>
@@ -158,6 +165,7 @@
 <p>※ 부분 중복: 제1편 CH08 Q11 흡수식 냉온수기 시운전, 제3편 CH01 Q06 듀링선도·Q42 가스버너 이상(심화 연계).</p>
 <h3>1. 개요</h3>
 <p>흡수식 냉동기는 냉매 증기를 흡수제에 흡수시킨 뒤 용액펌프로 압력을 높이고 외부 열로 냉매를 분리함으로써 기계식 압축기를 대신하는 냉동기임.</p>
+<p>흡수제는 냉매 증기를 받아들여 액체 용액으로 만든다. 기체를 직접 압축하는 대신 이 용액을 펌프로 보낸 뒤 재생기에서 가열해 냉매를 다시 증기로 분리하는 것이 핵심이다.</p>
 <h3>2. 냉매·흡수제 및 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 압축기 대신 흡수·용액펌프·재생 과정이 어떤 역할을 하는지 설명하고, 비교할 때 투입 열과 전력을 구분한다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p383-12" width="964" height="336" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:481.3px"></figure>
@@ -181,6 +189,7 @@
 <h3>3. 효용수 비교</h3>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">원리 및 특징</th></tr><tr><td>1중효용</td><td>재생기 1단, 저온 폐열 이용, 열 COP 약 0.6~0.8</td></tr><tr><td>2중효용</td><td>고온재생기 증기의 응축열을 저온재생기에 이용, 약 1.0~1.3</td></tr><tr><td><mark>3중효용</mark></td><td>3단 열 재사용, 효율 향상, 고온열원·재료·복잡성 검토</td></tr></table></div>
 <p><mark>고온재생기 저온재생기 </mark>응축기</p>
+<p>2중효용에서 ‘효용’은 공급열을 이용해 냉매를 발생시키는 단계를 뜻한다. 고온단에서 나온 냉매의 응축열로 저온단에서도 냉매를 발생시켜, 외부 열을 한 번만 쓰는 방식보다 더 많이 활용한다.</p>
 <p>2중효용: 고온재생기의 냉매증기 응축열을 저온재생기에 재사용(열 경로 개념)</p>
 <p>COP 수치는 교재 및 일반적인 참고 범위(열원·냉각수·형식 의존). 2중·3중효용은 다단 압축과 구분.</p>
 <h3>4. <mark>압축식</mark>과 비교</h3>
@@ -207,6 +216,7 @@
 <p>※ 부분 중복: 제1편 CH04 Q12 부하평준화, CH08 Q02 축열형 지열.</p>
 <h3>1. 개요</h3>
 <p>축열은 경부하·저요금 시간에 냉열 또는 온열을 <mark>저장</mark>하고 피크 시간에 사용하여 열원 용량과 최대수요전력을 낮추는 기술임.</p>
+<p>충열은 나중에 쓰려고 냉열이나 온열을 저장하는 것이고, 방열은 저장분을 꺼내 부하를 처리하는 것이다. 방열하는 동안 열원 운전을 줄일 수 있지만 저장 손실이 있어 총에너지가 반드시 줄지는 않는다.</p>
 <h3>2. 피크 저감 및 운전<mark>방식</mark></h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 충전과 방전을 시간대별로 그려 피크를 옮기는 효과를 설명한다. 전기요금 절감과 총 에너지 절감은 따로 판단한다.</p>
 
@@ -233,6 +243,7 @@
 
 <div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징 및 유의사항</th></tr><tr><td>관외착빙(Ice on Coil)</td><td>코일 내부 브라인, 외부 물이 결빙. 해빙 시 외부 물 순환, 부하측 물·개방회로</td></tr><tr><td>관내착빙(Ice in Coil)</td><td>코일 외부 브라인, 코일 내부 물이 결빙. 해빙 시 내부 물 순환, 부하측 물·밀폐회로</td></tr><tr><td>완전동결(Full Ice)</td><td>코일 외부 물을 결빙, 코일 내부 브라인을 제빙·해빙에 사용. 부하측 브라인·밀폐회로</td></tr><tr><td>캡슐형</td><td>용기 내 PCM/물 상변화, 모듈화, 용기 열저항</td></tr><tr><td>빙박리형</td><td>생성 얼음을 분리 저장, 제빙·이송기구 필요</td></tr><tr><td>아이스슬러리</td><td>미세 얼음과 유체 혼합, 펌프 이송 가능, 농도·막힘 제어</td></tr></table></div>
 <p>ASHRAE는 Internal-melt/External-melt Ice-on-coil 등 다른 분류를 사용하므로 교재의 관내착빙과 내부 용융을 혼동하지 않음.</p>
+<p>착빙은 얼음을 어디에 만들었는지, 용융은 저장한 얼음을 어떤 경로로 녹여 사용하는지를 가리킨다. 얼음이 관 바깥에 생겨도 관 안을 흐르는 열매체로 녹일 수 있어, 두 분류의 ‘내부’와 ‘외부’는 같은 뜻이 아니다.</p>
 <p class="bullet">• 정적 제빙: 관외·관내·완전동결·캡슐 / 동적 제빙: 빙박리·아이스슬러리. IPF(Ice Packing Factor)는 얼음 충전율로, 정의 기준(질량/체적)을 명시함.</p>
 <h3>5. <mark>전량·</mark>분담 축열 및 계간축열</h3>
 <p class="bullet">• 전량축열: 피크 시간에 냉동기를 멈추고 저장해 둔 냉열로 부하를 전부 처리한다. 그 시간의 냉열을 미리 저장해야 하므로 저장조와 충전 능력이 커야 한다.</p>
@@ -253,6 +264,7 @@
 <p>※ 부분 중복: 제1편 CH08 Q01 히트펌프·Q09 표준 사이클, 제3편 CH01 Q35 냉동기 성능시험(연계).</p>
 <h3>1. 개요</h3>
 <p>성적계수(COP)는 투입 에너지 대비 유효 냉방·난방 열량의 비로 냉동기와 히트펌프의 성능을 평가하는 무차원 지표임.</p>
+<p>예를 들어 냉방 COP가 3이면 투입 1 kW로 실내에서 3 kW의 열을 제거한다는 뜻이다. 투입 에너지가 그만큼 새로 생성되는 것이 아니라, 압축기 일이 실내 열을 바깥으로 옮기는 데 쓰인다.</p>
 <h3>2. 정의 및 수식</h3>
 <p class="equation-label"><strong>냉동기와 히트펌프 성적계수의 관계</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p389-20"><span class="math-text">\[COP_R=\frac{Q_e}{W},\qquad COP_H=\frac{Q_c}{W}=COP_R+1\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p389-20" width="497" height="45" loading="lazy" alt="수식" style="--crop-width:248.3px"><figcaption>수식</figcaption></figure></div>
@@ -301,6 +313,7 @@
 <p>※ 부분 중복: 제1편 CH02 Q17 오존층, 제3편 CH01 Q10 암모니아 냉매·Q12 친<mark>환경</mark> 냉매·Q19 냉매 번호표기.</p>
 <h3>1. 개요</h3>
 <p>냉매(Refrigerant)는 냉동사이클에서 상변화 또는 상태변화를 이용하여 저온측의 열을 흡수하고 고온측으로 전달하는 작동유체임.</p>
+<p>냉매의 증발은 주변에서 열을 흡수하고 응축은 주변으로 열을 내놓는 과정이다. 이 두 과정이 필요한 온도에서 일어나도록 냉매 종류와 운전 압력을 선택한다.</p>
 <h3>2. 필수 구비조건</h3>
 <div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">핵심 조건</th></tr><tr><td>열역학·<mark>물리</mark></td><td>적절한 비등점·응고점·임계온도, 큰 증발잠열, 작은 흡입비체적 및 압축비, 적정 운전 압력·토출온도, 낮은 점도·높은 열전도율</td></tr><tr><td><mark>화학</mark></td><td>안정성, 금속·윤활유·패킹과 적합, 부식·분해 최소, 전기절연(밀폐형)</td></tr><tr><td><mark>안전·</mark>생물</td><td>독성·인화성·폭발위험 낮음, 식품·인체 위해 최소, 누설검지 가능</td></tr><tr><td>환경</td><td>낮은 ODP 및 GWP, 회수·재생·처리 가능</td></tr><tr><td><mark>경제</mark></td><td>구입·공급성, 높은 시스템 효율, 유지비·누설비용</td></tr></table></div>
 <p>교재의 조건은 이상적인 요구사항이며 냉매마다 상충관계가 있어 모든 조건을 만족할 필요는 없음.</p>
@@ -324,6 +337,7 @@
 <p>※ 부분 중복: 제1편 CH08 Q04 압축식·Q07 COP, CH01 Q17 상태량 선도, 제3편 CH01 Q23 2단 압축·Q39 2원 냉동(연계).</p>
 <h3>1. 개요</h3>
 <p>표준 냉동사이클은 정해진 온도·상태조건에서 냉동능력과 성적을 비교하기 위한 기준 사이클임. 교재는 <mark>NH₃</mark> 기준의 과냉각 포함 예시를 제시함.</p>
+<p>표준 사이클은 실제 장비가 항상 이 조건으로 운전한다는 뜻이 아니다. 압축과 팽창 등 각 상태를 같은 가정에서 정하고, 압력과 엔탈피를 읽어 형식별 성능을 비교하기 위한 기준이다.</p>
 <h3>2. 기준조건(교재 p.553)</h3>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">조건</th></tr><tr><td>냉매</td><td>암모니아 NH₃(R-717)</td></tr><tr><td><mark>증발</mark>온도</td><td>-<mark>15℃(</mark>약 258 K)</td></tr><tr><td><mark>응축</mark>온도</td><td><mark>30℃(</mark>약 303 K)</td></tr><tr><td>압축기 <mark>흡입</mark></td><td>-15℃ 건조포화증기</td></tr><tr><td>팽창밸브 직전</td><td><mark>25℃</mark> <mark>과냉액(</mark>약 298 K)</td></tr></table></div>
 <p>교재의 <mark>25℃</mark>=273 K 표기는 298 K로 정정. 토출 98℃는 교재 그림의 상태 예시이며 실제 값은 압축과정·물성에 따름. 압력은 실제 냉매 포화압력 자료로 산정(MPa/kPa 단위 주의).</p>
@@ -360,6 +374,7 @@
 <div class="equation original-math formula-memory" data-source-crop="p394-26"><span class="math-text">\[h_4=h_1,\qquad COP_R=\frac{q_e}{w}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p394-26" width="298" height="38" loading="lazy" alt="수식" style="--crop-width:148.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{COP}_R\) : 냉동 성적계수 [무차원]</p>
 
+<p>냉매 1 kg이 증발기에서 가져가는 열과 압축기에서 받는 일은 각각 단위 질량당 값이다. 초당 순환하는 냉매 질량을 곱하면 장치 전체의 냉동능력과 압축동력을 구할 수 있다.</p>
 <p class="equation-label"><strong>냉매 질량유량에 따른 냉동능력과 압축동력</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p394-27"><span class="math-text">\[\dot Q_e=\dot m q_e,\qquad W=\dot m w\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p394-27" width="284" height="38" loading="lazy" alt="수식" style="--crop-width:141.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\dot m\) : 냉매 질량유량 [kg/s]</p>
@@ -367,6 +382,7 @@
 <p class="symbol">\(W\) : 압축동력 [kW]</p>
 
 <h3>5. 몰리에르 선도 6<mark>요소</mark></h3>
+<p>P-h 선도에서 같은 압력은 수평, 같은 엔탈피는 수직 방향이다. 그래서 이상 응축·증발은 정압 과정으로 수평에, 등엔탈피 팽창은 수직에 가까운 과정으로 읽는다.</p>
 <p>등압선(p), 등엔탈피선(h), 등온선(T), 등비체적선(v), 등엔트로피선(s), 등건도선(x). P-h 선도는 압력이 세로(주로 로그), 엔탈피가 가로.</p>
 <p class="bullet">• Carnot: 가역 등온·등엔트로피 과정. 표준 증기압축은 팽창장치 교축으로 비가역 손실 존재.</p>
 <p class="bullet">• 실제 사이클: 과열·과냉, 압력손실, 압축효율, 열취득을 고려. [A]</p>
@@ -387,6 +403,7 @@
 <p>※ 연계: 제1편 CH01 Q07 열<mark>이동,</mark> 열회수 환기·열교환 관련 문제.</p>
 <h3>1. 개요</h3>
 <p>Heat Pipe(히트파이프)는 밀봉 용기 내 작동유체의 <mark>증발·응축</mark> 잠열과 <mark>모세관</mark> 환류를 이용해 작은 온도차로 열을 전달하는 수동 열수송장치임.</p>
+<p>윅(Wick)은 액체를 머금을 수 있는 다공질 구조다. 마른 종이 가장자리에 물이 스며들듯, 윅은 응축한 액체를 다시 증발부로 끌어와 같은 유체가 열을 반복해 나르게 한다.</p>
 <h3>2. 기본 구조</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p396-28" width="922" height="299" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:460.7px"></figure>
 <p class="bullet">• 용기: 밀봉·내압·작동유체와 재질 적합성.</p>
@@ -401,6 +418,7 @@
 <p class="symbol">\(\dot m\) : 작동유체의 순환 질량유량 [kg/s]</p>
 <p class="symbol">\(h_{fg}\) : 작동유체의 비증발잠열 [kJ/kg]</p>
 
+<p>모세관 압력차는 윅의 작은 구멍에서 액체가 스며들며 만들어지는 압력 여유다. 이 힘으로 액체가 응축부에서 증발부로 되돌아간다.</p>
 <p class="equation-label"><strong>윅의 유효공극 반경에 따른 모세관 압력차</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p396-30"><span class="math-text">\[\Delta p_{\mathrm{cap}}\simeq\frac{2\sigma\cos\theta}{r_{\mathrm{eff}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p396-30" width="184" height="41" loading="lazy" alt="수식" style="--crop-width:91.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\Delta p_{\mathrm{cap}}\) : 모세관 압력차 [Pa]</p>
@@ -430,6 +448,7 @@
 <p>※ 부분 중복: 제1편 CH08 Q05 흡수식 냉동기, CH03 Q01 Commissioning·Q15 유지관리. 제3편 CH01 Q42 가스버너 이상(연계) .</p>
 <h3>1. 개요</h3>
 <p>흡수식 냉온수기 시운전은 냉<mark>난방</mark> <mark>전환</mark>과 주요 계통·안전장치의 정상 기능 및 설계 <mark>성능</mark>을 검증하는 절차임.</p>
+<p>시운전은 기기가 켜지는지만 확인하는 것이 아니다. 냉방·난방 중 필요한 유량과 온도가 나오는지, 그리고 이상 상태에서 인터록이 위험한 운전을 막는지를 확인한다.</p>
 <h3>2. 주요 구성품</h3>
 <p class="bullet">• 흡수기: LiBr 용액으로 냉매 증기 흡수 및 저압 유지.</p>
 <p class="bullet">• 증발기: 냉수에서 열을 흡수하여 냉매 증발.</p>
@@ -455,6 +474,7 @@
 <p class="bullet">• 초기 수질검사로 스케일 예방. 용액·냉매의 적정 <mark>충전</mark>량은 안정된 <mark>정격</mark>부하에서 제조사 절차로 확인.</p>
 <p class="bullet">• 시운전 기록: 입출구온도, 유량, 진공, 연료, 농도 및 경보·인터록 등. 정지 시 희석운전과 결정 방지 관리.</p>
 <h3>6. 기술사 차별점 포인트</h3>
+<p>기능성능시험(FPT)은 시험 운전 중 설정값뿐 아니라 설비가 조건 변화에 어떻게 반응하는지도 본다. 예를 들어 인터록은 문제가 확인될 때 허용되지 않는 조작을 자동으로 막는 제어 조건이다.</p>
 <p>제조사 절차에 따른 냉난방 전환·비상정지·희석운전까지 FPT로 확인하고 기준성능을 유지관리 기록에 인계함.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 조사 범위 기준)</p>
