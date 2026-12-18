@@ -19,3 +19,20 @@
 .hvac-review .hvac-review-reset{background:#eaf2fa;color:#193e63;font-weight:650}
 @media(max-width:540px){.hvac-review-body{padding:0 .55rem .6rem}.hvac-review>summary{padding:.75rem .65rem}.hvac-review-item{padding:.52rem}}
 @media print{.hvac-review{display:none!important}}
+
+
+/* Optional handwritten-answer practice. */
+.hvac-written{margin:1.25rem 0 .25rem;border:1px solid #aabac9;border-radius:.65rem;background:#f7faff;color:#172c42;scroll-margin-top:5rem}
+.hvac-written>summary{padding:.8rem 1rem;font-weight:750;cursor:pointer;color:#193e63}
+.hvac-written-body{padding:0 1rem .85rem}
+.hvac-written-body p{margin:.15rem 0 .65rem;padding:0;line-height:1.55;color:#334e65;font-size:.93em}
+.hvac-written-label,.hvac-written-fallback{display:grid;gap:.35rem;font-weight:650}
+.hvac-written-fallback[hidden]{display:none!important}
+.hvac-written textarea{width:100%;box-sizing:border-box;min-height:7rem;resize:vertical;padding:.65rem;border:1px solid #94a9bd;border-radius:.42rem;background:#fff;color:#172c42;font:inherit;font-size:max(1em, 16px);line-height:1.5}
+.hvac-written-row{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;margin:.65rem 0}
+.hvac-written button,.hvac-written select{min-height:44px;padding:.35rem .7rem;border:1px solid #94a9bd;border-radius:.42rem;color:#193e63;background:#fff;font:inherit}
+.hvac-written .hvac-written-copy{cursor:pointer;background:#eaf2fa;font-weight:650}
+.hvac-written :focus-visible{outline:2px solid #245982;outline-offset:2px}
+.hvac-written .hvac-written-status:empty{display:none}
+@media(max-width:540px){.hvac-written-body{padding:0 .65rem .65rem}.hvac-written>summary{padding:.75rem .65rem}}
+@media print{.hvac-written{display:none!important}}
