@@ -1,20 +1,20 @@
-/* Only the CH01 expanded notes use these reading aids. */
-.hvac-ch01-shortcuts{display:flex;flex-wrap:wrap;gap:.35rem;margin:.65rem 0}
-.hvac-ch01-shortcuts a{border:1px solid #a9bdce;border-radius:.32rem;padding:.34rem .58rem;text-decoration:none;background:#f8fbff;color:#184164;font-weight:650;line-height:1.4}
-.hvac-ch01-shortcuts a:focus-visible,.hvac-ch01-table-scroll:focus-visible{outline:2px solid #296b95;outline-offset:2px}
-.hvac-ch01-block{scroll-margin-top:4.7rem}
-.hvac-ch01-block h3,.hvac-ch01-block h4{margin:0 0 .45rem}
-.hvac-ch01-block h4{font-size:1em}
-.hvac-ch01-unit{margin:0 .1rem;color:#334c61;font-weight:500}
-.hvac-ch01-table-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;margin:.35rem 0 .8rem;border:1px solid #cad8e3;border-radius:.36rem}
-.hvac-ch01-table-scroll table{margin:0!important;border:0;width:100%;border-collapse:collapse;min-width:0!important;color:#172e43;background:#fff;font-size:.94em}
-.hvac-ch01-table-scroll th,.hvac-ch01-table-scroll td{padding:.42rem .55rem;text-align:left;vertical-align:top;line-height:1.5;border:1px solid #d3dfe9;overflow-wrap:anywhere}
-.hvac-ch01-table-scroll thead th{background:#eaf2fa;color:#173e5a;font-weight:750}
-.hvac-ch01-table-scroll th:first-child{min-width:4.5rem}
-.hvac-ch01-card{border-bottom:1px solid #cbd9e4;margin:.7rem 0;padding:.12rem 0 .52rem}
-.hvac-ch01-card:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
-.hvac-ch01-eq{display:block;width:fit-content;max-width:100%;padding:.32rem .5rem;margin:0 0 .42rem;background:#ffeda6;color:#322300;font:700 1.05em/1.5 system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:.25rem}
-.hvac-ch01-condition{color:#385069!important}
-.hvac-ch01-continued{margin:.9rem 0 .35rem}
-@media(max-width:550px){.hvac-ch01-table-scroll th,.hvac-ch01-table-scroll td{padding:.35rem}.hvac-ch01-shortcuts a{padding:.3rem .43rem}.hvac-ch01-table-scroll table{font-size:.9em}}
-@media print{.hvac-ch01-shortcuts{display:none!important}}
+/* CH01: a simple, continuous reading layout. */
+.hvac-simple-answer{max-width:80ch;margin:.65rem 0 1.05rem;padding:0;color:inherit}
+.hvac-simple-answer h3{margin:1.6rem 0 .45rem;font-size:1.12em;line-height:1.4;color:inherit}
+.hvac-simple-answer h4{margin:.85rem 0 .35rem;font-size:1.01em;line-height:1.42;color:inherit}
+.hvac-simple-answer p,.hvac-simple-answer li{font-size:inherit;line-height:1.65;overflow-wrap:anywhere}
+.hvac-simple-answer p{margin:.35rem 0 .62rem}
+.hvac-simple-answer ul{margin:.24rem 0 .75rem;padding-left:1.3em}
+.hvac-simple-answer li{margin:.2rem 0 .42rem;padding-left:.12rem}
+.hvac-simple-answer .hvac-simple-caption{margin:.1rem 0 .55rem}
+.hvac-simple-answer figure{margin:.75rem 0}
+.hvac-simple-answer .hvac-simple-equation{display:inline-block;max-width:100%;padding:.15rem .32rem;background:#ffefa8;color:#291f00;font-weight:700;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:.2rem}
+.hvac-simple-answer .hvac-simple-units{margin:.15rem 0 .4rem}
+.hvac-simple-answer .hvac-simple-units li{margin:.06rem 0}
+.hvac-simple-answer .hvac-simple-table{max-width:100%;overflow-x:auto;margin:.3rem 0 .95rem}
+.hvac-simple-answer .hvac-simple-table:focus-visible{outline:2px solid #4375a0;outline-offset:2px}
+.hvac-simple-answer .hvac-simple-table table{margin:0!important;width:100%;min-width:0!important;border-collapse:collapse;border:0!important;font-size:.94em}
+.hvac-simple-answer .hvac-simple-table th,.hvac-simple-answer .hvac-simple-table td{padding:.42rem .48rem;border:0!important;border-bottom:1px solid var(--line,#d6dce1)!important;text-align:left;vertical-align:top;line-height:1.48;background:transparent!important;overflow-wrap:anywhere}
+.hvac-simple-answer .hvac-simple-table th:first-child{min-width:4.1rem}
+.hvac-simple-answer .hvac-simple-table thead th{font-weight:750;border-bottom-width:2px!important}
+@media(max-width:520px){.hvac-simple-answer h3{margin-top:1.25rem}.hvac-simple-answer .hvac-simple-table th,.hvac-simple-answer .hvac-simple-table td{padding:.32rem}.hvac-simple-answer ul{padding-left:1.1em}}
