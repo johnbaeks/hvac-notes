@@ -37,6 +37,14 @@ const get=k=>{try{return JSON.parse(localStorage.getItem(k));}catch{return null;
 const old=get('hvac-study-room-v1');if(old){st.done=old.notes||{};st.results=old.results||{};}
 Object.assign(st,get(store)||{});
 const save=()=>{try{localStorage.setItem(store,JSON.stringify(st));}catch{}};
+// Repair only old choice results that saved an exact, recognisable wrong option.
+let repairedChoices=false;
+for(const [id,r] of Object.entries(st.results)){
+ const q=byId.get(Number(id));
+ if(q?.kind!=='choice'||r?.s!=='right'||r.revealed||typeof r.answer!=='string'||!r.answer||r.answer===q.a[0]||!q.a.slice(1).includes(r.answer))continue;
+ st.results[id]={...r,s:'retry'};repairedChoices=true;
+}
+if(repairedChoices)save();
 const norm=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[\s·,]/g,'');
 const topics={ '02-13':'광열비 LSG VT SHGC 가시광선투과율 일사열취득계수 차폐계수 SC 창호', '02-05':'노점 이슬점 표면결로 내부결로 수증기분압', '01-08':'열유속 열전도 저항 열저항 열관류율', '02-12':'로이유리 Low-E 2면코팅 3면코팅', '02-06':'연돌효과 굴뚝효과 중성대 압력차', '02-11':'ACE 환기효율 평균공기연령 명목환기시간'};
 for(const id of ['#qc','#nc']){const n=$(id);n.add(new Option('전체 챕터',''));names.forEach((v,i)=>n.add(new Option('CH'+two(i+1)+' '+v,''+(i+1))));}
@@ -80,7 +88,7 @@ function makeQuiz(q,position){
    answer.append(el('b',status));if(q.kind!=='recall'&&(a.answer||a.revealed)){answer.append(el('p','정답: '+q.a[0]));}
    for(const o of options){const show=a.answer||a.revealed;o.b.classList.toggle('good',!!show&&o.v===q.a[0]);o.b.classList.toggle('bad',!!show&&o.v===a.answer&&o.v!==q.a[0]);}
  };
- const grade=(v,reveal=false)=>{const ok=!reveal&&q.a.some(a=>equivalent(v,a));attempt(q,ok?'right':'retry',v,reveal);update();if(reveal)explained.open=true;};
+ const grade=(v,reveal=false)=>{const ok=!reveal&&(q.kind==='choice'?v===q.a[0]:q.a.some(a=>equivalent(v,a)));attempt(q,ok?'right':'retry',v,reveal);update();if(reveal)explained.open=true;};
  if(q.kind==='choice'){
    const list=el('div','','opts');const order=[0,1,2,3].map(i=>q.a[(i+(q.i%4))%4]);
    for(const [i,v] of order.entries()){const b=btn('①②③④'[i]+' '+v,()=>grade(v),'opt');options.push({v,b});list.append(b);}box.append(list);
