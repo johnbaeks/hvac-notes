@@ -127,7 +127,7 @@
     row.append(scaleLabel, copy);
     body.append(help,label,row,status,fallback);
     panel.append(summary,body);
-    review.before(panel);
+    review.after(panel);
     const entry = {input, status, fallback, panel};
     if (!writtenPanels.has(key)) writtenPanels.set(key, new Set());
     const peers = writtenPanels.get(key);
