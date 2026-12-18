@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1282" viewBox="0 0 600 1282" role="img" aria-label="EDT와 ADPI 비교" font-family="Noto Sans KR,Noto Sans CJK KR,Malgun Gothic,Apple SD Gothic Neo,sans-serif"><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="600" height="85" rx="0" fill="#edf5f0"/>
+<text x="29" y="35" font-size="17" font-weight="720" fill="#285347">공조냉동기계기술사 · CH02 Q14</text>
+<text x="29" y="65" font-size="20" font-weight="750" fill="#142f26">EDT와 ADPI 비교</text>
+<text x="538" y="35" font-size="16" font-weight="600" fill="#285347">4/5</text>
+<text x="29" y="131" font-size="29" font-weight="750" fill="#0f2b24">5. EDT와 ADPI 비교</text>
+<rect x="29" y="180" width="542" height="42" rx="0" fill="#eaf3ef"/>
+<text x="41" y="205" font-size="18" font-weight="750" fill="#1c352b">구분</text>
+<text x="192.76000000000002" y="205" font-size="18" font-weight="750" fill="#1c352b">EDT</text>
+<text x="387.88" y="205" font-size="18" font-weight="750" fill="#1c352b">ADPI</text>
+<path d="M29 222H571" stroke="#d0dfd7"/>
+<rect x="29" y="222" width="542" height="42" rx="0" fill="#ffffff"/>
+<text x="41" y="247" font-size="18" font-weight="400" fill="#1c352b">명칭</text>
+<text x="192.76000000000002" y="247" font-size="18" font-weight="400" fill="#1c352b">유효 드래프트 온도</text>
+<text x="387.88" y="247" font-size="18" font-weight="400" fill="#1c352b">공기확산 성능계수</text>
+<path d="M29 264H571" stroke="#d0dfd7"/>
+<rect x="29" y="264" width="542" height="42" rx="0" fill="#f8fbfa"/>
+<text x="41" y="289" font-size="18" font-weight="400" fill="#1c352b">평가 대상</text>
+<text x="192.76000000000002" y="289" font-size="18" font-weight="400" fill="#1c352b">특정 측정 지점</text>
+<text x="387.88" y="289" font-size="18" font-weight="400" fill="#1c352b">거주역 전체</text>
+<path d="M29 306H571" stroke="#d0dfd7"/>
+<rect x="29" y="306" width="542" height="42" rx="0" fill="#ffffff"/>
+<text x="41" y="331" font-size="18" font-weight="400" fill="#1c352b">평가 요소</text>
+<text x="192.76000000000002" y="331" font-size="18" font-weight="400" fill="#1c352b">온도차와 기류속도</text>
+<text x="387.88" y="331" font-size="18" font-weight="400" fill="#1c352b">쾌적 측정점의 비율</text>
+<path d="M29 348H571" stroke="#d0dfd7"/>
+<rect x="29" y="348" width="542" height="42" rx="0" fill="#f8fbfa"/>
+<text x="41" y="373" font-size="18" font-weight="400" fill="#1c352b">단위</text>
+<text x="192.76000000000002" y="373" font-size="18" font-weight="400" fill="#1c352b">℃ 또는 K(온도차)</text>
+<text x="387.88" y="373" font-size="18" font-weight="400" fill="#1c352b">%</text>
+<path d="M29 390H571" stroke="#d0dfd7"/>
+<rect x="29" y="390" width="542" height="67" rx="0" fill="#ffffff"/>
+<text x="41" y="415" font-size="18" font-weight="400" fill="#1c352b">쾌적 기준</text>
+<text x="192.76000000000002" y="415" font-size="18" font-weight="400" fill="#1c352b">−1.7~+1.1℃ 및 풍속</text>
+<text x="192.76000000000002" y="440" font-size="18" font-weight="400" fill="#1c352b">0.35 m/s 이하</text>
+<text x="387.88" y="415" font-size="18" font-weight="400" fill="#1c352b">80% 이상 권장</text>
+<path d="M29 457H571" stroke="#d0dfd7"/>
+<rect x="29" y="457" width="542" height="67" rx="0" fill="#f8fbfa"/>
+<text x="41" y="482" font-size="18" font-weight="400" fill="#1c352b">활용</text>
+<text x="192.76000000000002" y="482" font-size="18" font-weight="400" fill="#1c352b">국부적인 냉감 평가</text>
+<text x="387.88" y="482" font-size="18" font-weight="400" fill="#1c352b">실내 공기분포 성능</text>
+<text x="387.88" y="507" font-size="18" font-weight="400" fill="#1c352b">평가</text>
+<path d="M29 524H571" stroke="#d0dfd7"/>
+<rect x="29" y="180" width="542" height="344" fill="none" stroke="#d0dfd7"/>
+<text x="29" y="569" font-size="22" font-weight="750" fill="#1f2937">ASHRAE 기준 참고</text>
+<text x="29" y="607" font-size="20" font-weight="400" fill="#1f2937">ASHRAE Handbook 2023, Chapter 58에서는 냉방과</text>
+<text x="29" y="637" font-size="20" font-weight="400" fill="#1f2937">난방의 EDT 쾌적 범위를 다음과 같이 구분함.</text>
+<rect x="29" y="673" width="542" height="42" rx="0" fill="#eaf3ef"/>
+<text x="41" y="698" font-size="18" font-weight="750" fill="#1c352b">구분</text>
+<text x="192.76000000000002" y="698" font-size="18" font-weight="750" fill="#1c352b">냉방</text>
+<text x="387.88" y="698" font-size="18" font-weight="750" fill="#1c352b">난방</text>
+<path d="M29 715H571" stroke="#d0dfd7"/>
+<rect x="29" y="715" width="542" height="42" rx="0" fill="#ffffff"/>
+<text x="41" y="740" font-size="18" font-weight="400" fill="#1c352b">EDT</text>
+<text x="192.76000000000002" y="740" font-size="18" font-weight="400" fill="#1c352b">−1.7~+1.1 K</text>
+<text x="387.88" y="740" font-size="18" font-weight="400" fill="#1c352b">−2.2~+2.0 K</text>
+<path d="M29 757H571" stroke="#d0dfd7"/>
+<rect x="29" y="757" width="542" height="42" rx="0" fill="#f8fbfa"/>
+<text x="41" y="782" font-size="18" font-weight="400" fill="#1c352b">기류속도</text>
+<text x="192.76000000000002" y="782" font-size="18" font-weight="400" fill="#1c352b">0.36 m/s 미만</text>
+<text x="387.88" y="782" font-size="18" font-weight="400" fill="#1c352b">0.36 m/s 미만</text>
+<path d="M29 799H571" stroke="#d0dfd7"/>
+<rect x="29" y="799" width="542" height="42" rx="0" fill="#ffffff"/>
+<text x="41" y="824" font-size="18" font-weight="400" fill="#1c352b">수직 온도구배</text>
+<text x="192.76000000000002" y="824" font-size="18" font-weight="400" fill="#1c352b">3 K/m 미만</text>
+<text x="387.88" y="824" font-size="18" font-weight="400" fill="#1c352b">3 K/m 미만</text>
+<path d="M29 841H571" stroke="#d0dfd7"/>
+<rect x="29" y="841" width="542" height="67" rx="0" fill="#f8fbfa"/>
+<text x="41" y="866" font-size="18" font-weight="400" fill="#1c352b">ADPI 설계</text>
+<text x="41" y="891" font-size="18" font-weight="400" fill="#1c352b">목표</text>
+<text x="192.76000000000002" y="866" font-size="18" font-weight="400" fill="#1c352b">80% 이상</text>
+<text x="387.88" y="866" font-size="18" font-weight="400" fill="#1c352b">80% 이상</text>
+<path d="M29 908H571" stroke="#d0dfd7"/>
+<rect x="29" y="673" width="542" height="235" fill="none" stroke="#d0dfd7"/>
+<text x="29" y="946" font-size="20" font-weight="400" fill="#1f2937">난방에서는 별도의 EDT 산출식을 적용함. 기술사 시험</text>
+<text x="29" y="976" font-size="20" font-weight="400" fill="#1f2937">대비 암기는 교재의 냉방 기준을 우선하고, 난방 기준은</text>
+<text x="29" y="1006" font-size="20" font-weight="400" fill="#1f2937">보충 지식으로 이해하는 것이 좋음.</text>
+<text x="29" y="1061" font-size="29" font-weight="750" fill="#0f2b24">6. 기술사 차별점 포인트</text>
+<text x="29" y="1110" font-size="20" font-weight="400" fill="#1f2937">실내 평균온도가 적정하더라도 창면 하강기류나</text>
+<text x="29" y="1140" font-size="20" font-weight="400" fill="#1f2937">취출기류에 의해 국부적인 불쾌감이 발생할 수 있으므로,</text>
+<text x="29" y="1170" font-size="20" font-weight="400" fill="#1f2937">평균온도뿐만 아니라 거주역의 EDT 및 ADPI를 평가하여</text>
+<text x="29" y="1200" font-size="20" font-weight="400" fill="#1f2937">취출구 선정과 배치를 최적화해야 함.</text>
+<path d="M29 1237H571" stroke="#d0dfd7"/>
+<text x="29" y="1265" font-size="16" font-weight="550" fill="#4b6256">GPT 답변 원문을 읽기용 이미지로 옮김</text></svg>

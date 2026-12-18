@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1448" viewBox="0 0 600 1448" role="img" aria-label="공기확산 성능계수(ADPI)" font-family="Noto Sans KR,Noto Sans CJK KR,Malgun Gothic,Apple SD Gothic Neo,sans-serif"><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="600" height="85" rx="0" fill="#edf5f0"/>
+<text x="29" y="35" font-size="17" font-weight="720" fill="#285347">공조냉동기계기술사 · CH02 Q14</text>
+<text x="29" y="65" font-size="20" font-weight="750" fill="#142f26">공기확산 성능계수(ADPI)</text>
+<text x="538" y="35" font-size="16" font-weight="600" fill="#285347">3/5</text>
+<text x="29" y="131" font-size="29" font-weight="750" fill="#0f2b24">4. 공기확산 성능계수(ADPI)</text>
+<text x="29" y="191" font-size="23" font-weight="750" fill="#0f2b24">1 정의</text>
+<text x="51" y="234" font-size="20" font-weight="400" fill="#1f2937">ADPI(Air Diffusion Performance Index)는 실내</text>
+<text x="51" y="264" font-size="20" font-weight="400" fill="#1f2937">거주역의 전체 측정점 중 EDT와 기류속도가 쾌적</text>
+<text x="51" y="294" font-size="20" font-weight="400" fill="#1f2937">조건을 만족하는 측정점의 비율임.</text>
+<text x="31" y="234" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="324" font-size="20" font-weight="400" fill="#1f2937">공조설비에 의해 공급된 공기가 거주역에 얼마나</text>
+<text x="51" y="354" font-size="20" font-weight="400" fill="#1f2937">쾌적하게 분포하는지를 평가하는 지표임.</text>
+<text x="31" y="324" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="29" y="401" font-size="23" font-weight="750" fill="#0f2b24">2 산출 공식</text>
+<rect x="29" y="425" width="542" height="53" rx="7" fill="#eaf3ef"/>
+<text x="45" y="459" font-size="22" font-weight="740" fill="#173e33">ADPI=N<tspan font-size="73%" baseline-shift="sub">c</tspan> ÷ N<tspan font-size="73%" baseline-shift="sub">t</tspan> × 100</text>
+<text x="51" y="518" font-size="20" font-weight="400" fill="#1f2937">ADPI : 공기확산 성능계수 [%]</text>
+<text x="31" y="518" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="548" font-size="20" font-weight="400" fill="#1f2937">N<tspan font-size="73%" baseline-shift="sub">c</tspan> : 쾌적 조건을 만족하는 측정점 수 [개]</text>
+<text x="31" y="548" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="578" font-size="20" font-weight="400" fill="#1f2937">N<tspan font-size="73%" baseline-shift="sub">t</tspan> : 거주역 내 전체 측정점 수 [개]</text>
+<text x="31" y="578" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="29" y="625" font-size="23" font-weight="750" fill="#0f2b24">ADPI 산출 원리</text>
+<text x="29" y="668" font-size="20" font-weight="400" fill="#1f2937">공기확산 성능계수</text>
+<text x="29" y="723" font-size="31" font-weight="750" fill="#0f2b24">80%</text>
+<rect x="29" y="757" width="542" height="53" rx="7" fill="#eaf3ef"/>
+<text x="45" y="791" font-size="22" font-weight="740" fill="#173e33">20 ÷ 25 × 100=80%</text>
+<text x="29" y="850" font-size="20" font-weight="400" fill="#1f2937">쾌적점 20개</text>
+<text x="29" y="886" font-size="20" font-weight="400" fill="#1f2937">불쾌적점 5개</text>
+<text x="29" y="933" font-size="23" font-weight="750" fill="#0f2b24">3 평가 기준 및 영향인자</text>
+<text x="51" y="976" font-size="20" font-weight="400" fill="#1f2937">ADPI 80% 이상을 일반적인 공기분포 설계 목표로 함.</text>
+<text x="31" y="976" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="1006" font-size="20" font-weight="400" fill="#1f2937">일반 취출구의 최대 ADPI는 교재 기준 약</text>
+<text x="51" y="1036" font-size="20" font-weight="400" fill="#1f2937">85~95%이며, 이론적인 최대값은 100%임.</text>
+<text x="31" y="1006" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="1066" font-size="20" font-weight="400" fill="#1f2937">ADPI는 취출구 종류, 설치 위치, 급기풍량, 급기온도</text>
+<text x="51" y="1096" font-size="20" font-weight="400" fill="#1f2937">및 실내 열부하 등에 영향을 받음.</text>
+<text x="31" y="1066" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="1126" font-size="20" font-weight="400" fill="#1f2937">ADPI가 높을수록 쾌적 조건을 만족하는 거주역 내</text>
+<text x="51" y="1156" font-size="20" font-weight="400" fill="#1f2937">측정점이 많음을 의미함.</text>
+<text x="31" y="1126" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="29" y="1203" font-size="23" font-weight="750" fill="#0f2b24">4 ADPI 향상 방안</text>
+<text x="51" y="1246" font-size="20" font-weight="400" fill="#1f2937">적정 취출구 형식 및 크기 선정</text>
+<text x="31" y="1246" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="1276" font-size="20" font-weight="400" fill="#1f2937">취출기류의 도달거리 및 확산범위 최적화</text>
+<text x="31" y="1276" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="1306" font-size="20" font-weight="400" fill="#1f2937">적정 급기온도 및 풍량 유지</text>
+<text x="31" y="1306" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="1336" font-size="20" font-weight="400" fill="#1f2937">실내 열부하에 따른 취출구 배치 및 풍량 분배</text>
+<text x="31" y="1336" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="1366" font-size="20" font-weight="400" fill="#1f2937">거주역으로 냉기가 직접 하강하는 현상 방지</text>
+<text x="31" y="1366" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<path d="M29 1403H571" stroke="#d0dfd7"/>
+<text x="29" y="1431" font-size="16" font-weight="550" fill="#4b6256">GPT 답변 원문을 읽기용 이미지로 옮김</text></svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="2050" viewBox="0 0 600 2050" role="img" aria-label="개요와 콜드 드래프트" font-family="Noto Sans KR,Noto Sans CJK KR,Malgun Gothic,Apple SD Gothic Neo,sans-serif"><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="600" height="85" rx="0" fill="#edf5f0"/>
+<text x="29" y="35" font-size="17" font-weight="720" fill="#285347">공조냉동기계기술사 · CH02 Q14</text>
+<text x="29" y="65" font-size="20" font-weight="750" fill="#142f26">개요와 콜드 드래프트</text>
+<text x="538" y="35" font-size="16" font-weight="600" fill="#285347">1/5</text>
+<text x="29" y="131" font-size="31" font-weight="750" fill="#0f2b24">콜드 드래프트(Cold Draft), 유효</text>
+<text x="29" y="174" font-size="31" font-weight="750" fill="#0f2b24">드래프트 온도(EDT), 공기확산</text>
+<text x="29" y="217" font-size="31" font-weight="750" fill="#0f2b24">성능계수(ADPI)에 대하여</text>
+<text x="29" y="260" font-size="31" font-weight="750" fill="#0f2b24">설명하시오.</text>
+<text x="29" y="313" font-size="20" font-weight="750" fill="#1f2937">기출 빈도: 상 기존 서브노트 분류)</text>
+<text x="29" y="349" font-size="20" font-weight="400" fill="#1f2937">제1편 CH02. 건축환경Ⅰ Question 14</text>
+<text x="29" y="404" font-size="29" font-weight="750" fill="#0f2b24">1. 개요</text>
+<text x="51" y="453" font-size="20" font-weight="400" fill="#1f2937">콜드 드래프트(Cold Draft)는 차가운 공기 또는</text>
+<text x="51" y="483" font-size="20" font-weight="400" fill="#1f2937">과도한 기류에 의해 인체의 열손실이 증가하여</text>
+<text x="51" y="513" font-size="20" font-weight="400" fill="#1f2937">국부적으로 불쾌한 냉감을 느끼는 현상임.</text>
+<text x="31" y="453" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="543" font-size="20" font-weight="400" fill="#1f2937">유효 드래프트 온도(EDT)는 특정 지점의 온도와</text>
+<text x="51" y="573" font-size="20" font-weight="400" fill="#1f2937">풍속에 따른 쾌적성을 평가하는 지표이며, 공기확산</text>
+<text x="51" y="603" font-size="20" font-weight="400" fill="#1f2937">성능계수(ADPI)는 실내 전체의 공기분포에 따른</text>
+<text x="51" y="633" font-size="20" font-weight="400" fill="#1f2937">쾌적성을 평가하는 지표임.</text>
+<text x="31" y="543" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="29" y="688" font-size="29" font-weight="750" fill="#0f2b24">2. 콜드 드래프트(Cold Draft)</text>
+<text x="29" y="748" font-size="23" font-weight="750" fill="#0f2b24">1 발생 원리</text>
+<text x="51" y="791" font-size="20" font-weight="400" fill="#1f2937">겨울철 창문이나 외벽에 접한 실내공기가 냉각되면서</text>
+<text x="51" y="821" font-size="20" font-weight="400" fill="#1f2937">밀도가 증가하여 하강기류가 발생함.</text>
+<text x="31" y="791" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="851" font-size="20" font-weight="400" fill="#1f2937">하강한 냉기가 바닥을 따라 이동하면서 거주자의 발목</text>
+<text x="51" y="881" font-size="20" font-weight="400" fill="#1f2937">및 하체에 불쾌한 냉감을 유발함.</text>
+<text x="31" y="851" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<text x="51" y="911" font-size="20" font-weight="400" fill="#1f2937">여름철에도 낮은 취출온도 또는 과도한 기류속도에 의해</text>
+<text x="51" y="941" font-size="20" font-weight="400" fill="#1f2937">발생할 수 있음.</text>
+<text x="31" y="911" font-size="20" font-weight="500" fill="#3a6354">•</text>
+<svg x="65" y="965" height="304" color="#24342f" viewBox="0 0 340 230" width="470" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="22" width="300" height="185" fill="#94a3b8" fill-opacity="0.05" /><path d="M20 22 H320 M20 22 V52 M20 170 V207 H320 V22" fill="none" stroke="currentColor" stroke-width="3" /><rect x="15" y="52" width="10" height="118" fill="#bce0f8" stroke="#468dc0" /><path d="M20 91 H25 M20 131 H25" stroke="#468dc0" /><defs><marker id="cdarrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#2583c5" /></marker></defs><g stroke="#2583c5" stroke-width="2.8" fill="none" marker-end="url(#cdarrow)" stroke-linecap="round"><path d="M100 58 Q47 52 44 90 L44 133" /><path d="M61 99 L61 151 Q61 184 95 184 L139 184" /><path d="M38 144 Q38 195 90 195 L194 195" /></g><g stroke="currentColor" stroke-width="2.7" fill="none" stroke-linecap="round"><circle cx="224" cy="92" r="13" /><path d="M224 105 L224 151 L210 188 M224 151 L238 188 M224 117 L203 139 M224 117 L245 139 M210 188 H200 M238 188 H248" /></g><ellipse cx="224" cy="181" rx="34" ry="17" fill="#2583c5" fill-opacity="0.12" stroke="#2583c5" stroke-dasharray="3 3" /><g font-size="11" fill="currentColor"><text x="32" y="43">차가운 창면</text><text x="80" y="112" fill="#2583c5">공기 냉각</text><text x="80" y="128" fill="#2583c5">밀도 증가</text><text x="80" y="144" fill="#2583c5">하강기류 발생</text><text x="222" y="68" text-anchor="middle">거주자</text><text x="270" y="169" text-anchor="middle" fill="#2583c5">국부 냉감</text><text x="125" y="176" fill="#2583c5" text-anchor="middle">바닥 냉기류</text><text x="170" y="224" text-anchor="middle">겨울철 창면의 Cold Draft 발생 원리</text></g></svg>
+<text x="29" y="1316" font-size="23" font-weight="750" fill="#0f2b24">2 발생 원인 및 해결방안</text>
+<rect x="29" y="1359" width="542" height="42" rx="0" fill="#eaf3ef"/>
+<text x="41" y="1384" font-size="18" font-weight="750" fill="#1c352b">발생 원인</text>
+<text x="301.15999999999997" y="1384" font-size="18" font-weight="750" fill="#1c352b">해결방안</text>
+<path d="M29 1401H571" stroke="#d0dfd7"/>
+<rect x="29" y="1401" width="542" height="67" rx="0" fill="#ffffff"/>
+<text x="41" y="1426" font-size="18" font-weight="400" fill="#1c352b">창문 및 외벽의 표면온도가</text>
+<text x="41" y="1451" font-size="18" font-weight="400" fill="#1c352b">낮음</text>
+<text x="301.15999999999997" y="1426" font-size="18" font-weight="400" fill="#1c352b">단열 강화, 복층유리 및</text>
+<text x="301.15999999999997" y="1451" font-size="18" font-weight="400" fill="#1c352b">Low-E 유리 적용</text>
+<path d="M29 1468H571" stroke="#d0dfd7"/>
+<rect x="29" y="1468" width="542" height="67" rx="0" fill="#f8fbfa"/>
+<text x="41" y="1493" font-size="18" font-weight="400" fill="#1c352b">창면에서 냉각된 공기의</text>
+<text x="41" y="1518" font-size="18" font-weight="400" fill="#1c352b">하강</text>
+<text x="301.15999999999997" y="1493" font-size="18" font-weight="400" fill="#1c352b">창 하부에 방열기, FCU,</text>
+<text x="301.15999999999997" y="1518" font-size="18" font-weight="400" fill="#1c352b">Convector 설치</text>
+<path d="M29 1535H571" stroke="#d0dfd7"/>
+<rect x="29" y="1535" width="542" height="67" rx="0" fill="#ffffff"/>
+<text x="41" y="1560" font-size="18" font-weight="400" fill="#1c352b">창문 및 출입구 틈새로 찬</text>
+<text x="41" y="1585" font-size="18" font-weight="400" fill="#1c352b">외기 유입</text>
+<text x="301.15999999999997" y="1560" font-size="18" font-weight="400" fill="#1c352b">기밀성 강화, 전실 및 Air</text>
+<text x="301.15999999999997" y="1585" font-size="18" font-weight="400" fill="#1c352b">Curtain 설치</text>
+<path d="M29 1602H571" stroke="#d0dfd7"/>
+<rect x="29" y="1602" width="542" height="67" rx="0" fill="#f8fbfa"/>
+<text x="41" y="1627" font-size="18" font-weight="400" fill="#1c352b">급기온도가 지나치게 낮음</text>
+<text x="301.15999999999997" y="1627" font-size="18" font-weight="400" fill="#1c352b">실내온도와 급기온도의 차이를</text>
+<text x="301.15999999999997" y="1652" font-size="18" font-weight="400" fill="#1c352b">적정하게 유지</text>
+<path d="M29 1669H571" stroke="#d0dfd7"/>
+<rect x="29" y="1669" width="542" height="67" rx="0" fill="#ffffff"/>
+<text x="41" y="1694" font-size="18" font-weight="400" fill="#1c352b">인체 주변의 기류속도가</text>
+<text x="41" y="1719" font-size="18" font-weight="400" fill="#1c352b">지나치게 높음</text>
+<text x="301.15999999999997" y="1694" font-size="18" font-weight="400" fill="#1c352b">적정 풍량 유지 및 취출구</text>
+<text x="301.15999999999997" y="1719" font-size="18" font-weight="400" fill="#1c352b">크기·형식 조정</text>
+<path d="M29 1736H571" stroke="#d0dfd7"/>
+<rect x="29" y="1736" width="542" height="67" rx="0" fill="#f8fbfa"/>
+<text x="41" y="1761" font-size="18" font-weight="400" fill="#1c352b">취출기류가 인체에 직접</text>
+<text x="41" y="1786" font-size="18" font-weight="400" fill="#1c352b">도달함</text>
+<text x="301.15999999999997" y="1761" font-size="18" font-weight="400" fill="#1c352b">취출구 위치·방향·도달거리</text>
+<text x="301.15999999999997" y="1786" font-size="18" font-weight="400" fill="#1c352b">조정</text>
+<path d="M29 1803H571" stroke="#d0dfd7"/>
+<rect x="29" y="1803" width="542" height="67" rx="0" fill="#ffffff"/>
+<text x="41" y="1828" font-size="18" font-weight="400" fill="#1c352b">습도가 지나치게 낮아 증발</text>
+<text x="41" y="1853" font-size="18" font-weight="400" fill="#1c352b">열손실이 증가함</text>
+<text x="301.15999999999997" y="1828" font-size="18" font-weight="400" fill="#1c352b">적정 실내습도 유지</text>
+<path d="M29 1870H571" stroke="#d0dfd7"/>
+<rect x="29" y="1359" width="542" height="511" fill="none" stroke="#d0dfd7"/>
+<text x="29" y="1908" font-size="20" font-weight="400" fill="#1f2937">※ 낮은 벽면온도에 의한 복사 열손실과 낮은 습도에 의한</text>
+<text x="29" y="1938" font-size="20" font-weight="400" fill="#1f2937">증발 열손실은 냉감을 가중하는 요인이며, 기류에 의한</text>
+<text x="29" y="1968" font-size="20" font-weight="400" fill="#1f2937">Cold Draft와는 엄밀하게 구분됨.</text>
+<path d="M29 2005H571" stroke="#d0dfd7"/>
+<text x="29" y="2033" font-size="16" font-weight="550" fill="#4b6256">GPT 답변 원문을 읽기용 이미지로 옮김</text></svg>
