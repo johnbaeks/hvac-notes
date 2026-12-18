@@ -18,3 +18,11 @@
 .hvac-simple-answer .hvac-simple-table th:first-child{min-width:4.1rem}
 .hvac-simple-answer .hvac-simple-table thead th{font-weight:750;border-bottom-width:2px!important}
 @media(max-width:520px){.hvac-simple-answer h3{margin-top:1.25rem}.hvac-simple-answer .hvac-simple-table th,.hvac-simple-answer .hvac-simple-table td{padding:.32rem}.hvac-simple-answer ul{padding-left:1.1em}}
+
+.hvac-simple-answer .hvac-study-points{margin:.34rem 0 .84rem;padding-left:1.37em}
+.hvac-simple-answer .hvac-study-points li{margin:0 0 .43rem;line-height:1.57}
+.hvac-simple-answer .hvac-study-points strong{font-weight:740}
+.hvac-simple-answer .hvac-point-model{margin:.5rem 0 .85rem;padding:0}
+.hvac-simple-answer .hvac-point-model>summary{cursor:pointer;font-weight:650}
+.hvac-simple-answer .hvac-point-model>summary:focus-visible{outline:2px solid #4375a0;outline-offset:2px}
+.hvac-simple-answer .hvac-point-model>p{margin:.6rem 0;line-height:1.65}
