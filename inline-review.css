@@ -1,0 +1,21 @@
+/* Short, optional reviews at the end of each canonical note. */
+.hvac-review{margin:1.3rem 0 .2rem;border:1px solid #aabac9;border-radius:.65rem;background:#f7faff;color:#172c42;overflow:hidden}
+.hvac-review>summary{cursor:pointer;padding:.8rem 1rem;color:#193e63;font-weight:750;line-height:1.4}
+.hvac-review>summary:focus-visible,.hvac-review button:focus-visible{outline:2px solid #235688;outline-offset:-2px}
+.hvac-review-body{padding:0 1rem 1rem}
+.hvac-review-body .hvac-review-intro{font-size:.93em;margin:.15rem 0 .65rem;color:#334e65}
+.hvac-review-list{margin:0;padding:0;list-style:none;display:grid;gap:.8rem}
+.hvac-review-item{margin:0;padding:.65rem;background:white;border:1px solid #d6e0ea;border-radius:.45rem;min-width:0}
+.hvac-review-item .hvac-review-stem{margin:.05rem 0 .55rem;line-height:1.45;font-weight:700;padding:0}
+.hvac-review-options{display:grid;gap:.32rem}
+.hvac-review .hvac-review-opt,.hvac-review .hvac-review-reset{font:inherit;line-height:1.4;min-height:40px;text-align:left;color:inherit;cursor:pointer;border:1px solid #ccd8e4;background:#fff;border-radius:.42rem;padding:.38rem .57rem;white-space:normal;overflow-wrap:anywhere}
+.hvac-review .hvac-review-opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.5rem;width:100%}
+.hvac-review .hvac-review-opt[aria-disabled="true"]{cursor:default}
+.hvac-review .hvac-review-opt[data-outcome="key"]{background:#e6f6ed;border-color:#4b8968;color:#194d33}
+.hvac-review .hvac-review-opt[data-outcome="miss"]{background:#ffebeb;border-color:#a75555;color:#742825}
+.hvac-review-item .hvac-review-feedback{margin:.4rem 0 .1rem;padding:.42rem .53rem;border-left:.2rem solid #6884a0;background:#f1f6fb}
+.hvac-review .hvac-review-feedback[hidden]{display:none!important}
+.hvac-review-foot{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem;margin-top:.75rem}
+.hvac-review .hvac-review-reset{background:#eaf2fa;color:#193e63;font-weight:650}
+@media(max-width:540px){.hvac-review-body{padding:0 .55rem .6rem}.hvac-review>summary{padding:.75rem .65rem}.hvac-review-item{padding:.52rem}}
+@media print{.hvac-review{display:none!important}}
