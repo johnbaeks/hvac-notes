@@ -1,0 +1,733 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CH10 신재생에너지 | 이해용 서브노트</title><link rel="stylesheet" href="notes.css?v=20261216-formula"><style>article .source-section>p{margin:7px 0;line-height:1.7}.bullet{padding-left:1.18em;text-indent:-1.18em}.symbol{padding-left:12px}.source-section h3{margin-top:22px}.source-section h4{font-size:1em}article .frequency{color:var(--accent);font-weight:700}.table-wrap{overflow:auto}table{min-width:300px!important}td,th{border:1px solid var(--line);padding:8px}.original-block img{display:block;max-width:100%;height:auto;margin:auto;background:white}.original-block.equation-source img{width:calc(var(--crop-width)*1.55);max-width:100%}.original-inline{width:calc(var(--crop-width)*1.32);height:auto;vertical-align:baseline;background:white}.original-block.figure img,.original-block.table-source img,.original-block.table-reference img,.original-block.page-reference img{width:100%}.table-original{margin:8px 0;font-size:.9em}.table-original summary{cursor:pointer;color:var(--sub)}.source-section sup,.source-section sub{font-size:.76em;line-height:0}.table-wrap td.marked{background:#fff0a7;color:#332900}.study-figure figcaption{font-size:.8em}.study-figure img:not([src]){min-height:24px}.source-section{scroll-margin-top:100px}@media(max-width:550px){.table-wrap td,.table-wrap th{padding:6px}}</style><script>window.MathJax={tex:{inlineMath:[[String.raw`\(`,String.raw`\)`]],displayMath:[[String.raw`\[`,String.raw`\]`]]},svg:{fontCache:"global"}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script><style id="unified-math-style">article .equation{font-size:1.08em;line-height:1.6;position:relative;text-align:center;min-height:34px;padding:9px 5px;overflow-x:auto;max-width:100%;box-sizing:border-box}article .equation .math-text{display:block}article .equation.original-math:not(.math-ready)>.math-text{visibility:hidden;position:absolute;width:0;height:0;overflow:hidden}article .equation.math-ready>.math-text{visibility:visible;position:static;width:auto;height:auto;overflow:visible}article .equation.math-ready>figure.equation-source,article .equation.math-ready>.formula-fallback{display:none!important}article .equation>figure.equation-source{margin:0!important}article .equation .math-text mjx-container{margin:.45em 0!important;max-width:none!important}article .equation mjx-container svg{overflow:visible}article .equation>figure.equation-source figcaption{display:none}</style>
+<link rel="stylesheet" href="inline-review.css?v=1">
+<script defer src="inline-review.js?v=1"></script>
+
+<link rel="stylesheet" href="understanding.css?v=1"><script defer src="understanding.js?v=1"></script>
+</head><body><main><nav><a href="understanding.html">전체 목차</a><a href="constants.html">계산 암기노트</a></nav><nav aria-label="학습 화면" class="hvac-edition-tabs"><a href="ch10-hybrid.html">기존 암기용 노트</a><span aria-current="page">이해용 노트</span><a href="practice.html" target="_blank" rel="noopener">암기·문제 풀기 ↗</a></nav><h1>CH10 · 신재생에너지 — 이해용 서브노트</h1><p class="note">각 문제의 뜻, 원리, 예시와 답안 순서를 설명합니다. 관련 기출과 기존 그림·식은 펼쳐서 확인하고, 끝의 객관식은 기존 노트와 같습니다.</p><input id="search" type="search" placeholder="CH10 문제 검색"><div class="panel toc"><a href="#q01">Q01. 신재생에너지(New &amp; Renewable Energy)에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q02">Q02. 연료전지(Fuel Cell)의 개념도, 특징, 종류에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q03">Q03. BIPV(건물일체형 태양광시스템)에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q04">Q04. 태양광발전시스템의 계통연계형 시스템과 독립형 시스템을 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q05">Q05. 태양광발전에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q06">Q06. 태양열 설비시스템에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q07">Q07. 태양열 집열기에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q08">Q08. 태양열 급탕 설비시스템에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q09">Q09. 지열발전(Geothermal Power Generation)의 기 본원리 및 특징에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q10">Q10. 쿨 튜브 시스템(Cool Tube System)에 대하여 설명 하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q11">Q11. 열병합발전방식의 특성에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q12">Q12. 지열 히트펌프 시스템에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q13">Q13. 수열에너지에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q14">Q14. 바이오가스(Bio-gas) 활용방안에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a></div><article id="q01" data-frequency="중" data-source-pages="435–436" data-importance="B"><h2>Q01. 신재생에너지(New &amp; Renewable Energy)에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>종류를 묻는 기출에는 무엇이 에너지원인지, 공급의무를 묻는 기출에는 어떤 건물이 대상이고 무엇을 기준으로 나누는지 써야 한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>신재생에너지는 하나의 장비 이름이 아니다. 햇빛·바람·물·지중 열처럼 다시 얻을 수 있는 에너지원과, 연료전지처럼 별도 기술로 에너지를 바꾸는 분야를 국내 제도에서 분류해 부르는 말이다.</li><li>태양광은 빛을 전기로 만든다. 태양열은 햇빛의 열을 물 등에 모은다. 지열·수열 히트펌프는 이미 지중이나 물에 있는 열을 냉난방에 맞는 온도로 옮긴다.</li><li>같은 연간 생산량이라도 냉방 부하가 없는 낮에 발전하면 남는 전기가 생긴다. 설치 면적·음영과 함께 실제로 필요한 전기 또는 열의 시간대까지 비교한다.</li><li>공급의무는 건물 용도·소유·면적·신청일별 적용 제도와 예외를 먼저 확인한다. 분모가 예상 에너지사용량인 산정체계에서는 제도가 인정하는 재생에너지 생산량을 분자로 놓는다. 교재의 종전 수치와 적용 시점의 수치를 섞지 않는다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>가상의 건물에서 제도상 예상 사용량이 500 MWh/년이고 인정 생산량이 100 MWh/년이라면 공급비율은 100÷500=20%다. 이 숫자는 설명용이며 의무 기준값이 아니다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>정의를 쓰고 주요 에너지원을 전기 생산과 열 이용으로 구분한다.</li><li>부하·설치 장소·시간대에 따라 선택 이유를 설명한다.</li><li>공급의무를 묻는 경우 적용대상 → 계산 분모와 분자 → 적용일의 기준 비교 순서로 쓴다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="435"><p class="frequency">기출 빈도: 중</p>
+<p>※ 부분 중복: 제1편 CH10 Q02~Q14, CH11 친환경·법규.</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> RPS는 신재생에너지 공급의무화제도다. 일정 발전사업자에게 신재생에너지 공급 의무를 부과하는 제도로, 건축물의 신재생에너지 설치 의무와 구분한다.</p>
+<p>신재생에너지는 <mark>종전</mark> 법령에서 신에너지와 재생에너지를 묶어 부른 말이다. 햇빛·바람·지열처럼 자연에서 다시 공급되는 자원을 쓰면 재생에너지다. 종전의 신에너지는 수소의 화학반응이나 연료의 변환을 이용하는 방식 등을 가리켰다.</p>
+<p>건물에 필요한 것이 전기라면 태양광, 온수라면 태양열부터 비교할 수 있다. 법령에서 인정하는 에너지 범위는 기술의 쓰임과 별개로 아래 적용 시점을 확인한다.</p>
+<h3>2. 에너지원 분류 및 법령 변경</h3>
+<div class="table-wrap"><table><tr><th scope="col">종전 교재 분류</th><th scope="col">종류</th></tr><tr><td>신에너지 3종</td><td>수소, 연료전지, 석탄 액화·가스화 등</td></tr><tr><td>재생에너지 8종</td><td>태양, 풍력, 수력, 해양, 지열, 바이오, 폐기물, 수열</td></tr></table></div>
+<p class="bullet">• 태양광은 빛으로 전기를 만들고 태양열은 일사로 열을 얻는다. 폐기물에서 얻은 에너지라도 비재생폐기물에서 나온 부분은 재생에너지에서 제외한다.</p>
+<p class="bullet">• 2026.3.10 시행령 개정: 인정조건을 만족하는 <mark>공기열</mark>에너지 <mark>추가.</mark></p>
+<p class="bullet">• <mark>2026.9.18</mark> 시행: 법명이 「재생에너지 개발·이용·보급 촉진법」으로 변경되고 수소·연료전지 등 신에너지는 수소법 체계로 이관됨. 과거 기출은 당시 분류로 답하되 현행 개정을 별기함. [L1~L3]</p>
+<h3>3. 특징</h3>
+<div class="table-wrap"><table><tr><th scope="col">장점</th><th scope="col">한계</th></tr><tr><td>화석연료 대체·온실가스 저감</td><td>입지·자연조건 및 변동성</td></tr><tr><td>분산형 에너지·공급 다양화</td><td>초기투자·계통연계</td></tr><tr><td>장기 운영비 절감 가능</td><td>저장·보조열원 및 유지관리 필요</td></tr></table></div>
+<h3>4. 공공건축물 재생에너지 공급의무</h3>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 신재생에너지 공급비율이 최종 목표. 아래 두 식에서 예상 사용량과 설비별 환산 생산량을 먼저 구한 후, 같은 에너지 단위로 비율식에 대입.</p><p class="equation-label"><strong>신재생에너지 공급의무 비율 계산식 (예상 사용량 대비)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p435-2"><span class="math-text">\[R=\frac{E_r}{E_d}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p435-2" width="162" height="45" loading="lazy" alt="수식" style="--crop-width:80.7px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(R\) : 신재생에너지 공급 비율 [%]</p>
+<p class="symbol">\(E_d\) : 예상 연간 에너지사용량 [kWh/년]</p>
+<p class="symbol">\(E_r\) : 보정 후 신재생에너지 연간 생산량 [kWh/년]</p>
+
+<p class="equation-label"><strong>예상 에너지사용량·신재생에너지 생산량 계산식</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p435-3"><span class="math-text">\[E_d=Ae_dk_r,\qquad E_r=\sum_i C_i e_i k_i\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p435-3" width="329" height="58" loading="lazy" alt="수식" style="--crop-width:164.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(A\) : 산정 대상 연면적 [m²]</p>
+<p class="symbol">\(e_d\) : 용도별 단위면적당 에너지사용량 [kWh/(m²·년)]</p>
+<p class="symbol">\(k_r\) : 지역 보정계수 [무차원]</p>
+<p class="symbol">\(C_i\) : i번 에너지원의 설치용량 [해당 설비 기준 단위]</p>
+<p class="symbol">\(e_i\) : 용량당 연간 생산량 [kWh/(설비용량 단위·년)]</p>
+<p class="symbol">\(k_i\) : i번 에너지원별 보정계수 [무차원]</p>
+
+</section><section class="source-section" data-page="436"><p>\(e_i\) : 에너지원별 단위 생산량(설비용량 단위에 따라 적용 단위가 달라짐).</p>
+<p class="bullet">• 2026년 의무비율 <mark>36%.</mark> 대상 기관·용도 건축물의 신축·증축·개축 부분 연면적 1,000 m² 이상 등 법령상 조건 적용. [L2,L4]</p>
+<p class="bullet">• 2026.9.18 이후 연료전지의 공공건축물 재생에너지 공급량 인정 여부는 개정 기준·<mark>경과조치</mark>로 판단.</p>
+<p class="bullet">• 공공건축물의 공급의무는 건물에 설치하는 재생에너지 설비에 관한 제도다. RPS는 일정 발전사업자에게 재생에너지 전력의 공급 의무를 부과하는 별도 제도다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>정해진 환산 기준으로 계산한 생산량은 공급의무 판단에 쓰고, 실제로 전기나 연료가 얼마나 줄었는지는 계량값으로 따로 확인한다. 발전과 열 사용 시간대가 다르면 저장이나 보조열원이 필요한지 본다.</p>
+<h3 data-under-exam tabindex="-1">6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차; 확인 범위 기준)</p>
+<p>회차 실제 출제 항목(교재 목록 또는 공개 전재)</p>
+<p>120회 신재생에너지의 종류와 각각에 대한 설명.</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>117회</td><td>신재생에너지에 대하여 설명하시오.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 130·123·137·132·125·138회: 종류·정의·특징 및 공급의무 산정. 법령은 2026년 개정 전 출제 기준과 구분. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 정의·종류 / 25점: 분류·장단점·공급의무 계산.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td class="marked">종전 3+8, 공기열 추가 및 2026.9.18 법체계 분리</td><td>필수 암기</td></tr><tr><td>법규·수치</td><td class="marked">1,000m², 2026년 36%, 적용 예외·경과조치</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">공급의무비율=생산량/예상 사용량×100</td><td>필수 암기</td></tr><tr><td>이해</td><td>태양광은 전기를, 태양열은 열을 공급한다. 생산과 사용 시간이 어긋나면 저장이나 보조열원으로 메운다.</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 분류 → 현행법 → 장단점 → 의무비율</p></section>
+</details>
+<details class="hvac-review" id="q01-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 신재생에너지 설비를 고르기 전에 건물에서 먼저 파악할 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>지역의 인구 증가율</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>시간대별 전기·열 수요</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>설비 도입 순서와 무관한 최대 전압</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>설비 색상</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>수요의 종류와 발생 시간을 알아야 생산한 에너지를 실제로 얼마나 쓸지 판단할 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 태양광처럼 출력이 시간에 따라 달라지는 에너지를 검토할 때 옳은 방법은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>발전량이 적은 달을 계산에서 제외한다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>발전 시간대와 건물 부하 시간대를 비교한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>발전 설비 정격만으로 자가소비량을 확정한다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>연간 발전량만 같으면 시간대는 무시한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>같은 연간 발전량도 수요와 발전 시간이 달라지면 자가소비량이 달라진다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 옥상이 작고 주변 건물로 일부가 가려질 때 가장 먼저 확인할 사항은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>인버터가 설치되는 실의 벽 색상</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>모듈 외부 프레임 색상</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>부하와 무관한 제품 최대 판매량</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>계절과 시간에 따른 음영 및 실제 설치 면적</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>설치 가능 면적과 음영으로 발전량이 얼마나 제한되는지 확인한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 사업의 에너지 효과와 경제성을 함께 비교하려면?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>연간 사용 가능 에너지와 설치·운영비를 구분한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>연간 생산량과 유지비를 모두 무시한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>정격 출력만으로 회수 기간을 판단한다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>설치비만 낮으면 무조건 효과가 크다고 본다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>실제 이용 가능한 연간 생산량과 수명 동안의 비용을 함께 보아야 한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 공공건축물 공급의무를 검토할 때 올바른 접근은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>민간 사례의 산정 기준을 그대로 적용한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>모든 건물에 같은 비율을 일괄 적용한다</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>용도·규모·적용 시점을 확인한 뒤 해당 제도를 적용한다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>과거 교재의 수치를 최신 기준으로 간주한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>의무 대상과 산정 기준은 건물 조건 및 적용 시점에 따라 확인해야 한다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q02" data-frequency="상" data-source-pages="437–438" data-importance="B"><h2>Q02. 연료전지(Fuel Cell)의 개념도, 특징, 종류에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>기출은 반응 원리에서 끝나지 않고 전해질별 종류, 시스템 구성도, 수소연료전지의 문제와 대책도 묻는다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>연료전지는 연료를 태워 터빈을 돌리는 대신 화학반응에서 떨어져 나온 전자를 외부 전선으로 보낸다. 외부 회로에 흐르는 전자가 전력을 공급한다.</li><li>고분자전해질형(PEMFC)에서는 수소극에서 수소가 수소 이온과 전자로 나뉜다. 수소 이온은 막을 지나고 전자는 외부 회로를 지난다. 산소극에서 둘이 산소와 만나 물과 열이 생긴다.</li><li>전해질은 종류에 따라 통과하는 이온과 작동온도가 다르다. PEMFC는 비교적 낮은 온도에서 작동해 기동이 빠른 편이고 깨끗한 수소가 중요하다. 고체산화물형(SOFC)은 고온 폐열을 이용할 수 있지만 예열과 열관리가 중요하다.</li><li>시스템을 그릴 때는 수소 공급과 공기 공급을 스택으로 모으고 출력 직류를 전력변환장치로 보낸다. 보조기기의 전력, 수소 누설 감지·환기, 냉각과 열회수까지 표시하면 실제 운전이 보인다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>전기 30 kW를 내고 급탕에 20 kW의 열을 실제로 쓴다면 유효 출력은 50 kW다. 급탕이 없어 열을 버리면 같은 발전기라도 전기 30 kW만 유효하다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>수소극·막·산소극과 전자 이동을 그림으로 표시한다.</li><li>전해질에 따른 작동온도와 장단점을 비교한다.</li><li>연료·공기·전력·회수열의 흐름과 안전대책을 연결한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="437"><p class="frequency">기출 빈도: 상</p>
+<p>※ 부분 중복: 제1편 CH10 Q01 신에너지 분류, Q11 열병합.</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> PEM은 수소이온을 통과시키는 고분자 전해질막이다. PEMFC는 이 막을 쓴 연료전지다. AFC는 알칼리형, PAFC는 인산형, MCFC는 용융탄산염형, SOFC는 고체산화물형, DMFC는 메탄올을 직접 넣는 연료전지다. PCS(전력변환장치)는 발전 전기를 쓰기 좋은 형태로 바꾸고, BOP(보조설비)는 연료·공기 공급이나 냉각 등을 맡는다.</p>
+<p>연료전지는 수소와 산소의 반응에서 나온 전자를 전선으로 흐르게 해 전기를 만드는 장치다. 연료를 태워 터빈을 돌리는 대신, 전극과 전해질을 이용해 전기를 직접 얻는다.</p>
+<p>그림에서는 수소에서 갈라진 전자가 전해질을 통과하지 않고 바깥 전선으로 돌아가는 길을 먼저 본다. 그 길로 전류가 흐르고, 반응에서 나온 열도 회수해 쓸 수 있다. 전해질의 종류에 따라 움직이는 이온과 적합한 운전 온도도 달라진다.</p>
+<h3>2. 작동원리(<mark>PEMFC</mark> 기준)</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 연료측과 공기측에서 전자·이온이 지나가는 경로를 구분하고, 외부 회로로 전자가 이동하면서 전기가 나온다는 흐름을 쓴다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p437-4" width="884" height="249" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:441.7px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 수소이온이 전해질을 지나는 형태의 연료전지를 보여 주는 그림이다. 수소 쪽에서 갈라진 전자가 전해질을 통과하지 못하고 외부 회로로 도는 길을 먼저 보면, 전기가 생기는 이유를 알 수 있다. 수소이온은 전해질을 지나 공기 쪽에서 산소·전자와 만나 물을 만든다.</p>
+<p class="bullet">• 연료극에서는 수소가 수소이온과 전자로 나뉜다. 수소이온은 전해질막을 통과하고, 전자는 외부 회로로 이동하면서 전류를 만든다.</p>
+<p class="bullet">• 공기극에서는 산소가 전해질막을 건너온 수소이온과 외부 회로를 거쳐온 전자와 반응해 물이 된다.</p>
+<p class="equation-label"><strong>PEM 연료전지의 연료극 산화 반응식</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p437-5"><span class="math-text">\[2\mathrm{H}_2\rightarrow4\mathrm{H}^{+}+4e^{-}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p437-5" width="234" height="30" loading="lazy" alt="수식" style="--crop-width:116.7px"><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong>PEM 연료전지의 공기극 환원 반응식</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p437-6"><span class="math-text">\[\mathrm{O}_2+4\mathrm{H}^{+}+4e^{-}\rightarrow2\mathrm{H}_2\mathrm{O}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p437-6" width="328" height="30" loading="lazy" alt="수식" style="--crop-width:163.7px"><figcaption>수식</figcaption></figure></div>
+<p class="equation-label"><strong>PEM 연료전지 전체 반응식</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p437-7"><span class="math-text">\[2\mathrm{H}_2+\mathrm{O}_2\rightarrow2\mathrm{H}_2\mathrm{O}+\text{electricity}+\text{heat}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p437-7" width="484" height="30" loading="lazy" alt="수식" style="--crop-width:241.3px"><figcaption>수식</figcaption></figure></div>
+<p>전해질 종류에 따라 <mark>이동</mark> 이온 및 전극 반응식은 달라짐.</p>
+<h3>3. 시스템 구성</h3>
+<p>연료에서 수소를 얻어 정제한 뒤, 단전지를 직렬로 연결한 <mark>스택(Stack)</mark>에 공급한다. 스택의 직류는 <mark>전력변환장치(PCS)</mark>에서 교류로 바꿔 사용한다. 공기·연료 공급, 냉각·수처리·열회수·제어를 맡는 것이 <mark>부대설비(BOP)</mark>다.</p>
+<h3>4. 연료전지 종류</h3>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">전해질·대표 운전온도</th><th scope="col">특징</th></tr><tr><td><mark>AFC</mark></td><td>알칼리, 약 60~90℃</td><td>저온·CO₂ 민감</td></tr><tr><td>PEMFC</td><td>고분자막, 약 80℃</td><td>빠른 기동, 촉매·수분 관리</td></tr><tr><td><mark>PAFC</mark></td><td>인산, 약 200℃</td><td>건물 분산발전·열회수</td></tr><tr><td><mark>MCFC</mark></td><td>용융탄산염, 약 650℃</td><td>고온 폐열·내부개질 가능</td></tr><tr><td><mark>SOFC</mark></td><td>고체산화물, 약 500~1,000℃</td><td>고효율·고온열 활용, 기동 느림</td></tr><tr><td><mark>DMFC</mark></td><td>고분자막, 저온</td><td>메탄올 직접 사용, 소형전원</td></tr></table></div>
+<p>온도는 기술·모델별 범위이며 교재 수치를 일률적인 설계값으로 사용하지 않음. [D1]</p></section><section class="source-section" data-page="438"><h3>5. 특징 및 적용</h3>
+<p class="bullet">• 전기화학 반응으로 발전하므로 터빈 같은 기계식 발전에 비해 소음이 적고, 연료전지 본체의 대기오염물질 배출이 낮다. 모듈을 늘려 용량을 키울 수 있고, 발전하면서 나온 열도 회수해 열병합에 쓸 수 있다.</p>
+<p class="bullet">• 설치비와 부품 교체비가 들고, 연료의 불순물이 촉매에 붙어 성능을 떨어뜨리는 촉매 피독이 생길 수 있다. 수소 공급·안전을 관리해야 하며, 화석연료를 개질해 수소를 얻는 방식은 개질 과정의 CO₂도 평가에 포함한다.</p><p>개질은 천연가스 같은 연료를 화학적으로 바꿔 수소를 얻는 공정이다.</p>
+<p class="bullet">• 전기와 급탕·난방이 꾸준히 필요한 건물에 적합하다. 만들 수 있는 전기와 열뿐 아니라, 그 전기와 열을 실제로 얼마나 오래 함께 쓸 수 있는지 검토한다.</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>연료전지가 전기를 만들 때 나오는 열을 같은 시간대에 급탕이나 난방에 쓸 수 있는지 먼저 본다. 쓸 곳이 없다면 회수 가능량이 아니라 실제 쓴 열만 넣어 연료비와 배출을 비교한다.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (직접 관련 공조 4개 회차; 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>120회</td><td>연료전지 원리·전해질에 따른 종류와 특징.</td></tr><tr><td>123회</td><td>연료전지 정의·종류별 특징·구성 및 종류별 발전현황.</td></tr><tr><td>128회</td><td>연료전지 개념·종류 및 특징·발전시스템 구성도.</td></tr><tr><td>134회</td><td>수소연료전지 작동원리·문제점·해결방안.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 97·121·124·125·130·136회: 개념·원리·설치·발전 활용. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 반응식·종류 / 25점: 구성도·특징·건물 적용.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">연료극/전해질/공기극, e⁻와 H⁺ 이동, Stack·PCS·BOP</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">AFC/PEMFC/PAFC/MCFC/SOFC/DMFC 비교</td><td>필수 암기</td></tr><tr><td>이해</td><td>전해질에 따라 통과하는 이온이 달라진다. 발전하면서 나온 열은 같은 시간대에 쓸 수 있을 때만 절감에 포함한다.</td><td>이해</td></tr><tr><td>참고</td><td>운전온도는 대표 범위</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 반응·도식 → 구성 → 종류 → 적용</p></section>
+</details>
+<details class="hvac-review" id="q02-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 연료전지는 연료의 화학에너지를 주로 어떤 방식으로 전기로 바꾸는가?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>전기화학 반응</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>압축공기의 팽창만</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>태양전지의 광전 효과</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>증기터빈의 기계 회전</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>전기화학 반응으로 전자가 외부 회로를 흐르면서 전기가 생산된다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. PEMFC의 막을 통과하는 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>수소 이온</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>외부 회로의 전자</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>배출되는 모든 물</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>질소 분자</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>고분자 전해질막은 수소 이온을 통과시키고 전자는 외부 회로로 흐르게 한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. PEMFC에서 전자가 발전 부하에 전기를 공급하는 경로는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>냉각수 회로</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>공기 공급 배관</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>수소 이온이 통과하는 막 내부</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>외부 전기 회로</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>전자와 수소 이온이 서로 다른 경로로 이동하는 것이 작동의 핵심이다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 수소와 산소를 쓰는 PEMFC에서 물이 생기는 쪽은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>외부 전선 내부</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>인버터 출력단</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>산소극</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>수소 공급장치 입구</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>산소극에서 산소가 수소 이온 및 전자와 결합해 물이 생긴다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 연료전지의 발생열을 활용해 전체 에너지 이용률을 높일 조건은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>급탕 등 열을 쓸 수요가 실제로 있어야 한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>모든 회수열을 외기로 방출한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>발전 전력을 소비하지 않는다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>냉각회로를 무조건 차단한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>회수열은 필요한 온도와 시간대의 열 수요에 공급할 때 유효한 에너지가 된다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q03" data-frequency="하" data-source-pages="439–440" data-importance="B"><h2>Q03. BIPV(건물일체형 태양광시스템)에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>BIPV 정의, 덧붙이는 태양광과의 차이, 발전 성능과 외피 성능을 동시에 확보하는 방법을 묻는다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>건물일체형 태양광(BIPV)은 발전 모듈이 지붕재, 벽 패널 또는 유리 같은 건축 부재의 역할을 대신한다. 기존 지붕을 그대로 두고 모듈을 얹으면 덧붙임형(BAPV)이다.</li><li>외벽 패널을 발전 모듈로 바꾸면 발전량이 좋더라도 물이 새거나 풍압을 못 견디면 채택할 수 없다. 접합부 방수·배수와 모듈 고정, 화재 안전, 고장 때 교체 경로를 함께 확인한다.</li><li>한 부분이 가려져도 전기적으로 묶인 다른 모듈에 영향을 줄 수 있다. 그림자에 들어가는 시간, 배열 연결 방식과 모듈 뒤쪽 통풍을 동시에 비교한다.</li><li>창에 적용할 때는 눈에 보이는 빛을 얼마나 통과시키는지와 햇빛 열로 냉방부하가 얼마나 늘어나는지도 따로 본다. 발전량이 많다고 유리의 모든 성능이 좋아지는 것은 아니다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>같은 서향 외벽이라도 오후에 이웃 건물의 그림자가 오래 드는 면은 발전이 줄어든다. 가림이 적은 면으로 배열을 옮길지, 그 면의 방수·교체 상세가 가능한지 함께 결정한다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>어떤 외피 기능을 대신하는지 한 문장으로 정의한다.</li><li>BAPV와 외피·교체의 차이를 비교한다.</li><li>음영·온도와 방수·고정·안전을 함께 설명한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="439"><p class="frequency">기출 빈도: 하</p>
+<p>※ 부분 중복: 제1편 CH10 Q05 태양광발전.</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> BIPV는 발전 모듈이 외장재를 대신하는 건물일체형 태양광이다. BAPV는 완성된 외피에 모듈을 덧붙이는 건물부착형 태양광이다. PR(성능비)은 받은 일사량을 기준으로 기대한 발전량에 비해 실제로 얼마나 발전했는지 보여 준다.</p>
+<p>건물일체형 태양광(BIPV)은 태양광 모듈을 지붕재·외장재·창호처럼 건물의 일부로 써서 발전하는 방식이다.</p>
+<p>쉽게 구분하려면 ‘모듈을 떼어내도 외벽이나 지붕이 그대로 남는가’를 보면 된다. 남으면 건물부착형(BAPV)이고, 모듈이 외벽이나 지붕 자체를 대신하면 건물일체형이다. 그래서 발전량뿐 아니라 방수와 외벽의 안전도 확인한다. 모듈 뒤쪽의 열을 빼는 방법과 고장 시 교체 방법까지 확인한다.</p>
+<h3>2. BIPV와 <mark>BAPV</mark></h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> BIPV가 외장재를 대신하는 경우와 BAPV를 기존 외장에 덧붙이는 경우를 비교하고, 발전 외에 방수·구조를 검토하는 이유를 쓴다.</p>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p439-8" width="1177" height="274" loading="lazy" alt="BIPV — 외피 일체 BAPV — 외피 부착" style="--crop-width:392px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 발전 모듈이 지붕·외벽 자체를 대신하면 건물일체형(BIPV), 이미 완성된 지붕·외벽 위에 발전 모듈을 붙이면 건물부착형(BAPV)이다. 두 그림에서 모듈이 외피를 대신하는지, 외피 위에 얹혀 있는지를 비교한다.</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">BIPV</th><th scope="col">BAPV</th></tr><tr><td>방식</td><td>외피 구성재로 일체화</td><td>기존 외피 위에 부착</td></tr><tr><td>장점</td><td>건축재료 대체·미관·공간 활용</td><td>설치·교체 및 통풍 비교적 용이</td></tr><tr><td>한계</td><td>외피 상세·<mark>방수·내화·</mark>교체 어려움</td><td>추가 하중·고정장치·돌출</td></tr></table></div>
+<h3>3. 설치 및 설계 고려</h3>
+<p class="bullet">• 설치 방향과 경사를 정한 뒤 주변 건물이나 모듈이 <mark>그림자</mark>를 만드는지, 반사광 문제가 있는지 확인하고 연간 발전량을 계산한다. 교재의 30~40°는 입지에 따라 달라지는 예시다.</p>
+<p class="bullet">• 모듈이 뜨거워지면 발전효율이 떨어질 수 있으므로 뒤쪽에 공기가 통하는 공간을 둔다. 창호에 설치할 때는 빛이 얼마나 들어오는지와 냉방부하가 어떻게 달라지는지도 본다.</p>
+<p class="bullet">• 모듈이 지붕이나 외벽을 대신하므로 <mark>구조하중</mark>과 풍압을 견디는지, 비나 공기가 새지 않는지 확인한다. 열교와 배수를 검토하고, 화재 확산과 직류 아크에 대비해 접지·차단수단과 점검 공간을 마련한다.</p><p>직류 아크는 끊어지거나 헐거운 전기 연결부 틈에서 방전이 이어지는 현상이다. 열이 많이 나 화재를 일으킬 수 있다.</p>
+<p class="equation-label"><strong>모듈 면적·경사면 일사량·효율을 이용한 BIPV 연간 발전량</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p439-10"><span class="math-text">\[E\simeq AG_{\mathrm{yr}}\eta PR\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p439-10" width="161" height="32" loading="lazy" alt="수식" style="--crop-width:80.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(E\) : 연간 발전량 추정치 [kWh/년]</p>
+<p class="symbol">\(A\) : 유효 모듈 면적 [m²]</p>
+<p class="symbol">\(G_{\mathrm{yr}}\) : 경사면 연간 일사에너지 [kWh/(m²·년)]</p>
+<p class="symbol">\(\eta\) : 기준 모듈 변환효율 [무차원]</p>
+<p class="symbol">\(\mathrm{PR}\) : 시스템 성능비 [무차원]</p>
+
+<h3>4. 기술사 차별점 포인트</h3>
+<p>지붕이나 벽을 대신하는 모듈은 발전량만 좋아서는 안 된다. 이음부로 비와 공기가 새지 않는지, 바람 하중과 화재에 견디는지 확인한 뒤 음영과 과열을 줄일 통기·배치를 정한다.</p></section><section class="source-section" data-page="440"><h3 data-under-exam tabindex="-1">5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>93회</td><td>BIPV(건물일체형 태양광시스템)에 대하여 설명하시오.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 119·93·125회: 건물 일체화 방식·설계·시공, BIPV와 BAPV 비교. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 정의·비교 / 25점: 외피 적용·발전량·설계 대책.</p>
+<h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림·표</td><td class="marked">BIPV 일체형/BAPV 부착형</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">음영·온도·방수·내화·구조·전기안전</td><td>필수 암기</td></tr><tr><td>이해</td><td>외장재를 대신하면 방수와 구조도 맡는다. 모듈 뒤에 열이 갇히면 온도가 올라 출력을 떨어뜨릴 수 있다.</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 구조 비교 → 장단점 → 설계</p></section>
+</details>
+<details class="hvac-review" id="q03-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 태양광 모듈이 외장 패널의 역할까지 하면 어느 방식인가?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>BIPV</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>독립형 축전지</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>태양열 평판 집열기</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>BAPV</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>BIPV는 발전 설비가 건물의 외피 구성 요소를 대신한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 이미 완성된 지붕 위에 기존 지붕 기능과 별도로 발전 모듈을 추가하는 방식은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>BAPV</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>건물일체형 집열기</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>BIPV</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>수직 밀폐형 지중열교환기</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>BAPV는 지붕이나 외벽에 모듈을 덧붙이되 외피 자체를 대체하지 않는다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. BIPV가 외피를 대체할 때 일반 태양광보다 함께 확인해야 할 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>전기차 충전 규격만</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>전력 판매 가격만</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>건물의 조명 스위치 색상</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>빗물 차단과 구조 고정 성능</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>외피가 해야 할 방수와 풍압 저항 같은 기능도 충족해야 한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 외벽 BIPV의 모듈이 뜨거워질 때 설계 단계에서 고려할 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>배면 통풍과 온도에 따른 출력 저하</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>모듈 온도가 올라갈수록 출력이 항상 증가한다고 가정</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>발전량 산정에서 온도와 음영을 제외</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>모듈 후면을 모두 밀폐하고 온도를 무시</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>일반적인 태양전지는 고온에서 출력이 낮아질 수 있어 온도 조건과 배면 통풍을 검토한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 일부 모듈만 이웃 건물 그림자에 들어갈 때 옳은 판단은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>음영 분석과 모듈 연결 방식 검토가 필요하다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>건물 그림자는 발전량이 아니라 방수에만 영향을 준다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>모듈 정격이 같으므로 배열 출력은 불변이다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>향이 남향이면 음영 시간은 무시한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>그림자는 모듈 출력과 배열 전체의 발전량에 영향을 줄 수 있다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q04" data-frequency="미확인" data-source-pages="441–442" data-importance="B"><h2>Q04. 태양광발전시스템의 계통연계형 시스템과 독립형 시스템을 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>두 방식의 계통도를 그리고 축전지 유무와 정전 시 운전 차이를 설명하는 문제다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>태양전지는 직류를 만든다. 건물 교류 부하나 전력망에 쓰려면 인버터가 직류를 알맞은 교류로 바꾼다.</li><li>계통연계형은 발전량이 모자라면 외부 전력망에서 보충할 수 있다. 남는 전력을 보내는지는 계약과 설비 조건에 따른다. 일반 계통연계형은 정전 선로에 전기가 역으로 흘러가지 않도록 보호장치가 분리한다.</li><li>독립형은 외부 전력망 없이 부하를 감당해야 한다. 밤이나 흐린 날을 버틸 축전지와 충전제어기, 필요하면 보조발전기를 넣는다.</li><li>배터리가 있는 계통연계형도 있다. 따라서 축전지 유무가 아니라 외부 전력망과 연결해 운전하는지가 구분 기준이다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>밤 부하가 0.5 kW로 8시간 계속되면 4 kWh가 필요하다. 배터리의 쓸 수 있는 비율이 80%라면 손실을 무시해도 명목 용량은 4÷0.8=5 kWh 이상이다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>두 계통도를 외부 전력망 분기와 축전지 중심으로 그린다.</li><li>부족·잉여 전력과 정전 시 동작을 비교한다.</li><li>독립형은 무일조일 부하, 허용 방전과 변환 손실을 용량에 반영한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="441"><p class="frequency">기출 빈도: 미확인</p>
+<p>※ 부분 중복: 제1편 CH10 Q05 태양광발전.</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> PV는 빛을 전기로 바꾸는 태양광발전, ESS는 전기를 저장했다가 필요할 때 공급하는 에너지저장장치다. DOD(방전깊이)는 배터리 용량 중 꺼내 쓰는 비율이다.</p>
+<p>태양광발전은 햇빛으로 직류 전기를 만든다. 그 전기를 쓰는 두 방식의 차이는 전력망 연결 여부다. 연결하면 계통연계형, 전력망 없이 쓰면 독립형이다.</p>
+<p>계통연계형은 발전량이 적을 때 전력망에서 전기를 받을 수 있다. 독립형은 그럴 수 없으므로 밤과 흐린 날에 쓸 전기를 저장하거나 별도 전원을 준비한다.</p>
+<h3>2. 구성도</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 계통연계형과 독립형은 전력 부족 시 어디서 공급받는지가 다르다고 쓰고, 독립형에서 저장장치 용량을 검토하는 이유를 덧붙인다.</p>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p441-11" width="1500" height="390" loading="lazy" alt="계통연계형 / 독립형 · PV Array 충전제어 축전지 독립 인버터 부하" style="--crop-width:500px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> PV Array는 여러 태양광 모듈을 묶은 발전부다. 계통연계형은 인버터를 거쳐 건물과 전력망에 이어지고, 독립형은 전력망 대신 충전제어기와 축전지(배터리)를 거쳐 전기를 쓴다. 그림의 ‘부하’는 전기를 소비하는 기기다.</p>
+
+
+<p><mark>하이브리드:</mark> 별도 전원 또는 ESS 조합</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">계통연계형</th><th scope="col">독립형</th></tr><tr><td>구성</td><td>모듈·계통연계 인버터·보호·계량</td><td>모듈·충전제어기·축전지·독립 인버터</td></tr><tr><td><mark>부족전</mark>력</td><td>상용 계통 공급</td><td>축전지·보조전원</td></tr><tr><td><mark>잉여전력</mark></td><td>역송 또는 저장·출력제한</td><td>충전 또는 출력제한</td></tr><tr><td>특징</td><td>배터리 없이 가능, 계통연계 규정 적용</td><td>고립지역 적용, 자립시간·저장용량 <mark>필요</mark></td></tr></table></div>
+<p class="bullet">• Hybrid: 태양광과 다른 발전원 또는 저장장치 조합. 계통연계·독립 운전 모두 설계 가능.</p>
+<h3>3. 설계 및 안전</h3>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 햇빛이 부족한 기간에도 쓸 전기를 확보하려면 하루 사용량에 자립일수를 곱한다. 배터리를 바닥까지 쓰지 않도록 허용 방전깊이를 적용하고, 충·방전 손실도 반영해 제품에 표시되는 명목용량(kWh)을 정한다.</p><p class="equation-label"><strong>무일조 자립일수를 반영한 독립형 태양광 배터리 필요 에너지용량</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p441-13"><span class="math-text">\[C_{\mathrm{bat}}=\frac{E_dn}{DOD\,\eta_b}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p441-13" width="155" height="47" loading="lazy" alt="수식" style="--crop-width:77.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(C_{\mathrm{bat}}\) : 배터리 필요 에너지용량 [kWh]</p>
+<p class="symbol">\(E_d\) : 하루에 필요한 부하 전기에너지 [kWh/일]</p>
+<p class="symbol">\(n\) : 무일조 자립일수 [일]</p>
+<p class="symbol">\(\mathrm{DOD}\) : 허용 방전깊이(소수) [무차원]</p>
+<p class="symbol">\(\eta_b\) : 계산에 적용한 배터리 유효 효율 [무차원]</p><p>Ah를 묻는 경우에만: 필요 용량(kWh) × 1,000 ÷ 공칭전압(V).</p>
+
+<p class="bullet">• 계통연계형은 공급 전압과 주파수를 계통에 맞춘다. 정전 시 일반 인버터가 자체 발전을 계속하면 계통으로 역송전될 위험이 있어 단독운전을 막도록 정지한다.</p><p>단독운전은 전력망이 정전됐는데 일부 구간에 태양광 설비가 계속 전기를 보내는 상태다.</p>
+<p class="bullet">• 독립형은 햇빛이 약할 때도 필요한 전력을 공급할 수 있도록 최대부하와 저장용량을 함께 계산한다. 배터리 온도와 충방전 조건이 실제로 쓸 수 있는 용량과 수명에 영향을 준다.</p></section><section class="source-section" data-page="442"><h3>4. 기술사 차별점 포인트</h3>
+<p>계통연계형은 정전 때 전력망으로 전기를 역송하지 않게 해야 한다. 독립형은 햇빛이 없는 동안 필요한 전력량으로 배터리 용량을, 동시에 켜는 기기의 최대 전력으로 인버터 출력을 정한다.</p>
+<h3 data-under-exam tabindex="-1">5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차; 확인 범위 기준)</p>
+<p>교재 목록에서 직접 공조기출을 확인하지 못함. 실제 빈도 미확정.</p>
+<p>타 종목·연계 기출: 113회 태양광발전시스템 중 계통연계형과 독립형의 특징에 대해 설명하시오. / 건축 100회: 계통연계형 시스템 및 독립형 시스템. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 계통도 및 비교 / 25점: 저장·보호·용량 산정.</p>
+<h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">계통형/독립형/하이브리드 전력경로</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">부족·잉여전력 처리, 축전지 필요 여부</td><td>필수 암기</td></tr><tr><td>이해</td><td>정전 때의 역송 방지와 독립운전은 별도 문제다. 자립일수와 허용 방전깊이로 배터리 용량을 정한다.</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 계통도 → 비교 → 설계</p></section>
+</details>
+<details class="hvac-review" id="q04-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 계통연계형 태양광에서 인버터의 기본 역할은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>태양전지의 직류를 계통과 연결할 교류로 바꾼다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>배터리 전해질을 보충한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>모듈이 받는 일사량을 증폭한다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>교류를 태양열로 바꾼다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>인버터는 직류를 교류로 변환하고 전력계통 조건에 맞춰 출력한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 독립형에서 밤에도 전기를 써야 한다. 어떤 구성이 밤 시간 공급에 직접 도움이 되는가?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>태양전지 모듈만 추가</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>햇빛만 받는 센서</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>축전지</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>계통 병렬 보호계전기만 설치</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>낮에 생산한 에너지를 축전지에 저장하면 발전이 없는 밤에도 사용할 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 일반 계통연계형에서 정전 중 자동으로 분리하는 보호 기능의 목적은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>모듈 단열을 개선한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>정전된 선로의 전압을 임의로 높인다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>정전 중 모듈의 빛 흡수를 차단한다</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>정전된 계통으로 전력이 역공급되는 일을 방지한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>단독운전을 방지해야 정전 선로 작업자의 감전 위험과 설비 손상을 줄일 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 독립형 축전지 용량을 정할 때 반영할 조건은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>패널 유리의 두께만</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>정오 순간의 발전량만</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>무일조 기간의 부하와 허용 방전 범위</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>인버터 글씨 크기만</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>발전이 부족한 시간에 필요한 에너지와 축전지를 실제로 쓸 수 있는 범위를 함께 본다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 일반 계통연계형과 독립형을 가르는 기준은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>교류 부하가 하나라도 있는가</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>외부 전력계통과 연계해 운전하는가</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>태양전지 모듈을 쓰는가</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>같은 모듈을 두 장 이상 쓰는가</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>독립형은 외부 계통 없이 부하 전력을 공급하도록 구성한다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q05" data-frequency="하" data-source-pages="443–444" data-importance="B"><h2>Q05. 태양광발전에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>태양전지의 구조와 광전 변환, 시스템 구성, 실제 발전량을 낮추는 요인을 구분한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>반도체가 빛을 받으면 움직일 수 있는 전하가 생긴다. 전지 내부의 전기장이 양쪽으로 전하를 나누어 외부 회로에 직류가 흐르게 한다. 태양열 집열기가 물을 데우는 것과 다른 원리다.</li><li>전지를 여러 개 묶고 외부에서 보호하는 패널이 모듈이다. 앞 유리는 햇빛을 통과시키며 전지를 보호하고 뒤 보호층과 프레임은 절연·내구성과 고정을 담당한다. 인버터는 모듈 바깥에서 직류를 교류로 바꾼다.</li><li>결정질 실리콘형과 박막형은 필요한 면적, 설치 방식과 온도에 대한 반응이 다를 수 있다. 제품 간 차이는 이름만 보고 단정하지 말고 필요한 출력과 설치면적에서 비교한다.</li><li>모듈의 표준시험조건 정격 출력은 실제 연간 발전량이 아니다. 계절별 일사, 방향, 그림자, 모듈 과열과 변환 손실을 반영한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>10 kW 배열이 오후 세 시간에 실제로 7 kW를 일정하게 냈다면 이 시간의 발전량은 21 kWh다. kW는 그 순간의 출력이고 kWh는 누적 전력량이다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>전지 → 모듈 → 배열 → 인버터 → 부하 순으로 그린다.</li><li>빛을 전기로 바꾸는 원리와 종류를 설명한다.</li><li>실제 발전량이 달라지는 원인을 배치와 운전 조건에 연결한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="443"><p class="frequency">기출 빈도: 하</p>
+<p>※ 부분 중복: 제1편 CH10 Q03 BIPV·Q04 계통연계.</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> EVA는 태양전지를 감싸 보호하는 봉지재다. CIGS는 구리·인듐·갈륨·셀레늄을 쓰는 박막 반도체다. STC는 모듈 출력을 비교하는 표준시험조건이고, AM(공기질량비)은 햇빛이 대기를 지나온 상대 경로 길이다. MPPT(최대전력점 추종)는 변하는 일사와 온도에서 발전량이 가장 큰 전압·전류 조합을 찾는다.</p>
+<p>태양광발전(Photovoltaic)은 햇빛을 받은 반도체 안에서 전자와 정공(전자가 빠져 생긴 자리)이 움직일 수 있게 되고, 두 전하가 분리되는 과정에서 전기를 얻는 기술이다.</p>
+<p>열로 물을 데우는 태양열 설비와 달리, 여기서는 햇빛에서 바로 전기를 얻는다. 이렇게 만든 전기는 직류이므로 건물이나 전력망에 공급하려면 인버터로 교류로 바꾼다.</p>
+<h3>2. 발전원리 및 구성</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p443-14" width="1463" height="306" loading="lazy" alt="빛" style="--crop-width:487.5px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 빛이 닿는 면부터 본다. 빛을 받은 셀에서 전자와 정공(전자가 빠져 생긴 자리)이 생겨 서로 다른 쪽으로 이동한다. 양쪽을 전선으로 연결하면 전자가 외부 회로를 돌아 전류가 흐른다. 오른쪽은 셀(Cell)을 묶어 모듈(Module)을 만들고, 모듈을 여러 장 연결해 배열(Array)을 만드는 순서다.</p>
+
+<p class="bullet">• 빛을 받은 반도체 안에 전자와 정공이 생긴다. <mark>P-N</mark> <mark>접합</mark>부 안의 전기장이 둘을 서로 다른 쪽으로 이동시키므로 외부 회로를 연결하면 전류가 흐른다.</p>
+<p class="bullet">• 태양전지 셀을 직렬·병렬로 연결해 모듈을 만들고, 여러 모듈을 모아 태양광 배열을 구성한다. 인버터가 배열에서 나온 직류를 교류로 바꿔 건물이나 계통에 공급한다.</p>
+<p class="bullet">• <mark>모듈</mark> <mark>적층:</mark> 강화유리 → 봉지재(EVA 등) → 셀 → 봉지재 → Back Sheet 또는 후면 유리. 프레임·접속함·바이패스 다이오드.</p>
+<h3>3. 태양전지 종류</h3>
+<div class="table-wrap"><table><tr><th scope="col">세대</th><th scope="col">종류·특징</th></tr><tr><td>1세대 <mark>결정형</mark></td><td>단결정·다결정 Si, 상용화·내구성, 단결정은 면적당 효율 우수</td></tr><tr><td>2세대 <mark>박막</mark>형</td><td>비정질 Si, CdTe, CIGS 등, 소재 사용량 저감·제품별 성능 차이</td></tr><tr><td>3세대 <mark>신형</mark></td><td>염료감응형·유기·페로브스카이트 등, 연구·상용화 수준 상이</td></tr></table></div>
+<h3>4. 발전량과 영향인자</h3>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 일사강도×모듈 면적으로 입사전력 계산 → 효율을 곱해 전기출력. 시험에서 최대전력점 전압과 전류가 주어지면 두 값의 곱을 먼저 구해 효율 분자에 넣음.</p><p class="equation-label"><strong>최대전력점의 출력</strong></p><div class="equation"><span class="math-text">\[P_{\max}=V_{\mathrm{mp}}I_{\mathrm{mp}}\]</span></div><p class="symbol">\(V_{\mathrm{mp}}\) : 최대전력점 전압 [V]</p><p class="symbol">\(I_{\mathrm{mp}}\) : 최대전력점 전류 [A]</p><p class="equation-label"><strong>일사강도에 따른 태양광 출력과 최대전력점 효율</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p443-16"><span class="math-text">\[P=GA\eta,\qquad \eta=\frac{P_{\max}}{GA}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p443-16" width="241" height="42" loading="lazy" alt="수식" style="--crop-width:120.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(P\) : 일사강도와 효율로 추정하는 전력 [W]</p>
+<p class="symbol">\(P_{\max}\) : 최대전력점의 출력 [W]</p>
+<p class="symbol">\(G\) : 모듈 입사 일사강도 [W/m²]</p>
+<p class="symbol">\(A\) : 기준 모듈 면적 [m²]</p>
+<p class="symbol">\(\eta\) : 태양광 모듈 변환효율 [무차원]</p>
+<p class="bullet">• 표준시험조건(STC): 일사강도 1,000 W/m², 셀 온도 25℃, AM 1.5.</p><p>표준시험조건은 서로 다른 태양광 모듈의 정격출력을 같은 조건에서 비교하기 위한 약속이다. AM 1.5는 햇빛이 대기를 지나며 달라지는 스펙트럼을 정해 둔 기준이다.</p>
+<p class="bullet">• 일사강도가 높아지면 전류가 커진다. 반면 결정형 실리콘 셀의 온도가 올라가면 전압과 효율이 떨어진다. 발전량 계산에는 음영·오염, 모듈 간 출력 차이, 배선과 인버터 손실도 반영한다.</p>
+<p class="bullet">• 방위·경사와 통풍을 정하고, 모듈을 직렬·병렬로 연결했을 때 전압과 전류가 인버터의 허용범위에 드는지 확인한다. 최대전력점 추종(MPPT)은 햇빛이나 온도가 바뀔 때 전력이 가장 많이 나오는 운전점을 찾아 맞추는 기능이다. 전기보호, 구조·내풍 안전, 정비 접근성도 함께 검토한다. [D2,D3]</p></section><section class="source-section" data-page="444"><h3>5. 장단점</h3>
+<p>장점: 연료비 없음, 무소음에 가까움, <mark>모듈</mark>형. 단점: 일사 변동·면적 필요, 초기투자 및 저장·계통·폐모듈 처리.</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>정격출력에 하루 일조시간만 곱하면 그림자와 온도 상승, 인버터 손실을 놓친다. 계절별 일사와 음영, 모듈 온도를 반영해 실제 연간 발전량을 추정한 뒤 비용과 비교한다.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>101회</td><td>태양열 공급시스템에서 태양전지의 구조와 특징에 대해 설명하시오(교재 목록 표기).</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 98회: 1~3세대 태양전지 종류·특징. 건축용어 103회: 모듈 전면·후면 재료 및 프레임.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 광전효과·종류 / 25점: 시스템 구조·효율·영향요인.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">P-N 접합, Cell→Module→Array, 모듈 적층</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">결정형/박막/신형</td><td>필수 암기</td></tr><tr><td>식·수치</td><td class="marked">P=GAη, STC 1000W/m²·25℃·AM1.5</td><td>필수 암기</td></tr><tr><td>이해</td><td>그림자와 고온은 발전을 줄이고 배선·인버터에서도 손실이 난다. MPPT는 남은 조건에서 가장 큰 출력을 찾는다.</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 원리 → 구성 → 종류 → 효율·설계</p></section>
+</details>
+<details class="hvac-review" id="q05-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 태양전지가 햇빛을 받아 전기를 만들 때 모듈 단자에서 처음 얻는 전기는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>증기 압력 에너지</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>직류</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>지열 발전에서만 생산되는 교류</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>계통 주파수에 맞춰진 교류</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>태양전지에서 직류가 만들어지고 필요한 경우 인버터가 이를 교류로 바꾼다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 같은 일사 조건에서 일반 결정질 실리콘 모듈의 온도가 높아질 때 흔한 변화는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>정격 전압이 항상 유지된다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>효율이 낮아진다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>효율이 반드시 두 배가 된다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>음영의 영향이 사라진다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>결정질 실리콘 모듈은 고온일수록 전압과 출력이 낮아지는 경향이 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 같은 설치용량의 두 시스템에서 실제 연간 발전량이 달라지는 이유로 알맞은 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>정격이 같으면 실제 발전량도 항상 같아서</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>모듈 외형 색상이 연간 발전량을 정해서</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>전력량은 발전 시간과 관계없어서</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>일사량·음영·온도·변환 손실이 다를 수 있어서</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>정격 용량은 시험 조건의 출력이며 실제 발전량은 운전 환경과 손실에 좌우된다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 정격 10 kW인 배열이 실제로 8 kW를 3시간 일정하게 냈다. 생산한 전력량은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>30 kWh</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>24 kWh</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>2.67 kWh</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>8 kWh</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>전력량은 실제 출력 8 kW에 지속시간 3 h를 곱한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 모듈 배치안 비교에서 가장 직접적으로 확인할 항목은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>배관 보온 두께만</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>방위·경사와 주변 장애물에 의한 음영</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>건물 실내 조명색</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>축전지 기종만</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>모듈에 실제로 햇빛이 얼마나 닿는지부터 판단해야 한다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q06" data-frequency="상" data-source-pages="445–446" data-importance="B"><h2>Q06. 태양열 설비시스템에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>설비형과 건물 자체의 이용기술을 구분하고, 집열부·축열부·이용부가 있는 계통도를 설명한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>남향 창으로 겨울 햇빛을 받아 바닥에 열을 저장하는 것은 별도 펌프 없이 건물 자체를 쓰는 방식(패시브)이다. 집열기에서 데운 유체를 펌프로 보내는 태양열 설비는 액티브 방식이다.</li><li>집열부에서 햇빛의 열을 순환 유체로 받고, 열교환기를 거쳐 축열조에 저장한 뒤 급탕·난방에 쓴다. 흐린 날이나 저장열이 모자랄 때는 보조열원이 나머지를 담당한다.</li><li>축열조가 낮의 집열을 저녁까지 이어 준다. 집열기가 저장조보다 충분히 뜨거울 때 운전하는 온도차 제어는 저장한 열이 차가운 집열기로 돌아가 식는 일을 줄인다.</li><li>기온이 낮으면 배관이 얼 수 있고 수요가 적을 때 집열을 계속하면 과열될 수 있다. 동파·과열·압력 보호와 보온을 계통도에 함께 넣으면 장단점에 대한 대책이 된다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>물 200 kg을 15℃에서 45℃로 데우는 데 필요한 열은 약 200×4.18×30=25,080 kJ, 약 7.0 kWh다. 집열량이 5 kWh라면 손실을 무시해도 2 kWh가 더 필요하다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>패시브와 액티브의 열 이동 방식을 비교한다.</li><li>집열기 → 열교환기 → 축열조 → 이용부와 보조열원을 표시한다.</li><li>필요열량·집열·저장을 비교하고 계절별 보호대책을 쓴다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="445"><p class="frequency">기출 빈도: 상</p>
+<p>※ 부분 중복: 제1편 CH10 Q07 집열기·Q08 급탕.</p>
+<h3>1. 개요</h3>
+<p>태양열 설비는 햇빛으로 물이나 부동액 등을 데운 뒤, 그 열을 저장하거나 필요한 설비에 보내는 방식이다.</p>
+<p>집열기에서 열을 얻고 축열조에 모았다가 급탕·난방에 쓴다. 흡수식 냉동기에 열을 공급해 냉방하는 데도 쓸 수 있다. 이 문제의 핵심은 햇빛이 많은 시간과 열을 쓰는 시간이 다를 때 축열조가 그 차이를 메운다는 점이다.</p>
+<h3>2. 시스템 구성</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 집열 → 축열 → 이용을 그린 뒤, 일사가 부족하면 보조열원이 맡는 역할과 동파·과열 대책을 구분한다.</p>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p445-17" width="1426" height="285" loading="lazy" alt="일사 → 집열 → 저장 → 이용" style="--crop-width:475px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> ‘입사 일사’는 집열기 표면에 닿는 햇빛 에너지다. ‘입사’는 표면에 닿는다는 뜻이다. 그림에서 햇빛이 집열기에 닿은 뒤, 그중 일부가 열매체(열을 옮기는 물이나 부동액 등)에 전달되고 그 열이 축열조를 거쳐 급탕·난방에 쓰이는 순서로 보면 된다.</p>
+<p class="bullet">• 집열부에서는 흡수판이 받은 태양열이 유로를 지나는 열매체에 전달된다.</p>
+<p class="bullet">• 축열부는 집열 시간과 사용 시간이 다를 때를 대비해 온수조나 잠열축열조에 열을 저장한다.</p>
+<p class="bullet">• 저장한 열은 급탕·난방코일이나 흡수식 냉동기에 공급한다. 집열량이 부족하면 <mark>보조열원</mark>으로 모자란 열을 채운다.</p>
+<p class="bullet">• <mark>온도차 제어</mark>는 집열기가 축열조보다 충분히 뜨거울 때만 순환펌프를 작동시킨다. 과열·동결을 방지하고 팽창탱크와 안전밸브로 압력 상승에 대비한다.</p>
+<h3>3. 집열 및 축열</h3>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 열매체 질량유량×정압비열×입출구 온도차 → 유효 집열량. 같은 시각의 일사강도에 집열면적을 곱해 집열기에 들어온 열의 세기를 구한다. 그중 열매체가 얻은 비율이 집열효율이다.</p><p class="equation-label"><strong>유효 집열량과 순간 집열효율 계산식</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p445-18"><span class="math-text">\[Q_u=\dot m c_p(T_o-T_i),\qquad\eta_c=\frac{Q_u}{GA_c}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p445-18" width="366" height="46" loading="lazy" alt="수식" style="--crop-width:182.7px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(Q_u\) : 유효 집열량 [kW]</p>
+<p class="symbol">\(\dot m\) : 열매체 질량유량 [kg/s]</p>
+<p class="symbol">\(c_p\) : 열매체 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(T_o\) : 집열기 출구온도 [℃]</p>
+<p class="symbol">\(T_i\) : 집열기 입구온도 [℃]</p>
+<p class="symbol">\(G\) : 집열면에 입사하는 일사강도 [kW/m²]</p>
+<p class="symbol">\(A_c\) : 집열면적 [m²]</p>
+<p class="symbol">\(\eta_c\) : 집열효율 [무차원]</p><p>유효 집열량을 집열면에 들어오는 단위시간당 일사에너지로 나눈 값이 집열효율임. 정상상태에서 산정하며 동일 시간기준을 적용함.</p><p>입사 일사는 집열기 표면에 닿는 햇빛이다. 일사강도(W/m²)에 집열기 면적을 곱하면 단위시간에 그 면에 닿는 햇빛 에너지(W)가 된다.</p>
+<p class="bullet">• 현열축열 \(Q_s=mc_p\Delta T\)은 물처럼 축열재의 온도를 높여 열을 저장하는 방식이다. 잠열축열 \(Q_l=mL\)은 축열재가 녹거나 굳을 때 드나드는 열을 이용한다. Qₛ·Qₗ: 저장 열량 [kJ], m: 축열재 질량 [kg], cₚ: 비열 [kJ/(kg·K)], L: 잠열 [kJ/kg]. 실제 저장량은 열손실과 사용 가능한 온도 범위를 고려한다.</p>
+<h3>4. 특징 및 설계</h3>
+<p class="bullet">• 장점: 재생열 이용, 급탕·난방 연료 절감. 단점: 일사 변동, 집열면적·축열·보조열원 필요, 동파·과열 위험.</p>
+<p class="bullet">• 시간별·월별 부하와 일사량, 필요한 공급온도를 기준으로 집열면적과 축열조 용량을 정한다. 이후 배관 압력손실, 온도차 제어와 유지관리 조건을 확인한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>집열기를 크게 하면 겨울에 얻는 열은 늘 수 있지만, 여름에 쓰고도 남으면 축열조가 과열될 수 있다. 계절별 부하와 집열량을 비교해 집열면적과 축열조 크기를 정하고 부족분은 보조열원으로 메운다.</p>
+<h3 data-under-exam tabindex="-1">6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (직접 관련 공조 3개 회차; 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>101회</td><td>태양열 기술 정의, Passive형과 Active형 시스템의 이용기술 분류·특징.</td></tr><tr><td>99회</td><td>태양열의 장점과 단점.</td></tr><tr><td>110회</td><td>태양열 시스템 구성요소를 집열부·축열부·이용부로 구분하고 계통도 설명.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 97·101·89회: 시스템 원리·특징, 설비형 계통도, 태양광과 태양열 구분. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 구성·특징 / 25점: 계통도·설계·열수지.</p></section><section class="source-section" data-page="446"><h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림·목차</td><td class="marked">집열→축열→이용, 보조열원·제어</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(Q_u=\dot m c_p(T_o-T_i)\), \(\eta_c=Q_u/(GA_c)\), 축열식</td><td>필수 암기</td></tr><tr><td>이해</td><td>계절별 일사와 필요한 물 온도를 보고 집열·축열 크기를 정한다. 겨울 동결과 여름 과열은 따로 막는다.</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 구성도 → 집열·축열 식 → 장단점 → 설계</p></section>
+</details>
+<details class="hvac-review" id="q06-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 일반적인 태양열 급탕에서 집열기의 기능은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>급탕 사용량을 전기로 환산한다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>햇빛을 열로 받아 열매체에 전달한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>회수한 열을 무조건 외기로 버린다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>햇빛에서 교류 전력을 직접 만든다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>집열기는 햇빛에서 받은 열을 물 또는 순환 열매체로 전달한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 축열조를 사용하는 주된 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>펌프 제어를 모두 없애기 위해</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>집열기 온도를 항상 외기와 같게 만들기 위해</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>햇빛이 있는 시간에 얻은 열을 다른 시간에 쓰기 위해</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>열매체를 증기로만 유지하기 위해</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>집열 시간과 온수를 쓰는 시간이 다르므로 열을 저장한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 간접식에서 집열기 회로와 급탕수 사이에 필요한 요소는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>전력계통 인버터</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>압축공기 저장 탱크</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>연료전지 스택</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>열교환기</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>열교환기는 두 유체가 섞이지 않게 유지하면서 열을 전달한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 태양열만으로 급탕 목표온도를 만들기 어려운 날에는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>축열조의 온도를 계산에서 제외한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>급탕 부하를 발전량으로 바꾼다</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>보조열원으로 부족한 열을 채운다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>집열기를 무조건 계속 운전한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>우천이나 야간에는 확보한 태양열이 부족할 수 있어 보조열원을 둔다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 순환펌프의 제어에 집열기와 축열조 온도차를 쓰는 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>축열조가 더 뜨거울 때만 순환시키기 위해</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>집열기에서 축열조로 유효한 열을 보낼 때 순환시키기 위해</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>운전 시간과 상관없이 늘 최대 유량으로 보내기 위해</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>동파 예방만 제어하고 열 전달 방향은 무시하기 위해</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>집열기가 축열조보다 충분히 뜨거울 때 펌프를 돌려 축열조의 열이 거꾸로 빠지는 일을 줄인다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q07" data-frequency="중" data-source-pages="447–448" data-importance="B"><h2>Q07. 태양열 집열기에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>평판형과 진공관형의 구조와 효율을 비교하고, 기출에서 요구하면 흡수식 냉방에 연결한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>평판형은 투명 덮개 아래의 흡수판이 빛을 받아 순환관에 열을 전하고, 아래 단열재가 새는 열을 줄인다. 진공관형은 흡수부를 진공층으로 둘러 주위 공기를 통한 열손실을 더 줄인다.</li><li>집열기 안이 외기보다 뜨거울수록 열이 바깥으로 잘 빠져나간다. 그래서 외기가 차거나 필요한 물 온도가 높으면 진공층의 이점이 커질 수 있다. 단순히 모든 상황에서 진공관형이 낫다고 결론내리지 않는다.</li><li>효율은 얻은 열량을 집열 면적에 들어온 햇빛의 에너지로 나눈 비율이다. 입구와 출구 물의 온도차를 잴 때는 흐르는 물의 양도 알아야 전달된 열을 구할 수 있다.</li><li>흡수식 냉동기는 집열한 열을 재생기로 보내 냉동사이클을 구동한다. 집열 온도가 장비가 요구하는 수준에 못 미치면 유량만 키워 해결할 수 없고 보조열원을 비교한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>집열면 5 m²에 800 W/m²가 닿으면 햇빛 입력은 4 kW다. 흐르는 물에 2 kW를 넘겼다면 효율은 50%다. 이 값만으로 흡수식 구동 온도가 충분하다고 결론내리면 안 된다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>덮개·흡수판·유로와 진공층을 그림에서 구분한다.</li><li>온도차가 커질 때 열손실과 선정 이유를 설명한다.</li><li>흡수식 문제가 나오면 집열·축열·재생기·냉수 공급과 보조열원을 연결한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="447"><p class="frequency">기출 빈도: 중</p>
+<p>※ 부분 중복: 제1편 CH10 Q06 태양열 설비.</p>
+<h3>1. 개요</h3>
+<p>태양열 집열기는 햇빛을 받아 물·부동액·공기 같은 열매체에 열을 넘겨주는 장치다.</p>
+<p>낮은 온도의 온수를 만들 때와 높은 온도의 열을 얻을 때 적합한 형식은 다르다. 그림의 평판형·진공관형·집광형은 빛을 받는 방법과 바깥으로 열이 새는 것을 막는 방법을 비교해서 본다.</p>
+<h3>2. 구조 및 종류</h3>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p447-19" width="1439" height="361" loading="lazy" alt="평판형 진공관형 집광형 / 투과유리·흡수판·단열 진공층·흡수관 반사경·수열부" style="--crop-width:479.5px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 세 방식은 햇빛을 모으고 얻은 열을 지키는 방법이 다르다. 평판형은 유리를 통과한 빛을 흡수판이 받아 열로 바꾼다. 진공관형은 공기를 뺀 진공층이 열손실을 줄인다. 집광형은 반사경으로 빛을 한곳에 모으고 수열부(모인 빛을 받아 뜨거워지는 부분)가 열을 얻는다.</p>
+
+<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리·특징</th></tr><tr><td>평판형</td><td>투과유리·선택흡수판·열매체 유로·단열재, <mark>직달·산란</mark>일사 이용, 급탕·저온 난방</td></tr><tr><td>진공관형 이중관</td><td>진공층으로 대류·전도 <mark>손실</mark> 억제, 이중 유리관 내부 매체 가열</td></tr><tr><td>진공관형 단일관</td><td>진공관 내 흡수판/유로, 직접 순환형 등</td></tr><tr><td class="marked"><mark>Heat</mark> <mark>Pipe</mark> 진공관</td><td>열매체가 아래에서 증발하고 위에서 응축해 상부 집합관에 열을 전달한다. 응축액이 아래로 돌아올 설치 각도를 확보하고, 추운 곳에서는 동파 대책을 정한다.</td></tr><tr><td>집광형</td><td>반사경·렌즈로 수열부에 직달일사 집중, 고온열·추적장치 필요</td></tr></table></div>
+<h3>3. 집열효율</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 일사량뿐 아니라 집열기와 외기의 온도차가 열손실을 바꾼다고 쓴다. 용도에 필요한 온도 수준을 집열기 선정과 연결한다.</p>
+<p class="equation-label"><strong>평판형 집열효율 계산식 (입구온도 기준)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p447-21"><span class="math-text">\[\eta=F_R(\tau\alpha)-F_RU_L\frac{T_i-T_a}{G}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p447-21" width="290" height="43" loading="lazy" alt="수식" style="--crop-width:144.7px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\eta\) : 집열효율(소수) [무차원]</p>
+<p class="symbol">\(F_R\) : 집열기 열제거계수 [무차원]</p>
+<p class="symbol">\(\tau\alpha\) : 투과율과 흡수율의 곱 [무차원]</p>
+<p class="symbol">\(U_L\) : 집열기의 총 열손실계수 [W/(m²·K)]</p>
+<p class="symbol">\(T_i\) : 열매체 입구온도 [℃]</p>
+<p class="symbol">\(T_a\) : 주위 공기온도 [℃]</p>
+<p class="symbol">\(G\) : 집열기 면의 일사강도 [W/m²]</p>
+<p class="equation-label"><strong>집광비 계산식 (집광형 집열기)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p447-22"><span class="math-text">\[C_g=\frac{A_{\mathrm{aperture}}}{A_{\mathrm{receiver}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p447-22" width="138" height="46" loading="lazy" alt="수식" style="--crop-width:68.7px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(C_g\) : 기하학적 집광비 [무차원]</p>
+<p class="symbol">\(A_{\mathrm{aperture}}\) : 집광기 입사 개구면적 [m²]</p>
+<p class="symbol">\(A_{\mathrm{receiver}}\) : 수열부 면적 [m²]</p>
+</section><section class="source-section" data-page="448"><h3>4. 비교 및 선정</h3>
+<p>평판형은 구조가 단순하고 저렴하지만 높은 공급온도를 요구하거나 외기가 차가울수록 열손실이 커진다. 진공관형은 열손실이 작지만 <mark>가격</mark>과 파손, 순환이 멈췄을 때의 과열을 고려해야 한다. 집광형은 높은 온도를 얻을 수 있지만 산란광을 이용하기 어렵고, 방식에 따라 태양 추적과 세척이 필요하다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>급탕처럼 필요한 온도가 높지 않으면 평판형과 진공관형의 실제 집열량과 비용을 먼저 비교한다. 더 높은 온도가 필요해 집광형을 고려할 때는 현장에 직접 햇빛이 충분한지도 본다.</p>
+<h3 data-under-exam tabindex="-1">6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차; 확인 범위 기준)</p>
+<p>회차 실제 출제 항목(교재 목록 또는 공개 전재)</p>
+<p>95회 태양열 이용 흡수식 냉난방 시스템: 계통도·냉방원리 및 진공관형 집열기 원리·장점.</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>98회</td><td>평판형과 진공관형 집열기 특징 및 흡수식 냉동기 결합 시스템 특성.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축용어 98회: 집열기 3종류 설명. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 종류·특징 / 25점: 구조도·효율 및 흡수식 연계.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">평판형·진공관·Heat Pipe·집광형 단면</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">손실·온도·직달/산란·비용</td><td>필수 암기</td></tr><tr><td>식·이해</td><td>집열기가 바깥보다 뜨거울수록 열손실이 커진다. 필요한 온도에서 형식별 효율곡선과 집광비를 비교한다.</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 구조·종류 → 효율 → 선정</p></section>
+</details>
+<details class="hvac-review" id="q07-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 평판 집열기의 흡수판이 하는 일은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>전기 저장용 축전지의 전압을 높인다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>햇빛을 흡수하고 순환 유체에 열을 전달한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>펌프 토출 압력을 일정하게 유지한다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>투명판을 냉각해 실내 습도를 낮춘다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>흡수판이 햇빛에서 얻은 열을 유체가 흐르는 관으로 전달한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 진공관 집열기에 진공층을 쓰는 주된 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>햇빛을 직류로 변환하기 위해</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>흡수부에서 주변으로 새는 열을 줄이기 위해</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>유체 압력을 외부에서 높이기 위해</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>열매체가 항상 끓도록 만들기 위해</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>진공은 공기를 통한 열손실을 줄여 높은 온도나 추운 외기 조건에서 유리하다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 일사 조건이 같을 때 집열기와 외기의 온도차가 커지면 일반적으로?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>집열효율이 반드시 100%가 된다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>일사량 자체가 자동으로 증가한다</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>주변으로의 열손실이 증가한다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>주변으로의 열손실이 사라진다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>집열기 온도가 외기보다 높을수록 외기로 잃는 열이 커진다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 일사 800 W/m², 집열면적 5 m²에서 얻는 유효열이 2 kW이면 집열효율은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>50%</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>25%</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>100%</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>80%</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>입력 일사열은 800×5=4,000 W이므로 유효열 2,000 W를 나누면 50%다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 수영장처럼 비교적 낮은 온도의 물을 가열할 때 집열기 선정에서 적절한 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>열손실이 큰 장치만 고른다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>외기와 목표온도의 차이는 무시한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>모든 경우에 고온 발전용 집광장치만 사용한다</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>필요 온도에 맞춰 간단한 저온 집열 방식도 비교한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>목표 온도가 낮으면 값비싼 고온용 집열기를 무조건 쓸 이유가 없다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q08" data-frequency="미확인" data-source-pages="449–450" data-importance="A"><h2>Q08. 태양열 급탕 설비시스템에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>급탕 계통을 직접형·간접형, 자연순환·강제순환으로 나누고 난방 활용과 설치를 설명한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>직접식은 쓸 물이 집열관을 그대로 지난다. 간접식은 집열 쪽 액체와 급탕수를 분리해 열교환기로 열만 건넨다. 집열관에 부동액을 쓰려면 급탕수와 섞이지 않는 간접식이다.</li><li>자연순환은 따뜻해져 가벼운 유체가 올라가는 원리를 쓴다. 강제순환은 펌프로 움직이므로 배치가 자유로운 편이지만 전원과 제어가 필요하다. 직접·간접 구분과 순환 방법은 별개의 분류다.</li><li>축열조에서 꺼낸 온수로 급탕을 하거나, 열교환기를 통해 난방 회로를 데울 수 있다. 난방은 필요 온도와 사용 시간이 달라서 급탕과 같은 설정을 그대로 쓰지 않는다.</li><li>더운 물이 나오는 곳에는 안전한 온도 제어를 두고 집열회로에는 동결과 과열 보호를 둔다. 펌프는 축열조보다 집열기가 충분히 뜨거울 때 돌리는 것이 기본이다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>겨울 동파가 잦고 축열조가 지붕 집열기보다 아래라면 부동액을 쓰는 간접식·강제순환을 먼저 검토한다. 급탕과 열매체를 구분하고 펌프와 열교환기를 함께 표시한다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>직접·간접의 물이 지나가는 길을 그린다.</li><li>자연·강제 순환의 구동력과 설치 조건을 비교한다.</li><li>급탕 부하·저장·보조열원과 동파·화상·과열 대책을 쓴다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="449"><p class="frequency">기출 빈도: 미확인</p>
+<p>※ 부분 중복: 제1편 CH10 Q06·Q07.</p>
+<h3>1. 개요</h3>
+<p>태양열 급탕은 집열기로 데운 물을 저장해 두었다가, 샤워나 세면 등 온수가 필요할 때 공급하는 방식이다.</p>
+<p>햇빛이 충분한 시간과 온수를 많이 쓰는 시간이 꼭 같지는 않으므로 축열조를 둔다. 그 열만으로 필요한 온도를 못 맞추면 보조열원이 부족한 분량만 데운다.</p>
+<h3>2. 태양열 이용방식</h3>
+<p class="bullet">• 난방에 사용할 때 액체식은 온수나 부동액으로 열을 옮겨 축열조·난방코일에 공급한다. 공기식은 집열기로 데운 공기를 덕트로 보내며, 필요하면 자갈 등에 열을 저장한다.</p>
+<p class="bullet">• 냉방에 사용할 때는 집열한 열로 흡수식 냉동기의 재생기를 가열하고, 냉동기에서 만든 냉수를 공급한다. 일사가 강한 시간과 냉방 수요가 큰 시간이 겹치면 이용하기 유리하다.</p>
+<h3>3. 급탕 순환방식</h3>
+
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p449-23" width="1434" height="358" loading="lazy" alt="자연순환: 축열조를 집열기보다 높게 설치 · 일사 → 집열 → 저장 → 이용" style="--crop-width:478px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 그림 속 아래쪽 펌프는 물을 밀어 돌리는 강제순환형을 나타낸다. 반대로 자연순환형은 펌프 없이, 데워져 가벼워진 물이 위로 올라가도록 축열조를 집열기보다 높은 곳에 둔다. 보조열원은 햇빛이 부족할 때 모자란 열을 채운다.</p>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">구성·특징</th></tr><tr><td>자연순환 일체형(Batch)</td><td>집열부와 저장조 일체, 구조 단순·야간 열손실</td></tr><tr><td>자연순환 Thermosiphon</td><td>집열기보다 높은 저장조, 밀도차로 순환</td></tr><tr><td>상변화형</td><td>열매체 증발·응축 등의 상변화 이용</td></tr><tr><td class="marked"><mark>강제순환</mark> <mark>직접</mark>식</td><td>급탕수가 집열기 <mark>직접</mark> 통과, 열교환 손실 작음, <mark>수질·동파</mark> 주의</td></tr><tr><td class="marked"><mark>강제순환</mark> <mark>간접</mark>식</td><td>별도 열매체와 열교환기, 동결방지 유리, 펌프·교환손실</td></tr></table></div>
+<p class="bullet">• 집열기 온도가 축열조보다 설정한 차이만큼 높아지면 순환펌프를 켜서 열을 저장한다. 온도차가 작아지면 끈다. 밤에 집열기가 더 차가워졌을 때 저장한 열이 집열기 쪽으로 빠져나가지 않도록 한다.</p>
+<h3>4. 용량 및 설계</h3>
+<p class="equation-label"><strong>태양열 급탕에 필요한 열량과 태양열 의존율</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p449-25"><span class="math-text">\[Q_d=mc_p(T_h-T_c),\qquad f_s=\frac{Q_{\mathrm{solar,useful}}}{Q_d}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p449-25" width="422" height="47" loading="lazy" alt="수식" style="--crop-width:211.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(Q_d\) : 급탕에 필요한 열량 [kJ]</p>
+<p class="symbol">\(m\) : 급탕수 질량 [kg]</p>
+<p class="symbol">\(c_p\) : 물의 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(T_h\) : 목표 급탕온도 [℃]</p>
+<p class="symbol">\(T_c\) : 급수온도 [℃]</p>
+<p class="symbol">\(Q_{\mathrm{solar,useful}}\) : 유효 태양열 공급량 [kJ]</p>
+<p class="symbol">\(f_s\) : 태양열 의존율 [무차원]</p>
+
+<p>급탕수를 냉수 온도에서 목표 온도까지 가열하는 데 필요한 열량과, 그중 태양열이 담당한 비율을 계산함.</p>
+
+<p>공급열량과 급탕부하는 같은 기간 및 같은 에너지 단위를 적용함.</p>
+</section><section class="source-section" data-page="450"><p class="bullet">• 성층은 밀도가 작은 따뜻한 물이 축열조 위쪽에, 차가운 물이 아래쪽에 자리 잡는 현상이다. 서로 섞이지 않게 하면 위쪽의 뜨거운 물을 급탕에 계속 이용할 수 있다. 축열조를 단열하고, 보조열원은 부족한 열만 채우며, 혼합밸브와 위생·동파·과열·압력 보호장치도 검토한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>축열조의 뜨거운 물은 위에서 꺼내고 찬 물은 아래로 넣어 섞이는 것을 줄인다. 탱크와 배관의 위생을 관리하고, 햇빛이 부족해 사용 온도가 나오지 않을 때만 보조열원을 써 온도를 확보한다.</p>
+<h3 data-under-exam tabindex="-1">6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차; 확인 범위 기준)</p>
+<p>교재 목록에서 직접 공조기출을 확인하지 못함. 실제 빈도 미확정.</p>
+<p>타 종목·연계 기출: 건축 109회: 생산 온수를 건물 난방열원으로 이용. 건축용어 91회: 태양열 냉난방·급탕 시스템 설치 주의사항. 공조 직접 회차 미확인. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 순환방식 / 25점: 계통도·급탕/난방·설계.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">자연순환 높이차, 강제순환 직접/간접</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">5방식 특징·동파·수질</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(Q_d=mc_p(T_h-T_c)\), 태양열 의존율 \(f_s=\frac{Q_{\mathrm{solar,useful}}}{Q_d}\)</td><td>필수 암기</td></tr><tr><td>이해</td><td>집열기와 탱크의 온도차가 충분할 때 펌프를 돌린다. 탱크 위쪽의 뜨거운 물을 쓰고 부족분은 보조열원으로 채운다.</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 이용방식 → 순환도 → 부하식 → 안전</p></section>
+</details>
+<details class="hvac-review" id="q08-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 직접식 태양열 급탕의 기본 흐름은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>급탕에 사용할 물이 집열기 회로를 직접 지난다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>온수와 냉수를 모두 같은 온도로 배출한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>항상 열교환기로 급탕수와 집열 매체를 분리한다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>집열기를 거치지 않고 태양광으로만 가열한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>직접식은 급탕수가 직접 집열기를 지나므로 수질과 동파 조건을 확인해야 한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 추운 지역에서 집열 배관에 부동액을 쓰되 그 액체가 급탕수에 섞이지 않게 하려면?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>축열조 없는 자연순환 직결</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>부동액을 급탕 배관에 직접 투입</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>열교환기로 분리한 간접식</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>보조열원만을 제거한 직접식</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>별도 집열 회로와 급탕 회로를 열교환기로 연결하면 유체를 섞지 않고 열을 전달한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 자연순환식에서 축열조를 집열기보다 위에 두는 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>데워져 가벼워진 물이 올라가도록 하기 위해</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>물이 뜨거울수록 밀도가 항상 커지기 때문에</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>낮은 온도의 물이 항상 위로 가기 때문에</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>수압을 없애 온수를 모두 증발시키기 위해</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>가열된 물과 차가운 물의 밀도 차이가 순환을 일으킨다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 일일 급탕 필요열량을 산정할 때 직접 쓰는 값은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>물 사용량과 급수·목표 온수의 온도차</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>연간 최대풍속과 배관 외경만</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>유리의 가시광선투과율과 태양광 설치각</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>축전지의 충전 전압과 전류</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>필요열량은 물의 질량에 비열과 올려야 할 온도차를 곱한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 맑은 날에도 급탕 사용이 거의 없다면 어떤 문제가 커질 수 있는가?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>펌프 없이 강제순환이 시작됨</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>급탕 부하가 저절로 증가</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>모든 배관에서 냉각이 빨라짐</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>축열조와 집열부 과열</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>집열량을 쓸 곳이 없으면 열이 축적되므로 과열 방지 제어와 압력 보호가 필요하다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q09" data-frequency="미확인" data-source-pages="451–452" data-importance="B"><h2>Q09. 지열발전(Geothermal Power Generation)의 기 본원리 및 특징에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>지열로 전기를 만드는 세 방식을 그리고, 지열 히트펌프와 혼동하지 않으며 환경 대책까지 연결한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>지열발전은 땅속에서 얻은 열로 터빈을 돌려 전기를 만든다. 건물용 지열 히트펌프는 반대로 전력을 써서 지중과 건물 사이에 열을 옮겨 냉난방을 한다.</li><li>건증기 방식은 지하에서 나온 증기를 직접 터빈에 쓴다. 플래시 방식은 고압의 뜨거운 지열수를 감압해 일부를 증기로 만든다.</li><li>바이너리 방식은 지열수와 별도의 낮은 끓는점 유체를 열교환기로 연결한다. 터빈을 도는 건 지열수가 아니라 두 번째 유체의 증기다.</li><li>사용한 유체를 적절히 재주입하면 지하층 압력 유지와 지표 방류 감소에 도움이 된다. 채취수의 부식·침전 및 재주입 영향이 다를 수 있어 현장 조사를 병행한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>증기는 나오지 않지만 중온 지열수를 얻을 수 있다면 바이너리 방식을 비교한다. 외부 냉각과 펌프 소비까지 빼서 얻는 순전력이 사업성을 가른다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>전력을 만드는 지열발전과 냉난방용 지열을 구분한다.</li><li>세 방식에서 터빈을 돌리는 증기가 무엇인지 비교한다.</li><li>재주입·수질·환경 영향과 순출력을 설명한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="451"><p class="frequency">기출 빈도: 미확인</p>
+<p>※ 연계: 제1편 CH10 Q12 지열 히트펌프(열 이용과 발전 구분).</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> EGS(인공 지열저류층 방식)는 뜨거운 암반에 유체가 순환할 길을 만들어 열을 얻는 방식이다. GSHP(지열 히트펌프)는 지중과 열을 주고받아 건물을 냉난방하며, 발전과는 목적이 다르다.</p>
+<p>지열발전은 지하에서 꺼낸 증기나 뜨거운 물의 열로 터빈을 돌려 전기를 만드는 발전 방식이다. 지중의 열을 냉난방에 옮겨 쓰는 지열 히트펌프와 목적이 다르다.</p>
+<p>종류를 구분할 때는 터빈을 돌리는 증기가 어디에서 만들어졌는지 보면 된다. 지하에서 나온 증기를 그대로 쓰거나, 뜨거운 물 일부를 증기로 바꾸거나, 열을 넘겨받은 별도의 액체를 끓여 쓴다.</p>
+<h3>2. 계통과 종류</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p451-26" width="1509" height="93" loading="lazy" alt="그림·도식 또는 복합표 · 건증기" style="--crop-width:503px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 건증기 방식: 땅에서 이미 증기 상태로 나온 유체가 터빈을 직접 돌린다. 증기가 어느 단계에서 만들어지는지를 다른 두 그림과 비교한다.</p>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p451-27" width="1509" height="93" loading="lazy" alt="그림·도식 또는 복합표 · 플래시" style="--crop-width:503px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 플래시 방식: 지하 고온수의 압력을 낮추면 그중 일부가 갑자기 증기로 바뀐다(플래시 증발). 이 증기만 분리해 터빈으로 보낸다.</p>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p451-28" width="1509" height="156" loading="lazy" alt="열수·응축수: 자원 조건에 맞춰 재주입 · 바이너리" style="--crop-width:503px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 바이너리 방식: 지하 열수는 열교환기까지만 가고, 넘겨받은 열로 더 낮은 온도에서 끓는 별도의 유체가 증발해 터빈을 돌린다. 두 유체의 경로가 섞이지 않는 것이 핵심이다. ‘재주입’은 사용한 물을 지하에 돌려보낸다는 뜻이다.</p>
+
+
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">원리·특징</th></tr><tr><td><mark>Dry</mark> Steam</td><td>지중 증기를 직접 터빈에 공급, 건조증기 자원 필요</td></tr><tr><td><mark>Flash</mark> Steam</td><td>고온 고압 열수를 감압하여 증기 분리, 터빈 구동</td></tr><tr><td><mark>Binary</mark> Cycle</td><td>지열수의 열로 저비점 2차유체를 증발시켜 터빈 구동, 자원수와 작동유체 분리</td></tr><tr><td>EGS</td><td>자연 투수성이 낮은 고온 암반의 열교환·유체 순환 <mark>경로를</mark> 조성하는 자원 활용기술</td></tr></table></div>
+<p class="bullet">• 생산정은 지하의 증기나 뜨거운 물을 지상으로 꺼내는 우물이다. 자원 조건에 따라 증기를 분리하거나 열교환으로 만들어 터빈을 돌린다. 사용한 유체는 응축·냉각해 지하에 재주입한다. 인공 지열저류층(EGS)은 지하 암반 사이로 물이 돌 수 있게 해 열을 얻는 방법으로, 발전 사이클의 종류와 구분한다.</p>
+<h3>3. 발전효율</h3>
+<p class="equation-label"><strong>지열 열입력 대비 순발전효율</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p451-29"><span class="math-text">\[\eta_e=\frac{W_{\mathrm{net}}}{Q_{\mathrm{geo}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p451-29" width="107" height="47" loading="lazy" alt="수식" style="--crop-width:53.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\eta_e\) : 지열발전 순전기효율 [무차원]</p>
+<p class="symbol">\(W_{\mathrm{net}}\) : 보조동력을 뺀 순발전 출력 [kW]</p>
+<p class="symbol">\(Q_{\mathrm{geo}}\) : 지열 공급열량 [kW]</p>
+
+<h3>4. 특징 및 대책</h3>
+<p>지열발전은 일사나 바람과 관계없이 가동할 수 있어 안정적인 전원이 될 수 있다. 다만 입지가 제한되고 탐사·시추비가 크며, 배관의 부식과 스케일, 가스 배출, 지하수 영향과 유발지진을 관리해야 한다.</p><p>스케일은 물에 녹아 있던 성분이 굳어 관 벽에 붙은 침전물이다. 뜨거운 물에 있는 성분이 배관에 쌓이면 흐름을 막거나 열전달을 떨어뜨릴 수 있다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>지하에서 얻는 유체의 온도와 유량으로 발전 방식을 고른다. 실제 이득은 펌프 등 보조 설비의 전력을 뺀 순발전량으로 보고, 재주입 위치가 생산정 온도를 너무 빨리 떨어뜨리지 않는지도 살핀다.</p></section><section class="source-section" data-page="452"><h3 data-under-exam tabindex="-1">6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차; 확인 범위 기준)</p>
+<p>교재 목록에서 직접 공조기출을 확인하지 못함. 실제 빈도 미확정.</p>
+<p>타 종목·연계 기출: 건축 103·110·116·102회: 지열발전 원리·특징, 건증기·습증기·바이너리 및 하이브리드 시스템. 공조 직접 기출 미 확인. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 발전방식 3종 / 25점: 계통도·EGS·환경대책.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림·표</td><td class="marked">Dry/Flash/Binary 발전 경로와 재주입</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">생산정·증기분리·저비점유체·재주입</td><td>필수 암기</td></tr><tr><td>이해</td><td>지열발전은 전기 생산, GSHP는 냉난방이다. EGS는 유체가 흐를 길을 만들어 지중 열을 얻는 방식이다.</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 3방식·EGS → 효율 → 장단점</p></section>
+</details>
+<details class="hvac-review" id="q09-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 지열발전과 건물용 지열 히트펌프의 주된 차이는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>지열 히트펌프가 증기터빈 발전 방식의 총칭이다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>둘 다 전력을 생산하는 장치다</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>지열발전은 전력 생산, 지열 히트펌프는 냉난방이 주목적이다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>둘 다 지열을 쓰지 않는다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>같은 지중 열을 다루더라도 발전과 건물 냉난방의 목적이 다르다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 자연적으로 나온 증기를 터빈에 직접 넣는 방식은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>건증기 방식</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>태양열 집열 방식</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>바이너리 방식</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>수직형 밀폐 지중열교환기 방식</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>건증기 방식은 지하에서 얻은 증기가 발전터빈을 직접 구동한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 고온·고압 지열수를 감압해 일부를 증기로 만들어 터빈을 구동하는 방식은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>밀폐식 지열 히트펌프</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>독립형 태양광 발전</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>플래시 방식</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>건증기 직접 방식</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>압력이 낮아지며 지열수 일부가 증발하고 이 증기로 터빈을 돌린다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 지열수보다 낮은 온도에서 끓는 별도 작동유체를 열교환기로 가열하는 방식은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>바이너리 방식</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>건증기 직접 방식</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>지하공기 직접 냉방 방식</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>플래시 증기 직결 방식</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>지열수와 작동유체 회로가 분리되고 작동유체의 증기가 터빈을 구동한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 사용한 지열수를 재주입하는 대표 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>지열수 온도를 영구히 고정하기 위해</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>터빈에 공기 유입을 늘리기 위해</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>모든 온실가스 배출을 자동으로 0으로 만들기 위해</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>저류층 압력 유지와 지표 방류 저감</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>재주입은 채취한 유체를 보충하고 지표에 버리는 양을 줄인다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q10" data-frequency="미확인" data-source-pages="453–454" data-importance="B"><h2>Q10. 쿨 튜브 시스템(Cool Tube System)에 대하여 설명 하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>외기가 지중과 열을 주고받는 원리, 관로형과 미로형의 차이, 결로와 송풍 전력까지 설명한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>쿨 튜브는 외기가 땅에 묻은 관을 통과하게 해 여름에는 예냉하고 겨울에는 예열하는 방식이다. 실내에서 필요한 냉난방을 전부 없애는 장치가 아니라 외기 처리에 필요한 양을 줄이는 앞 단계다.</li><li>여름에 관 내부가 외기의 이슬점 아래로 내려가면 수증기가 물로 맺힌다. 경사를 주고 배수구와 청소구를 두어 물이 고이고 공기가 오염되지 않게 한다.</li><li>관이 길수록 열을 주고받는 면적이 늘지만 공기를 보내는 저항도 커질 수 있다. 실제로 줄인 냉난방 에너지와 추가 송풍기 전력을 비교해 관 수·길이·풍속을 정한다.</li><li>지하 관을 쓰는 쿨 튜브와 지하 공간에서 공기가 긴 미로를 지나게 하는 축열 미로(Thermal Labyrinth)는 열을 주고받는 구조가 다르다. 외기 조건이 더 유리한 시간엔 우회하는 제어도 검토한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>여름 외기 노점이 21℃이고 관 안쪽 표면이 18℃라면 공기가 지나면서 물이 맺힐 수 있다. 온도가 얼마나 내려갔는지만 볼 게 아니라 배수와 세척이 되는지 확인한다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>외기 취입 → 필터 → 지중 열교환 → 급기와 우회 흐름을 그린다.</li><li>관로형과 미로형의 열교환 구조를 비교한다.</li><li>결로·위생·송풍전력 대책을 덧붙인다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="453"><p class="frequency">기출 빈도: 미확인</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> TLVS는 건물 하부의 미로형 공기통로로 외기를 예열·예냉하는 방식이다. AHU(공조기)는 이 공기를 받아 필요에 따라 더 처리한 뒤 실내로 보낸다.</p>
+<p>쿨 튜브(Cool Tube)는 외기를 땅속에 묻은 관으로 먼저 보내 온도를 바꾼 뒤 공조기에 공급하는 방식이다.</p>
+<p>낮과 밤, 여름과 겨울에 바깥 공기보다 땅속 온도가 덜 변한다. 따라서 여름엔 외기를 미리 식히고(예냉), 겨울엔 미리 데운다(예열). 관이 길어 증가하는 송풍 전력과 습한 날 관 안에 생기는 물의 배수도 함께 본다.</p>
+<h3>2. 작동원리 및 구성</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 지중을 지나며 외기의 온도 변동이 완화되는 원리를 쓰고, 관 안에서 응축수가 생기는 경우의 배수·청소 대책을 덧붙인다.</p>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p453-30" width="1501" height="238" loading="lazy" alt="지표면" style="--crop-width:500px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 바깥 공기가 지표 아래 관을 지나 공조기로 가는 경로를 본다. 여름에는 지중이 외기보다 차가워 공기를 미리 식히고, 겨울에는 지중이 외기보다 따뜻해 공기를 미리 데운다. 관 속에 생긴 물은 고이지 않도록 배수한다.</p>
+<p class="bullet">• 외기를 흡입구에서 여과한 뒤 지중에 묻은 관을 통과시킨다. 관에서 생긴 응축수는 집수·배수하고, 공기는 송풍기로 공조기나 실내에 보낸다. 겨울에는 이중외피와 함께 사용할 수도 있다.</p>
+<p class="equation-label"><strong>쿨 튜브를 통과하는 공기의 현열량</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p453-31"><span class="math-text">\[Q=\dot m c_p(T_{\mathrm{out}}-T_{\mathrm{in}})\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p453-31" width="245" height="35" loading="lazy" alt="수식" style="--crop-width:122.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(Q\) : 공기 현열량(가열 +) [kW]</p>
+<p class="symbol">\(\dot m\) : 공기 질량유량 [kg/s]</p>
+<p class="symbol">\(c_p\) : 공기 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(T_{\mathrm{out}},T_{\mathrm{in}}\) : 출구·입구 공기온도 [℃]</p>
+<p>여름에 관 안에서 응축수가 생기면 공기의 온도가 낮아지는 현열뿐 아니라 수증기가 응축하면서 제거되는 잠열도 계산한다.</p>
+<h3>3. 교재 설계 예시</h3>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">교재 권장·예시(p.647~649)</th></tr><tr><td>지중온도</td><td>약 13~16℃</td></tr><tr><td>관경<mark>·길이</mark></td><td>300mm 이상, <mark>70~100m</mark> 권장(최소 50m)</td></tr><tr><td>매설</td><td>바닥면에서 3m 이상, 3개 관 각 1.5m 이상 간격</td></tr><tr><td>배수</td><td><mark>구배</mark> <mark>1/</mark>500 이상, <mark>집수</mark>조·Sub-pump</td></tr><tr><td>풍량</td><td>300m³/h×3관, 총 900m³/h 예시</td></tr></table></div>
+<p>수치는 교재 사례이며 일반 법적 최소조건이 아님. 실제는 토양 열전도율·수분, 외기조건, 풍속 및 압력손실로 설계.</p>
+<h3>4. Thermal Labyrinth와 비교</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">Cool Tube</th><th scope="col">Thermal Labyrinth</th></tr><tr><td>경로</td><td>땅에 묻은 원형관을 통해 외기를 보낸다.</td><td>건물 아래에 만든 미로형 통로로 외기를 보내 구조체와 열을 주고받는다.</td></tr><tr><td>공간</td><td>수평 부지·토공 필요</td><td>구조체 하부 공간 이용</td></tr><tr><td>관리</td><td>긴 관로 내부 청소·배수 어려움</td><td>상대적으로 접근·점검 가능</td></tr></table></div>
+<p class="bullet">• 관을 기밀하게 시공해 라돈을 포함한 토양가스와 지하수가 들어오지 않게 한다. 응축수가 고이지 않도록 배수구를 두고, 청소구·필터·센서와 지중관을 거치지 않는 우회 통로를 마련한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>지중을 지나면서 공조기가 데우거나 식혀야 할 열은 줄지만, 관이 길고 좁으면 송풍 전력은 늘어난다. 그 비용을 함께 비교하고, 배수구와 청소구로 물 고임을 막으며 관을 밀폐해 토양가스가 들어오지 않게 한다.</p>
+<h3 data-under-exam tabindex="-1">6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차; 확인 범위 기준)</p></section><section class="source-section" data-page="454"><p>교재 목록에서 직접 공조기출을 확인하지 못함. 실제 빈도 미확정.</p>
+<p>타 종목·연계 기출: 건축 113·114·126회 및 건축용어 95회: Cool Tube 계통·설계·TLVS 비교. 공조 직접 출제 미확인.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 원리·특징 / 25점: 계통도·설계 수치·TLVS 비교.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">지중관·응축수 집수·송풍기·AHU</td><td>필수 암기</td></tr><tr><td>교재 수치</td><td class="marked">Ø300, 길이 70~100m, 깊이 3m, 구배 1/500</td><td>필수 암기</td></tr><tr><td>이해</td><td>공기를 미리 냉난방해 아끼는 에너지와 관 압력손실로 늘어나는 송풍 전력을 비교한다. 물 고임과 라돈 유입도 막는다.</td><td>이해</td></tr><tr><td>참고</td><td>교재 수치는 설계 사례</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 계통 → 영향인자·설계 → TLVS → 위생</p></section>
+</details>
+<details class="hvac-review" id="q10-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 쿨 튜브가 외기 냉방에 쓰이는 기본 원리는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>외기가 지하 관을 지나며 주변 지반으로 열을 전달한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>실내 공기만 다시 순환시킨다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>외기가 냉매 압축기를 직접 구동한다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>지중수를 급수 배관에 혼합한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>여름에는 외기보다 비교적 차가운 지반을 이용해 유입 공기의 온도를 낮춘다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 여름에 지하 관 내부에 물이 맺히는 조건은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>공기 온도가 바깥 기온과 같을 때</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>관경이 커질 때마다</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>관 안쪽 표면온도가 흐르는 공기의 노점보다 낮을 때</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>공기의 상대습도가 낮을 때만</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>표면이 노점 아래로 떨어지면 공기 속 수증기가 관 벽에서 물로 변한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 지하 관의 결로수를 처리하는 데 우선 필요한 설계는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>관을 평평하게 깔고 물이 저절로 증발한다고 본다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>관에 배수 경사를 주고 청소·배수 위치를 마련한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>필터를 제거해 물을 실내에 보낸다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>관의 양 끝을 막아 물을 모은다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>고인 물을 배수하고 관 내부를 청소할 수 있어야 위생 문제가 줄어든다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 관을 길게 늘리는 설계에서 열교환 증가와 함께 검토할 항목은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>급탕수의 경도만</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>압력손실과 송풍기 전력</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>유리의 가시광선투과율</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>축전지 방전 깊이</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>관이 길어지면 공기 저항도 늘 수 있으므로 얻는 냉난방 효과와 송풍기 전력을 비교한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 쿨 튜브와 지열 히트펌프 수직 밀폐형의 유체가 다른 점은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>둘 다 관 안으로 외기를 직접 끌어온다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>둘 다 관 안에 급탕수를 흘려 실내에 공급한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>쿨 튜브는 지중수가 전력계통을 직접 구동한다</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>쿨 튜브의 관에는 외기가 흐르고 일반 수직 밀폐형에는 순환액이 흐른다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>쿨 튜브는 공기를 직접 예열·예냉하고 밀폐형 루프는 순환액으로 열을 주고받는다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q11" data-frequency="상" data-source-pages="455–456" data-importance="B"><h2>Q11. 열병합발전방식의 특성에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>열병합의 정의·효율, 엔진과 터빈의 차이, 회수열과 배기가스 계통을 설명한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>열병합발전(CHP)은 같은 연료로 전기를 만들고 버려질 열을 급탕·난방 등에 쓰는 방식이다. 열을 회수할 장치가 있다는 것과 그 열을 건물이 실제 써서 절약한다는 것은 다르다.</li><li>가스엔진은 냉각수와 배기가스에서 열을 회수할 수 있다. 가스터빈은 배기가스의 높은 온도를 이용해 배열회수보일러로 증기나 온수를 만들 수 있다.</li><li>종합효율은 쓸 수 있는 전기와 실제 이용한 열을 더해 같은 기준의 연료 입력으로 나눈다. 가스엔진·터빈의 용량은 전력 부하 곡선뿐 아니라 계절별 급탕·난방 수요와 이용 가능한 열의 온도를 보고 정한다.</li><li>배기 연도는 배압, 응축, 운전 정지 때의 역류를 먼저 확인한다. 단순히 인근 보일러 연도와 합치기보다 장비·제조사 조건과 안전기준에 맞는 경로를 검토한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>연료 100 kW에서 전기 30 kW와 회수열 45 kW가 나와도 실제 급탕에 25 kW만 썼다면 유효 종합효율은 (30+25)÷100=55%다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>발전기·열회수장치·열수요처를 계통도로 연결한다.</li><li>가스엔진과 가스터빈의 회수 가능한 열을 비교한다.</li><li>유효 종합효율, 열 수요와 배기 안전을 설명한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="455"><p class="frequency">기출 빈도: 상</p>
+<p>※ 부분 중복: 제1편 CH10 Q02 연료전지.</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> CHP(열병합발전)는 전기를 만들면서 버려질 열을 회수한다. CCHP는 회수열로 냉방까지 공급하는 냉열병합발전이다. LHV(저위발열량)는 연소 수증기의 응축열을 빼고, HHV(고위발열량)는 그 열까지 넣어 계산한다.</p>
+<p>열병합발전(CHP)은 하나의 <mark>연료</mark>로 전기를 만들고, 발전 후 남은 <mark>폐열</mark>을 난방·급탕 등에 사용할 수 있는 <mark>유효</mark> 열로 회수하는 방식이다.</p>
+<p>발전량이 같아도 뜨거운 물을 쓸 곳이 없다면 회수한 열이 다시 버려진다. 따라서 전기와 열을 동시에 쓰는 시간대가 얼마나 긴지가 설비 용량과 절감 효과를 좌우한다.</p>
+<h3>2. 구성 및 분류</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p455-32" width="978" height="181" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:488.3px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 연료가 들어간 뒤 에너지의 길이 둘로 나뉜다. 발전기는 전기를 만들고, 엔진 배기가스나 냉각수에 남은 열은 회수해 난방·급탕 등에 쓴다. 실제로 사용한 회수열만 총효율에 넣는다. 회수 장치를 거쳤더라도 급탕이나 난방에 쓰지 못한 열은 빼야 한다.</p>
+<div class="table-wrap"><table><tr><th scope="col">구동원</th><th scope="col">특징</th></tr><tr><td>가스<mark>엔진</mark></td><td>중소형 분산전원, 배기가스·냉각수 열회수</td></tr><tr><td>가스<mark>터빈</mark></td><td>고온 배기가스 열회수, 대용량·증기 생산</td></tr><tr><td><mark>증기터빈</mark></td><td>배압형·추기형 등, 증기 수요에 유리</td></tr><tr><td>연료전지</td><td>전기화학 발전, 고온/저온 유형별 열회수</td></tr></table></div>
+<p class="bullet">• 교재는 대형·중형·소형으로도 분류. 용량 경계는 사업 및 기기 기준에 따라 달라짐.</p>
+<p class="bullet">• 냉난방 열병합(CCHP)은 발전 폐열을 난방·급탕에 쓰거나 <mark>흡수식</mark> 냉동기에 넣어 냉수를 만든다. 이렇게 전기와 온열, 냉열 세 가지를 공급할 수 있다.</p>
+<h3>3. 성능평가</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 연료 1회 투입으로 전기와 유용한 열을 같이 얻는다는 원리를 쓰고, 열을 사용할 수 없을 때 기대효율이 낮아지는 이유를 덧붙인다.</p>
+<p class="equation-label"><strong>열병합발전의 전기효율·유효 열이용효율·총효율</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p455-33"><span class="math-text">\[\eta_e=\frac{W_e}{Q_f},\quad\eta_h=\frac{Q_u}{Q_f},\quad\eta_{\mathrm{CHP}}=\eta_e+\eta_h\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p455-33" width="445" height="45" loading="lazy" alt="수식" style="--crop-width:222.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\eta_e,\eta_h,\eta_{\mathrm{CHP}}\) : 전기·열이용·총효율 [무차원]</p>
+<p class="symbol">\(W_e\) : 순전기 출력 [kW]</p>
+<p class="symbol">\(Q_u\) : 실제로 이용한 회수열량 [kW]</p>
+<p class="symbol">\(Q_f\) : 연료 투입열량(LHV·HHV 구분) [kW]</p>
+
+<p class="bullet">• 총효율 계산에는 회수할 수 있는 최대 열량이 아니라 난방·급탕 등에 실제로 사용한 열량을 넣는다. 교재의 70~80%는 운전 사례다.</p>
+<h3>4. 특징 및 설계</h3>
+<p>장점: 1차에너지 절감, 송배전 손실 저감, 분산전원. 단점: 열수요 부족 시 효과 저하, 초기비·소음·배기·정비·연료가격 및 전력계통 보호.</p>
+<p class="bullet">• 시간대별로 전기 수요와 열수요가 겹치는지 확인해 발전기 용량을 정한다. 남는 열은 축열할 수 있는지, 부족한 열은 보조보일러로 채울 수 있는지 보고 연료비·탄소배출과 유지비를 비교한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>장비가 발전할 때 내놓는 열의 비율을 건물의 시간대별 열·전력 수요와 비교한다. 여름에 급탕 등 쓸 곳이 적어 열을 버리면 그 양은 빼고, 전기와 열을 따로 공급할 때보다 연료가 적게 드는지 본다.</p></section><section class="source-section" data-page="456"><h3 data-under-exam tabindex="-1">6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (직접 관련 공조 3개 회차; 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>89회</td><td>천연가스 연료 가스엔진 발전기와 가스터빈 발전기 열병합발전의 특징.</td></tr><tr><td>95회</td><td>가스터빈·고압증기를 이용하는 소형 열병합발전 흐름도·개요·장단점 및 연도 공유 주의사항.</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>90회</td><td>열병합발전시스템(Cogeneration System)에 대하여 설명하시오.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 131·109·86·90·91·98·110·107회: 방식·특징·계통도·폐열 활용·공동주택 적용. 교재 공조용어 139회 신재생 정의는 연계. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 정의·총효율 / 25점: 방식·열회수 계통·부하 및 경제성.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">연료→원동기→발전, 폐열→열교환→열부하/흡수식</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">엔진/터빈/증기터빈/연료전지</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">전기효율+유효 열효율</td><td>필수 암기</td></tr><tr><td>이해</td><td>열전비가 수요와 맞고 열·전력 부하가 같은 시간에 생길수록 회수열을 많이 쓰며 운전시간을 확보하기 쉽다.</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 구성·종류 → 효율 → 특징 → 설계</p></section>
+</details>
+<details class="hvac-review" id="q11-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 열병합발전에서 같은 에너지원으로 함께 얻는 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>냉수와 보충수만</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>전기와 발전용 공기만</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>전기와 쓸 수 있는 열</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>급기와 배기만</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>발전 과정에서 버려질 수 있는 열을 회수하여 난방·급탕 등에 쓴다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 전력 30 kW, 실제 이용하는 회수열 45 kW, 연료 투입 100 kW이면 종합효율은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>30%</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>133%</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>45%</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>75%</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>유용한 전기와 열을 합한 75 kW를 연료 투입 100 kW로 나눈다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 회수열을 공급할 곳이 거의 없을 때 종합 이용 효과는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>모든 방열이 유용하게 쓰인 것으로 본다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>사용하지 못하는 열이 늘어 종합 이용률이 낮아질 수 있다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>전기 효율과 열 이용률이 무조건 함께 올라간다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>발전량은 무조건 2배가 된다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>실제로 사용하지 못한 회수열은 유효한 에너지 생산으로 세지 않는다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 발전기 용량을 고를 때 최대 전력 수요만 보면 부족한 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>발전기는 열을 내지 않아서</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>발전과 동시에 나오는 열을 실제로 쓸 시간과 양도 봐야 해서</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>열 수요와 전기 수요는 항상 같은 비율이라서</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>열 수요 자료는 발전과 완전히 무관해서</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>전기와 열 수요 패턴을 함께 봐야 남는 열과 불필요한 정지·재가동을 줄인다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 열병합발전의 회수열로 여름 냉방을 하려면 검토할 설비는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>태양광 모듈</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>독립형 축전지만</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>전기저항 가열기</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>흡수식 냉동기</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>흡수식 냉동기는 필요한 온도의 열을 구동 에너지로 사용해 냉수를 만들 수 있다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q12" data-frequency="최상" data-source-pages="457–458" data-importance="A"><h2>Q12. 지열 히트펌프 시스템에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>개방형·밀폐형과 열교환기 종류, 수직밀폐형 시공, 난방 사이클, 장점과 경제성을 각각 준비한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>난방에서는 지중 순환액이 가져온 낮은 온도의 열을 증발기에서 냉매에 넘긴다. 압축기가 냉매 압력과 온도를 높이고, 응축기가 건물 난방수로 열을 넘긴다. 여름 냉방 때는 건물에서 가져온 열을 땅으로 버린다.</li><li>개방형은 지하수를 끌어 써서 열을 주고받으므로 수질, 취수량, 방류나 재주입을 본다. 밀폐형은 관 속 액체만 순환하므로 지하수를 직접 끌어오지 않는다. 수평형은 부지가 넓어야 하고 수직형은 천공비가 든다. 조건에 맞으면 수중 폐회로도 비교할 수 있다.</li><li>수직형은 천공에 U자 관을 넣고 관과 지반 사이 틈을 열을 잘 전달하고 밀봉하는 재료로 채운다(그라우팅). 관이 새지 않는지 압력시험을 하고 지반의 열전도와 열공 응답을 확인해 천공 길이·간격을 정한다.</li><li>성적계수(COP)는 공급 냉난방 능력(kW)을 입력 전력(kW)으로 나눈 값이다. 장치만 비교했는지 지중 순환펌프 등을 넣었는지 구분하고, 냉방과 난방의 연간 열 불균형도 길게 본다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>난방출력 24 kW에 본체가 6 kW, 지중펌프가 2 kW라면 장치 COP는 4, 두 장치를 함께 본 COP는 3이다. 천공의 초기비와 전력비를 비교할 때는 후자에 가까운 경계가 필요하다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>냉난방 모드에서 지중과 건물 사이의 열 방향을 그린다.</li><li>개방·밀폐형, 수평·수직·수중형 등 설치 조건을 비교한다.</li><li>수직형 시공과 시험, COP 산정 경계와 생애비용을 설명한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="457"><p class="frequency">기출 빈도: 최상</p>
+<p>※ 중복: 제1편 CH08 Q02 지열 히트펌프 시스템(별도 유지).</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> SCW는 같은 관정에서 지하수를 순환시켜 열을 주고받는 방식이다. COP(성적계수)는 투입 에너지 대비 얻은 냉난방열의 비다. SEER는 냉방 기간의 공급 냉열 대비 소비전력량을 비교하는 지표이고, SPF는 평가 경계를 정해 계절 전체에 공급한 열량과 투입 에너지의 비를 구한 값이다. TRT(열응답시험)는 가열에 따른 순환수 온도 변화로 지중의 열전달 특성을 추정한다.</p>
+<p>지열 히트펌프는 건물과 땅 또는 지하수 사이에서 열을 옮겨 냉난방·급탕에 쓰는 장치다. 지열을 받아 전기를 만드는 지열발전과는 다르다.</p>
+<p>겨울에는 땅에서 열을 가져와 건물에 주고, 여름에는 반대로 실내의 열을 땅에 보낸다. 열을 옮길 때 드는 압축기·순환펌프 전력까지 포함해야 전체 시스템의 효율을 알 수 있다.</p>
+<h3>2. 구성 및 냉난방원리</h3>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p457-34" width="1498" height="310" loading="lazy" alt="밀폐형 수직·수평·수중 / 개방형 취수·환수 / 열원측 순환·환수" style="--crop-width:499px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 밀폐형은 같은 물이나 부동액이 닫힌 관 안을 계속 돌며 땅 또는 물과 열만 주고받는다. 개방형은 지하수를 실제로 끌어올려(취수) 열을 주고받은 뒤 돌려보낸다(환수). 수직·수평·수중은 관을 놓은 위치의 차이다.</p>
+
+<p class="bullet">• 지중 열교환기·열원측 순환펌프·히트펌프(압축기·응축기·팽창밸브·증발기)·부하측 순환/공조기.</p>
+<p class="bullet">• 난방할 때는 증발기에서 지중의 열을 받아 냉매를 증발시키고, 압축한 뒤 응축기에서 건물에 열을 내보낸다. 냉방할 때는 <mark>전환</mark>밸브로 냉매 흐름을 바꿔 실내의 열을 받아 지중으로 내보낸다.</p>
+<h3>3. 종류</h3>
+<div class="table-wrap"><table><tr><th scope="col">형식</th><th scope="col">특징</th></tr><tr><td>밀폐형 수직</td><td>시추공 U-tube·Grouting, 작은 부지, 시추비</td></tr><tr><td>밀폐형 수평·Slinky</td><td>얕은 지중 매설, 넓은 부지·계절변화</td></tr><tr><td>밀폐형 수중</td><td>수체 내 코일, 열교환·고정·생태 영향</td></tr><tr><td>개방형</td><td>지하수 취수·열교환·환수, 수질·취수량 및 허가</td></tr><tr><td><mark>SCW</mark></td><td>Standing Column Well, 동일 관정 순환·열교환, 수리지질·Bleed 관리</td></tr></table></div>
+<p class="bullet">• <mark>직접</mark>팽창식은 냉매가 지중 열교환기를 직접 순환한다. <mark>간접</mark>식은 물이나 브라인이 지중에서 열을 받아 냉매와 따로 열교환한다. 지중 열교환기는 설치 방식에 따라 수직형·수평형·지하수형·연못형 등으로 나뉜다.</p><p>브라인은 이 문항에서 물 대신 열을 나르는 잘 얼지 않는 용액이다. 지중 열교환기가 추울 때도 순환이 가능하도록 쓴다.</p>
+<h3>4. 성능 및 계산</h3>
+<p class="equation-label"><strong>지중 열교환량·냉난방 성적계수(COP) 계산식</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p457-35"><span class="math-text">\[Q_g=\dot m c_p\Delta T,\quad COP_h=\frac{Q_h}{W},\quad COP_c=\frac{Q_c}{W}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p457-35" width="492" height="43" loading="lazy" alt="수식" style="--crop-width:245.7px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(Q_g\) : 지중 열교환량 [kW]</p>
+<p class="symbol">\(\dot m\) : 열매체 질량유량 [kg/s]</p>
+<p class="symbol">\(c_p\) : 열매체 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(\Delta T\) : 지중 열교환기 입출구 온도차의 크기 [K]</p>
+<p class="symbol">\(Q_h\) : 히트펌프 난방 [kW]</p>
+<p class="symbol">\(Q_c\) : 냉방능력 [kW]</p>
+<p class="symbol">\(W\) : 히트펌프 입력동력 [kW]</p>
+<p class="symbol">\(\mathrm{COP}_h,COP_c\) : 난방·냉방 성적계수 [무차원]</p>
+
+
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 난방은 부하에 전달한 난방열에서 압축기 입력을 빼면 지중 채열. 냉방은 실내에서 제거한 열에 압축기 입력을 더하면 지중 방열. 열량과 동력은 모두 kW로 맞춘다. 압축기만 볼 때와 펌프까지 넣어 시스템 전체를 볼 때는 계산 경계를 섞지 않는다.</p><p class="equation-label"><strong>난방 시 지중 채열량과 냉방 시 지중 방열량</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p457-36"><span class="math-text">\[Q_{g,h}=Q_h-W,\qquad Q_{g,c}=Q_c+W\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p457-36" width="432" height="32" loading="lazy" alt="수식" style="--crop-width:215.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(Q_{g,h}\) : 난방 시 지중에서 가져오는 열량 [kW]</p>
+<p class="symbol">\(Q_{g,c}\) : 냉방 시 지중으로 버리는 열량 [kW]</p>
+
+
+<p>이 <mark>열수지</mark>는 압축기 동력만 포함한다. 전체 시스템의 <mark>COP</mark>를 구할 때는 지중측과 부하측 순환펌프 등 보조설비의 동력도 분모에 넣는다.</p>
+<p class="bullet">• 계절성능은 한 시점의 효율이 아니라 일정 기간의 효율이다. 같은 기간에 실제로 공급한 냉방·난방 에너지를 그동안 소비한 에너지로 나눈다. SEER와 SPF는 시험 기준과 포함하는 동력이 다를 수 있으며 미국 SEER의 단위는 Btu/Wh다.</p>
+<h3>5. 설계 및 시공</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 지중 루프와 냉매·건물측 회로의 역할을 나눠 그린다. 지중으로 빼거나 넣는 열이 장기적으로 한쪽에 치우치지 않는지 검토한다.</p>
+<p class="bullet">• 열응답시험(TRT)은 시추공에 일정한 열을 가하고 순환수 온도가 어떻게 변하는지 재어, 지중이 열을 얼마나 잘 전달하는지 파악하는 시험이다. 결과와 지질·지하수 조건을 바탕으로 시추공 깊이와 간격을 정한다. 관의 압력손실, 동결, 장기 <mark>냉난방</mark> 열수지까지 확인한다.</p>
+<p class="bullet">• 시추공과 U자관 사이를 그라우트로 채우면 공기가 들어 있는 틈이 줄어 지중과 관 사이의 열전달이 나아진다. 지하수가 부적절하게 섞이는 통로도 막을 수 있다. 재료는 열전도율과 수축, 시공성을 고려해 고른다.</p></section><section class="source-section" data-page="458"><p class="bullet">• 누수/압력시험, 브라인 농도, 지중온도 모니터링 및 장기 불균형 시 하이브리드 냉각탑·보조열원 적용. [A]</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>난방 때 땅에서 퍼 올린 열과 냉방 때 땅에 돌려준 열이 해마다 크게 다르면 지중 온도가 한쪽으로 치우친다. 시추공 간격과 냉난방 열수지를 맞추고, 순환펌프 전력도 넣은 계절성능으로 비교한다.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 9개 회차; 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>89회</td><td>지열 이용방법의 종류별 특징과 장단점.</td></tr><tr><td>93회</td><td>지열설비의 지열히트펌프 유닛 설치기준.</td></tr><tr><td>101회</td><td>지열 이용 히트펌프의 대표적 4가지 시스템.</td></tr><tr><td>99회</td><td>지열 히트펌프의 열교환기 형식별 장단점.</td></tr><tr><td>110회</td><td>국내 수직밀폐형 지열 히트펌프 계통도·시공법·장단점.</td></tr><tr><td>111회</td><td>지열 히트펌프 난방운전 사이클 계통도 및 조건에 따른 각 기기 온도·작동상태.</td></tr><tr><td>90회</td><td>개회로형과 폐회로형 지열 히트펌프 비교.</td></tr><tr><td>135회</td><td>지열 냉난방의 특징·지열 히트펌프 구성과 경제성.</td></tr><tr><td>110회</td><td>지열에너지 장단점 각각 4가지.</td></tr><tr><td>118회</td><td>개방형·밀폐형 특징 및 장단점.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 119·133·110·131회: 정의·작동원리·구성·수직형 및 그라우팅. 설치기준 기출은 당시 규정 확인. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 종류·COP / 25점: 계통·시공·열수지·비교.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">냉난방 전환, 수직/수평/개방/수중</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">밀폐/개방 장단점·SCW·직접/간접</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">COP·\(Q_g=\dot m c_p\Delta T\)·냉난방 열수지</td><td>필수 암기</td></tr><tr><td>이해</td><td>열응답시험으로 지중 열전달을 추정하고, 되메움재가 열을 전달하도록 시공한다. 여러 해의 열수지와 펌프 전력까지 본다.</td><td>이해</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 계통 → 종류 → 성능 → 설계·시공</p></section>
+</details>
+<details class="hvac-review" id="q12-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 지열 히트펌프가 겨울에 하는 일은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>지중 증기로 발전터빈만 돌린다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>지중의 열을 가져와 건물에 공급한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>건물의 열을 계속 지중에 버린다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>외기를 지중 관으로 직접 보내기만 한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>난방 시에는 지중을 열원으로 삼아 열을 실내 쪽으로 옮긴다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 지열 히트펌프가 여름 냉방 시 하는 일은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>지중의 열을 건물에 계속 공급한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>냉방 중 열 방출 경로가 없어도 된다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>건물 내부로 땅속 물을 반드시 직접 분사한다</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>건물에서 받은 열을 지중으로 방출한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>냉방 시에는 지중을 열을 버리는 곳으로 이용한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 지하수를 양수하지 않고 관 안의 유체를 순환시키는 방식은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>외기 직접도입형</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>밀폐형</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>지열수 직접 발전형</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>개방형</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>밀폐형은 지반과 관 안 순환액 사이에서 열을 주고받는 방식이다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 히트펌프가 난방열 24 kW를 공급하고 장치 소비전력이 6 kW이면 장치 난방 COP는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>18</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>4.0</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>0.25</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>30</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>난방 COP는 공급한 난방 능력을 장치 소비전력으로 나눈 값이다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 여름 열방출이 겨울 열채취보다 해마다 지나치게 크면 장기 검토할 문제는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>지중 온도는 부하에 관계없이 완전히 일정하다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>열방출이 커질수록 지중 온도가 항상 내려간다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>지중열교환기 길이는 지반조건과 관계없다</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>지중 온도가 올라 냉방 성능이 떨어질 수 있다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>연간 냉난방 부하 불균형이 누적되면 지중 온도가 달라져 성능이 저하될 수 있다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q13" data-frequency="중" data-source-pages="459–460" data-importance="B"><h2>Q13. 수열에너지에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>수열의 정의 및 제도 적용 범위, 취수와 히트펌프 흐름, 효율 효과와 수질·방류 대책을 묻는다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>수열 히트펌프는 난방 때 물에서 열을 얻고 냉방 때 건물의 열을 그 물에 버린다. 수력발전처럼 낙차에서 전기를 만드는 것이 아니다. 법에서 인정하는 수원의 범위는 적용일의 정의를 별도로 확인한다.</li><li>원수가 끌려 들어오는 부분에는 취수구, 여과기, 펌프가 있다. 중간 열교환기를 두면 원수와 건물 쪽 물이 섞이지 않은 채 열만 주고받는다. 열을 교환한 원수는 허용 조건에 맞춰 방류한다.</li><li>계절별 온도와 유량이 안정적일수록 열원으로 쓰기 유리하다. 원수에 물때·부유물이 많거나 해수처럼 부식성이 크면 열교환기의 성능과 수명이 떨어질 수 있다.</li><li>수원까지 거리나 높이차가 커서 펌프가 전기를 많이 쓰면 히트펌프 자체 효율이 좋아도 전체 절감이 작아질 수 있다. 방류수 온도·수생환경 영향을 별도로 확인한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>원수에서 주고받은 열이 일정할 때 취수 거리가 길어 펌프에 5 kW를 더 쓴다면 전체 성능은 그만큼 낮아진다. 장치 명판 비교만으로 수열 방식의 우위를 정할 수 없다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>수열의 범위와 난방·냉방 열 이동을 정의한다.</li><li>취수·여과·열교환·이용·방류를 그린다.</li><li>계절 수온·수질·펌프 전력·방류 영향으로 선정 이유를 쓴다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="459"><p class="frequency">기출 빈도: 중</p>
+<p>※ 부분 중복: 제3편 CH01 Q03 해수온도차 냉난방, 제1편 CH08 Q01 히트펌프.</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> COP(성적계수)는 투입 에너지 대비 얻는 냉방열 또는 난방열의 비다. 수열을 쓰더라도 취수·순환에 드는 동력까지 따로 확인한다. HX(열교환기)는 물과 설비 사이 열을 전달하고, HP(히트펌프)는 그 열을 냉난방에 쓸 수 있는 온도로 옮긴다.</p>
+<p>수열에너지는 하천수·해수 등 물과 열을 주고받아 건물을 냉난방하는 데 쓰는 에너지다. 난방 때는 물에서 열을 가져오고, 냉방 때는 건물에서 뺀 열을 물로 보낸다.</p>
+<p>일반적인 간접 방식에서는 수열원 물과 건물 안의 물을 섞지 않고 열교환기로 열만 주고받는다. 냉난방 효율은 물을 끌어오고 돌려보내는 데 쓰는 전력까지 포함해 본다.</p>
+<h3>2. 법규상 기준</h3>
+<p class="bullet">• 시행령 별표 1의 수열에너지 정의와 <mark>인정범위</mark>에 해당하는지 확인. 해수·하천수 등 수열원 이용, <mark>취수·환수·</mark>환경허가 및 해당 사업 인정조건 검토.</p>
+<p class="bullet">• 2026.9.18 이후 「재생에너지 개발·이용·보급 촉진법」 <mark>체계</mark> 적용. [L1,L2]</p>
+<h3>3. 구성 및 원리</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 물에서 직접 열을 빼거나 넘기는 부분과 히트펌프의 역할을 구분하고, 수질·오염이나 방류 조건이 적용을 좌우하는 예를 든다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p459-37" width="1498" height="242" loading="lazy" alt="열원측 순환·환수" style="--crop-width:499px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 하천·바다에서 물을 끌어오는 취수 쪽과 건물에 냉온수를 보내는 쪽을 나눠서 본다. 둘은 물이 섞이지 않고 열교환기와 히트펌프를 통해 열만 주고받는다. 냉방과 난방은 열이 이동하는 방향이 반대다.</p>
+
+<p class="bullet">• 취수한 물을 여과해 열교환기에 보내고, 열원 회로를 통해 히트펌프와 열을 주고받는다. 취수한 물은 환수하고, 히트펌프에서 만든 냉온수는 건물에 공급한다. 냉방할 때는 건물의 열을 수열원에 버리고, 난방할 때는 수열원에서 열을 가져온다.</p>
+<p class="equation-label"><strong>열원수 열교환량과 보조동력을 포함한 시스템 성적계수</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p459-38"><span class="math-text">\[Q_s=\dot m c_p|\Delta T|,\quad COP_{\mathrm{sys}}=\frac{Q_{\mathrm{load}}}{W_{\mathrm{comp}}+W_{\mathrm{pump}}+W_{\mathrm{aux}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p459-38" width="539" height="48" loading="lazy" alt="수식" style="--crop-width:269.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(Q_s\) : 수열원 열교환량 [kW]</p>
+<p class="symbol">\(\dot m\) : 열원수 질량유량 [kg/s]</p>
+<p class="symbol">\(c_p\) : 물의 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(\Delta T\) : 열원수 입출구 온도차 [K]</p>
+<p class="symbol">\(Q_{\mathrm{load}}\) : 유효 냉난방능력 [kW]</p>
+<p class="symbol">\(W_{\mathrm{comp}},W_{\mathrm{pump}},W_{\mathrm{aux}}\) : 압축기·순환펌프·기타 보조 입력전력 [kW]</p>
+<p class="symbol">\(\mathrm{COP}_{\mathrm{sys}}\) : 수열 계통 전체 성적계수 [무차원]</p>
+
+<h3>4. 효과·활용 및 고려사항</h3>
+<p class="bullet">• 수온 변화가 작고 필요한 물을 충분히 확보할 수 있으면 안정적인 대용량 열원으로 쓸 수 있다. 냉각탑이나 보일러의 사용과 설치공간을 줄일 수 있지만, 교재의 30~50% 절감은 사례 수치이며 모든 현장에 적용되지는 않는다.</p>
+<p class="bullet">• 데이터센터·건물·지역냉난방·온실·양식·플랜트.</p>
+<p class="bullet">• 취수 거리가 길거나 높이차가 크면 펌프 전력이 늘어난다. 물의 염분이나 이물질로 인한 부식·막힘, 겨울 최저수온, 다시 내보내는 물의 온도가 수생태계에 미치는 영향도 확인한다.</p>
+<h3>5. 기술사 차별점 포인트</h3>
+<p>취수·환수 펌프를 모두 포함해 냉난방열 대비 전체 전력을 비교한다. 열교환기를 지난 물을 원래 수역으로 돌려보낼 때는 온도가 달라져 생태에 영향을 주는지 확인하고, 물 성질에 맞춰 열교환기 재질을 고른다.</p>
+<h3 data-under-exam tabindex="-1">6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차; 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>114회</td><td>신재생에너지 종류 및 수열에너지 기준·범위·시스템 구성·문제점·개선·활용사례.</td></tr><tr><td>135회</td><td>수열원 히트펌프 방식의 장단점과 설계 시 고려사항.</td></tr></table></div>
+<p>타 종목·연계 기출: 제3편 CH01 해수온도차 냉난방 관련 기출 연계. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 정의·범위 / 25점: 계통·효과·설계.</p></section><section class="source-section" data-page="460"><h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">취수→HX→HP→부하, 환수</td><td>필수 암기</td></tr><tr><td>법규</td><td class="marked">수열 인정범위 및 개정법 체계</td><td>필수 암기</td></tr><tr><td>이해</td><td>물과 냉매 사이 열교환에 필요한 온도차, 취수 전력, 부식과 환수 영향을 함께 보고 시스템 성적계수를 판단한다.</td><td>이해</td></tr><tr><td>참고</td><td>30~50% 교재 예시</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 법규 → 계통 → 효과 → 문제·대책</p></section>
+</details>
+<details class="hvac-review" id="q13-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 수열 히트펌프가 냉난방에 이용하는 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>낙차로만 얻는 기계 회전력</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>태양전지 전압</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>물과 건물 사이에 옮길 수 있는 열</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>특정 염분 농도의 화학 반응</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>수열 시스템은 물을 냉방의 열 방출원 또는 난방의 열원으로 활용한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 냉방할 때 열이 이동하는 기본 방향은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>전력계통에서 취수구 쪽으로</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>물에서 건물 쪽으로만</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>실외에서 실내로만</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>건물에서 물 쪽으로</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>실내에서 빼낸 열을 물에 전달해야 실내가 냉각된다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 취수한 원수와 건물 냉온수의 혼합을 피하려면?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>중간 열교환기로 회로를 분리한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>온도계만 두고 두 관을 연결한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>취수부에 인버터만 둔다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>두 회로를 하나의 저장조로 묶어 바로 섞는다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>열교환기를 쓰면 열은 전달하되 취수한 물이 건물 회로에 직접 들어오지 않는다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 수열 설비에서 끌어온 물에 부유물이 많은 경우 우선 검토할 항목은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>모듈 배면의 통풍만</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>인버터의 대기전력만</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>여과·열교환기 오염 및 청소 계획</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>냉매 충전량만</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>부유물은 취수구와 열교환기를 막아 유량과 열교환 성능을 떨어뜨릴 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 취수 펌프 양정이 큰 안과 작은 안의 실제 효율을 비교하려면?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>방류수 온도만으로 전력량을 정한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>취수 펌프 전력은 항상 0으로 둔다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>히트펌프 명판 COP만 본다</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>히트펌프와 취수·순환 펌프 전력을 함께 본다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>시스템 효율은 열원 물을 운반하는 보조 전력까지 포함해야 실제와 가깝다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q14" data-frequency="하" data-source-pages="461–462" data-importance="B"><h2>Q14. 바이오가스(Bio-gas) 활용방안에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>바이오가스를 만드는 과정에서 정제, 사용처와 메탄 누출 안전까지 설명한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>음식물·가축분뇨처럼 썩을 수 있는 유기물을 산소가 없는 소화조에 넣으면 미생물이 분해하면서 메탄과 이산화탄소를 주로 만든다. 메탄이 실제 연료로 태울 수 있는 성분이다.</li><li>원가스에는 물과 황화수소 등 장비에 해로운 성분이 들어갈 수 있다. 물을 줄이고 황화수소를 제거해 엔진·배관의 부식을 줄인다. 도시가스나 차량용처럼 더 높은 품질을 요구하는 용도는 추가 정제가 필요하다.</li><li>보일러로 온수를 만들거나 가스엔진으로 전기를 만들 수 있다. 엔진에서 회수한 열을 소화조 가온에 먼저 쓰고 남을 때 급탕이나 공정으로 보내면 운전 에너지를 줄인다.</li><li>메탄이 새면 화재 위험과 온실가스 배출이 생긴다. 감지기·환기·압력 관리와 잔여 소화물의 적정 처리까지 들어가야 실제 환경 개선이 된다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>소화조가 계속 따뜻해야 하는 현장은 발전 폐열을 먼저 소화조에 쓰면 보조보일러 연료를 줄일 수 있다. 반대로 폐열을 쓸 수요가 없다면 발전량만으로 회수열 효과를 주장하지 않는다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>원료 → 혐기소화 → 저장·정제 → 사용처의 흐름을 그린다.</li><li>보일러·열병합·고도정제를 용도별로 구분한다.</li><li>메탄·황화수소와 압력·배출 안전관리를 설명한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="461"><p class="frequency">기출 빈도: 하</p>
+<p>※ 부분 중복: 제1편 CH10 Q11 열병합발전.</p>
+<h3>1. 개요</h3>
+<p class="abbr-guide"><strong>약어:</strong> CHP(열병합발전)는 바이오가스로 전기를 만들고 발전 중 생긴 열도 회수하는 방식이다.</p>
+<p>바이오가스는 음식물류 폐기물이나 가축분뇨를 산소 없이 미생물이 분해할 때 나오는 가스다(혐기소화). 메탄(<mark>CH₄)</mark>은 연료로 쓰고, 섞여 있는 이산화탄소(<mark>CO₂)</mark>·황화수소·수분은 사용 목적에 맞게 제거한다.</p>
+<p>보일러에서 태워 열만 쓰거나 발전기에서 전기와 열을 함께 얻을 수 있다. 가스를 얻는 것뿐 아니라 메탄이 새지 않도록 하고, 분해 뒤에 남은 물질을 처리하는 데 필요한 비용과 에너지도 본다.</p>
+<h3>2. 생산 및 이용</h3>
+<p>유기성 폐기물 <mark>혐기소화 </mark>가스 <mark>정제 </mark>발전·열/연료</p>
+<p>소화잔재물 → 적정 처리·이용</p>
+<p>CH₄ 회수, <mark>H₂S·</mark>CO₂·수분 제거, 안전 관리</p>
+<p class="bullet">• 음식물류 폐기물, 가축분뇨, 하수슬러지 등을 전처리한 뒤 산소가 없는 소화조에서 분해한다. 여기서 나온 가스를 모아 정제한 뒤 발전·난방·연료에 이용한다.</p>
+<p class="bullet">• 바이오가스를 보일러나 열병합발전기의 연료로 쓸 수 있다. 설비에서 회수한 열은 건조·난방에 쓰거나 소화조의 온도를 유지하는 데 사용한다.</p>
+<p class="bullet">• 이산화탄소·황화수소·수분을 제거해 메탄 농도를 높인 것이 <mark>바이오메탄</mark>이다. 가스 품질과 안전 기준을 충족하면 가스망에 공급하거나 수송연료로 이용할 수 있다.</p>
+<p class="bullet">• 바이오수소 생산 등 전환기술은 별도 정제·공정 필요.</p>
+<h3>3. 효과 및 개선</h3>
+<p>폐기물을 처리하면서 에너지를 회수하고 메탄이 대기로 새는 것을 줄일 수 있다. 이를 위해 원료를 꾸준히 공급하고, 소화조의 온도·pH·부하율과 체류시간을 관리한다. 소화 후 남은 물질은 기준에 맞춰 이용하거나 처리한다.</p><p>소화조는 산소 없이 미생물이 폐기물을 분해하는 통이고, 체류시간은 원료가 그 안에 머무르는 시간이다.</p>
+<p class="bullet">• H₂S 부식·독성, 가스누설·폭발 및 잉여가스 안전처리, 탈취·잔재물 처리·유지비 검토. 정책·기술·경제적 지원과 지역 에너지 수요 연계.</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p>발생한 메탄 중 실제로 회수해 쓴 양을 파악한다. 정제한 가스의 에너지에서 소화조를 데우고 가스를 정제하는 데 든 에너지를 빼고, 배관이나 저장에서 새는 메탄은 별도로 확인한다.</p>
+<h3 data-under-exam tabindex="-1">5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 확인 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>120회</td><td>바이오가스(Bio-gas) 활용방안에 대하여 설명하시오.</td></tr></table></div>
+<p>타 종목·연계 기출: CH10 Q01 바이오에너지, Q11 열병합발전 연계. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 활용방안 / 25점: 생산·정제·열병합·안전.</p>
+<h3>6. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">유기폐기물→혐기소화→정제→CHP/바이오메탄</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">CH₄·CO₂·H₂S·열회수·정제</td><td>필수 암기</td></tr><tr><td>이해</td><td>황화수소를 제거해 장비를 보호한다. 소화조 가온에 쓰는 에너지와 새는 메탄을 반영해 실제 효과를 본다.</td><td>이해</td></tr></table></div></section><section class="source-section" data-page="462">
+
+<p>핵심 답안 흐름: 개요 → 생산 → 활용 → 효과·대책</p></section>
+</details>
+<details class="hvac-review" id="q14-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 바이오가스를 얻는 대표 공정은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>유기성 폐기물을 산소가 없는 조건에서 소화한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>유기물을 태양전지에 올려 발전한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>열교환기로 물만 데운다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>압축기로 폐수를 고온 연소한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>혐기성 미생물이 유기물을 분해하면서 바이오가스를 만든다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 바이오가스에서 연료의 주된 역할을 하는 성분은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>수분</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>이산화탄소</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>질소</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>메탄</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>메탄이 연소하면서 난방이나 발전에 쓸 수 있는 열을 낸다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 바이오가스를 연료로 쓰기 전에 황화수소를 줄이는 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>부식과 유해성 문제를 줄이기 위해</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>메탄을 모두 제거하기 위해</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>외기 온도를 일정하게 만들기 위해</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>가스의 수분을 반드시 높이기 위해</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>황화수소를 줄이면 배관과 엔진 손상 및 노출 위험을 낮출 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 바이오가스 열병합발전에서 회수열의 유용한 사용처로 적절한 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>소화조 가온 또는 현장의 급탕</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>가스 저장조 내부의 공기 유입 증가</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>항상 외기로 방출</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>태양전지 모듈을 피복</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>소화조를 운전 온도로 유지하는 데 회수열을 쓸 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 바이오가스 운영 중 메탄 누출을 줄여야 하는 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>메탄은 물만 생기는 비가연성 기체라서</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>누출이 발생해야 연료 저장량이 커지기 때문에</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>냉각수 유량을 조절하기 위해</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>화재·폭발 위험과 온실가스 배출을 줄이기 위해</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>메탄은 불이 붙을 수 있는 가스이자 온실가스다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><footer><a href="understanding.html">전체 목차</a> · CH10 이해용 서브노트</footer></main><script>(()=>{const manifest={"p435-1":1,"p435-2":1,"p435-3":1,"p437-4":1,"p437-5":1,"p437-6":1,"p437-7":1,"p439-8":1,"p439-9":1,"p439-10":1,"p441-11":1,"p441-12":1,"p441-13":1,"p443-14":1,"p443-15":1,"p443-16":1,"p445-17":1,"p445-18":1,"p447-19":1,"p447-20":1,"p447-21":1,"p447-22":1,"p449-23":1,"p449-24":1,"p449-25":1,"p451-26":1,"p451-27":1,"p451-28":1,"p451-29":1,"p453-30":1,"p453-31":1,"p455-32":1,"p455-33":1,"p457-34":1,"p457-35":1,"p457-36":1,"p459-37":1,"p459-38":1,"restored-p439-8":2,"restored-p441-11":2,"restored-p443-14":2,"restored-p445-17":2,"restored-p447-19":2,"restored-p449-23":2,"restored-p451-28":2,"restored-p453-30":2,"restored-p457-34":2,"restored-p459-37":2,"diagram2-p441-11":3,"diagram2-p449-23":3,"diagram2-p451-26":3,"diagram2-p451-27":3,"diagram2-p451-28":3},loads=new Map();function load(i){if(!loads.has(i))loads.set(i,new Promise((ok,no)=>{let s=document.createElement('script');s.src='ch10-assets-'+i+'.js';s.onload=ok;s.onerror=()=>no(Error('원본 이미지 로드 실패'));document.head.append(s)}));return loads.get(i)}async function image(im){if(im.dataset.loaded)return;im.dataset.loaded='1';try{const key=im.dataset.crop;await load(manifest[key]);im.src='data:image/webp;base64,'+window.HVAC_CROPS[key];}catch(e){im.alt='원본 이미지 로드 실패: 새로고침 후 다시 확인';im.dataset.loaded='error'}}const obs=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){obs.unobserve(e.target);image(e.target)}},{rootMargin:'700px'});document.querySelectorAll('img[data-crop]').forEach(e=>obs.observe(e));document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)d.querySelectorAll('img[data-crop]').forEach(image)}));})();</script><script src="understanding-study.js" defer></script><script id="unified-math-ready">(()=>{const ready=()=>document.querySelectorAll('.equation.original-math').forEach(e=>{if(e.querySelector('.math-text mjx-container')&&!e.querySelector('.math-text mjx-merror'))e.classList.add('math-ready')});const start=()=>{if(window.MathJax?.startup?.promise)window.MathJax.startup.promise.then(ready).catch(()=>{});};if(document.readyState==='complete')start();else window.addEventListener('load',start,{once:true});})();</script></body></html>

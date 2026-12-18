@@ -1,0 +1,688 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CH08 냉동설비Ⅰ | 이해용 서브노트</title><link rel="stylesheet" href="notes.css?v=20261216-formula"><style>article .source-section>p{margin:7px 0;line-height:1.7}.bullet{padding-left:1.18em;text-indent:-1.18em}.symbol{padding-left:12px}.source-section h3{margin-top:22px}.source-section h4{font-size:1em}article .frequency{color:var(--accent);font-weight:700}.table-wrap{overflow:auto}table{min-width:300px!important}td,th{border:1px solid var(--line);padding:8px}.original-block img{display:block;max-width:100%;height:auto;margin:auto;background:white}.original-block.equation-source img{width:calc(var(--crop-width)*1.55);max-width:100%}.original-inline{width:calc(var(--crop-width)*1.32);height:auto;vertical-align:baseline;background:white}.original-block.figure img,.original-block.table-source img,.original-block.table-reference img,.original-block.page-reference img{width:100%}.table-original{margin:8px 0;font-size:.9em}.table-original summary{cursor:pointer;color:var(--sub)}.source-section sup,.source-section sub{font-size:.76em;line-height:0}.table-wrap td.marked{background:#fff0a7;color:#332900}.study-figure figcaption{font-size:.8em}.study-figure img:not([src]){min-height:24px}.source-section{scroll-margin-top:100px}@media(max-width:550px){.table-wrap td,.table-wrap th{padding:6px}}</style><script>window.MathJax={tex:{inlineMath:[[String.raw`\(`,String.raw`\)`]],displayMath:[[String.raw`\[`,String.raw`\]`]]},svg:{fontCache:"global"}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script><style id="unified-math-style">article .equation{font-size:1.08em;line-height:1.6;position:relative;text-align:center;min-height:34px;padding:9px 5px;overflow-x:auto;max-width:100%;box-sizing:border-box}article .equation .math-text{display:block}article .equation.original-math:not(.math-ready)>.math-text{visibility:hidden;position:absolute;width:0;height:0;overflow:hidden}article .equation.math-ready>.math-text{visibility:visible;position:static;width:auto;height:auto;overflow:visible}article .equation.math-ready>figure.equation-source,article .equation.math-ready>.formula-fallback{display:none!important}article .equation>figure.equation-source{margin:0!important}article .equation .math-text mjx-container{margin:.45em 0!important;max-width:none!important}article .equation mjx-container svg{overflow:visible}article .equation>figure.equation-source figcaption{display:none}</style>
+<link rel="stylesheet" href="inline-review.css?v=1">
+<script defer src="inline-review.js?v=1"></script>
+
+<link rel="stylesheet" href="understanding.css?v=1"><script defer src="understanding.js?v=1"></script>
+</head><body><main><nav><a href="understanding.html">전체 목차</a><a href="constants.html">계산 암기노트</a></nav><nav aria-label="학습 화면" class="hvac-edition-tabs"><a href="ch08-hybrid.html">기존 암기용 노트</a><span aria-current="page">이해용 노트</span><a href="practice.html" target="_blank" rel="noopener">암기·문제 풀기 ↗</a></nav><h1>CH08 · 냉동설비Ⅰ — 이해용 서브노트</h1><p class="note">각 문제의 뜻, 원리, 예시와 답안 순서를 설명합니다. 관련 기출과 기존 그림·식은 펼쳐서 확인하고, 끝의 객관식은 기존 노트와 같습니다.</p><input id="search" type="search" placeholder="CH08 문제 검색"><div class="panel toc"><a href="#q01">Q01. 히트펌프 시스템에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q02">Q02. 지열 히트펌프 시스템에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q03">Q03. 가스엔진 구동 히트펌프(GHP)에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q04">Q04. 압축식 냉동기에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q05">Q05. 흡수식 냉동기에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q06">Q06. 축열 시스템에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q07">Q07. 냉동기 성적계수(COP)를 정의하고 COP 향상방안 을 설명하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q08">Q08. 냉매의 특징과 필수 구비조건에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q09">Q09. 표준 냉동 사이클을 설명하고 몰리에르 선도를 그려 도시하시오.<span class="toc-importance" aria-label="학습 중요도 A">A</span></a><a href="#q10">Q10. Heat Pipe의 기본구조 및 작동원리를 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a><a href="#q11">Q11. 흡수식 냉온수기의 시운전을 위한 흐름도를 작성하고, 시운전 시 유의사항에 대하여 설명하시오.<span class="toc-importance" aria-label="학습 중요도 B">B</span></a></div><article id="q01" data-frequency="최상" data-source-pages="375–376" data-importance="A"><h2>Q01. 히트펌프 시스템에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>같은 장치로 여름에는 실내 열을 밖으로 버리고, 겨울에는 밖의 열을 실내로 옮기는 과정을 설명한다. 4방밸브를 그리는 문제라면 압축기 토출·흡입이 각 열교환기의 어느 쪽과 연결되는지를 보여 준다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>냉방에서는 실내 열교환기가 증발기로서 실내 열을 흡수하고, 실외 열교환기는 응축기로서 그 열과 압축일을 밖으로 버린다. 난방에서는 실외에서 열을 얻고 실내 응축기에서 열을 내놓는다.</li><li>4방밸브는 압축기가 거꾸로 돌게 하는 장치가 아니다. 압축기 토출관을 실내·실외 중 어느 열교환기에 연결할지 바꾸어 두 열교환기의 역할을 전환한다.</li><li>동일 정상상태 사이클에서 응축기 방열량 QH = 증발기 흡열량 QL + 압축기 입력 W다. 모두 kW로 맞추면 냉방 COP는 QL/W, 난방 COP는 QH/W이고 난방 COP가 1만큼 크다.</li><li>공기·물·지중 열원의 차이는 겨울에 얼마나 안정적으로 열을 얻고 여름에 어디에 열을 버릴 수 있는가에 있다. 공기열원은 추울 때 용량이 줄고 실외 코일에 서리가 낄 수 있으므로 제상에 따른 출력 감소까지 반영해 보조열원 필요성을 판단한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>증발기에서 9 kW의 열을 얻고 압축기에 3 kW를 넣는다면 난방 출력은 12 kW다. 냉방 COP는 9/3=3, 난방 COP는 12/3=4다. 실제 냉방 정격과 겨울 난방 정격은 조건이 다르므로 표에 나온 두 값이 반드시 1 차이 나는 것은 아니다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>4기기와 냉매 흐름을 그린다.</li><li>냉방·난방에서 실내외 열교환기의 역할을 표로 대비한다.</li><li>같은 운전 경계에서 냉방·난방 COP의 분자를 구분한다.</li><li>열원별 특성과 저온·제상·보조열원 조건을 적는다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="375"><p class="frequency">기출 빈도: 최상</p>
+<p>※ 부분 중복: 제1편 CH08 Q07 성적계수, Q09 표준 냉동사이클. 제3편 CH01 Q01 흡수식 히트펌프(연계).</p>
+<h3>1. 개요</h3>
+<p>성적계수(COP)는 투입 에너지 대비 유효 냉방·난방 효과를 나타낸다. 생애주기비용(LCC)은 설치비뿐 아니라 사용 기간의 에너지비·정비비 등을 함께 따져 설비 대안을 비교하는 비용이다.</p>
+
+<p>히트펌프는 압축기 등에 에너지를 써서 차가운 곳의 열을 따뜻한 곳으로 옮긴다. 냉방할 때는 실내의 열을 빼내고, <mark>난방</mark>할 때는 실내로 열을 내보낸다. 냉난방 겸용형은 냉매 흐름을 바꿔 실내외 열교환기의 역할을 뒤집는다.</p>
+<h3>2. 구성 및 원리</h3>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p375-1" width="1502" height="509" loading="lazy" alt="그림·도식 또는 복합표 · 냉방 운전 난방 운전" style="--crop-width:500.5px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 냉방과 난방에서 실내 열교환기의 역할이 뒤바뀐다. 냉방 때 실내에서 흡열하고 난방 때 실내로 방열하는 방향부터 확인한다.</p>
+<p class="bullet">• 압축기 → 응축기 → 팽창장치 → 증발기. 4방밸브는 압축기 토출과 흡입이 연결되는 열교환기를 바꾼다. 그 결과 실내 열교환기는 냉방 때 증발기, 난방 때 응축기로 작동한다.</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">실내 열교환기</th><th scope="col">실외 열교환기</th></tr><tr><td>냉방</td><td>증발기(흡열)</td><td>응축기(방열)</td></tr><tr><td>난방</td><td>응축기(방열)</td><td>증발기(흡열)</td></tr></table></div>
+<h3>3. 성적계수(<mark>COP)</mark></h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 같은 냉매순환에서 어느 쪽 열량을 유용하게 쓰는지에 따라 냉방·난방 COP가 다르다고 설명한다. 난방 출력은 옮긴 열과 입력동력의 합이라는 점도 쓴다.</p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 증발기 흡열량과 압축일을 더해 응축기 방열량 → 각 열량을 같은 압축일로 나눠 냉방 COP와 난방 COP. 역카르노 식의 온도는 절대온도이며 실제 COP와 구분.</p><p class="equation-label"><strong>히트펌프 에너지수지식 (냉매 단위질량 기준)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p375-2"><span class="math-text">\[q_H=q_L+w\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p375-2" width="156" height="26" loading="lazy" alt="수식" style="--crop-width:77.7px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(q_L\) : 냉매 단위질량당 증발기 흡열량 [kJ/kg]</p>
+<p class="symbol">\(q_H\) : 냉매 단위질량당 응축기 방열량 [kJ/kg]</p>
+<p class="symbol">\(w\) : 냉매 단위질량당 압축일 [kJ/kg]</p>
+
+<p class="equation-label"><strong>히트펌프 냉방·난방 성적계수(COP) 계산식</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p375-3"><span class="math-text">\[COP_R=\frac{q_L}{w},\qquad COP_H=\frac{q_H}{w}=COP_R+1\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p375-3" width="467" height="38" loading="lazy" alt="수식" style="--crop-width:233.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(COP_R\) : 냉방 성적계수 [무차원]</p>
+<p class="symbol">\(COP_H\) : 난방 성적계수 [무차원]</p>
+
+<p>같은 정상상태 사이클·경계 조건에서 성립함. 열전달률과 동력으로 계산할 때는 단위질량당 열량과 압축일에 동일한 냉매 질량유량을 곱해 모두 kW로 맞춘다.</p>
+<p>카르노 COP는 손실이 없는 이상 장치에서 가능하다고 보는 상한이다. 실제 장치 선정에는 이 식의 결과 대신 해당 운전조건의 제조사 성능을 사용한다.</p>
+<p class="equation-label"><strong>카르노 히트펌프 난방 성적계수(COP) 계산식</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p375-4"><span class="math-text">\[COP_{H,\mathrm{Carnot}}=\frac{T_H}{T_H-T_L}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p375-4" width="254" height="45" loading="lazy" alt="수식" style="--crop-width:126.7px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(T_H,T_L\) : 고온·저온 열원의 절대온도 [K]</p>
+<p class="symbol">\(\mathrm{COP}_{H,\mathrm{Carnot}}\) : 카르노 난방 성적계수 [무차원]</p>
+<p>고온·저온 열원의 온도차가 작을수록 이상 난방 COP가 커짐.</p>
+<h3>4. 열원에 따른 분류</h3>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징</th></tr><tr><td class="marked"><mark>공기-공기</mark></td><td>직접팽창식, 설치 간편, 저외기 난방능력 감소·제상</td></tr><tr><td><mark>물-물</mark></td><td>수열원으로 냉온수 공급. 수질로 열교환기 오염을, 최저 수온으로 동결을 판단</td></tr><tr><td><mark>물-공기</mark></td><td>수열원 열교환 후 실내공기 직접 처리</td></tr></table></div></section><section class="source-section" data-page="376"><p><mark>지열</mark>: 온도 변동이 비교적 작은 지중·지하수와 열을 주고받는다. 천공비와 장기간 땅으로 드나드는 열의 균형을 검토한다.</p>
+<p><mark>태양열</mark>: 집열기로 모은 열을 이용한다. 일사가 부족한 시간에 대비해 축열이나 보조열원을 검토한다.</p>
+<h3>5. 선정·운전 고려</h3>
+<p>제상은 난방 중 실외 열교환기에 낀 서리를 녹이는 운전이다. 서리를 제거하는 동안 실내에 전달되는 열이 줄 수 있어, 한랭 시 용량을 판단할 때 제상 시간까지 고려한다.</p>
+<p class="bullet">• 난방 설계외기에서 가용능력과 제상 손실, 균형점 온도(히트펌프 가용 난방능력과 건물 난방부하가 같아지는 외기온도) 및 보조열원 검토.</p>
+<p class="bullet">• 직접팽창식: <mark>냉매</mark> 직접 공급. 간접팽창식: 냉온수 등 2차 유체 공급.</p>
+<p class="bullet">• 교재의 장점: 높은 성적계수, 냉난방 겸용, 연소 없는 전기식의 현장 배출 저감. 전력·가스 공급과 LCC, 냉매 안전, 소음, 정비성 검토. [A,B]</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>가장 추운 설계일에는 건물의 필요 열량은 커지지만 공기열원 장비의 출력은 줄 수 있다. 제상 중 줄어드는 난방량까지 반영해 본체 용량과 보조열원의 가동 조건을 정한다.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 10개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>129회</td><td>ASHP 동절기 저온운전 및 대책</td></tr><tr><td>133회</td><td>P-h선도 사이클 및 냉난방 COP 차이</td></tr><tr><td>135회</td><td>압축식 히트펌프 P-h선도·열역학 제1법칙·COP 관계</td></tr><tr><td>134회</td><td>4교시 3번: 히트펌프 개념·특징, 냉난방 COP, 4방밸브 및 실내·실외기 포함 냉난방 구성도(공개 전재 요지)</td></tr><tr><td>87회</td><td>히트펌프 적용 가능 분야</td></tr><tr><td>95회</td><td>사계절 냉난방 동시 건물의 열회수용 냉동기</td></tr><tr><td>98회</td><td>히트펌프별 회로전환 및 난방 COP</td></tr><tr><td>102회</td><td>공기 대 공기 히트펌프 구성·제상</td></tr><tr><td>105회</td><td>열원별 히트펌프 분류</td></tr><tr><td>120회</td><td>열원에 따른 히트펌프 분류</td></tr></table></div>
+<p>타 종목·연계 기출: 90회 히트펌프 기본원리·몰리에르 선도(건축 종목) / 108회 4-way Valve의 작동방법(건축 종목) / 133회 가정용 전기구동 히트펌프 보급 장애·대응, 119회 열기관·냉동기·열펌프 성적계수(연계). 138회 3교시 3번 EHP/GHP 및 직접·간접팽창(연계) .</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 열원 분류·COP / 25점: 냉난방 계통도와 4방밸브, 제상·선정.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·그림</td><td class="marked">4방밸브, 냉/난방 시 실내외 코일 역할과 냉매 흐름</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(q_H=q_L+w,\quad COP_H=COP_R+1\), 카르노 COP</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">공기-공기/물-물/물-공기/지열/태양열</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>온도 리프트·제상·보조열원 및 열회수</td><td>이해</td></tr><tr><td>참고</td><td>개별 열원별 경제성 수치는 현장 의존</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 4방밸브 계통도 → COP → 열원별 분류 → 선정</p></section>
+</details>
+<details class="hvac-review" id="q01-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 냉난방 겸용 히트펌프에서 난방 중 실내 열교환기의 역할은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>증발기로 작동하며 실내 열을 흡수한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>팽창장치로 작동하며 냉매 압력을 낮춘다</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>응축기로 작동하며 실내에 열을 준다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>압축기로 작동하며 냉매를 승압한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>난방에서는 냉매가 실내에서 응축하면서 열을 내놓는다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 냉방에서 난방으로 바꿀 때 4방밸브가 바꾸는 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>냉매의 종류</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>압축기 흡입·토출이 연결되는 열교환기</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>열교환기의 전열면적</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>압축기의 회전 방향</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>4방밸브가 냉매 이동 경로를 전환해 실내외 열교환기의 역할이 바뀐다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 증발기 흡열량이 9 kW이고 압축기 공급동력이 3 kW인 정상상태 장치의 난방 COP는? 다른 손실은 무시한다.</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>12</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>4</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>3</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>6</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>실내로 주는 열은 9+3=12 kW이므로 난방 COP는 12/3=4다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 난방 용량을 선정할 때 ‘균형점 온도’의 뜻은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>실내와 실외의 온도가 같아지는 외기온도</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>응축온도와 증발온도가 같아지는 외기온도</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>건물의 냉방부하와 난방부하가 같아지는 외기온도</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>기기의 가용 난방능력과 건물의 난방부하가 같아지는 외기온도</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>외기 조건에 따른 난방능력 곡선과 건물 난방부하 곡선이 만나는 온도다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 겨울철 공기열원 히트펌프의 실외 열교환기에 서리가 붙으면 선정 시 무엇을 반영해야 하는가?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>제상 중 실내 난방출력이 계속 증가한다는 가정</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>제상 중 난방 공급 감소와 저온에서의 가용능력</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>여름철 실내 응축기 방열량</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>정격 운전에서 표시한 냉매 충전량만</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>서리를 녹이는 동안 실내에 주는 열이 줄 수 있어 실제 난방능력으로 검토해야 한다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q02" data-frequency="중" data-source-pages="377–378" data-importance="B"><h2>Q02. 지열 히트펌프 시스템에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>땅이 냉난방에 어떻게 쓰이는지 그린 뒤 지중 배관 형식과 설계 근거를 설명한다. 축열 연계, EWT·LWT, 급탕 예열을 묻는 변형은 실제 어떤 물과 열이 어디로 흐르는지 덧붙인다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>난방은 땅에서 열을 꺼내 건물로 보내고, 냉방은 건물에서 빼낸 열을 땅에 버린다. 히트펌프 본체, 지중열교환기, 순환펌프, 건물 부하 계통을 구분해 그리면 열의 방향을 분명히 할 수 있다.</li><li>밀폐형은 물이나 부동액이 배관 안에서만 순환한다. 수직형은 적은 터에 깊게 뚫고, 수평형은 넓은 땅에 얕게 묻는다. 개방형은 지하수를 끌어다 쓰므로 수량·수질과 방류·재주입 여부를 따져야 한다.</li><li>시험용 지중 배관에 열을 주고 순환수의 변화를 보는 열응답시험(TRT)으로 땅의 열전도 성능을 추정한다. 난방으로 꺼내는 열과 냉방으로 넣는 열의 차이가 해마다 쌓이는지도 계산해 배관 길이·간격과 보완 열원을 정한다.</li><li>입구수온(EWT)·출구수온(LWT)은 히트펌프 기기 기준으로 어느 회로의 물인지 함께 적는다. 유량과 입출구 온도차로 열량률을 구하되, 계통 COP에는 지중 측이 아닌 부하 측 유효열과 본체·펌프 등의 전체 전력을 넣는다.</li><li>토출 과열증기의 일부 열은 가스 냉각부(디슈퍼히터)에서 회수해 급탕 예열에 쓸 수 있다. 수축열 연계형은 탱크 충전·방전과 건물 공급 흐름을 지중 취열·방열 흐름과 따로 표시한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>부하 측 난방능력 36 kW에 본체 8 kW, 순환펌프 3 kW, 보조기기 1 kW가 든다면 전체 COP는 36/(8+3+1)=3.0이다. 본체만 분모로 잡으면 4.5이므로 숫자 옆에 계산 범위를 꼭 밝혀야 한다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>지중 측과 건물 측의 계통도를 그리고 냉방·난방 열의 방향을 표시한다.</li><li>수직·수평 밀폐형과 개방형의 선택 조건을 비교한다.</li><li>열응답시험과 연간 지중 열수지로 배관 길이·간격을 설명한다.</li><li>EWT·LWT와 부하 측 열량률을 표시해 시스템 COP를 계산한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="377"><p class="frequency">기출 빈도: 중</p>
+<p>※ 중복 문제: 제1편 CH10 Q12 지열 히트펌프 시스템(동일 주제). 부분 중복: CH08 Q01 히트펌프.</p>
+<h3>1. 개요</h3>
+<p>고밀도 폴리에틸렌(HDPE)은 지중 열매체가 흐르는 배관에 쓰는 플라스틱이다. 열응답시험(TRT)은 시험용 지중 배관에 열을 가하고 물의 온도 변화를 측정해 땅의 열전도 특성을 추정한다. 그 결과를 지중 열교환기의 길이와 배치 검토에 쓴다. 성적계수(COP)는 냉난방에 쓴 유효열을 투입 에너지와 비교한 값이다.</p>
+
+<p>지열 히트펌프는 지중이나 지하수를 열원으로 쓴다. 실외 공기보다 온도 변화가 작아 겨울에는 열을 얻고 여름에는 열을 버리기 유리하다. 밀폐형은 지중 배관을 순환하고, 개방형은 지하수를 취수하므로 지질·수질·수량을 함께 검토한다.</p>
+<h3>2. 구성 및 작동원리</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 지중에서 열을 뽑는 난방과 지중에 열을 버리는 냉방을 그림으로 구분하고, 장기간 열수지의 균형을 검토하는 이유를 쓴다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p377-5" width="1471" height="301" loading="lazy" alt="난방: 지중 → 건물 / 냉방: 건물 → 지중" style="--crop-width:490px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 난방 화살표는 지중에서 건물 쪽이고, 냉방 화살표는 건물에서 지중 쪽이다. 두 방향 모두 히트펌프가 열을 옮기는 데 에너지를 쓴다.</p>
+
+<p class="bullet">• 히트펌프(압축기·응축기·팽창장치·증발기), 지중열교환기, 순환펌프·열매체, 부하 측 공조·냉온수계통.</p>
+<p class="bullet">• 난방: 지중에서 흡열→부하 측 방열. 냉방: 건물 열을 지중으로 방출.</p>
+<p class="bullet">• <mark>그라우트:</mark> 열전도성·보어홀 밀봉. 지중열교환기는 HDPE 등 내구성·내압·열저항 고려.</p>
+<h3>3. 지중 열교환기 분류</h3>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징</th></tr><tr><td class="marked"><mark>수직</mark> <mark>밀폐</mark>형</td><td>보어홀 U-tube, 부지 작음·천공비 증가</td></tr><tr><td><mark>수평</mark> <mark>밀폐</mark>형</td><td>얕은 매설, 넓은 부지·계절 온도 영향</td></tr><tr><td><mark>개방형</mark>(지하수)</td><td>취수 후 방류·재주입. 계속 공급할 수 있는 수량과 배관을 막을 수질인지 확인하고 허가 검토</td></tr><tr><td><mark>축열</mark>형</td><td>지중에 계절 냉·온열 저장, <mark>열수지</mark> 관리</td></tr></table></div>
+<p>직접식은 냉매가 지중 열교환기를 직접 순환하고, 간접식은 물·부동액 같은 열매체가 지중과 냉매 사이에서 열을 옮긴다. 개방형·밀폐형은 지하수를 취수하는지, 열매체가 밀폐 배관 안에서 순환하는지에 따른 별도 구분이다.</p>
+<h3>4. 장단점</h3>
+<p class="bullet">• 장점: 안정적 열원온도, 계절 효율 개선 가능, 실외기 소음·제상 부담 저감.</p>
+<p class="bullet">• 단점: 천공·부지·초기비, 지질 불확실성, 열적 간섭·장기 지중온도 변화, 순환동력.</p>
+<h3>5. 설계 및 성능평가</h3>
+<p class="bullet">• 부하 산정 → 지질·열응답시험(<mark>TRT)</mark> 및 지하수 검토 → 지중열교환기 길이·<mark>간격</mark> → 히트펌프·순환계통 선정 → 연간 열수지·경제성 → 시공/성능평가.</p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 측정한 열매체 유량과 입출구 온도차로 단위시간당 열량 측정 → 부하 측 유효 단위시간당 열량과 같은 경계의 전체 입력동력을 짝지어 시스템 COP. 지중 측 열량을 무조건 부하 측 유효 열량으로 놓지 않음.</p><p class="equation-label"><strong>지중 순환 열매체의 열교환량</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p377-6"><span class="math-text">\[\dot Q=\dot m c_p|T_{\mathrm{in}}-T_{\mathrm{out}}|\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p377-6" width="249" height="40" loading="lazy" alt="수식" style="--crop-width:124.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\dot Q\) : 지중 열교환량 [kW]</p>
+<p class="symbol">\(\dot m\) : 열매체 질량유량 [kg/s]</p>
+<p class="symbol">\(c_p\) : 열매체 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(T_{\mathrm{in}},T_{\mathrm{out}}\) : 열매체 입구·출구온도 [℃]</p>
+
+<p class="equation-label"><strong>시스템 성적계수(COP) 계산식 (순환펌프·보조전력 포함)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p377-7"><span class="math-text">\[COP_{\mathrm{sys}}=\frac{\dot Q_{\mathrm{useful}}}{W_{HP}+W_{\mathrm{pump}}+W_{\mathrm{aux}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p377-7" width="320" height="57" loading="lazy" alt="수식" style="--crop-width:159.7px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\dot Q_{\mathrm{useful}}\) : 실제 유효 냉난방능력 [kW]</p>
+<p class="symbol">\(W_{HP},W_{\mathrm{pump}},W_{\mathrm{aux}}\) : 히트펌프 본체·펌프·기타 보조 전력 [kW]</p>
+<p class="symbol">\(\mathrm{COP}_{\mathrm{sys}}\) : 계통 전체 성적계수 [무차원]</p>
+
+</section><section class="source-section" data-page="378"><p>EWT와 LWT는 기기 기준으로 들어오는 물의 온도와 나가는 물의 온도다. 지중 배관과 건물 배관에 각각 입구·출구가 있으므로 어느 쪽의 값인지 반드시 함께 적는다.</p>
+<p class="bullet">• EWT/LWT: 히트펌프 입구/출구 수온(열원·부하 측 명시). Desuperheater: 토출 과열가스 폐열을 이용한 급탕 예열.</p>
+<p class="bullet">• 계측: 외기·실내 온습도, 냉온수·지중수 입출구온도, 유량, 전력, 가동시간. 정격 COP와 시스템 계절성능 구분. [B]</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>난방 때 땅에서 꺼낸 열과 냉방 때 땅에 돌려준 열의 차이가 해마다 쌓이면 지중 온도가 한쪽으로 치우칠 수 있다. 장기 수온을 예측해 천공 간격·길이를 조정하거나 부족한 쪽을 보완한다.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>92회</td><td>수축열 지열 히트펌프의 흐름도·축열탱크·장단점</td></tr><tr><td>122회</td><td>Desuperheater, EWT, LWT</td></tr></table></div>
+<p>타 종목·연계 기출: 87회 지중 열교환 방식 종류와 히트펌프 원리(건축 종목) / 92회 지열 히트펌프 냉난방 원리(건축 종목) / 106회 지열 히트펌프 원리와 특징(건축 종목) / 94회 수직밀폐형 냉난방 및 지중열교환기 시공(건축 종목) / 111회 지열 시스템 흐름도·설계·시공 고려(건축 종목) / 123회 지열 냉난방 폐쇄회로 및 개방회로(건축 종목) / CH08 Q01 일반 히트펌프의 COP 및 제3편 열원 이용 냉난방 문제.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: EWT·LWT·구성 / 25점: 지중열교환 방식·설계·성능평가.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">지중↔열원측 HX↔HP↔부하, 냉난방 열흐름</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">수직/수평 밀폐, 개방, 축열</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">TRT·간격·그라우트·열수지·EWT/LWT</td><td>필수 암기</td></tr><tr><td>식·원리</td><td>mcpΔT, 시스템 COP, 지중 장기온도</td><td>이해</td></tr><tr><td>참고</td><td>지중온도·천공깊이 예시는 현장별</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 정의 → 구성도 → 방식 비교 → 장단점 → 설계·성능</p></section>
+</details>
+<details class="hvac-review" id="q02-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 지열 히트펌프의 냉방 운전에서 열의 주된 이동 방향은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>지중에서 건물로</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>건물에서 지중으로</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>지중에서 실내로만</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>건물에서 증발기로 이동한 뒤 별도 방열 없이 순환</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>냉방은 실내에서 빼낸 열을 지중 열교환기로 방출하는 운전이다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 천공 전후의 불확실성을 줄이기 위해 시험용 지중 배관에 열을 넣고 순환수 온도 변화를 보는 시험은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>냉매 누설시험</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>열응답시험(TRT)</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>설비 성능 인수시험</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>덕트 압력시험</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>열응답시험은 지반의 열전도 특성을 추정해 지중 열교환기 길이·배치 설계에 쓴다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 개방형 지열 시스템을 밀폐형과 구분하는 특징은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>냉매가 지중 배관을 직접 순환한다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>지하수를 취수해 열을 주고받는다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>반드시 수평으로 배관을 묻는다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>지하수와 접촉 없이 열매체를 밀봉 배관에 순환시킨다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>개방형은 취수한 지하수의 지속 공급량과 수질, 방류·재주입 조건을 함께 확인한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 지열 시스템의 유효 난방능력이 36 kW이고 본체·순환펌프·보조기기가 각각 8, 3, 1 kW를 쓰면 시스템 COP는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>4.0</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>2.0</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>4.5</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>3.0</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>시스템 COP는 부하 측 유효 난방능력을 경계 안 전체 전력인 12 kW로 나눈 3.0이다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 겨울에 땅에서 꺼내는 열이 여름에 지중으로 보내는 열보다 해마다 크면 무엇을 검토할까?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>겨울철 냉매량의 일괄 감축</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>건물 쪽 온도센서 교체만</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>장기 지중온도 저하와 천공 길이·간격 또는 보조열원</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>지중이 계속 따뜻해진다는 가정 아래 열원 보조 제거</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>연중 열수지 불균형이 쌓이면 지중온도가 내려가 난방 성능이 불리해질 수 있다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q03" data-frequency="상" data-source-pages="379–380" data-importance="B"><h2>Q03. 가스엔진 구동 히트펌프(GHP)에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>GHP와 EHP가 무엇으로 압축기를 돌리는지부터 비교한다. 효율 숫자만으로 우열을 결정하지 말고, 가스엔진 폐열과 전력 피크 감소가 실제 설비 선정·정비에 어떤 차이를 만드는지 설명한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>GHP는 가스엔진, EHP는 전동기로 냉매압축기를 돌린다. 둘 다 압축·응축·팽창·증발을 이용하므로 가스를 태워 곧바로 실내를 데우는 보일러와는 다르다.</li><li>GHP는 엔진 냉각수와 배기가스에서 열을 회수해 필요할 때 난방·제상 보조 또는 급탕 예열에 쓸 수 있다. 열을 쓸 곳이 없으면 이 이점을 회수열 전량으로 계산하지 않는다.</li><li>직접팽창형은 실내 공기와 냉매가 코일을 사이에 두고 열을 주고받고, 간접형은 먼저 물을 식히거나 데운 뒤 그 물을 공조기로 보낸다. 이 구분은 가스엔진인지 전동기인지와 별개다.</li><li>전기 기본요금과 피크 절감액뿐 아니라 가스비·보조전력·엔진 오일·점화계통 정비비까지 같은 기간으로 비교한다. 설치 시 가스 공급, 연소 배기, 유지관리와 적용되는 배출 기준도 설비 조건에 맞춰 확인한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>같은 한여름에 냉방 100 kW를 공급하는 두 장비를 비교한다면 GHP의 전기 사용이 적다는 사실만으로 총에너지비가 낮다고 결론낼 수 없다. GHP의 가스비와 보조전력, EHP의 전력과 최대수요 비용을 각각 합쳐 비교한다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>가스엔진형과 전동기형을 압축기 구동 기준으로 구별한다.</li><li>냉매 계통에 엔진 폐열 흐름을 별도 화살표로 표시한다.</li><li>문제 요구에 따라 직접팽창형과 간접형을 분리해 설명한다.</li><li>같은 에너지 경계의 효율과 요금·정비·배기 안전 조건을 비교한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="379"><p class="frequency">기출 빈도: 상</p>
+<p>※ 부분 중복: 제1편 CH08 Q01 히트펌프, Q04 압축식 냉동기.</p>
+<h3>1. 개요</h3>
+<p>전기식 히트펌프(EHP)는 전동기로, 가스엔진식 히트펌프(GHP)는 가스엔진으로 압축기를 돌린다. 성적계수(COP)는 투입 에너지 대비 냉난방 효과, 생애주기비용(LCC)은 설치부터 운전·정비까지의 비용 비교 지표다.</p>
+
+<p>GHP는 전동기 대신 가스엔진으로 냉매<mark>압축기</mark>를 돌리는 히트펌프다. 전력 피크를 줄일 수 있고, 난방할 때는 엔진 <mark>냉각수</mark>와 배기가스의 폐열도 활용할 수 있다. 도입할 때는 가스 공급·배기 경로와 엔진 정비비를 함께 검토한다.</p>
+<h3>2. 구성 및 작동원리</h3>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p379-8" width="1472" height="351" loading="lazy" alt="연료 에너지 → 기계적 일 + 회수 가능 열 + 손실" style="--crop-width:490.5px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 가스에너지가 압축기를 돌리는 일, 냉각수·배기에서 회수할 수 있는 열, 그리고 손실로 나뉘는 흐름이다.</p>
+<p class="bullet">• 냉매사이클: 압축→응축→팽창→증발. 냉난방 전환밸브 적용.</p>
+<p class="bullet">• 난방·제상에 엔진 폐열을 보태거나 급탕수를 미리 데울 수 있다. 냉방 중에도 급탕 등 열 수요가 있으면 회수하고, 활용할 곳이 없으면 외부로 방출한다.</p>
+<p class="bullet">• 운전 구성: ① 히트펌프 단독 ② 온수열교환기 병용 ③ 엔진 폐열·급탕 등의 <mark>열회수</mark> 병용.</p>
+<h3>3. <mark>EHP</mark>와 GHP 비교</h3>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">EHP</th><th scope="col">GHP</th></tr><tr><td>압축기 구동</td><td>전동기</td><td>가스엔진</td></tr><tr><td>에너지</td><td>전기(2차)</td><td>가스(연료)+보조 전력</td></tr><tr><td>동절기</td><td>추운 날 난방출력과 제상 중 공급 감소를 반영</td><td>엔진 폐열로 보완 가능</td></tr><tr><td>전력 <mark>피크</mark></td><td>전력 사용 증가</td><td>전력 피크 저감 가 능</td></tr><tr><td>관리</td><td>모터·전장·냉매</td><td>엔진 오일·점화·배 기 추가</td></tr><tr><td><mark>경제성</mark></td><td>전력요금·계약전력</td><td>가스요금·엔진 정 비비</td></tr></table></div>
+<p><mark>COP</mark>는 에너지 경계(전기·연료 열량·1차에너지)를 일치시켜 비교하며 무조건 우열을 단정하지 않음.</p>
+<h3>4. 배출허용기준 [L]</h3>
+<p>배기가스의 ppm은 부피비로 백만 분율을 뜻한다. NOx는 질소산화물, CO는 일산화탄소, THC는 배출가스 속 총탄화수소를 나타낸다.</p>
+<p>대기환경보전법 시행규칙 별표 8(2026.11.4 개정본), 가스열펌프:</p></section><section class="source-section" data-page="380"><div class="table-wrap"><table><tr><th scope="col">오염물질</th><th scope="col">기준<mark>(ppm)</mark>, <mark>표준산소</mark>농도</th></tr><tr><td>질소산화물 <mark>NOx</mark></td><td>50(0) 이하</td></tr><tr><td>일산화탄소 CO</td><td>300(0) 이하</td></tr><tr><td>탄화수소 <mark>THC</mark></td><td>300(0) 이하</td></tr></table></div>
+<p>배출시설 적용대상·면제 및 저감장치 기준은 별표 3과 관련 고시를 별도 확인.</p>
+<h3>5. 선정·유지관리</h3>
+<p class="bullet">• 가스공급·배기 위치·연소 안전·소음진동, 냉매배관 길이, 설치공간.</p>
+<p class="bullet">• 정기점검(오일·필터·점화계통), 배출저감장치 유지 및 제조사 운전조건.</p>
+<p class="bullet">• LCC: 초기비+연료·전력+<mark>정비</mark>비; 계절 부하, 요금 및 탄소배출계수 반영.</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>전력 최대수요가 줄어 생기는 절감액과 가스비·엔진 정비비·배출 저감비를 같은 기간에 놓고 비교한다. 전기식과 가스식의 성능은 비교 경계가 같을 때만 나란히 판단한다.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 상 (직접 관련 공조 4개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>98회</td><td>GHP 특징 및 적용 공기조화 시스템 종류</td></tr><tr><td>137회</td><td>GHP 선정·사용 시 안전대책 및 유지관리</td></tr><tr><td>138회</td><td>3교시 3번: EHP와 GHP 시스템 방식 및 직접팽창·간접팽창 특징(공개 전재 요지)</td></tr><tr><td>128회</td><td>가스식 히트펌프 개념 및 특징</td></tr></table></div>
+<p>타 종목·연계 기출: 109회 EHP 겨울철 난방 개념도 및 문제점(건축 종목) / 108회 GHP와 EHP 구조·특성 비교(건축 종목) / 96회 겨 울철 전력피크 및 설비 대책(건축 종목) / 136회 GHP 냉난방 운전방식·EHP 차이·배출오염물질(건축 종목) / 99회 EHP와 GHP 비교( 건축 종목) / CH08 Q01 열원별 히트펌프 및 134회 냉난방 COP.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 정의·장단점·배출수치 / 25점: EHP 비교·계통도·안전.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">가스엔진→압축기, 냉각수·배기가스 열회수</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">EHP/GHP 구동·난방·피크·정비·경제성</td><td>필수 암기</td></tr><tr><td>법규 암기</td><td class="marked">NOx 50, CO·THC 300 ppm, 표준산소 0%</td><td>필수 암기</td></tr><tr><td>이해</td><td>1차에너지 경계 및 엔진 폐열회수</td><td>이해</td></tr><tr><td>참고</td><td>장비별 정비·가격</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 정의 → 계통도 → EHP 비교 → 법규 → 안전·정비</p></section>
+</details>
+<details class="hvac-review" id="q03-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 가스엔진 구동 히트펌프(GHP)의 냉매압축기는 무엇으로 구동하는가?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>전동기</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>재생기에서 나온 수증기</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>가스엔진</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>열매체 순환펌프</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>GHP는 가스의 연소에너지로 엔진을 돌려 압축기를 구동한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. GHP에서 난방·제상 또는 급탕 예열에 활용할 수 있는 열은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>냉매 팽창장치의 입력전력</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>엔진 냉각수와 배기가스에서 회수한 열</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>실내 온도센서의 발열</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>가스배관 감압으로 생긴 냉열</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>가스엔진에서 버리는 냉각수와 배기가스의 열을 필요할 때 회수할 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. GHP와 전기식 히트펌프(EHP)의 성능을 비교할 때 우선 맞춰야 할 조건은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>유효 출력과 투입 에너지의 계산 범위</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>압축기 이름표의 색</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>기기 외함 크기</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>급탕 배관의 길이</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>연료 열량과 전력을 서로 다른 기준으로 계산한 COP를 그대로 비교하면 설비 선택을 잘못할 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. GHP 적용 여부를 전기 피크 저감만 보고 정하면 안 되는 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>EHP에는 전력 요금이 들지 않기 때문</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>GHP에는 가스 공급이 필요하지 않기 때문</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>GHP의 엔진 정비는 초기 설치 때 한 번으로 끝나기 때문</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>가스 요금·엔진 정비비·전력 피크 절감액을 함께 비교해야 하기 때문</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>생애주기비용으로 초기비, 연료·전력비, 정비비와 운전 조건을 비교한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. GHP 설치 현장에서 EHP보다 추가로 우선 확인할 항목은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>연료 공급과 연소 배기 경로</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>실내 공조기의 풍량 단계 수</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>냉방 설정온도 표시 형식</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>실내 공조기의 필터 유무만</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>연료를 연소시키는 장치라 가스 공급, 안전한 배기와 연소 조건을 확인해야 한다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q04" data-frequency="중" data-source-pages="381–382" data-importance="A"><h2>Q04. 압축식 냉동기에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>증기압축 냉동기의 장치별 역할을 냉매의 압력·상태·열 출입과 연결해 설명한다. 팽창밸브만 묻는 변형은 열역학 제1법칙에서 왜 엔탈피는 거의 같고 압력은 떨어지는지 설명한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>증발기는 저압 상태에서 냉매를 끓여 냉각 대상의 열을 흡수한다. 압축기는 저압 증기를 고압 증기로 만들고, 응축기는 그 냉매가 액이 되는 동안 열을 외부로 방출한다.</li><li>팽창밸브는 고압 액을 저압으로 낮춘다. 정상상태에서 밸브에 들어가는 축일·외부 열전달과 속도·높이 변화를 무시하면 에너지 보존에 의해 입출구 비엔탈피가 거의 같다. 압력이나 온도가 같다는 뜻은 아니다.</li><li>노트의 상태점 번호에서 1은 팽창 후, 2는 증발기 출구, 3은 압축기 토출, 4는 응축기 출구다. 단위질량당 냉동효과는 h₂−h₁, 압축일은 h₃−h₂이며 단위는 둘 다 kJ/kg이다. 앞을 뒤로 나누면 냉동 COP를 얻는다.</li><li>압축기 형식은 정격 용량만 보고 고르지 않는다. 중대형의 연속압축에 쓰는 스크류나 대용량 원심식 등에서 예상 운전점·최소부하를 비교하고, 원심식은 유량이 지나치게 적을 때 흐름이 흔들리는 서징을 피한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>h₁=220, h₂=380, h₃=420 kJ/kg이면 냉동효과는 160 kJ/kg, 압축일은 40 kJ/kg, 냉동 COP는 4다. 냉매가 초당 0.20 kg 흐르면 냉동능력은 160×0.20=32 kW다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>기기 4개와 상태점 번호를 한 그림에 묶는다.</li><li>각 과정의 냉매 압력·상·열 출입을 설명한다.</li><li>제1법칙으로 교축의 등엔탈피 근사를 보이고 COP를 구한다.</li><li>압축기 형식은 용량·최소부하·운전 안정성을 기준으로 비교한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="381"><p class="frequency">기출 빈도: 중</p>
+<p>※ 부분 중복: 제1편 CH08 Q07 <mark>COP·</mark>Q09 표준 냉동사이클, 제3편 CH01 Q04 냉동시스템 이상현상·Q22 냉매압축기.</p>
+<h3>1. 개요</h3>
+<p>성적계수(COP)는 압축기에 투입한 일에 비해 증발기에서 얼마나 많은 열을 빼냈는지 나타낸다. 같은 냉동능력이라면 값이 큰 냉동기가 압축동력을 적게 쓴다.</p>
+
+<p>압축식 냉동기는 <mark>증발</mark>기에서 낮은 압력의 냉매를 증발시켜 냉각 대상의 열을 빼앗는다. 압축기로 냉매의 압력과 온도를 높이면 <mark>응축</mark>기에서 외부에 열을 버릴 수 있다. 냉매는 팽창장치에서 다시 저압이 되어 증발기로 돌아간다.</p>
+<h3>2. 냉동사이클 구성 및 원리</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 네 장치의 명칭 뒤에 냉매의 압력·상태 변화와 열의 출입 방향을 한 문장씩 연결한다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p381-9" width="942" height="215" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:470.3px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 파란 화살표는 저압 쪽, 주황 화살표는 고압 쪽 냉매 흐름이다. ②는 압축기 흡입, ③은 토출이며 응축기 뒤 ④에서 냉매가 액 상태로 팽창장치에 들어간다.</p>
+<div class="table-wrap"><table><tr><th scope="col">기기</th><th scope="col">기능</th></tr><tr><td>압축기</td><td>저압 증기→고압 과열증기, 축동력 공급</td></tr><tr><td>응축기</td><td>과열 제거→응축→과냉각(해당 시)</td></tr><tr><td>팽창장치</td><td>고압액 교축→저압 습증기, 등엔탈피 근사</td></tr><tr><td>증발기</td><td>저압 냉매 증발로 냉각대상의 열 흡수</td></tr></table></div>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 상태점을 먼저 표시: 1 팽창밸브 출구 → 2 증발기 출구 → 3 압축기 출구 → 4 응축기 출구. 4→1 교축으로 h₁=h₄ → 각 장치 엔탈피차 → COP. 다른 교재 문제의 상태점 번호와 섞지 않음.</p><p class="equation-label"><strong>압축냉동사이클의 냉동효과·압축일·응축 방열량</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p381-10"><span class="math-text">\[q_L=h_2-h_1,\quad w=h_3-h_2,\quad q_H=h_3-h_4\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p381-10" width="561" height="29" loading="lazy" alt="수식" style="--crop-width:280.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(q_L\) : 냉매 단위질량당 증발기 흡열량 [kJ/kg]</p>
+<p class="symbol">\(q_H\) : 냉매 단위질량당 응축기 방열량 [kJ/kg]</p>
+<p class="symbol">\(w\) : 냉매 단위질량당 압축일 [kJ/kg]</p>
+<p class="symbol">\(h_1\) : 팽창 후 [kJ/kg]</p>
+<p class="symbol">\(h_2\) : 증발기 출구 [kJ/kg]</p>
+<p class="symbol">\(h_3\) : 압축기 토출 [kJ/kg]</p>
+<p class="symbol">\(h_4\) : 응축기 출구의 비엔탈피 [kJ/kg]</p>
+
+<p class="equation-label"><strong>압축식 냉동기 성적계수(COP) 계산식과 등엔탈피 교축 조건</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p381-11"><span class="math-text">\[h_4=h_1,\qquad COP_R=\frac{h_2-h_1}{h_3-h_2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p381-11" width="316" height="49" loading="lazy" alt="수식" style="--crop-width:157.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\mathrm{COP}_R\) : 냉동 성적계수 [무차원]</p>
+
+<p>냉동능력은 냉매 1 kg이 증발기에서 흡수한 열량(단위질량당 냉동효과)에 냉매 질량유량을 곱해 산정.</p>
+<h3>3. 압축식 냉동기 종류</h3>
+<div class="table-wrap"><table><tr><th scope="col">형식</th><th scope="col">특징·적용</th></tr><tr><td><mark>왕복동</mark></td><td>용적형, 중소 용량·높은 압축비, 진동·맥동</td></tr><tr><td><mark>스크류</mark></td><td>용적형, 중대형·연속압축, 오일분리 및 부분부하 검토</td></tr><tr><td><mark>원심(</mark>터보)</td><td>속도형·대용량 연속유동. 저부하에서 유량이 불안정해지는 서징 범위 회피</td></tr><tr><td><mark>스크롤·</mark>로터리</td><td>소형·중소형, 저소음. 예상 증발·응축 조건이 제품 운전범위 안인지 확인</td></tr></table></div>
+<p>교재 회전수·냉매 종류는 기종별 예시이며 선정 고정값이 아님.</p>
+<h3>4. 운전·성능 고려</h3>
+<p>응축압력·증발압력, 과열도·과냉도, 냉매량·오일회수, 열교환기 오염, 전력 및 보호제어. 실제 냉매의 안전등급과 운전범위에 맞게 선정. [A]</p></section><section class="source-section" data-page="382"><h3>5. 기술사 차별점 포인트</h3>
+<p>예상 증발·응축 조건에서 압축기가 필요한 용량을 내는지 보고, 부하가 가장 낮을 때도 기기가 끊임없이 켜졌다 꺼지거나 불안정해지지 않는지 확인해 형식과 대수를 정한다.</p>
+<h3 data-under-exam tabindex="-1">6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>123회</td><td>증기압축 냉동사이클의 냉동효율</td></tr><tr><td>138회</td><td>1교시 8번: 증기압축식 냉동사이클의 팽창밸브에 대하여 열역학 제1법칙의 측면으로 설명하시오(공개 전재 확인)</td></tr></table></div>
+<p>타 종목·연계 기출: 101회 증기압축 사이클 및 COP 증대 사례(건축 종목) / 111회 증기압축식 열펌프의 냉난방 COP 관계(건축 종목) / 123회 T-s 선도에서 Carnot 냉동사이클 및 COP(연계) / 제3편 Q22 압축기, Q23 2단 압축, Q39 2원 냉동사이클. CH08 Q09 표 준 사이클 출제는 해당 문제에도 표시.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 기기기 기능·압축기 특징 / 25점: 사이클·COP·종류 비교.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림·목차</td><td class="marked">압축→응축→팽창→증발, 상태점 번호</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">qL·w·qH·COP 및 h1=h4</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">왕복동/스크류/원심/스크롤 차이</td><td>필수 암기</td></tr><tr><td>이해</td><td>과열·과냉·압축비·서징</td><td>이해</td></tr><tr><td>참고</td><td>기종별 회전수·용량 수치</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 정의 → 계통도 → 4기기기 기능 → 형식 → 성능</p></section>
+</details>
+<details class="hvac-review" id="q04-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 증기 압축식 냉동기에서 팽창장치를 지난 냉매가 다음에 들어가는 장치는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>증발기</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>응축기</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>압축기</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>냉각탑</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>팽창장치에서 낮아진 압력으로 냉매가 증발기에 들어가 냉각 대상의 열을 흡수한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 정상상태인 팽창밸브에서 열전달과 운동에너지 변화를 무시하면, 입구와 출구에서 같다고 보는 상태량은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>비엔탈피</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>압력</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>비엔트로피</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>온도</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>교축 과정은 근사적으로 등엔탈피이고 냉매의 압력과 온도는 바뀔 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 증발기 입구와 출구의 비엔탈피가 각각 220, 380 kJ/kg이고 질량유량이 0.20 kg/s라면 냉동능력은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>160 kW</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>80 kW</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>32 kW</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>120 kW</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>냉매 1 kg당 380−220=160 kJ를 흡수하므로 0.20×160=32 kW다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 원심식 냉동기의 저부하 운전에서 피해야 할 불안정 현상은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>흡수액의 결정화</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>냉매 온도활주</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>브라인 동결</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>서징</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>원심 압축기는 유량이 너무 적으면 흐름이 불안정해지는 서징이 나타날 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 압축식 냉동기 선정에서 정격 냉동능력 외에 저부하 운전 범위를 확인하는 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>정격 용량과 최소 안정 용량이 항상 같아서</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>냉동능력이 낮을수록 압축기 입력이 반드시 증가해서</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>실제 부하가 낮을 때 불안정 운전이나 잦은 기동·정지를 피하려고</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>실제 증발·응축 조건은 성능과 관계없어서</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>현장 부하 범위에 맞는 형식·용량·대수를 정해야 안정적으로 운전할 수 있다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q05" data-frequency="최상" data-source-pages="383–385" data-importance="A"><h2>Q05. 흡수식 냉동기에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>기계식 압축기 없이 냉매가 다시 고압 쪽으로 돌아가는 이유를 설명한다. 흡수·재생 과정을 두 흐름으로 나눈 뒤, 이중효용과 결정사고, 세관이 각각 무엇을 바꾸는지 구분한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>물–LiBr 냉동기에서는 물이 냉매이고 브롬화리튬 수용액이 흡수제다. 증발기에서 냉매 물이 끓으면서 냉수를 식히고, 흡수기에서 그 증기를 농용액이 받아 주어 낮은 압력을 유지한다.</li><li>냉매 물을 많이 흡수하면 LiBr 농도가 낮아진 희용액이 된다. 액체를 펌프로 승압한 뒤 재생기에서 가열하면 물 냉매가 다시 증기로 분리되고, 남은 농용액은 흡수기로 돌아간다.</li><li>1중효용에서는 외부 열을 재생에 한 번 주로 사용한다. 2중효용에서는 고온 재생기에서 나온 냉매의 응축열을 저온 재생기에 재사용해 같은 외부 열로 더 많은 냉매를 발생시킨다. 요구 열원온도와 제어 난도도 함께 높아질 수 있다.</li><li>LiBr 용액이 지나치게 진한 상태에서 식으면 결정이 생겨 유로를 막을 수 있다. 제조사 운전 범위와 정지 전 희석 절차를 확인하고, 진공 이상은 공기 유입과 추기장치부터 점검한다. 세관은 열교환기 오염 제거이므로 관 재질·오염에 맞는 처리와 작업 후 성능·누설 확인이 필요하다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>증발기의 냉동능력이 70 kW, 재생기에 주는 열이 99 kW, 용액펌프 입력이 1 kW라면 이 경계의 COP는 70/(99+1)=0.70이다. 열과 전력이 들어가는 흡수식 수치를 압축기 전력만 쓴 압축식 COP와 그대로 순위 비교하지 않는다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>냉매 회로와 농·희용액 회로를 각각 그린다.</li><li>흡수기·용액펌프·재생기가 어떻게 압축기 역할을 나누는지 설명한다.</li><li>효용수를 재생열 사용 경로로 비교하고 COP의 분모를 명시한다.</li><li>결정·진공·스케일의 원인과 운전·정지·보수 대책을 구분한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="383"><p class="frequency">기출 빈도: 최상</p>
+<p>※ 부분 중복: 제1편 CH08 Q11 흡수식 냉온수기 시운전, 제3편 CH01 Q06 듀링선도·Q42 가스버너 이상(심화 연계).</p>
+<h3>1. 개요</h3>
+<p>용액 열교환기(HX)는 재생기에서 돌아오는 뜨거운 용액의 열을 재생기로 가는 용액에 넘겨 필요한 외부 가열량을 줄인다. 흡수식의 성적계수(COP)는 이 설명의 계산 경계에서 재생기 투입열과 용액펌프 동력에 대한 냉동효과의 비다.</p>
+
+<p>흡수식 냉동기는 냉매 증기를 흡수제에 녹여 액체 용액으로 만든 뒤 펌프로 압력을 높인다. 재생기에 열을 가해 냉매를 다시 증기로 분리하므로 기계식 냉매 압축기 없이 순환시킬 수 있다. 증기나 폐열을 열원으로 쓸 수 있으며, 물–브롬화리튬 방식은 진공 유지와 결정 방지가 중요하다.</p>
+<h3>2. 냉매·흡수제 및 원리</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 압축기 대신 흡수·용액펌프·재생 과정이 어떤 역할을 하는지 설명하고, 비교할 때 투입 열과 전력을 구분한다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p383-12" width="964" height="336" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:481.3px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 오른쪽에서 재생기→응축기→팽창→증발기→흡수기로 이어지는 냉매 흐름을 본다. 왼쪽에서 흡수제 용액은 펌프 P와 용액 열교환기 HX를 거쳐 돌아간다.</p>
+<p class="bullet">• <mark>LiBr-</mark>H₂O: 물 냉매·LiBr 수용액 흡수제, 고진공, 0℃ 이하 냉각에 부적합.</p>
+<p class="bullet">• NH₃-H₂O: 암모니아 냉매·물 흡수제, 저온냉동 가능, 정류기 등 필요.</p>
+<div class="table-wrap"><table><tr><th scope="col"><mark>기기</mark></th><th scope="col">기능</th></tr><tr><td>증발기</td><td>저압 냉매 증발, 냉수로부터 흡열</td></tr><tr><td>흡수기</td><td>냉매 증기를 농용액에 흡수, 흡수열을 냉각수로 방출</td></tr><tr><td>재생기(발생기)</td><td>희용액 가열→냉매 증기 분리, 농용액 재생</td></tr><tr><td>응축기</td><td>냉매 증기 응축, 냉각수로 방열</td></tr><tr><td>용액펌프·열교환기</td><td>희용액 승압 및 농·희용액 열회수, 교축으로 압력 저감</td></tr></table></div>
+<p>LiBr 계통의 농용액은 흡수제인 LiBr의 농도가 높은 용액이다. NH₃ 계통의 강·약용액은 냉매인 암모니아 농도를 기준으로 부르기도 하므로, 강하거나 진하다는 말이 무엇의 농도를 가리키는지 먼저 확인한다.</p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 증발기에서 얻는 냉동효과 Qₑ를 분자, 재생기 투입열과 용액펌프 동력을 분모에 둠. 응축기·흡수기의 방열량은 아래 전체 열수지 검산에 사용하며 COP 분모에 넣지 않음.</p><p class="equation-label"><strong>흡수식 냉동기 성적계수(COP) 계산식 (재생열·용액펌프 동력 기준)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p383-14"><span class="math-text">\[COP_{\mathrm{abs}}=\frac{Q_e}{Q_g+W_p}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p383-14" width="209" height="52" loading="lazy" alt="수식" style="--crop-width:104.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\mathrm{COP}_{\mathrm{abs}}\) : 흡수식 냉동 COP [무차원]</p>
+<p class="symbol">\(Q_e\) : 증발기 흡열량 [kW]</p>
+<p class="symbol">\(Q_g\) : 재생기 투입열량 [kW]</p>
+<p class="symbol">\(W_p\) : 용액펌프 입력동력 [kW]</p>
+
+<p class="equation-label"><strong>흡수식 냉동기 에너지수지식</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p383-15"><span class="math-text">\[Q_g+Q_e+W_p=Q_c+Q_a\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p383-15" width="317" height="32" loading="lazy" alt="수식" style="--crop-width:158.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(Q_c\) : 응축기 방열량 [kW]</p>
+<p class="symbol">\(Q_a\) : 흡수기 방열량 [kW]</p>
+
+</section><section class="source-section" data-page="384"><p>정상상태에서 외부 열손실을 무시한 열평형식임. 펌프동력이 재생기 공급열에 비해 매우 작으면 \(COP_{\mathrm{abs}}\approx Q_e/Q_g\)로 근사함.</p>
+<h3>3. 효용수 비교</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">원리 및 특징</th></tr><tr><td>1중효용</td><td>재생기 1단, 저온 폐열 이용, 열 COP 약 0.6~0.8</td></tr><tr><td>2중효용</td><td>고온재생기 증기의 응축열을 저온재생기에 이용, 약 1.0~1.3</td></tr><tr><td><mark>3중효용</mark></td><td>3단 열 재사용, 효율 향상, 더 높은 온도의 열원이 필요하고 고온 재료와 제어 부담이 커짐</td></tr></table></div>
+<p><mark>고온재생기 저온재생기 </mark>응축기</p>
+<p>2중효용에서 ‘효용’은 공급열을 이용해 냉매를 발생시키는 단계를 뜻한다. 고온단에서 나온 냉매의 응축열로 저온단에서도 냉매를 발생시켜, 외부 열을 한 번만 쓰는 방식보다 더 많이 활용한다.</p>
+<p>2중효용: 고온재생기의 냉매증기 응축열을 저온재생기에 재사용(열 경로 개념)</p>
+<p>COP 수치는 교재 및 일반적인 참고 범위(열원·냉각수·형식 의존). 2중·3중효용은 다단 압축과 구분.</p>
+<h3>4. <mark>압축식</mark>과 비교</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">압축식</th><th scope="col">흡수식</th></tr><tr><td>구동</td><td>전동기 등 회전축을 통한 일</td><td>증기·온수·가스·폐 열</td></tr><tr><td>동력·소음</td><td>압축기 전력·진동</td><td>전력 상대적 작음, 용액펌프</td></tr><tr><td>냉각수</td><td>응축열 제거</td><td>응축열+흡수열 제 거, 일반적으로 많 음</td></tr><tr><td>관리</td><td>압축기·냉매·오일</td><td>진공·불응축가스· 부식·결정</td></tr></table></div>
+<h3>5. 세관 및 운전관리</h3>
+<p class="bullet">• 열교환기 스케일·오염 제거로 열저항 감소. 도구나 약품으로 관 안의 오염을 제거하는 방법(기계세관/화학세관)은 재질·오염별 선정.</p>
+<p class="bullet">• 작업 전 정지·격리·배수, 제조사 절차에 따른 세척 및 중화·헹굼, 누설·수질·부식 및 성능 확인.</p>
+<p class="bullet">• 냉각수 온도·유량, LiBr 농도, 장치 안에 들어온 공기 등 불응축가스를 빼 진공을 유지하는 장치(추기장치), 부식억제제 및 희석운전 관리. 급격한 온도 저하·정전 등 결정 위험 검토.</p>
+<p class="bullet">• 산세척 주기·약품은 검사결과와 제조사 기준에 따름. [A,C]</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>LiBr이 진하고 차가워지면 결정이 생겨 용액 통로가 막힐 수 있다. 운전 중에는 농도와 냉각수 조건을 보고, 정지 때는 용액이 식기 전에 장비 절차대로 희석한다. 진공이 나쁘면 먼저 공기 유입이나 추기장치 이상을 찾는다.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 8개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>90회</td><td>증기압축과 흡수냉동사이클 비교</td></tr><tr><td>93회</td><td>두 냉동방식의 특징과 장단점</td></tr><tr><td>92회</td><td>2중효용과 1중효용 차이</td></tr></table></div></section><section class="source-section" data-page="385"><p>114회 이중효용 흡수식 냉동기 설명</p>
+<p>95회 냉매와 흡수제 구비조건</p>
+<p>123회 냉매와 흡수제 구비조건</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>127회</td><td>냉매와 흡수제 구비조건</td></tr><tr><td>136회</td><td>4교시 1번: LiBr 수용액 사용 흡수식 냉동기의 결정사고(공개 전재 요지)</td></tr></table></div>
+<p>타 종목·연계 기출: 86회 이중효용 흡수 사이클 작동과정(건축 종목) / 91회 흡수식 냉동기 원리 그림·각 장치 설명(건축 종목) / 104회 흡수식 냉동기 안전장치(건축 종목) / 105회 냉매·흡수제 종류와 요구성질(건축 종목) / 135회 1중효용 흡수식 원리·냉매/흡수제 선정·영향(건축 종목) / 108회 냉동사이클 주요 기기와 배관계통도(건축 종목) / 114회 원리 및 효율 향상(건축 종목) / 133회 1중효용 원리 및 흡수제·냉매(건축 종목) / 125회 터보/흡수식 각각의 운전특징(건축 종목) / 129회 흡수식 냉동기 세관작업(건축 종목) / 135회 세관작업 준비·방법·조치(건축 종목) / 85회 흡수기와 재생기기 기능·원리(건축용어) / 제3편 Q06 듀링선도·결정, Q42 가스버너 이상 및 CH08 Q11 시운전.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 냉매/흡수제·결정 / 25점: 계통도·효용수·세관·비교.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">냉매 회로, LiBr 농/희용액 회로, 고/저압 영역</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">4대 기기, 1/2/3중효용, 압축식 비교</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(COP_{\mathrm{abs}}=\frac{Q_e}{Q_g+W_p}\), 열평형</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>고진공·농도·냉각수·결정 및 추기</td><td>이해</td></tr><tr><td>참고</td><td>세관 상세 작업조건 및 장비별 COP</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 정의 → 냉매/흡수제 → 계통도 → 효용수 → 비교 → 운전</p></section>
+</details>
+<details class="hvac-review" id="q05-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 물–브롬화리튬(LiBr) 흡수식 냉동기의 냉매와 흡수제는 무엇인가?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>암모니아 — 물</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>브롬화리튬 — 물</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>물 — 암모니아</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>물 — 브롬화리튬 수용액</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>이 방식에서 물이 증발해 열을 흡수하고 LiBr 수용액은 물 증기를 흡수한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 흡수식 냉동기의 재생기에서 열을 넣는 목적은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>희용액에서 냉매 증기를 분리해 흡수용액을 농축하려고</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>증발기의 저온 냉매를 강제로 압축하려고</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>냉매 증기를 응축시켜 냉수를 가열하려고</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>냉매 증기를 흡수용액에 더 녹이려고</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>재생기는 희용액에서 냉매를 분리하고 냉매를 다시 흡수할 수 있는 농용액을 만든다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 이중효용 흡수식 냉동기가 외부 공급열을 더 효율적으로 쓰는 방법은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>고온 재생기에서 나온 냉매의 응축열을 저온 재생기에 재사용한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>동일 용량의 냉동기를 두 대 병렬로 연결한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>흡수기에서 나온 냉매를 기계식 압축기로 두 번 압축한다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>증발기에서 만든 냉수로 재생기를 냉각한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>한 번 투입된 열이 저온 재생기에서도 냉매를 분리하는 데 다시 쓰인다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 증발기 흡열량 70 kW, 재생기 투입열 99 kW, 용액펌프 입력 1 kW라면, 이 세 값으로 정의한 냉동 COP는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>1.43</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>0.71</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>70.0</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>0.70</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>재생열과 펌프동력을 모두 포함하면 COP는 70/(99+1)=0.70이다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 물–LiBr 방식에서 흡수기와 증발기 압력이 낮게 유지되어야 하는 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>물 냉매가 낮은 온도에서 증발해 냉수의 열을 뺄 수 있도록</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>물 냉매의 끓는점을 높여 증발을 완전히 막도록</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>응축기에서 냉각수가 끓어 열을 제거하도록</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>브롬화리튬을 냉매 증기로 만들도록</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>물은 압력이 낮을수록 낮은 온도에서 끓기 때문에 증발부의 진공 유지가 중요하다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q06" data-frequency="최상" data-source-pages="386–388" data-importance="B"><h2>Q06. 축열 시스템에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>냉방하는 시간과 냉동기를 돌리는 시간을 나누면 왜 최대전력이 낮아지는지 설명한다. 수축열·빙축열과 전량·분담은 서로 다른 분류라는 점을 분명히 한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>부하나 전기요금이 낮은 시간에 물을 식히거나 얼음을 만들고, 피크 시간에 저장한 냉열을 사용한다. 냉동기 가동 시점을 옮기는 피크 이동과 최대전력 자체를 낮추는 피크 저감은 함께 일어날 수 있지만 총 전력량 절감까지 보장하지 않는다.</li><li>수축열은 물의 온도차로 저장하는 현열 방식이다. 찬물과 따뜻한 물이 섞이면 물의 온도차를 제대로 이용하지 못하므로 탱크 안에서 층을 이루는 온도성층을 유지하고, 급격한 유입으로 층이 섞이지 않게 한다.</li><li>빙축열은 물이 얼고 녹을 때의 잠열로 작은 부피에 많은 냉열을 저장한다. 다만 제빙하려면 냉동기의 증발온도를 더 낮춰 효율이 떨어질 수 있다. 관내·관외 착빙은 얼음 위치, 내부·외부 용융은 얼음을 녹이는 유체의 경로다. 빙박리·아이스슬러리 같은 동적 방식은 만들어진 얼음을 옮긴다.</li><li>피크 구간을 축열조만으로 덮으면 전량축열, 냉동기와 축열조가 나눠 맡으면 분담축열이다. 시간별 부하에서 각 시간에 저장조가 맡을 부분을 더하고, 충전 능력·손실·시간대별 요금까지 같이 검토한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>피크 시간 4시간에 부하가 200 kW이고 냉동기가 그중 80 kW를 계속 처리한다면, 손실을 무시한 분담축열 저장량은 (200−80)×4=480 kWh다. 같은 조건을 전량축열로 처리하면 800 kWh가 필요하다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>부하와 냉동기 운전시간을 별도로 그린다.</li><li>수축열의 온도성층과 빙축열의 잠열·제빙 방식 차이를 설명한다.</li><li>전량 또는 분담의 시간별 부하를 계산해 필요한 저장량을 구한다.</li><li>총사용량·요금·최대전력·저장 손실을 함께 비교한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="386"><p class="frequency">기출 빈도: 최상</p>
+<p>※ 부분 중복: 제1편 CH04 Q12 부하평준화, CH08 Q02 축열형 지열.</p>
+<h3>1. 개요</h3>
+<p>상변화물질(PCM)은 녹거나 굳으면서 열을 저장하거나 내놓는 물질이다. 얼음 충전율(IPF)은 저장 매체 중 얼음이 차지하는 비율로, 얼음을 얼마나 담았는지 나타낼 때 기준이 질량인지 체적인지 명시한다. 미국냉난방공조학회(ASHRAE)의 제빙 계통 분류명은 교재 분류와 일대일로 대응하지 않을 수 있다. 성적계수(COP)는 투입 에너지 대비 냉동효과다.</p>
+
+<p>축열은 부하나 전기요금이 낮을 때 냉열·온열을 <mark>저장</mark>했다가 수요가 몰릴 때 꺼내 쓰는 방식이다. 물은 온도 변화로, 얼음은 녹을 때의 잠열로 냉열을 저장한다. 피크 전력은 줄일 수 있지만 저장 손실과 충전 효율에 따라 총에너지는 늘 수도 있다.</p>
+<h3>2. 피크 저감 및 운전<mark>방식</mark></h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 충전과 방전을 시간대별로 그려 피크를 옮기는 효과를 설명한다. 전기요금 절감과 총 에너지 절감은 따로 판단한다.</p>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p386-16" width="1188" height="376" loading="lazy" alt="부하 / 시간" style="--crop-width:395.5px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 가로축은 시간, 세로축은 부하다. 부하가 낮은 시간에 저장하고 높은 시간에는 저장한 냉열을 내보내 냉동기의 최대 운전용량 부담을 낮춘다.</p>
+
+<p class="bullet">• Peak Shift는 열을 저장해 피크 시간대에 하던 냉열 생산을 다른 시간대로 옮기는 것이다. Peak Cut은 피크 시간대 설비나 전력의 최대 수요를 낮추는 것이다. 건물의 냉방부하 자체를 줄이는 것과는 구분한다.</p>
+<p class="bullet">• <mark>냉동기</mark> <mark>우선(</mark>Chiller Priority): 냉동기 부하를 우선 분담하고 부족분 축열조 방열.</p>
+<p class="bullet">• 축열조 우선(Storage Priority): 축열조를 우선 사용하고 잔여부하 냉동기 처리.</p>
+<h3>3. 수축열과 빙축열</h3>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">수축열(현열)</th><th scope="col">빙축열(잠열)</th></tr><tr><td>저장원리</td><td>물의 온도차</td><td>물의 상변화 잠열</td></tr><tr><td>축열밀도</td><td>낮음, 대형 탱크</td><td>높음, 상대적으로 소형</td></tr><tr><td>냉동기</td><td>일반 냉수온도, 효율 유리</td><td>저온 브라인<mark>·제빙,</mark> COP 저하</td></tr><tr><td>유의</td><td>온도성층·혼합 방지</td><td>결빙팽창·얼음두께 ·열저항</td></tr></table></div>
+<p class="equation-label"><strong>현열 축열량과 융해잠열 축열량</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p386-17"><span class="math-text">\[Q_s=mc_p\Delta T,\qquad Q_l=mL_f\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p386-17" width="344" height="32" loading="lazy" alt="수식" style="--crop-width:171.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(Q_s,Q_l\) : 현열·잠열 축열량 [kJ]</p>
+<p class="symbol">\(m\) : 축열재 질량 [kg]</p>
+<p class="symbol">\(c_p\) : 축열재 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(\Delta T\) : 축열재 온도차 [K]</p>
+<p class="symbol">\(L_f\) : 축열재의 비융해잠열 [kJ/kg]</p>
+<p>물의 정압비열은 약 4.186 kJ/(kg·K), 얼음의 비융해잠열은 약 334 kJ/kg. 1 kWh = 3,600 kJ. 실제 유효용량은 손실과 사용 가능 온도차를 반영.</p>
+<h3>4. 빙축열 종류</h3>
+<p>관외착빙 관내착빙 완전동결</p></section><section class="source-section" data-page="387"><figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p387-18" width="1422" height="212" loading="lazy" alt="얼음: 코일 외부 얼음: 코일 내부 얼음: 코일 외부" style="--crop-width:474px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 얼음이 코일의 어디에 달라붙는지 먼저 비교한다. 관 안과 관 밖에서 얼음을 만드는 방식은 냉열을 꺼낼 때의 흐름도 다를 수 있다.</p>
+
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p387-19" width="1436" height="270" loading="lazy" alt="캡슐형 빙박리형 아이스슬러리 / 캡슐 내부 결빙 빙 분리·저장 슬러리 직접 이송" style="--crop-width:478.5px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 캡슐형은 캡슐 안의 물이 얼고, 빙박리형은 만든 얼음을 떼어 저장하며, 아이스슬러리는 작은 얼음 입자를 물과 함께 이송한다.</p>
+
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">특징 및 유의사항</th></tr><tr><td>관외착빙(Ice on Coil)</td><td>코일 내부 브라인, 외부 물이 결빙. 해빙 시 외부 물 순환, 부하측 물·개방회로</td></tr><tr><td>관내착빙(Ice in Coil)</td><td>코일 외부 브라인, 코일 내부 물이 결빙. 해빙 시 내부 물 순환, 부하측 물·밀폐회로</td></tr><tr><td>완전동결(Full Ice)</td><td>코일 외부 물을 결빙, 코일 내부 브라인을 제빙·해빙에 사용. 부하측 브라인·밀폐회로</td></tr><tr><td>캡슐형</td><td>용기 내 PCM/물 상변화, 모듈화, 용기 열저항</td></tr><tr><td>빙박리형</td><td>생성 얼음을 분리 저장, 제빙·이송기구 필요</td></tr><tr><td>아이스슬러리</td><td>미세 얼음과 유체 혼합, 펌프 이송 가능, 농도·막힘 제어</td></tr></table></div>
+<p>ASHRAE는 Internal-melt/External-melt Ice-on-coil 등 다른 분류를 사용하므로 교재의 관내착빙과 내부 용융을 혼동하지 않음.</p>
+<p>착빙은 얼음을 어디에 만들었는지, 용융은 저장한 얼음을 어떤 경로로 녹여 사용하는지를 가리킨다. 얼음이 관 바깥에 생겨도 관 안을 흐르는 열매체로 녹일 수 있어, 두 분류의 ‘내부’와 ‘외부’는 같은 뜻이 아니다.</p>
+<p class="bullet">• 정적 제빙: 관외·관내·완전동결·캡슐 / 동적 제빙: 빙박리·아이스슬러리. IPF(Ice Packing Factor)는 얼음 충전율로, 정의 기준(질량/체적)을 명시함.</p>
+<h3>5. <mark>전량·</mark>분담 축열 및 계간축열</h3>
+<p class="bullet">• 전량축열: 피크 시간에 냉동기를 멈추고 저장해 둔 냉열로 부하를 전부 처리한다. 그 시간의 냉열을 미리 저장해야 하므로 저장조와 충전 능력이 커야 한다.</p>
+<p class="bullet">• 분담축열: 피크 시간에도 냉동기가 일부 부하를 담당하고, 나머지를 축열조가 처리한다. 전량축열보다 저장량을 줄일 수 있지만 피크 시간에 냉동기 전력이 필요하다.</p>
+<p class="bullet">• 계간축열: 여름 태양열/폐열 등을 계절 단위로 저장하여 난방에 이용(지중·수조 등).</p>
+<p class="bullet">• 최대 전력이 줄어도 총 전력량이 줄지는 않을 수 있다. 충전 중 효율 저하·순환펌프·저장 손실을 포함한 전력량과 시간대별 요금을 곱해 비용을 비교한다. [D]</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>값싼 시간에 저장한 냉열로 비싼 시간의 부하를 얼마나 대체하는지 계산한다. 제빙할 때 냉동기 효율이 떨어지고 저장 중 열이 새므로, 최대 전력만 아니라 연간 총비용이 실제로 줄어드는 운전표를 고른다.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 7개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>90회</td><td>축열방식별 시스템 분류</td></tr><tr><td>87회</td><td>축열 장단점·수축열과 빙축열 비교</td></tr><tr><td>101회</td><td>축열식 공조시스템 정의·방식·특징</td></tr><tr><td>111회</td><td>수축열조 3가지 및 특징</td></tr><tr><td>114회</td><td>수축열 방식·구배·축열조 용량</td></tr></table></div></section><section class="source-section" data-page="388"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>119회</td><td>빙축열 시스템의 동적 제빙방식</td></tr><tr><td>122회</td><td>수축열조 온도성층(Thermal Stratification)</td></tr></table></div>
+<p>타 종목·연계 기출: 87회 빙축열 시스템 종류 및 특징(건축 종목) / 107회 잠열축열장치의 비교·조건·종류(건축 종목) / 111회 계간축 열(건축 종목) / 91회 축열 시스템에서 축열조의 목적(건축용어) / 104회 축열방식 5가지(건축용어) / 제1편 CH04 Q12 부하평준화 와 연계.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: Peak Shift/Cut·방식 / 25점: 축열 종류·원리·비교 및 계산.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">부하곡선, 냉동기/축열 우선, 6가지 제빙·저장 방식</td><td>필수 암기</td></tr><tr><td>표 암기</td><td class="marked">수/빙·전량/분담 장단점</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(Q_s=mc_p\Delta T,\quad Q_l=mL_f\), kWh 환산</td><td>필수 암기</td></tr><tr><td>이해</td><td>저온 제빙 COP와 저장손실, 온도성층</td><td>이해</td></tr><tr><td>참고</td><td>운전 시간·요금 예시는 계약별</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 정의 → 피크곡선 → 수/빙 비교 → 종류 → 전량/분담·계간</p></section>
+</details>
+<details class="hvac-review" id="q06-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 냉방 축열 설비가 전력 피크를 낮추는 대표적인 운전은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>냉방부하를 줄이지 않고 외기 공급만 밤으로 옮긴다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>피크 시간에 냉동기를 최대 가동해 저장만 한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>낮에 만든 냉열을 배출하고 야간에 다시 냉방한다</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>부하가 적은 시간에 냉열을 저장하고 피크 시간에 꺼내 쓴다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>저장한 냉열이 주간 부하를 맡으면 그 시간의 냉동기 전력 수요가 줄어든다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 같은 저장부하를 처리할 때 수축열과 빙축열의 비교로 맞는 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>빙축열은 수축열보다 제빙에 필요한 냉매 증발온도가 높다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>빙축열은 얼음이 녹는 잠열을 써 저장부피가 작아질 수 있다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>수축열은 냉수의 온도차와 무관하게 저장량이 정해진다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>수축열은 물이 얼 때의 잠열로만 냉열을 저장한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>빙축열은 잠열을 활용하지만 제빙에는 더 낮은 냉동 온도가 필요하다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 전량축열과 분담축열을 구분하는 옳은 설명은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>두 방식의 차이는 물과 얼음 중 어떤 매체를 쓰느냐뿐이다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>분담축열은 피크 시간에 저장한 냉열을 쓰지 않는다</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>전량축열은 피크 시간 냉방부하를 축열로 맡고, 분담축열은 냉동기와 함께 맡는다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>전량축열은 피크 시간 부하의 절반만 축열로 맡는다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>분담축열은 피크 시간에 냉동기를 병행하므로 필요한 저장용량을 줄일 수 있다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 물 4,000 kg을 5 K 온도차로 사용하는 수축열조의 이론 저장량은? 물의 비열은 4.2 kJ/(kg·K), 열손실은 무시한다.</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>16,800 kJ</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>336,000 kJ</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>20,000 kJ</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>84,000 kJ</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>물에 저장하는 현열은 질량×비열×온도차=4,000×4.2×5=84,000 kJ다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 빙축열에서 ‘관외 착빙’과 ‘내부 용융’이 한 장치에 동시에 적용될 수 있는 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>관외 착빙은 빙축열조 외부에 물을 보관한다는 뜻이기 때문</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>얼음을 녹이는 동안에는 열매체가 관 안과 밖 모두 흐를 수 없기 때문</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>착빙은 얼음이 생기는 위치, 용융은 저장한 얼음을 녹이는 경로를 가리키기 때문</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>관외 착빙과 내부 용융은 같은 현상의 다른 이름이기 때문</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>관 바깥에 만든 얼음을 관 안의 열매체를 흘려 녹이는 조합이 가능하다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q07" data-frequency="중" data-source-pages="389–390" data-importance="A"><h2>Q07. 냉동기 성적계수(COP)를 정의하고 COP 향상방안 을 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>COP를 높인다는 말이 같은 전력으로 열을 더 많이 빼거나 같은 냉방에 입력을 줄인다는 뜻임을 보여 준다. 현장 성능 지표를 묻는 변형에서는 무엇을 계측하고 어느 전력을 넣는지 분명히 한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>냉동 COP는 증발기에서 얻는 유효 냉동능력 Qe[kW]를 입력동력 W[kW]로 나눈 값이다. 같은 사이클의 난방은 응축기에서 나온 Qe+W를 쓰므로 COP가 1만큼 더 크다.</li><li>증발온도를 높이거나 응축온도를 낮추면 압축기가 넘어야 하는 압력차의 부담이 일반적으로 줄어든다. 냉수 요구온도·제습 조건·냉각탑 효율을 무시하고 설정값을 무조건 바꾸지는 않는다.</li><li>콘덴서 오염 제거, 적당한 액 과냉, 압축기 효율 개선과 부분부하 운전 최적화를 순서대로 검토한다. 액 냉매가 압축기로 돌아오는 것을 막으려고 과열도를 유지하되 단순히 과열도만 높이는 게 개선은 아니다.</li><li>현장에서는 냉수의 질량유량[kg/s], 비열[kJ/(kg·K)], 공급·환수 온도차[K]를 곱해 냉동능력[kW]을 확인한다. 수냉식 시험이라면 증발기 흡열과 냉동기 투입 일의 합을 응축부 방열과 비교해 열평형이 심하게 어긋나지 않는지 보고, 냉동기 단품인지 펌프·냉각탑을 포함한 전체인지 적는다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>냉수 유량 10 kg/s, 비열 4.2 kJ/(kg·K), 냉수 온도차 5 K라면 냉동능력은 210 kW다. 냉동기 50 kW만 포함하면 COP=4.2이고, 보조설비 10 kW까지 포함하면 3.5다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>냉동·난방 COP의 산정 경계와 분자를 먼저 정의한다.</li><li>압력비를 줄이는 방법과 흐름을 좋아지게 하는 방법을 나눈다.</li><li>실측 유량·온도·입력으로 COP를 계산하고 열평형과 데이터 조건을 본다.</li><li>EER 또는 kW/RT를 함께 비교할 때 단위와 높을수록 좋은지 여부를 명시한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="389"><p class="frequency">기출 빈도: 중</p>
+<p>※ 부분 중복: 제1편 CH08 Q01 히트펌프·Q09 표준 사이클, 제3편 CH01 Q35 냉동기 성능시험(연계).</p>
+<h3>1. 개요</h3>
+<p>성적계수(COP)는 투입 에너지에 대한 유효 냉방열량 또는 난방열량의 비이며 단위가 없다. 냉방 COP가 3이면 압축기에 1 kW를 넣어 냉각 대상에서 3 kW의 열을 제거한다는 뜻이다. 증발온도를 높이거나 응축온도를 낮추면 압축 부담을 줄일 수 있다.</p>
+<h3>2. 정의 및 수식</h3>
+<p class="equation-label"><strong>냉동기와 히트펌프 성적계수의 관계</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p389-20"><span class="math-text">\[COP_R=\frac{Q_e}{W},\qquad COP_H=\frac{Q_c}{W}=COP_R+1\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p389-20" width="497" height="45" loading="lazy" alt="수식" style="--crop-width:248.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\mathrm{COP}_R,COP_H\) : 냉동·난방 성적계수 [무차원]</p>
+<p class="symbol">\(Q_e\) : 증발기 흡열량 [kW]</p>
+<p class="symbol">\(Q_c\) : 응축기 방열량 [kW]</p>
+<p class="symbol">\(W\) : 구동 입력동력 [kW]</p>
+
+<p class="equation-label"><strong>역카르노 냉동기 성적계수(COP) 계산식 (이론 최댓값)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p389-21"><span class="math-text">\[COP_{R,\mathrm{Carnot}}=\frac{T_e}{T_c-T_e}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p389-21" width="251" height="46" loading="lazy" alt="수식" style="--crop-width:125.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\mathrm{COP}_{R,\mathrm{Carnot}}\) : 역카르노 냉동 성적계수 [무차원]</p>
+<p class="symbol">\(T_e\) : 이상 사이클의 저온 [K]</p>
+<p class="symbol">\(T_c\) : 고온 열원 절대온도 [K]</p>
+
+<p>카르노식은 이상 열원 온도 기준.</p>
+<h3>3. COP 향상방안</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 온도 상승폭을 줄이면 압축기 부담이 왜 줄어드는지 쓴다.</p>
+<p class="bullet">• 다른 운전조건이 비슷하면 증발온도를 높이거나 응축온도를 낮출 때 응축압력과 증발압력의 비(압축비)가 낮아져 일반적으로 압축일이 줄고 COP 개선에 유리하다.</p>
+<p class="bullet">• 냉각수/공기 온도·유량 최적화, 응축기 <mark>오염</mark> 및 불응축가스 제거.</p>
+<p class="bullet">• 적절한 <mark>과냉</mark>각으로 냉동효과 증가 및 액관에서 냉매 일부가 기화해 생긴 가스(플래시가스) 감소. 과열도는 액냉매가 압축기로 돌아오는 현상(액백) 방지 범위 내 제어.</p>
+<p class="bullet">• 압축기 등엔트로피·체적효율 및 모터효율 향상, <mark>부분부하</mark> 대수·인버터 제어.</p>
+<p class="bullet">• 배관 압력손실·열취득 및 냉매 누설 최소화, 부하·냉수온도 설정 최적화.</p>
+<h3>4. 증발압력의 영향(교재, 응축 조건 일정)</h3>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">증발온도/압력 상승</th><th scope="col">하강</th></tr><tr><td>단위질량 압축일</td><td>일반적으로 감소</td><td>증가</td></tr><tr><td>단위질량 냉동효과</td><td>일반적으로 증가</td><td>감소</td></tr><tr><td>COP</td><td>증가 경향</td><td>감소 경향</td></tr><tr><td>흡입 비체적</td><td>감소</td><td>증가</td></tr></table></div>
+<p>고정 배제용적에서는 질량유량이 증가할 수 있으나, 일정 냉동능력 기준 필요 질량유량은 감소할 수 있음.</p>
+<h3>5. 실측 성능지표</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 압축기만 본 COP와 펌프·팬을 포함한 성능을 비교할 때는 경계를 명시한다.</p>
+<p class="equation-label"><strong>냉동시스템 성적계수(COP) 계산식 (보조동력 포함)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p389-22"><span class="math-text">\[COP_{\mathrm{sys}}=\frac{\rho\dot V c_p\Delta T}{W_{\mathrm{total}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p389-22" width="200" height="56" loading="lazy" alt="수식" style="--crop-width:99.7px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\rho\dot V\) : 2차 유체 질량유량 [kg/s]</p>
+<p class="symbol">\(c_p\) : 2차 유체 정압비열 [kJ/(kg·K)]</p>
+<p class="symbol">\(\Delta T\) : 부하측 유체의 입출구 온도차 크기 [K]</p>
+<p class="symbol">\(W_{\mathrm{total}}\) : 냉동기·보조기기 총 입력전력 [kW]</p>
+<p class="symbol">\(\mathrm{COP}_{\mathrm{sys}}\) : 계통 전체 성적계수 [무차원]</p>
+<p>냉동기 단품과 펌프·냉각탑까지 포함한 시스템 경계를 구분. EER(Btu/Wh) = 3.412 COP, kW/USRT = 3.51685/COP.</p>
+<p>소비 전력 1 Wh당 냉방 열량을 Btu로 표시한 지표가 냉방 에너지효율비(EER)다. 미국 냉동톤(USRT)은 냉동능력 단위다.</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>냉동기만 효율이 좋아도 펌프와 냉각탑이 더 많은 전기를 쓰면 전체는 손해일 수 있다. 같은 냉동능력에서 전체 전력(kW/RT)을 비교해 냉각수 온도와 펌프·팬 운전을 함께 조정한다.</p></section><section class="source-section" data-page="390"><h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>127회</td><td>열펌프 성적계수와 냉동효율에 대하여 설명</td></tr><tr><td>136회</td><td>수냉식 원심식 냉동기의 COP 예측: 정의, 열평형 오차, 다중 회귀 및 활용(공개 전재 요지)</td></tr></table></div>
+<p>타 종목·연계 기출: 90회 냉동기 성적계수 정의 및 향상방안(건축용어) / 137회 COP, EER, W/W 등 냉방장치 성능지표(건축 종목) / 134회 4교시 3번의 히트펌프 COP, CH08 Q01·Q09 및 제3편 냉동기 성능시험.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: COP 정의·향상 / 계산: COP·EER·kW/RT / 25점: 실측·성능개선.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">COPR·COPH, Carnot COP, EER, kW/RT</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">Te↑ Tc↓, 과냉·압축효율·오염·부분부하</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>압축비와 냉매순환량, 시스템 경계</td><td>이해</td></tr><tr><td>참고</td><td>정격·부분부하 평가조건</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 정의 → 식 → 향상방안 → 증발압력 영향 → 실측</p></section>
+</details>
+<details class="hvac-review" id="q07-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 증발기에서 48 kW를 흡수하고 압축기에 12 kW를 넣을 때, 압축기만을 입력으로 한 냉동 COP는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>0.25</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>60</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>5</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>4</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>냉동 COP는 유효 냉동능력 48 kW를 압축기 입력 12 kW로 나눈 값이다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 냉동 요구를 만족하는 범위에서 증발온도를 조금 높일 때 COP가 좋아질 수 있는 이유는? 응축 조건은 같다.</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>압축기 일을 계산에서 제외하기 때문</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>증발기 흡열량을 항상 0으로 만들기 때문</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>압축기가 냉매의 압력을 올리는 부담이 줄기 때문</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>냉매의 응축압력이 반드시 두 배가 되기 때문</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>증발압력이 높아지면 응축압력에 이르는 압축비가 작아지는 방향으로 변한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 역카르노 냉동기에서 저온 열원은 270 K, 고온 열원은 300 K다. 이론 냉동 COP는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>30</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>9</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>10</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>0.90</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>역카르노 냉동 COP는 저온 절대온도를 온도차로 나눈 270/(300−270)=9다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 같은 냉동기에서 팬·펌프를 포함한 시스템 COP를 산정할 때 분모로 넣을 값은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>냉동기 압축기 입력만</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>응축기에서 버리는 열과 압축기 입력의 합</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>팬·펌프 전력만</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>냉동기와 계산 범위에 포함된 팬·펌프의 전체 입력전력</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>COP의 분모에는 선택한 계산 범위 안의 전체 투입 에너지를 넣는다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 흡입 냉매를 과열하는 목적과 가장 직접적으로 관련 있는 운전 문제는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>응축기 냉각수에 생기는 물때</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>액 상태 냉매가 압축기로 되돌아오는 액백</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>온도센서 통신 오류</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>지중 열교환기의 장기 열수지</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>적정 흡입 과열도는 압축기 흡입에 액 냉매가 들어오는 것을 줄이는 데 도움이 된다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q08" data-frequency="하" data-source-pages="391–392" data-importance="B"><h2>Q08. 냉매의 특징과 필수 구비조건에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>냉매가 열을 잘 운반하는 조건과 실제 장비에 안전하게 쓸 조건을 나누어 적는다. 냉매 두 종류를 비교할 때는 압력·부품·누설 안전·환경을 동시에 본다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>냉매는 증발기에서 열을 받아 기체가 되고, 응축기에서 그 열을 내보낸다. 사용 온도에서 적절한 증발·응축 압력이 나오고 냉매 1 kg으로 필요한 열을 옮길 수 있는지 먼저 본다.</li><li>압력과 온도가 기기 운전범위에 들어오는지, 윤활유·금속·패킹이 냉매와 맞는지 확인한다. 예를 들어 암모니아를 고르면 독성 관리뿐 아니라 재질의 적합성이 문제이고, 이산화탄소는 운전 압력과 고압부 설계가 중요하다.</li><li>안전등급에서 A/B는 독성 구분, 1·2L·2·3은 가연성 구분이다. R-290이나 R-600a 같은 탄화수소 냉매를 선택할 때는 효율이 좋아도 점화원과 누출 조건을 따로 평가한다.</li><li>오존층 파괴지수(ODP)가 0이어도 지구온난화지수(GWP)가 작다는 뜻은 아니다. 누출하는 냉매 자체의 영향과 전기를 써서 생기는 간접 배출, 냉매 회수 가능성 및 유지비를 함께 비교한다. 혼합냉매는 일정 압력에서도 상변화 온도가 달라지는 온도활주가 있는지 확인한다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>같은 냉동온도를 만족하는 R-290 계통과 R-744 계통을 검토한다면 R-290은 설치 장소의 가연성 관리, R-744는 고압을 견디는 부품과 보호가 선정 조건이 된다. 두 조건이 다르므로 GWP만 보고 어느 쪽이든 바로 선정하지 않는다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>물리·열역학, 화학, 안전, 환경, 경제 조건으로 요구사항을 묶는다.</li><li>후보 냉매의 안전등급을 풀이하고 누출 시 관리 항목을 적는다.</li><li>필요 온도에서의 운전압력과 재질·윤활유 적합성을 비교한다.</li><li>환경 지표와 회수·유지비를 함께 넣어 최종 선정 근거를 적는다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="391"><p class="frequency">기출 빈도: 하</p>
+<p>※ 부분 중복: 제1편 CH02 Q17 오존층, 제3편 CH01 Q10 암모니아 냉매·Q12 친<mark>환경</mark> 냉매·Q19 냉매 번호표기.</p>
+<h3>1. 개요</h3>
+<p>오존층 파괴지수(ODP)는 기준 물질과 비교한 오존층 파괴 영향이고, 지구온난화지수(GWP)는 같은 질량의 이산화탄소와 비교한 일정 기간의 온난화 영향이다. 수소불화탄소(HFC)는 R-134a 같은 냉매 계열로, 오존층 파괴 여부와 별개로 온난화 영향을 확인한다. 미국냉난방공조학회(ASHRAE)의 표준 34는 냉매를 독성·가연성에 따라 분류한다. 생애주기비용(LCC)은 냉매와 장비의 초기비뿐 아니라 운전·정비·누설 관리 비용까지 비교하는 값이다.</p>
+
+<p>냉매는 증발기에서 열을 흡수하고 응축기에서 열을 방출하는 유체다. 사용 온도에서 압력이 적절하고 열을 잘 옮겨야 하며, 장비·윤활유와의 적합성, 누출 시 안전성, 환경 영향도 함께 따진다.</p>
+<h3>2. 필수 구비조건</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">핵심 조건</th></tr><tr><td>열역학·<mark>물리</mark></td><td>적절한 비등점·응고점·임계온도, 큰 증발잠열, 작은 흡입비체적 및 압축비, 적정 운전 압력·토출온도, 낮은 점도·높은 열전도율</td></tr><tr><td><mark>화학</mark></td><td>안정성, 금속·윤활유·패킹과 적합, 부식·분해 최소, 전기절연(밀폐형)</td></tr><tr><td><mark>안전·</mark>생물</td><td>독성·인화성·폭발위험 낮음, 식품·인체 위해 최소, 누설검지 가능</td></tr><tr><td>환경</td><td>낮은 ODP 및 GWP, 회수·재생·처리 가능</td></tr><tr><td><mark>경제</mark></td><td>구입·공급성, 높은 시스템 효율, 유지비·누설비용</td></tr></table></div>
+<p>교재의 조건은 이상적인 요구사항이며 냉매마다 상충관계가 있어 모든 조건을 만족할 필요는 없음.</p>
+<h3>3. 냉매 안전·환경 지표 [E]</h3>
+<div class="table-wrap"><table><tr><th scope="col">예</th><th scope="col">안전등급(ASHRAE 34)</th><th scope="col">특징</th></tr><tr><td>R-134a</td><td><mark>A1</mark></td><td>HFC, ODP 0, GWP 관리</td></tr><tr><td>R-32</td><td><mark>A2L</mark></td><td>저연소속도 가연성, 설치기준 적용</td></tr><tr><td>R-290(프로판)</td><td><mark>A3</mark></td><td>가연성이 높아 설치 공간의 허용 충전량과 점화원 접근 여부를 확인</td></tr><tr><td>R-717(NH₃)</td><td>B2L</td><td>독성 등급 B, 가연성. 누출 감지와 함께 구리합금 등 부적합 재료 사용 여부를 확인</td></tr><tr><td>R-744(CO₂)</td><td>A1</td><td>고압, 초임계 운전 고려</td></tr></table></div>
+<p>A/B: 낮은/높은 독성 분류. 1/2L/2/3: 가연성 분류. A1도 누출 시 질식·고압 등 위험 있음. ODP는 오존층 파괴지수, GWP는 온실효과 지표(평가보고서·기간 명시).</p>
+<h3>4. 선정 기준</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 효율 하나로 냉매를 고르지 말고, 안전성·환경성·운전조건 중 어떤 기준 때문에 선택이 달라지는지 예를 든다.</p>
+<p class="bullet">• 냉동온도·응축열원·운전압력 → 사이클 성능·압축기 → 재질·윤활유 → 안전·환경·규제 → 회수·정비·LCC.</p>
+<p class="bullet">• 혼합냉매는 일정 압력에서 상태가 바뀔 때 생기는 온도 변화(온도활주), 조성 변화, 충전·누설 대응을 고려함.</p></section><section class="source-section" data-page="392"><h3>5. 기술사 차별점 포인트</h3>
+<p>냉매 누출의 온난화 영향과 냉동설비가 쓰는 전력에 따른 배출을 나눠 비교한다. 값이 작아도 설치 장소에서 누출에 따른 독성·가연성을 관리할 수 없다면 그 냉매는 제외한다.</p>
+<h3 data-under-exam tabindex="-1">6. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>119회</td><td>냉매의 특성을 물리적·화학적·그 외의 특성으로 구별하여 설명</td></tr></table></div>
+<p>타 종목·연계 기출: 101회 냉매 특징 및 필수 구비조건(건축용어) / 제3편 CH01 냉매 관련 문제들의 종류·안전·환경 내용은 해당 문제 에서 별도 상세 정리. 138회 R717/R744 특성, 139회 3교시 6번 냉매 명명법 및 R600a(공개 전재, 연계).</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 필수조건·안전등급 / 25점: 냉매 비교 및 선정.</p>
+<h3>7. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td class="marked">물리·화학·안전·환경·경제 5분류</td><td>필수 암기</td></tr><tr><td>수치·기호</td><td class="marked">A1·A2L·A3·B2L과 R717/R744/R290</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>냉동효과·비체적·압축비·재질·온도활주</td><td>이해</td></tr><tr><td>참고</td><td>GWP 수치는 평가기준에 따라 달라짐</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 정의 → 5분류 → 안전등급 → 선정</p></section>
+</details>
+<details class="hvac-review" id="q08-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 오존층 파괴지수(ODP)와 지구온난화지수(GWP)의 관계를 제대로 설명한 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>GWP가 크면 ODP도 항상 높다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>둘 다 냉매의 독성과 가연성을 직접 나타낸다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>둘 다 오존층의 손상만 측정한다</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>서로 다른 영향의 지표라서 ODP가 0이어도 GWP는 0이 아닐 수 있다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>ODP는 오존층 영향, GWP는 일정 기간의 온난화 영향을 뜻한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 냉매 안전등급의 문자 A/B와 뒤의 숫자·문자가 각각 나타내는 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>오존층 영향 — 온난화 영향</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>독성 분류 — 가연성 분류</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>가연성 분류 — 독성 분류</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>운전압력 분류 — 냉동능력 분류</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>냉매 안전등급은 앞 글자로 독성을, 뒤 표시로 가연성을 구분한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 프로판(R-290) 냉매 적용 시 특히 필요한 설치 검토는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>온난화지수만 보고 설치 안전 검토 생략</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>오존층 파괴만 고려한 응축온도 제한</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>가연성을 고려한 충전량과 점화원 관리</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>물 냉매와 같은 진공 유지 방식 적용</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>프로판은 가연성이 높아 누출 시 위험을 줄일 수 있도록 설치 조건을 확인한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 냉매 후보의 효율이 높아도 추가로 확인해야 할 화학적 조건은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>설치실 면적마다 냉매량이 증가하는지</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>금속·윤활유·패킹과 함께 쓸 수 있는지</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>냉매 용기의 색상이 장치와 어울리는지</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>시간당 냉방부하가 고정인지</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>냉매와 접하는 재료가 부식하거나 변질되지 않아야 장비가 성능을 유지한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 비공비 혼합냉매의 온도활주가 뜻하는 현상은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>냉매가 액체일 때 배관 금속의 온도만 일정하다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>압력이 일정해도 끓거나 응축하는 동안 냉매 온도가 변한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>압력이 달라도 기화·응축 온도가 고정된다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>단일 냉매에서만 냉매 압력이 저절로 높아진다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>혼합물의 상변화에서 시작과 끝의 포화온도가 다른 현상을 온도활주라 한다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q09" data-frequency="최상" data-source-pages="393–395" data-importance="A"><h2>Q09. 표준 냉동 사이클을 설명하고 몰리에르 선도를 그려 도시하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>장치도와 몰리에르 선도(P–h)를 같은 번호로 연결하고, 선도의 두 점 사이 비엔탈피 차가 실제 냉동효과와 압축일이 되는 것을 설명한다. 카르노 비교는 압축·팽창 과정의 가정 차이를 보여 준다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>P–h 선도의 가로축은 비엔탈피[kJ/kg], 세로축은 압력의 로그 눈금이다. 장치도와 선도에서 1을 팽창밸브 출구, 2를 증발기 출구, 3을 압축기 토출, 4를 응축기·과냉부 출구로 일치시킨다.</li><li>1→2는 낮은 압력에서 열을 흡수하는 증발, 2→3은 이상적으로 엔트로피 일정인 압축이다. 3→4는 높은 압력에서 과열증기를 식히고 응축시켜 필요하면 과냉하는 구간이다. 4→1은 압력만 낮아지는 등엔탈피 근사이므로 선도에서 세로 방향으로 내려간다.</li><li>냉동효과는 h₂−h₁, 압축일은 h₃−h₂다. 비엔탈피 차에 냉매 질량유량[kg/s]을 곱하면 열량률[kW]을 얻고, 두 차의 비로 냉동 COP를 구한다.</li><li>역카르노는 가역 과정과 동력 회수가 가능한 이상 팽창을 가정한다. 일반 증기압축 냉동기는 단순한 팽창밸브로 압력을 낮추므로 교축에서 손실이 생긴다. 비공비 냉매를 묻는 경우 같은 압력에서도 상변화 온도가 바뀌는 온도활주를 반영하고 순수냉매처럼 전부 등온으로 그리지 않는다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>h₁=200, h₂=400, h₃=450, h₄=200 kJ/kg이라면 증발기에서 200 kJ/kg을 흡수하고 압축에 50 kJ/kg이 필요하다. COP=4이고 응축기에서 250 kJ/kg이 나가 200+50과 일치한다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>냉매와 운전온도를 써서 상태점 기준을 고정한다.</li><li>장치도와 P–h 선도에 번호와 진행 방향을 표시한다.</li><li>등압·등엔트로피·등엔탈피 구간을 각각 구분한다.</li><li>냉동효과·압축일·COP를 구하고 필요하면 T–s 또는 카르노 가정과 비교한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="393"><p class="frequency">기출 빈도: 최상</p>
+<p>※ 부분 중복: 제1편 CH08 Q04 압축식·Q07 COP, CH01 Q17 상태량 선도, 제3편 CH01 Q23 2단 압축·Q39 2원 냉동(연계).</p>
+<h3>1. 개요</h3>
+<p>냉동 성적계수(COP)는 단위 질량당 냉동효과를 같은 기준의 압축일로 나눈 값이다. 선도에서 각 장치 전후의 엔탈피 차를 읽으면, 같은 냉매 유량일 때 투입 일 대비 얼마나 열을 빼내는지 비교할 수 있다.</p>
+
+<p>표준 냉동사이클은 냉매와 운전 조건을 정해 냉동능력과 성적계수를 비교하는 기준이다. 이 예에서는 <mark>NH₃</mark>를 사용하고 팽창 전에 냉매액을 과냉각한다. P-h 선도에 1→2 증발, 2→3 압축, 3→4 고압부 방열, 4→1 팽창을 표시하면 냉동효과와 압축일을 각각의 엔탈피 차로 읽을 수 있다.</p>
+<h3>2. 기준조건(교재 p.553)</h3>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">조건</th></tr><tr><td>냉매</td><td>암모니아 NH₃(R-717)</td></tr><tr><td><mark>증발</mark>온도</td><td>-<mark>15℃(</mark>약 258 K)</td></tr><tr><td><mark>응축</mark>온도</td><td><mark>30℃(</mark>약 303 K)</td></tr><tr><td>압축기 <mark>흡입</mark></td><td>-15℃ 건조포화증기</td></tr><tr><td>팽창밸브 직전</td><td><mark>25℃</mark> <mark>과냉액(</mark>약 298 K)</td></tr></table></div>
+<p>교재의 <mark>25℃</mark>=273 K 표기는 298 K로 정정. 토출 98℃는 교재 그림의 상태 예시이며 실제 값은 압축과정·물성에 따름. 압력은 실제 냉매 포화압력 자료로 산정(MPa/kPa 단위 주의).</p>
+<h3>3. 장치도·P-h 선도</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> P-h 선도에 상태점과 방향을 표시하고, 냉동효과와 압축일이 각각 어느 두 점의 엔탈피 차인지 연결한다.</p>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p393-23" width="942" height="215" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:470.3px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 장치 출입구 번호를 선도에 옮기면 각 장치의 압력·엔탈피 변화가 보인다. 수평축의 엔탈피 차로 증발기의 냉동효과와 압축기에 들어간 일을 읽는다.</p>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p393-24" width="1318" height="521" loading="lazy" alt="log p · 3→a 과열 제거 · a→b 응축 · b→4 과냉 · 4→1 교축 · 1→2 증발 · 2→3 압축 · 개념도" style="--crop-width:439.3px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 세로축은 로그 압력, 가로축은 엔탈피다. 4→1은 압력만 떨어지는 교축이고, 1→2는 저압에서 열을 흡수하는 증발이다. 번호를 따라 한 바퀴를 연결한다.</p>
+
+
+
+
+
+
+
+<p>과정(교재 번호) 상태변화</p></section><section class="source-section" data-page="394"><p>1→2 증발 저압 습증기→건조포화증기, 등압 흡열</p>
+<p>2→3 압축 저압 증기→고압 과열증기, 이상 등엔트로피</p>
+<p>3→a 과열 제거 고압 과열증기→포화증기</p>
+<p>a→b 응축 포화증기→포화액, 등압·등온 방열</p>
+<p>b→4 과냉각 포화액→25℃ 과냉액</p>
+<p>4→1 팽창 등엔탈피 교축, 고압액→저압 습증기</p>
+<h3>4. 열량 및 성적계수</h3>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 냉매·증발/응축 조건으로 물성표에서 상태점 h를 읽음 → 교축 출구 h는 교축 입구와 동일 → 단위 질량당 냉동효과·압축일 → COP. 실제 냉동능력과 압축동력은 여기에 같은 냉매 질량유량을 곱함.</p><p class="equation-label"><strong>표준 냉동사이클의 단위 질량당 열량과 압축일</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p394-25"><span class="math-text">\[q_e=h_2-h_1,\quad w=h_3-h_2,\quad q_c=h_3-h_4\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p394-25" width="557" height="29" loading="lazy" alt="수식" style="--crop-width:278.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(q_e\) : 단위질량당 증발기 흡열량 [kJ/kg]</p>
+<p class="symbol">\(q_c\) : 응축기 방열량 [kJ/kg]</p>
+<p class="symbol">\(w\) : 단위질량당 압축일 [kJ/kg]</p>
+<p class="symbol">\(h_1\) : 교축 후 [kJ/kg]</p>
+<p class="symbol">\(h_2\) : 증발기 출구 [kJ/kg]</p>
+<p class="symbol">\(h_3\) : 압축기 토출 [kJ/kg]</p>
+<p class="symbol">\(h_4\) : 응축기 출구 비엔탈피 [kJ/kg]</p>
+
+<p class="equation-label"><strong>냉동 성적계수(COP) 계산식과 등엔탈피 교축 조건</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p394-26"><span class="math-text">\[h_4=h_1,\qquad COP_R=\frac{q_e}{w}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p394-26" width="298" height="38" loading="lazy" alt="수식" style="--crop-width:148.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\mathrm{COP}_R\) : 냉동 성적계수 [무차원]</p>
+
+<p>냉매 1 kg이 증발기에서 가져가는 열과 압축기에서 받는 일은 각각 단위 질량당 값이다. 초당 순환하는 냉매 질량을 곱하면 장치 전체의 냉동능력과 압축동력을 구할 수 있다.</p>
+<p class="equation-label"><strong>냉매 질량유량에 따른 냉동능력과 압축동력</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p394-27"><span class="math-text">\[\dot Q_e=\dot m q_e,\qquad W=\dot m w\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p394-27" width="284" height="38" loading="lazy" alt="수식" style="--crop-width:141.3px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\dot m\) : 냉매 질량유량 [kg/s]</p>
+<p class="symbol">\(\dot Q_e\) : 냉동능력 [kW]</p>
+<p class="symbol">\(W\) : 압축동력 [kW]</p>
+
+<h3>5. 몰리에르 선도 6<mark>요소</mark></h3>
+<p>P-h 선도에서 같은 압력은 수평, 같은 엔탈피는 수직 방향이다. 그래서 이상 응축·증발은 정압 과정으로 수평에, 등엔탈피 팽창은 수직에 가까운 과정으로 읽는다.</p>
+<p>등압선(p), 등엔탈피선(h), 등온선(T), 등비체적선(v), 등엔트로피선(s), 등건도선(x). P-h 선도는 압력이 세로(주로 로그), 엔탈피가 가로.</p>
+<p class="bullet">• Carnot: 가역 등온·등엔트로피 과정. 표준 증기압축은 팽창장치 교축으로 비가역 손실 존재.</p>
+<p class="bullet">• 실제 사이클: 과열·과냉, 압력손실, 압축효율, 열취득을 고려. [A]</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>같은 냉매와 부하 조건에서 표준 선도와 실제 측정 상태점을 겹쳐 본다. 실제 배관 압력손실과 압축기 토출 엔탈피가 늘어난 만큼 냉동효과와 압축동력이 어떻게 달라지는지 비교한다.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (직접 관련 공조 6개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>138회</td><td>1교시 7번: 표준 냉동사이클의 장치도, P-h 선도 및 온도조건·과정(공개 전재 요지)</td></tr><tr><td>128회</td><td>표준 냉동사이클 P-h 선도와 응용 사례</td></tr><tr><td>87회</td><td>표준 냉동사이클 및 몰리에르 선도</td></tr><tr><td>134회</td><td>표준 냉동사이클 및 몰리에르 선도</td></tr><tr><td>127회</td><td>표준 냉동사이클과 Carnot 냉동사이클 비교</td></tr><tr><td>129회</td><td>비등비 냉매 사용 표준냉동사이클 P-h 및 T-s 선도</td></tr></table></div>
+<p>타 종목·연계 기출: 127회 증기압축 냉동장치 표준냉동사이클(건축용어) / 공조 138회 1교시 8번 교축과정 제1법칙, 제3편 Q23·Q39 다단/2원 사이클.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 표준 조건·P-h 도시 / 25점: 장치도·열수지·COP 및 Carnot 비교.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>법칙·수치</td><td class="marked">NH₃, -15℃ 증발/흡입, 30℃ 응축, 25℃ 과냉액</td><td>필수 암기</td></tr><tr><td>그림 암기</td><td class="marked">1→2→3→a→b→4→1, 6개 선도 요소</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">qE=h2-h1, W=h3-h2, qC=h3-h4, h4=h1</td><td>필수 암기</td></tr><tr><td>이해</td><td>등엔트로피 압축·등엔탈피 교축·Carnot 차이</td><td>이해</td></tr><tr><td>참고</td><td>토출온도·압력은 물성표로 산정</td><td>참고</td></tr></table></div></section><section class="source-section" data-page="395">
+
+
+
+<p>핵심 답안 흐름: 정의 → 기준조건 → 장치·선도 → 과정별 상태 → COP → 비교</p></section>
+</details>
+<details class="hvac-review" id="q09-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 압력–엔탈피(P–h) 선도의 축으로 옳은 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>가로축은 비엔트로피, 세로축은 온도</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>가로축은 비체적, 세로축은 비엔트로피</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>가로축은 압력, 세로축은 비엔탈피</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>가로축은 비엔탈피, 세로축은 로그 눈금의 압력</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>P–h 선도에서 장치 입출구의 열·일은 가로 방향의 엔탈피 차로 읽는다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. P–h 선도에서 이상화한 팽창밸브 교축 과정의 방향은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>엔탈피는 그대로이고 압력은 높아진다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>압력은 그대로이고 엔탈피가 높아진다</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>엔탈피는 그대로이고 압력은 낮아진다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>압력과 엔탈피가 함께 높아진다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>등엔탈피 교축은 P–h 선도에서 같은 가로 좌표로 압력이 높은 쪽에서 낮은 쪽으로 내려간다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 이상 냉동사이클을 그릴 때 압축기 구간에 적용하는 대표적인 이상 조건은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>등엔트로피 압축</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>등엔탈피 교축</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>등압 흡열</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>등압 방열</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>이상 단열 압축은 가역으로 가정해 입구와 출구의 엔트로피를 같게 본다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 증발기 입구, 압축기 흡입, 압축기 토출의 비엔탈피가 각각 200, 400, 450 kJ/kg이면 냉동 COP는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>0.25</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>9</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>4</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>5</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>증발기 냉동효과는 400−200=200 kJ/kg, 압축일은 450−400=50 kJ/kg이므로 4다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 교재의 표준 운전 예에서 응축온도가 30℃이고 팽창밸브 직전 고압액이 25℃다. 액 냉매의 상태는? 고압부 압력손실은 무시한다.</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>응축 포화온도보다 5 K 낮은 과냉액</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>응축 포화온도보다 5 K 높은 과열증기</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>포화액과 포화증기가 섞인 습증기</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>응축 포화온도와 같은 포화액</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>응축 압력에서 포화온도보다 실제 액 온도가 5℃ 낮으므로 과냉도는 5 K다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q10" data-frequency="중" data-source-pages="396–397" data-importance="B"><h2>Q10. Heat Pipe의 기본구조 및 작동원리를 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>히트파이프가 펌프 없이 열을 나르려면 냉매 증기와 액체가 각각 어디로 이동해야 하는지 설명한다. 설치 방향을 묻는 변형은 어떻게 액체를 증발부에 되돌리는지가 핵심이다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>밀폐 용기 내부에는 작동유체, 증기가 이동할 가운데 공간, 액체를 돌려보내는 다공질 심지(윅)가 있다. 장치를 가열하는 증발부와 열을 넘기는 응축부, 두 구간 사이 단열부를 구분한다.</li><li>뜨거운 증발부에서 액체가 열을 받아 증발하고 증기가 압력차로 응축부에 이동한다. 차가운 응축부에서 방열하며 액체가 되고, 액체는 윅의 모세관력으로 증발부에 돌아온다.</li><li>액체를 중력에 거슬러 올려야 한다면 윅의 모세관 압력이 높이차와 증기·액의 흐름 저항을 함께 이겨야 한다. 부족하면 증발부가 말라 열수송 능력이 떨어진다. 윅이 없는 중력식 서모사이펀에서는 응축부를 위에 두어 액체가 아래로 돌아오게 한다.</li><li>장치가 옮기는 열량률은 흐르는 작동액 질량유량[kg/s]과 비증발잠열[kJ/kg]의 곱으로 대략 설명할 수 있다. 실물은 작동온도에서 유체가 증발·응축할 수 있는지, 용기가 압력을 견디는지와 윅의 귀환 한계를 함께 본다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>작동유체가 0.005 kg/s 순환하고 비증발잠열이 2,000 kJ/kg이면 상변화로 전달하는 열은 약 10 kW다. 이 계산은 필요한 액체가 증발부에 돌아온다는 전제가 있으므로 거꾸로 설치해도 항상 그 성능이 나오는 것은 아니다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>용기·작동유체·윅과 세 구간을 스케치한다.</li><li>증기의 가는 방향과 액체의 돌아오는 방향을 따로 표시한다.</li><li>모세관력과 압력손실·중력이 귀환에 미치는 영향을 설명한다.</li><li>작동온도·설치 방향·한계·열회수 적용을 연결한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="396"><p class="frequency">기출 빈도: 중</p>
+<p>※ 연계: 제1편 CH01 Q07 열<mark>이동,</mark> 열회수 환기·열교환 관련 문제.</p>
+<h3>1. 개요</h3>
+<p>히트파이프는 밀폐관 속 작동유체의 <mark>증발·응축</mark> 잠열로 작은 온도차에서도 열을 옮긴다. 뜨거운 쪽에서 생긴 증기가 차가운 쪽에서 응축하며 열을 내놓는다. 윅은 종이가 물을 빨아들이듯 <mark>모세관</mark>력으로 액체를 증발부에 되돌린다.</p>
+<h3>2. 기본 구조</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="p396-28" width="922" height="299" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:460.7px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 가열부에서 생긴 증기는 관 중앙을 지나 차가운 쪽으로 가고, 그곳에서 맺힌 액체는 다공질 윅을 따라 가열부로 되돌아온다.</p>
+<p class="bullet">• 용기: 밀봉·내압·작동유체와 재질 적합성.</p>
+<p class="bullet">• Wick: 금망·소결금속·섬유 등 다공질 구조, 액체의 모세관 환류.</p>
+<p class="bullet">• <mark>증기</mark>공간: 증발부→응축부 증기 이동. 증발부·단열부·응축부로 구분.</p>
+<h3>3. 작동원리</h3>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 증발부에서 열을 흡수하고 응축부에서 열을 방출한 뒤, 액체가 어떻게 되돌아오는지 흐름으로 쓴다.</p>
+<p>① 증발부 가열 → ② 작동액 증발 → ③ 압력차로 증기 이동 → ④ 응축부에서 방열·응축 → ⑤ Wick 모세관력으로 액체 <mark>복귀.</mark></p>
+<p class="equation-label"><strong>히트파이프 열전달량 계산식 (상변화)</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p396-29"><span class="math-text">\[\dot Q\simeq\dot m h_{fg}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p396-29" width="123" height="41" loading="lazy" alt="수식" style="--crop-width:61.0px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\dot Q\) : 상변화 열전달량 [kW]</p>
+<p class="symbol">\(\dot m\) : 작동유체의 순환 질량유량 [kg/s]</p>
+<p class="symbol">\(h_{fg}\) : 작동유체의 비증발잠열 [kJ/kg]</p>
+
+<p>모세관 압력차는 윅의 작은 구멍에서 액체가 스며들며 만들어지는 압력 여유다. 이 힘으로 액체가 응축부에서 증발부로 되돌아간다.</p>
+<p class="equation-label"><strong>윅의 유효공극 반경에 따른 모세관 압력차</strong></p>
+<div class="equation original-math formula-memory" data-source-crop="p396-30"><span class="math-text">\[\Delta p_{\mathrm{cap}}\simeq\frac{2\sigma\cos\theta}{r_{\mathrm{eff}}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p396-30" width="184" height="41" loading="lazy" alt="수식" style="--crop-width:91.7px"><figcaption>수식</figcaption></figure></div>
+<p class="symbol">\(\Delta p_{\mathrm{cap}}\) : 모세관 압력차 [Pa]</p>
+<p class="symbol">\(\sigma\) : 표면장력 [N/m]</p>
+<p class="symbol">\(\theta\) : 액체와 윅의 접촉각 [°]</p>
+<p class="symbol">\(r_{\mathrm{eff}}\) : 윅의 유효공극반경 [m]</p>
+
+<p>윅이 만드는 모세관 압력이 액체·증기 흐름의 압력손실과, 액체를 위로 되돌려야 할 때의 중력수두를 이겨야 환류가 유지된다. 부족하면 증발부에 액체가 모자라 열을 충분히 옮기지 못한다.</p>
+<h3>4. 장단점</h3>
+<p class="bullet">• 장점: 별도 구동동력 없이 높은 유효 열전달, 소형·경량, 작동부품 적음, 열수송 가능.</p>
+<p class="bullet">• 단점: Wick·충전량·설치 방향·온도범위 의존, 모세관·음속·비등·동반 한계, 동결·재질부식 고려.</p>
+<p class="bullet">• 중력식 Thermosyphon은 중력 환류를 이용하므로 방향 의존성이 큼.</p>
+<h3>5. 적용</h3>
+<p class="bullet">• 상온: 현열회수 환기, 전자장비, 태양열 집열.</p>
+<p class="bullet">• 극저온: 센서·검출기 냉각, 고온: 폐열수송·특수 열교환.</p>
+<p class="bullet">• 교재 작동유체 온도 범위: 극저온 0~150 K, 상온 150~750 K, 고온 750~3000 K의 개략 분류. 실제 유체는 운전 온도에서 증발·응축이 가능한지, 그때의 압력을 용기가 견디는지, 유체와 용기 재질이 서로 반응하지 않는지 보고 고른다.</p></section><section class="source-section" data-page="397"><h3>6. 기술사 차별점 포인트</h3>
+<p>설치 방향이 액체 귀환을 거스르고 열부하가 높으면 윅이 가열부에 액체를 충분히 돌려보내지 못할 수 있다. 예상 설치각과 온도 범위에서 귀환·동결 조건이 맞는 형식과 작동유체를 고른다.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>131회</td><td>2교시 5번: 히트파이프의 구조와 원리(공개 전재 요지)</td></tr><tr><td>87회</td><td>중력장에서 역전된 Heat Pipe 기본구조 및 작동원리</td></tr></table></div>
+<p>타 종목·연계 기출: 131회 Heat Pipe 구조·작동원리·특징·적용(건축 종목) / 열회수 장치 및 열전달 3방식 연계.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 구조·원리 / 25점: 작동·한계·적용.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">증발/단열/응축, Wick 및 증기·액체 반대 흐름</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">증발→증기 이동→응축→모세관 복귀</td><td>필수 암기</td></tr><tr><td>이해</td><td>모세관 압력, 설치방향 및 Dry-out</td><td>이해</td></tr><tr><td>참고</td><td>유체별 온도범위·재질</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 개요 → 구조도 → 작동 → 장단점 → 적용</p></section>
+</details>
+<details class="hvac-review" id="q10-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 히트파이프의 가열부에서 생긴 작동유체 증기는 주로 어디로 가는가?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>가열부에만 머물고 열은 금속 벽을 통해서만 이동한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>다공질 윅을 지나 더 뜨거운 벽으로만 간다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>관 밖으로 배출되어 열을 방출한다</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>관 안의 증기 공간을 지나 응축부로 간다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>가열부에서 증발한 유체가 차가운 응축부로 이동해 잠열을 전달한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 윅이 있는 히트파이프에서 윅의 역할은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>응축된 액체를 모세관력으로 증발부에 돌려보낸다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>증발부와 응축부의 온도를 외부 동력으로 강제 조절한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>냉각수 유량을 펌프로 늘린다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>증기만 통과시키고 액체 귀환을 막는다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>작은 구멍이 많은 윅은 액체가 응축부에서 증발부로 스며들어 돌아오는 경로다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 작동유체 순환 질량유량이 0.005 kg/s이고 증발잠열이 2,000 kJ/kg이면 상변화 열전달률은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>400 kW</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>4 kW</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>10 kW</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>0.01 kW</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>질량유량과 단위질량당 잠열을 곱해 0.005×2,000=10 kW를 얻는다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 무동력 열수송에서 증발부를 높게 설치했더니 그곳의 액체 공급이 끊기는 이유로 가장 알맞은 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>윅의 모세관 압력이 유로 손실과 중력에 의한 압력차를 이기지 못했다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>관이 밀폐되어 있으면 액체가 움직일 수 없다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>증기공간의 유량이 늘면 모세관 압력이 무조건 증가한다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>응축열 때문에 중력이 작용하지 않게 됐다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>액을 위로 올려야 하는 경우 모세관력이 부족하면 증발부가 마르고 열수송 능력이 감소한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 윅 방식과 대비되는 중력식 서모사이펀의 액체 귀환 방식은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>응축된 액체가 중력으로 아래쪽 증발부에 돌아온다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>전기히터가 액체를 관 밖으로 밀어낸다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>모세관 압력으로 액체가 위쪽 증발부로만 돌아온다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>외부 압축기가 액체를 응축부에 보낸다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>중력식은 액체가 떨어지는 방향을 이용하므로 설치 방향의 영향을 크게 받는다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><article id="q11" data-frequency="하" data-source-pages="398–399" data-importance="B"><h2>Q11. 흡수식 냉온수기의 시운전을 위한 흐름도를 작성하고, 시운전 시 유의사항에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p>
+<div class="hvac-under">
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>흡수식 냉온수기가 정상 냉난방뿐 아니라 이상 상황에서도 안전하게 반응하는지 점검 순서로 답한다. 냉수 제조방법을 별도로 물으면 냉매와 LiBr 흐름을 간단히 먼저 그린다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>냉방에서는 증발기의 물 냉매가 냉수에서 열을 빼고, LiBr 용액이 냉매 증기를 흡수한다. 재생기는 냉매 증기와 농용액을 다시 분리한다. 난방 전환은 기기마다 열교환부와 밸브 구성이 다르므로 기종 도면을 따른다.</li><li>열원을 넣기 전에 승인도서, 냉수·냉각수 계통의 세척과 유량, 진공·누설, 전원·연료·배기 및 안전회로를 확인한다. 정상 흐름이 없는 상태에서 열을 투입하면 장치가 열을 빼내지 못할 수 있다.</li><li>제조사 순서에 따라 저부하로 시작해 제어와 인터록을 확인하고 점진적으로 부하를 올린다. 냉수 공급·환수온도, 유량, 냉각수 조건, 진공과 용액 상태를 기록해 정격 성능과 이후 이상 여부의 기준을 만든다.</li><li>이상 조건을 적용해 경보, 열원·연료 차단, 안전정지와 냉난방 전환을 확인한다. 정상정지 때도 LiBr이 식기 전에 희석 동작이 장비 지침대로 끝나는지 본다.</li></ol></div>
+<div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>순환 중인 냉수 5 kg/s가 증발기에서 12℃에서 7℃로 내려가면 물 비열을 4.2 kJ/(kg·K)로 보았을 때 냉방능력은 5×4.2×5=105 kW다. 이 값과 냉각수·열원 조건을 함께 적어야 후일 같은 조건에서 비교할 수 있다.</p></div>
+<div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>냉방 냉매 흐름과 기종별 난방 경로를 분리한다.</li><li>사전점검→저부하→부하 증가→성능시험 순서도를 그린다.</li><li>유량·온도차로 성능을 구하고 진공·연료 등 정상 기준을 기록한다.</li><li>경보·차단·희석정지의 실제 연동 결과를 확인한다.</li></ol></div>
+</div>
+<details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="398"><p class="frequency">기출 빈도: 하</p>
+<p>※ 부분 중복: 제1편 CH08 Q05 흡수식 냉동기, CH03 Q01 Commissioning·Q15 유지관리. 제3편 CH01 Q42 가스버너 이상(연계) .</p>
+<h3>1. 개요</h3>
+<p>시운전은 냉<mark>난방</mark> <mark>전환</mark>, 설계 <mark>성능</mark>, 고장 시 안전정지까지 확인하는 절차다. 물·열원·전기와 안전회로를 점검한 뒤 해당 운전 모드에 필요한 유량을 확보하고 열을 투입한다. 부하 시험 후에는 안전회로와 희석정지가 장비 기준대로 작동하는지 확인한다.</p>
+<h3>2. 주요 구성품</h3>
+<p class="bullet">• 흡수기: LiBr 용액으로 냉매 증기 흡수 및 저압 유지.</p>
+<p class="bullet">• 증발기: 냉수에서 열을 흡수하여 냉매 증발.</p>
+<p class="bullet">• 재생기: 물 냉매를 흡수해 LiBr 농도가 낮아진 용액(희용액)을 가열하여 냉매와 농용액 분리.</p>
+<p class="bullet">• 응축기: 냉매 증기를 응축. 용액열교환기: 농·희용액 간 <mark>열회수.</mark></p>
+<h3>3. 냉<mark>난방</mark> 계통도</h3>
+
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p398-31" width="1438" height="418" loading="lazy" alt="기능 계통 개념도: 실제 전환밸브·용액 회로는 제조사 도면 기준 · 냉방 모드 난방 모드 · 냉수 흡열" style="--crop-width:479px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 냉방에서는 증발기가 냉수에서 열을 빼앗고, 난방에서는 제조사가 구성한 온수 열교환부에서 열을 전달한다. 이 그림은 기능 개념도이므로 전환밸브 조작 기준은 아니다.</p>
+
+
+<p class="bullet">• 냉방: 발생기→응축기→증발기→흡수기(냉매 흐름), 용액펌프·열교환기 순환.</p>
+<p class="bullet">• 난방: 제조사 설계에 따라 발생기에서 나온 냉매증기를 온수 열교환부로 보내 응축열을 이용, 냉방계통 우회·전환.</p>
+<p class="bullet">• 교재 그림 p.558~559의 A~E 전환밸브는 해당 모델 도면에서 냉방 CLOSE, 난방 OPEN으로 표시됨. 모든 흡수 식 냉온수기의 공통 운전조작으로 적용하지 않음.</p>
+<h3>4. 시운전 흐름</h3>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p398-32" width="1496" height="165" loading="lazy" alt="설계조건·제조사 절차에 따라 시험하고 이상 시 안전정지" style="--crop-width:498.5px"></figure>
+<p class="figure-reading"><strong>그림 읽기:</strong> 시운전 절차에서 사전점검→저부하 확인→부하 증가→정상·이상 시 기능 확인의 흐름을 읽는다. 이상이 있으면 다음 단계로 넘어가기 전에 안전정지한다.</p>
+
+<p class="bullet">• 사전 확인: 승인도서, 설치·누설·<mark>진공,</mark> 냉수·냉각수·온수 배관 세척·<mark>수질·</mark>유량, 전원·연료·배기.</p>
+<p class="bullet">• 제조사 절차에 따라 저부하 운전→안전·제어 <mark>인터록</mark> 확인→단계적 부하 증가→성능시험 및 시운전 기록.</p>
+<p class="bullet">• 냉방·난방 전환, 정상·정지·비상·<mark>희석</mark>운전 및 경보 확인. 이상 발생 시 안전정지 및 전문 점검.</p>
+<h3>5. 교재의 시운전 유의사항</h3>
+<p class="bullet">• 초기 2~3일 저부하 운전 예시(부식억제제 작용 시간). 실제 기간은 제조사 지침.</p></section><section class="source-section" data-page="399"><p class="bullet">• 교재 가스 공급압력 변동 ±20 mmH₂O 예시는 모델 기준으로 확인, 불완전 연소·점화불량 방지.</p>
+<p class="bullet">• 연료공급량·냉수온도 급변 및 냉각수 유량 급변·단수 방지.</p>
+<p class="bullet">• 초기 수질검사로 스케일 예방. 용액·냉매의 적정 <mark>충전</mark>량은 안정된 <mark>정격</mark>부하에서 제조사 절차로 확인.</p>
+<p class="bullet">• 시운전 때 입출구 온도와 유량으로 열량을 확인하고, 진공·연료·용액 농도는 정상 때의 비교 기준으로 기록한다. 경보와 정지 연동을 시험하고, 정지 때 용액이 식기 전에 희석이 끝나는지 본다.</p>
+<h3>6. 기술사 차별점 포인트</h3>
+<p>냉방·난방 전환, 이상 시 연료 차단, 정지 전 희석이 실제 순서대로 일어나는지 기능성능시험으로 확인한다. 정상 계측값과 이상 재현 조건을 기록해 이후 같은 조건에서 성능 저하를 찾을 기준으로 삼는다.</p>
+<p>제조사 절차에 따른 냉난방 전환·비상정지·희석운전까지 FPT로 확인하고 기준성능을 유지관리 기록에 인계함.</p>
+<h3 data-under-exam tabindex="-1">7. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 조사 범위 기준)</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>120회</td><td>흡수식 냉온수기의 주요 구성품 및 냉수 제조방법</td></tr></table></div>
+<p>타 종목·연계 기출: 117회 흡수식 냉온수기의 시운전 흐름도 및 시운전 시 유의사항(건축 종목) / 123회 흡수식 냉온수기의 시운전 흐 름도 및 시운전 시 유의사항(건축 종목) / 제3편 Q42 가스버너 이상, CH03 Q01 Cx 및 TAB·FPT, CH08 Q05 흡수식 냉동기.</p>
+<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p>예상 출제 유형: 10점: 주요 구성품·유의사항 / 25점: 냉난방 계통도 및 시운전 절차.</p>
+<h3>8. 노트 핵심 포인트</h3>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 암기</td><td class="marked">냉방 흡수사이클, 난방 전환 및 열회수</td><td>필수 암기</td></tr><tr><td>목차 암기</td><td class="marked">사전점검→저부하→인터록→정격 성능→기록</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">진공·수질·가스압·유량·충전·희석·기록</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>결정·스케일·불완전연소 방지</td><td>이해</td></tr><tr><td>참고</td><td>A~E 밸브·압력 허용치 등은 모델별</td><td>참고</td></tr></table></div>
+<p>핵심 답안 흐름: 정의 → 구성품 → 냉/난방 계통도 → 시운전 → 유의사항</p></section>
+</details>
+<details class="hvac-review" id="q11-review"><summary>이 문제 복습 · 객관식 5문항</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
+<li class="hvac-review-item"><p class="hvac-review-stem">1. 흡수식 냉온수기 냉방 시운전에서 열원을 넣기 전에 우선 확인할 것은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>안전 연동을 우회하고 곧바로 최대부하로 운전한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>온도계를 끄고 연료 공급 상태만 기록한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>정격 열원을 먼저 투입하고 나중에 냉각수 밸브를 연다</span></button><button type="button" class="hvac-review-opt" data-key><span>④</span> <span>배관을 점검하고 냉수·냉각수 유량 및 안전 연동을 확보한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>수계통과 안전 조건이 갖춰져야 열을 넣었을 때 장비가 정상적으로 열을 처리한다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">2. 시운전에서 정상 상태를 확인할 때 부하 운전의 순서는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>경보 기록만 남기고 실제 부하 시험 생략</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>최대부하에서 강제 운전한 뒤 저부하 시험 생략</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>제조사 절차에 따른 저부하 확인 후 단계적으로 부하 증가</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>열원 투입과 냉각수 중단을 동시에 반복</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>저부하부터 안정운전과 인터록을 확인한 뒤 성능을 확인할 부하까지 단계적으로 올린다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">3. 물–LiBr 흡수식 냉온수기의 희석정지를 확인하는 주된 이유는?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>정지 후 용액이 식으면서 결정이 생길 위험을 줄이려고</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>냉각수의 증발을 촉진해 보충수를 줄이려고</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>운전이 끝난 뒤에도 정격 냉방을 계속하려고</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>정지 즉시 용액을 더 농축하려고</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>정지 전에 용액을 묽게 해 두면 온도가 내려갈 때의 결정 위험이 줄어든다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">4. 다른 제조사의 장비에도 교재 특정 기종에 그려진 전환밸브 개폐 상태를 그대로 적용해도 되는가?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>안 된다. 해당 기기의 승인도서와 실제 제조사 절차를 확인한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>된다. 냉수 유량만 같으면 제조사는 상관없다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>된다. 난방에서는 모든 냉매밸브를 열면 된다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>된다. 흡수식 냉온수기의 밸브 위치와 기능은 항상 같다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>계통과 밸브의 용도는 기종마다 달라 교재 한 모델의 예를 공통 조작 절차로 삼지 않는다.</span></p></li>
+<li class="hvac-review-item"><p class="hvac-review-stem">5. 시운전 완료 전 실제 안전 기능을 확인하는 적절한 방법은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt" data-key><span>①</span> <span>제조사 절차로 이상 조건을 시험해 경보·차단·정지 순서와 결과를 기록한다</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>모든 인터록을 끈 상태에서 정격 용량만 기록한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>장비가 켜지면 차단과 희석 운전은 별도 확인하지 않는다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>기기 외관만 점검한 뒤 경보 기록을 생략한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>기능성능시험은 필요한 순서와 연동이 실제로 작동하는지 확인하는 단계다.</span></p></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div></div></details>
+</article><footer><a href="understanding.html">전체 목차</a> · CH08 이해용 서브노트</footer></main><script>(()=>{const manifest={"p375-1":1,"p375-2":1,"p375-3":1,"p375-4":1,"p377-5":1,"p377-6":1,"p377-7":1,"p379-8":1,"p381-9":1,"p381-10":1,"p381-11":1,"p383-12":1,"p383-13":1,"p383-14":1,"p383-15":1,"p386-16":1,"p386-17":1,"p387-18":1,"p387-19":1,"p389-20":1,"p389-21":1,"p389-22":1,"p393-23":1,"p393-24":1,"p394-25":1,"p394-26":1,"p394-27":1,"p396-28":1,"p396-29":1,"p396-30":1,"p398-31":1,"p398-32":1,"restored-p377-5":2,"restored-p379-8":2,"restored-p386-16":2,"restored-p387-18":2,"restored-p387-19":2,"restored-p393-24":2,"restored-p398-31":2,"restored-p398-32":2,"diagram2-p375-1":3,"diagram2-p393-24":3,"diagram2-p398-31":3},loads=new Map();function load(i){if(!loads.has(i))loads.set(i,new Promise((ok,no)=>{let s=document.createElement('script');s.src='ch08-assets-'+i+'.js';s.onload=ok;s.onerror=()=>no(Error('원본 이미지 로드 실패'));document.head.append(s)}));return loads.get(i)}async function image(im){if(im.dataset.loaded)return;im.dataset.loaded='1';try{const key=im.dataset.crop;await load(manifest[key]);im.src='data:image/webp;base64,'+window.HVAC_CROPS[key];}catch(e){im.alt='원본 이미지 로드 실패: 새로고침 후 다시 확인';im.dataset.loaded='error'}}const obs=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){obs.unobserve(e.target);image(e.target)}},{rootMargin:'700px'});document.querySelectorAll('img[data-crop]').forEach(e=>obs.observe(e));document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)d.querySelectorAll('img[data-crop]').forEach(image)}));})();</script><script src="understanding-study.js" defer></script><script id="unified-math-ready">(()=>{const ready=()=>document.querySelectorAll('.equation.original-math').forEach(e=>{if(e.querySelector('.math-text mjx-container')&&!e.querySelector('.math-text mjx-merror'))e.classList.add('math-ready')});const start=()=>{if(window.MathJax?.startup?.promise)window.MathJax.startup.promise.then(ready).catch(()=>{});};if(document.readyState==='complete')start();else window.addEventListener('load',start,{once:true});})();</script></body></html>
