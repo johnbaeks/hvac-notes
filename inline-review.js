@@ -125,7 +125,11 @@
     textToCopy.rows = 5;
     fallback.append(textToCopy);
     row.append(scaleLabel, copy);
-    body.append(help,label,row,status,fallback);
+    const prompt = node('p', 'hvac-written-question');
+    const promptTitle = node('strong', '', '답안 작성 문제');
+    prompt.append(promptTitle, document.createElement('br'), document.createTextNode(title));
+    prompt.style.cssText = 'margin:.65rem 0;padding:.65rem .75rem;border-left:3px solid #6884a0;background:#eef4fa;color:#172c42;';
+    body.append(help,prompt,label,row,status,fallback);
     panel.append(summary,body);
     review.after(panel);
     const entry = {input, status, fallback, panel};
