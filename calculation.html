@@ -30,7 +30,7 @@ h2{font-size:1.15rem;margin:0 0 .7rem}
 <nav aria-label="학습 화면"><a href="index.html">서브노트</a><a href="practice.html">암기·문제 풀기</a><a href="understanding.html">이해용 노트</a><span aria-current="page">계산문제</span></nav></header>
 <section class="box"><div class="metrics" id="metrics"></div>
 <p class="small"><b>1차 학습: 핵심 대표 30문제</b>만 먼저 풀어. 기준은 여러 회차에 반복된 공식·풀이 원리 및 다른 문제로 연결되는 기초 계산이야. 유형별로 대표 문제를 한 개 선정했고, 비슷한 기출은 아래 접힌 목록에 남겨 두었어.</p><p class="small">A 핵심부터 → B 응용·보강 → C 드문 세부 유형. 같은 유형이라도 장치나 조건, 필수 공식이 다르면 추가 변형으로 확인해. <b>전체 251문제는 삭제하지 않았어.</b></p>
-<p class="small"><b>기출 원문 우선:</b> PDF 시험지는 실제 문항을 그림·표·수식까지 함께 표시하고, 한글 시험지는 원본에서 추출한 문장·표·수식·그림을 보여 줘. 구형 한글에서 일부 서식이나 수식을 읽지 못한 문항은 “원문 확인 필요”로 표시했어. 해설과 정답은 눌러야 보여.</p><p class="worked-progress" id="original-progress"></p><p class="worked-progress" id="worked-progress"></p><p class="small">공식 답안은 비공개이므로 해설은 독립적으로 검산한 풀이야.</p></section>
+<p class="small"><b>기출 원문 우선:</b> PDF 시험지는 실제 문항을 그림·표·수식까지 함께 표시하고, 한글 시험지는 원본에서 추출한 문장·표·수식·그림을 보여 줘. 구형 한글에서 일부 서식이나 수식을 읽지 못했거나 공식 시험지 자체에 그림이 빠진 문항은 “원문 확인 필요”로 표시했어. 해설과 정답은 눌러야 보여.</p><p class="worked-progress" id="original-progress"></p><p class="worked-progress" id="worked-progress"></p><p class="small">공식 답안은 비공개이므로 해설은 독립적으로 검산한 풀이야.</p></section>
 <section class="box"><h2>학습 범위</h2><div class="scope-pick" id="scopes"></div><h2>분야별 선택</h2><div class="parts" id="parts"></div>
 <div class="toolbar">
 <input type="search" id="search" aria-label="문제 검색" placeholder="문제명·회차·키워드 검색 (예: 136회, COP, 노점)">
@@ -50,8 +50,8 @@ h2{font-size:1.15rem;margin:0 0 .7rem}
 </main>
 <script src="calculation-data.js?v=1"></script>
 <script src="calculation-groups.js?v=2"></script>
-<script src="calculation-solutions.js?v=6"></script>
-<script src="original-packs/index.js?v=1"></script>
+<script src="calculation-solutions.js?v=7"></script>
+<script src="original-packs/index.js?v=2"></script>
 <script>
 (()=>{
 const d=window.CALC_DATA;if(!d){document.getElementById('questions').textContent='기출 목록을 불러오지 못했습니다. 새로고침해 주세요.';return}
@@ -84,7 +84,7 @@ async function showOriginal(el){
   const pack=await getOriginalPack(meta.file), item=pack[id];if(!item)throw Error('문항이 없습니다');
   const images=item.kind==='image'?item.images.map((im,i)=>'<img class="source-page-image" src="'+esc(im.image)+'" width="'+im.w+'" height="'+im.h+'" alt="'+esc(id.replaceAll('/',' · ')+' 기출 문제지 '+im.page+'쪽')+'" loading="lazy" decoding="async">').join(''):item.html;
   const hasImage=item.kind==='image'||images.includes('source-inline-image');
-  const notes=meta.warnings?.length?'<p class="original-warning"><b>원문 확인 필요:</b> '+esc(meta.warnings.join('·'))+'의 일부가 변환되지 않았을 수 있어. 아래 큐넷 한글 원본에서 반드시 확인해.</p>':'';
+  const notes=meta.warnings?.length?'<p class="original-warning"><b>원문 확인 필요:</b> '+esc(meta.warnings.join('·'))+' — 큐넷 원문과 확인 가능한 자료를 대조해. 공식 원문 자체의 누락은 해설에서 별도로 안내해.</p>':'';
   el.innerHTML=notes+(hasImage?'<button class="original-zoom" type="button" aria-expanded="false">원문 크게 보기</button>':'')+'<div class="original-scroll">'+images+'</div>';
   el.dataset.loaded='yes';
  }catch(err){
@@ -98,7 +98,7 @@ function observeOriginals(){
  originalObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){originalObserver.unobserve(e.target);showOriginal(e.target)}}),{rootMargin:'800px 0px'});
  nodes.forEach(el=>originalObserver.observe(el));
 }
-const worked=window.CALC_SOLUTIONS||{};const workedCount=d.questions.filter(q=>worked[q.id]).length;$('worked-progress').textContent='상세 해설 작성: '+workedCount+'/'+d.questions.length+'문제';
+const worked=window.CALC_SOLUTIONS||{};const workedCount=d.questions.filter(q=>worked[q.id]).length;$('worked-progress').textContent='상세 해설 작성: '+workedCount+'/'+d.questions.length+'문제'+(Object.values(worked).some(x=>x.partial)?' (원문 누락으로 수치답 미확정 '+Object.values(worked).filter(x=>x.partial).length+'문제 포함)':'');
 const coreGroups=groups.filter(g=>g.priority==='A');
 const coreN=coreGroups.filter(g=>byId.get(g.rep)?.type==='N').length; $('worked-progress').textContent+=' · 핵심 대표 해설 '+coreGroups.filter(g=>worked[g.rep]).length+'/'+coreGroups.length;
 let scope=groups.length?'core':'all';
@@ -117,7 +117,7 @@ function renderQuestion(q){
  const w=worked[q.id], meta=originalIndex[q.id];const original=!!meta||w?.originalVerified===true;
  const problemHtml=meta?'<section class="calc-problem"><h4>기출 원문</h4><div class="original-source" data-original-id="'+esc(q.id)+'" aria-live="polite"><p class="small">기출 원문 불러오는 중…</p></div></section>':w?'<section class="calc-problem"><h4>'+(original?'기출 원문':'기출 문제 재구성')+'</h4>'+w.problem+'</section>':'';
  const solutionHtml=w?'<details class="calc-solution"><summary><span class="when-closed">해설·정답 보기</span><span class="when-open">해설·정답 접기</span></summary><div class="calc-solution-body">'+w.solution+'</div></details>':'<details class="calc-solution pending-solution"><summary><span class="when-closed">해설·정답 (작성 예정)</span><span class="when-open">접기</span></summary><div class="calc-solution-body"><p>아직 상세 해설을 작성하지 않은 문제야. 기출 원문은 위에서 확인할 수 있어.</p></div></details>';
-  return '<article class="q" data-id="'+q.id+'"><div class="q-head"><div class="q-ref"><strong>'+q.round+'회 '+q.period+'교시 '+q.num+'번</strong><span>'+(q.page?'PDF '+q.page+'쪽':q.source==='HWP'?'한글 원문':'')+' · '+(q.period===1?10:25)+'점</span></div><div class="q-title">'+esc(q.topic)+(original?'':'<span class="q-desc">'+esc(q.task)+'</span>')+'</div><div class="q-type"><span class="label '+(q.type==='N'?'n':'f')+'">'+(q.type==='N'?'수치 계산':'공식·산정')+'</span>'+(meta?'<span class="worked-chip '+(meta.warnings?.length?'pending':'')+'">'+(meta.warnings?.length?'원문 확인 필요':meta.kind==='image'?'PDF 시험지 원문':'한글 원문 변환')+'</span>':original?'<span class="worked-chip">원문 대조 완료</span>':'<span class="worked-chip pending">요약</span>')+(w?'<span class="worked-chip">해설 있음</span>':'')+'</div></div>'+problemHtml+'<div class="source"><a href="'+sourceUrl(p)+'" target="_blank" rel="noopener">큐넷 원문 ↗</a><button class="note-toggle" type="button" aria-expanded="false">내 풀이 작성 ▾</button>'+(q.source==='OCR'?'<small class="badge">스캔 원문 확인</small>':'')+'<button type="button" class="state" data-value="'+status+'" title="눌러서 미풀이 → 다시 풀기 → 풀이 완료">'+label+'</button></div>'+solutionHtml+'<div class="notes" hidden><p class="small">내 풀이와 틀린 부분을 기록하면 이 브라우저에 자동 저장돼.</p><textarea aria-label="'+esc(q.topic)+' 풀이 기록" placeholder="공식, 풀이 과정, 최종 답…">'+esc(storage[q.id]?.memo||'')+'</textarea><button class="copy" type="button">풀이 복사</button> <small class="save-status" aria-live="polite"></small></div></article>'
+  return '<article class="q" data-id="'+q.id+'"><div class="q-head"><div class="q-ref"><strong>'+q.round+'회 '+q.period+'교시 '+q.num+'번</strong><span>'+(q.page?'PDF '+q.page+'쪽':q.source==='HWP'?'한글 원문':'')+' · '+(q.period===1?10:25)+'점</span></div><div class="q-title">'+esc(q.topic)+(original?'':'<span class="q-desc">'+esc(q.task)+'</span>')+'</div><div class="q-type"><span class="label '+(q.type==='N'?'n':'f')+'">'+(q.type==='N'?'수치 계산':'공식·산정')+'</span>'+(meta?'<span class="worked-chip '+(meta.warnings?.length?'pending':'')+'">'+(meta.warnings?.length?'원문 확인 필요':meta.kind==='image'?'PDF 시험지 원문':'한글 원문 변환')+'</span>':original?'<span class="worked-chip">원문 대조 완료</span>':'<span class="worked-chip pending">요약</span>')+(w?'<span class="worked-chip'+(w.partial?' pending':'')+'">'+(w.partial?'관계식만 확인':'해설 있음')+'</span>':'')+'</div></div>'+problemHtml+'<div class="source"><a href="'+sourceUrl(p)+'" target="_blank" rel="noopener">큐넷 원문 ↗</a><button class="note-toggle" type="button" aria-expanded="false">내 풀이 작성 ▾</button>'+(q.source==='OCR'?'<small class="badge">스캔 원문 확인</small>':'')+'<button type="button" class="state" data-value="'+status+'" title="눌러서 미풀이 → 다시 풀기 → 풀이 완료">'+label+'</button></div>'+solutionHtml+'<div class="notes" hidden><p class="small">내 풀이와 틀린 부분을 기록하면 이 브라우저에 자동 저장돼.</p><textarea aria-label="'+esc(q.topic)+' 풀이 기록" placeholder="공식, 풀이 과정, 최종 답…">'+esc(storage[q.id]?.memo||'')+'</textarea><button class="copy" type="button">풀이 복사</button> <small class="save-status" aria-live="polite"></small></div></article>'
 }
 function render(){
  const search=$('search').value.trim().toLowerCase().replace(/\s+/g,''), type=$('type').value, round=$('round').value,state=$('state').value;
