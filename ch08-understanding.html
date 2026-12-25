@@ -280,7 +280,7 @@
 <li style="margin:.55rem 0"><details style="padding:.35rem .55rem;border:1px solid #ccd8e4;border-radius:.4rem;background:#fff;color:#172c42"><summary style="cursor:pointer;line-height:1.55"><span><strong>10. 압축식 냉동기 성적계수(COP) 계산식과 등엔탈피 교축 조건</strong> · 식과 주요 기호의 뜻·단위를 써 보세요.</span></summary><div style="margin:.48rem 0 .12rem;padding:.4rem .55rem;border-left:3px solid #6987a2;background:#f0f6fa"><small>산정식과 기호</small><p style="margin:.25rem 0;padding:0">\[h_4=h_1,\qquad COP_R=\frac{h_2-h_1}{h_3-h_2}\]</p><ul style="margin:.25rem 0"><li>\(\mathrm{COP}_R\) : 냉동 성적계수 [무차원]</li></ul></div></details></li></ol></section></div></details>
 </article><article id="q05" data-frequency="최상" data-source-pages="383–385" data-importance="A"><h2>Q05. 흡수식 냉동기에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p>
 <div class="hvac-under">
-<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>기계식 압축기 없이 냉매가 다시 고압 쪽으로 돌아가는 이유를 설명한다. 흡수·재생 과정을 두 흐름으로 나눈 뒤, 이중효용과 결정사고, 세관이 각각 무엇을 바꾸는지 구분한다.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
+<div class="hvac-under-panel hvac-under-intent"><h3>이 문제는 뭘 묻나?</h3><p>흡수식 냉동기는 냉매가 증발할 때 냉수의 열을 빼앗아 냉수를 만드는 장치임. 압축기 대신 흡수기·용액펌프·재생기를 이용하여 냉매를 순환시키며, 재생기에는 가스·증기·온수·폐열 등을 공급함. 먼저 냉매와 흡수용액의 두 흐름을 이해하면 1중·2중효용의 차이도 이해할 수 있음.</p><button type="button" class="hvac-under-exam-jump">관련 기출로 이동</button></div>
 <div class="hvac-under-panel"><h3>원리부터 이해하기</h3><ol><li>물–LiBr 냉동기에서는 물이 냉매이고 브롬화리튬 수용액이 흡수제다. 증발기에서 냉매 물이 끓으면서 냉수를 식히고, 흡수기에서 그 증기를 농용액이 받아 주어 낮은 압력을 유지한다.</li><li>냉매 물을 많이 흡수하면 LiBr 농도가 낮아진 희용액이 된다. 액체를 펌프로 승압한 뒤 재생기에서 가열하면 물 냉매가 다시 증기로 분리되고, 남은 농용액은 흡수기로 돌아간다.</li><li>1중효용에서는 외부 열을 재생에 한 번 주로 사용한다. 2중효용에서는 고온 재생기에서 나온 냉매의 응축열을 저온 재생기에 재사용해 같은 외부 열로 더 많은 냉매를 발생시킨다. 요구 열원온도와 제어 난도도 함께 높아질 수 있다.</li><li>LiBr 용액이 지나치게 진한 상태에서 식으면 결정이 생겨 유로를 막을 수 있다. 제조사 운전 범위와 정지 전 희석 절차를 확인하고, 진공 이상은 공기 유입과 추기장치부터 점검한다. 세관은 열교환기 오염 제거이므로 관 재질·오염에 맞는 처리와 작업 후 성능·누설 확인이 필요하다.</li></ol></div>
 <div class="hvac-under-panel hvac-under-example"><h3>예시로 확인하기</h3><p>증발기의 냉동능력이 70 kW, 재생기에 주는 열이 99 kW, 용액펌프 입력이 1 kW라면 이 경계의 COP는 70/(99+1)=0.70이다. 열과 전력이 들어가는 흡수식 수치를 압축기 전력만 쓴 압축식 COP와 그대로 순위 비교하지 않는다.</p></div>
 <div class="hvac-under-panel"><h3>시험 답안은 이렇게 쓰기</h3><ol><li>냉매 회로와 농·희용액 회로를 각각 그린다.</li><li>흡수기·용액펌프·재생기가 어떻게 압축기 역할을 나누는지 설명한다.</li><li>효용수를 재생열 사용 경로로 비교하고 COP의 분모를 명시한다.</li><li>결정·진공·스케일의 원인과 운전·정지·보수 대책을 구분한다.</li></ol></div>
@@ -288,9 +288,9 @@
 <details class="hvac-under-ref"><summary>관련 기출 · 기존 상세 노트 · 그림과 식</summary><section class="source-section" data-page="383"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 부분 중복: 제1편 CH08 Q11 흡수식 냉온수기 시운전, 제3편 CH01 Q06 듀링선도·Q42 가스버너 이상(심화 연계).</p>
 <h3>1. 개요</h3>
-<p>용액 열교환기(HX)는 재생기에서 돌아오는 뜨거운 용액의 열을 재생기로 가는 용액에 넘겨 필요한 외부 가열량을 줄인다. 흡수식의 성적계수(COP)는 이 설명의 계산 경계에서 재생기 투입열과 용액펌프 동력에 대한 냉동효과의 비다.</p>
-
-<p>흡수식 냉동기는 냉매 증기를 흡수제에 녹여 액체 용액으로 만든 뒤 펌프로 압력을 높인다. 재생기에 열을 가해 냉매를 다시 증기로 분리하므로 기계식 냉매 압축기 없이 순환시킬 수 있다. 증기나 폐열을 열원으로 쓸 수 있으며, 물–브롬화리튬 방식은 진공 유지와 결정 방지가 중요하다.</p>
+<p class="bullet">• <mark>흡수식 냉동기</mark>는 냉매가 저압에서 증발하면서 냉수의 열을 흡수하는 성질을 이용하여 냉수를 만드는 냉동기임.</p>
+<p class="bullet">• 압축식 냉동기는 압축기로 냉매 증기의 압력을 높이지만, 흡수식 냉동기는 <mark>흡수기·용액펌프·재생기</mark>로 압축기 역할을 대신함. 냉매 증기를 흡수제에 흡수시키고 용액펌프로 압력을 높인 뒤, 재생기에서 열을 가해 냉매를 다시 분리함.</p>
+<p class="bullet">• 공조용 물–브롬화리튬(LiBr) 방식은 물을 냉매로, 브롬화리튬 수용액을 흡수제로 사용함. 낮은 온도에서도 물이 증발할 수 있도록 진공을 유지하며, 가스·증기·온수·폐열 등을 재생기의 열원으로 이용함.</p>
 <h3>2. 냉매·흡수제 및 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 압축기 대신 흡수·용액펌프·재생 과정이 어떤 역할을 하는지 설명하고, 비교할 때 투입 열과 전력을 구분한다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p383-12" width="964" height="336" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:481.3px"></figure>
@@ -299,6 +299,7 @@
 <p class="bullet">• NH₃-H₂O: 암모니아 냉매·물 흡수제, 저온냉동 가능, 정류기 등 필요.</p>
 <div class="table-wrap"><table><tr><th scope="col"><mark>기기</mark></th><th scope="col">기능</th></tr><tr><td>증발기</td><td>저압 냉매 증발, 냉수로부터 흡열</td></tr><tr><td>흡수기</td><td>냉매 증기를 농용액에 흡수, 흡수열을 냉각수로 방출</td></tr><tr><td>재생기(발생기)</td><td>희용액 가열→냉매 증기 분리, 농용액 재생</td></tr><tr><td>응축기</td><td>냉매 증기 응축, 냉각수로 방열</td></tr><tr><td>용액펌프·열교환기</td><td>희용액 승압 및 농·희용액 열회수, 교축으로 압력 저감</td></tr></table></div>
 <p>LiBr 계통의 농용액은 흡수제인 LiBr의 농도가 높은 용액이다. NH₃ 계통의 강·약용액은 냉매인 암모니아 농도를 기준으로 부르기도 하므로, 강하거나 진하다는 말이 무엇의 농도를 가리키는지 먼저 확인한다.</p>
+<p class="bullet">• 용액 열교환기(HX, Heat Exchanger): 재생기에서 흡수기로 돌아가는 뜨거운 농용액의 열로 재생기로 들어가는 희용액을 미리 가열하여 재생기에 공급할 열량을 줄임.</p>
 <p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 증발기에서 얻는 냉동효과 Qₑ를 분자, 재생기 투입열과 용액펌프 동력을 분모에 둠. 응축기·흡수기의 방열량은 아래 전체 열수지 검산에 사용하며 COP 분모에 넣지 않음.</p><p class="equation-label"><strong>흡수식 냉동기 성적계수(COP) 계산식 (재생열·용액펌프 동력 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p383-14"><span class="math-text">\[COP_{\mathrm{abs}}=\frac{Q_e}{Q_g+W_p}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p383-14" width="209" height="52" loading="lazy" alt="수식" style="--crop-width:104.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{COP}_{\mathrm{abs}}\) : 흡수식 냉동 COP [무차원]</p>
