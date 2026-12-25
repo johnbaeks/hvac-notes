@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>계산문제 | 공조냉동기계기술사</title>
+<link rel="stylesheet" href="notes.css?v=20261214">
+<style>
+:root{--ink:#162d32;--muted:#557078;--line:#d5e0e0;--accent:#0b5f72;--light:#f0f6f6}
+body{background:#f4f7f7;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;line-height:1.5}
+main{max-width:1120px;margin:auto;padding:clamp(12px,3vw,34px)}h1{font-size:clamp(1.55rem,4vw,2.25rem);margin:.5rem 0}.small{font-size:.91rem;color:var(--muted);margin:.4rem 0}.eyebrow{font-size:.75rem;letter-spacing:.12em;font-weight:bold;color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:.4rem}nav a,nav span{display:block;border-radius:7px;padding:.45rem .72rem;font-weight:650;font-size:.88rem;text-decoration:none;border:1px solid var(--line)}nav a{color:var(--accent);background:white}nav span{background:var(--accent);color:white}
+.box{background:white;border:1px solid var(--line);border-radius:12px;padding:clamp(12px,2vw,22px);margin-top:15px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.metric{border-radius:8px;background:var(--light);padding:12px}.metric b{font-size:clamp(1.15rem,3vw,1.6rem);display:block}.metric span{font-size:.8rem;color:var(--muted)}
+h2{font-size:1.15rem;margin:0 0 .7rem}
+.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.parts button{display:flex;text-align:left;justify-content:space-between;align-items:center;gap:.35rem;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);font:inherit;font-size:.94rem;padding:.7rem;cursor:pointer}.parts button b{font-size:.83rem;color:var(--accent);white-space:nowrap}.parts button.active{background:var(--accent);color:white;border-color:var(--accent)}.parts button.active b{color:white}.parts .all{grid-column:1/-1;font-weight:700}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}input,select,textarea,button{font:inherit}input,select,textarea{background:#fff;color:var(--ink);border:1px solid #b8cbcf;border-radius:7px;padding:.55rem .6rem;min-width:0}input[type=search]{flex:1;min-width:190px}.toolbar select{flex:0 1 auto}
+.list-header{display:flex;align-items:baseline;gap:.5rem;justify-content:space-between;flex-wrap:wrap;margin:.9rem 0}.list-header h2{margin:0}.legend{font-size:.82rem;color:var(--muted)}
+.q-list{display:grid;gap:8px}.q{border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden}.q-head{display:grid;grid-template-columns:125px minmax(0,1fr) 80px;gap:10px;align-items:center;padding:.8rem .85rem}.q-ref{font-size:.81rem;color:#526a72}.q-ref strong{display:block;font-size:.94rem;color:var(--ink)}.q-title{font-weight:650;font-size:1rem}.q-desc{display:block;color:#4b646c;font-size:.88rem;font-weight:400;margin-top:3px}.label{font-size:.72rem;border-radius:99px;padding:2px 7px;font-weight:bold;white-space:nowrap}.n{background:#dff2e8;color:#196340}.f{background:#e5effa;color:#27578f}.source{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:0 .85rem .75rem}.source a,.source button{border:1px solid var(--line);border-radius:6px;padding:.36rem .55rem;font-size:.82rem;background:var(--light);color:var(--accent);text-decoration:none;cursor:pointer}.source small{color:var(--muted);font-size:.78rem}.source .state{margin-left:auto}.source .state[data-value="done"]{background:#dff2e8;color:#196340}.source .state[data-value="review"]{background:#fef1d6;color:#80560a}
+.notes{padding:0 .85rem .8rem}.notes textarea{width:100%;box-sizing:border-box;min-height:100px;resize:vertical}.notes button{border:1px solid var(--line);border-radius:6px;padding:.4rem .6rem;background:var(--light);color:var(--accent);cursor:pointer}.notes p{margin:.25rem 0 .5rem}.audit table{width:100%;border-collapse:collapse;font-size:.87rem}.audit th,.audit td{text-align:left;border-bottom:1px solid var(--line);padding:.5rem}.audit th{background:var(--light)}.audit summary{font-weight:650;cursor:pointer;color:var(--accent)}.audit .scroll{max-height:400px;overflow:auto;margin-top:.7rem}.badge{font-size:.78rem;color:#956006}.empty{padding:22px;background:var(--light);border-radius:8px;color:var(--muted)}.hidden,[hidden]{display:none!important}
+@media(max-width:700px){.metrics{grid-template-columns:repeat(2,1fr)}.parts{grid-template-columns:repeat(2,1fr)}.parts button{font-size:.87rem;padding:.6rem}.q-head{grid-template-columns:1fr auto;gap:4px 10px}.q-ref{grid-column:1/2;display:flex;gap:6px;align-items:center;flex-wrap:wrap}.q-ref strong{display:inline}.q-title{grid-column:1/-1;grid-row:2}.q-type{grid-column:2;grid-row:1}.source{padding-top:2px}.toolbar select{flex:1;min-width:100px}.toolbar input{width:100%;flex-basis:100%}}
+</style>
+</head>
+<body><main>
+<header><div class="eyebrow">HVAC ENGINEERING NOTES · PAST EXAM CALCULATION</div><h1>계산문제</h1><p class="small">공조냉동기계기술사 기출문제만 추려서 교재의 9개 PART 순서로 분류</p>
+<nav aria-label="학습 화면"><a href="index.html">서브노트</a><a href="practice.html">암기·문제 풀기</a><a href="understanding.html">이해용 노트</a><span aria-current="page">계산문제</span></nav></header>
+<section class="box"><div class="metrics" id="metrics"></div>
+<p class="small">숫자를 대입해 답을 구하는 <b>수치 계산형</b>과 식을 세우거나 유도하는 <b>공식·산정형</b>을 구분했어. 처음 풀 때는 수치 계산형을 먼저 선택하면 돼.</p>
+<p class="small">각 항목은 실제 기출의 <b>문제 요약</b>과 위치야. 수치·도면·물성표를 빠뜨리지 않도록 <b>큐넷 원문</b>에서 정확한 조건을 확인해 풀어. 아직 해설·정답을 제공하는 페이지는 아님.</p></section>
+<section class="box"><h2>분야별 선택</h2><div class="parts" id="parts"></div>
+<div class="toolbar">
+<input type="search" id="search" aria-label="문제 검색" placeholder="문제명·회차·키워드 검색 (예: 136회, COP, 노점)">
+<select id="type" aria-label="문제 유형"><option value="all">모든 유형</option><option value="N">수치 계산형만</option><option value="F">공식·산정형만</option></select>
+<select id="round" aria-label="회차"><option value="all">전체 회차</option></select>
+<select id="state" aria-label="학습 상태"><option value="all">전체 학습 상태</option><option value="new">미풀이</option><option value="review">다시 풀기</option><option value="done">풀이 완료</option></select>
+</div>
+<div class="list-header"><h2 id="heading">전체 문제</h2><span id="resultCount" class="legend" aria-live="polite"></span></div>
+<div class="q-list" id="questions"></div><noscript>자바스크립트를 켜면 문제 검색과 풀이 기록을 사용할 수 있습니다.</noscript>
+</section>
+<section class="box"><details class="audit"><summary>기출 조사 범위·원문 자료실 (59회)</summary>
+<p class="small">큐넷 기출문제(기술사) 자료실에서 제목으로 ‘공조냉동’을 검색해 확인한 63회~140회 사이 59개 공고의 문제지를 다운로드했다. 1,818개 문항 번호가 텍스트 추출에 잡혔고, 이 중 계산·공식·산정에 관련된 문제를 분류했다. 따라서 연속 78개 회차를 전부 확인했다는 뜻은 아니며, 아래 3회차는 원본 변환·OCR에서 일부 번호를 확인하지 못했다. 스캔본·오래된 한글 파일의 수식과 그림은 원문에서 재확인해야 한다.</p>
+<p class="small">미확인 번호: 69회 2교시, 72회 2교시 2번·4교시 6번, 102회 1교시 10번·3교시 2번·4교시 2번. 법규가 포함된 옛 기출은 당시 기준이며 현행 법령과 달라질 수 있음.</p>
+<div class="scroll"><table><thead><tr><th>회차</th><th>문항번호 추출</th><th>계산 분류</th><th>원문</th></tr></thead><tbody id="audit"></tbody></table></div>
+</details></section>
+<p class="small">출처: <a href="https://www.q-net.or.kr/cst006.do?id=cst00601&amp;code=1203&amp;gSite=Q&amp;gId=" target="_blank" rel="noopener">한국산업인력공단 큐넷 기출문제 자료실</a> · 2026-12-25 조사. 공식 정답·채점기준은 비공개.</p>
+</main>
+<script src="calculation-data.js?v=1"></script>
+<script>
+(()=>{
+const d=window.CALC_DATA;if(!d){document.getElementById('questions').textContent='기출 목록을 불러오지 못했습니다. 새로고침해 주세요.';return}
+const parts=['전체','기초역학','펌프(PUMP)','공조부하·습공기','환기량','열전달','송풍기·덕트 계통','위생설비','냉동설비','기타사항'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id), sourceUrl=p=> 'https://www.q-net.or.kr/cst006.do?artlSeq='+p.aid+'&brdId=Q006&code=1203&gSite=Q&id=cst00602';
+const papers=new Map(d.papers.map(p=>[p.round,p]));
+let storage={};try{storage=JSON.parse(localStorage.getItem('hvac-calculation-v1')||'{}')}catch{}
+function save(){try{localStorage.setItem('hvac-calculation-v1',JSON.stringify(storage));return true}catch{return false}}
+let cat=0;try{cat=Number(sessionStorage.getItem('hvac-calculation-category')||0);if(!parts[cat])cat=0}catch{}
+const counts=parts.map((_,i)=>d.questions.filter(q=>!i||q.cat===i).length);
+$('metrics').innerHTML=[['수집 회차',d.checkedRounds+'회'],['선정 기출',d.questions.length+'문제'],['수치 계산형',d.questions.filter(q=>q.type==='N').length+'문제'],['공식·산정형',d.questions.filter(q=>q.type==='F').length+'문제']].map(([k,v])=>'<div class="metric"><b>'+v+'</b><span>'+k+'</span></div>').join('');
+$('parts').innerHTML=parts.map((p,i)=>'<button type="button" class="'+(i===0?'all ':'')+(i===cat?'active':'')+'" data-cat="'+i+'" aria-pressed="'+(i===cat)+'"><span>'+(i?('PART '+String(i).padStart(2,'0')+' · '):'')+p+'</span><b>'+counts[i]+'문제</b></button>').join('');
+$('round').insertAdjacentHTML('beforeend',d.papers.filter(p=>d.questions.some(q=>q.round===p.round)).map(p=>'<option value="'+p.round+'">'+p.round+'회</option>').join(''));
+function render(){
+ const search=$('search').value.trim().toLowerCase().replace(/\s+/g,''), type=$('type').value, round=$('round').value,state=$('state').value;
+ const qs=d.questions.filter(q=>(!cat||q.cat===cat)&&(type==='all'||q.type===type)&&(round==='all'||Number(round)===q.round)&&(state==='all'||(storage[q.id]?.state||'new')===state)&&(!search||[q.topic,q.task,parts[q.cat],q.round+'회',q.id].join(' ').toLowerCase().replace(/\s+/g,'').includes(search)));
+ $('heading').textContent=cat?'PART '+String(cat).padStart(2,'0')+' · '+parts[cat]:'전체 문제';
+ $('resultCount').textContent=qs.length+'문제 표시 · 전체 완료 '+d.questions.filter(q=>storage[q.id]?.state==='done').length+'/'+d.questions.length;
+ $('questions').innerHTML=qs.length?qs.map(q=>{
+  const p=papers.get(q.round), status=storage[q.id]?.state||'new', label={new:'미풀이',review:'다시 풀기',done:'풀이 완료'}[status];
+  return '<article class="q" data-id="'+q.id+'"><div class="q-head"><div class="q-ref"><strong>'+q.round+'회 '+q.period+'교시 '+q.num+'번</strong><span>'+(q.page?'PDF '+q.page+'쪽':q.source==='HWP'?'한글 원문':'')+' · '+(q.period===1?10:25)+'점</span></div><div class="q-title">'+esc(q.topic)+'<span class="q-desc">'+esc(q.task)+'</span></div><div class="q-type"><span class="label '+(q.type==='N'?'n':'f')+'">'+(q.type==='N'?'수치 계산':'공식·산정')+'</span></div></div><div class="source"><a href="'+sourceUrl(p)+'" target="_blank" rel="noopener">큐넷 원문 ↗</a><button class="note-toggle" type="button" aria-expanded="false">풀이 기록 ▾</button>'+(q.source==='OCR'?'<small class="badge">스캔 원문 확인</small>':'')+'<button type="button" class="state" data-value="'+status+'" title="눌러서 미풀이 → 다시 풀기 → 풀이 완료">'+label+'</button></div><div class="notes" hidden><p class="small">문제 번호와 주어진 조건은 원문에서 확인해. 내 풀이와 틀린 부분을 기록하면 이 브라우저에 자동 저장돼.</p><textarea aria-label="'+esc(q.topic)+' 풀이 기록" placeholder="공식, 풀이 과정, 최종 답…">'+esc(storage[q.id]?.memo||'')+'</textarea><button class="copy" type="button">풀이 복사</button> <small class="save-status" aria-live="polite"></small></div></article>'
+ }).join(''):'<div class="empty">조건에 맞는 문제가 없어. 검색어나 필터를 바꿔 봐.</div>';
+}
+$('parts').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;cat=Number(b.dataset.cat);try{sessionStorage.setItem('hvac-calculation-category',cat)}catch{};document.querySelectorAll('#parts button').forEach(x=>{const a=Number(x.dataset.cat)===cat;x.classList.toggle('active',a);x.setAttribute('aria-pressed',a)});render()});
+['search','type','round','state'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));
+$('questions').addEventListener('click',async e=>{const row=e.target.closest('.q');if(!row)return;const id=row.dataset.id;storage[id]??={};if(e.target.matches('.note-toggle')){const note=row.querySelector('.notes');note.hidden=!note.hidden;e.target.setAttribute('aria-expanded',!note.hidden);e.target.textContent=note.hidden?'풀이 기록 ▾':'풀이 기록 ▴'}if(e.target.matches('.state')){const next={new:'review',review:'done',done:'new'}[storage[id].state||'new'];storage[id].state=next;save();if($('state').value!=='all')render();else{e.target.dataset.value=next;e.target.textContent={new:'미풀이',review:'다시 풀기',done:'풀이 완료'}[next];$('resultCount').textContent=$('questions').querySelectorAll('.q').length+'문제 표시 · 전체 완료 '+d.questions.filter(q=>storage[q.id]?.state==='done').length+'/'+d.questions.length}}if(e.target.matches('.copy')){const q=d.questions.find(x=>x.id===id),v=row.querySelector('textarea').value;try{await navigator.clipboard.writeText(q.round+'회 '+q.period+'교시 '+q.num+'번 · '+q.topic+'\n'+v);e.target.textContent='복사됨'}catch{row.querySelector('textarea').select();e.target.textContent='선택됨. 직접 복사'}}});
+$('questions').addEventListener('input',e=>{if(!e.target.matches('textarea'))return;const row=e.target.closest('.q'),id=row.dataset.id;storage[id]??={};storage[id].memo=e.target.value;row.querySelector('.save-status').textContent=save()?'저장됨':'저장 실패'});
+$('audit').innerHTML=d.papers.map(p=>'<tr><td>'+p.round+'회</td><td>'+p.count+'/31 '+(p.count<31?'<span class="badge">일부 확인 필요</span>':'')+'</td><td>'+d.questions.filter(q=>q.round===p.round).length+'문제</td><td><a href="'+sourceUrl(p)+'" target="_blank" rel="noopener">큐넷 ↗</a></td></tr>').join('');
+render();
+})();
+</script>
+</body></html>
