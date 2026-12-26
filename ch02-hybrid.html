@@ -245,7 +245,7 @@
 <p class="bullet">• 표면결로: 표면온도 Ts가 실내공기 노점 Tdp 이하에 도달(미만 시 응축).</p>
 <p class="bullet">• 내부결로: 벽체 속으로 수증기가 들어온 상태에서 온도가 낮아지면 그 위치의 포화수증기압도 낮아진다. 실제 수증기가 차지하는 압력(수증기분압 pv)이 그 온도에서 포화되는 압력(포화수증기압 <mark>pws</mark>)보다 높아지는 것으로 계산되면 결로가 생길 수 있다. 같은 위치에서 벽체 온도가 그 위치의 계산 노점보다 낮다고 보는 것과 같은 판정이다.</p>
 <p class="bullet">• 정상 1차원 온도·수증기압 분포로 판정, 실제는 <mark>열교·</mark>침기·흡방습·비정상조건 고려.</p>
-<p class="equation-flow" style="margin:.55rem 0"><strong>표면결로 계산 흐름</strong> ① 벽체 각 층과 실내외 표면의 열저항 합산 → ② 열유속 → ③ 실내측 표면온도 → ④ 실내공기의 노점과 비교.</p><p class="equation-label"><strong>선행 계산: 벽체의 면적 기준 전체 열저항</strong></p><div class="equation"><span class="math-text">\[R=R_{si}+\sum_j \frac{L_j}{k_j}+R_{so}\]</span></div><p class="symbol">\(L_j\) : 벽체 \(j\)층의 두께 [m]</p><p class="symbol">\(k_j\) : 벽체 \(j\)층의 열전도율 [W/(m·K)]</p><p class="symbol">\(R_{so}\) : 실외측 표면 열저항 [m²·K/W]</p><p class="symbol">\(R\) : 면적 기준 총 열저항 [m²·K/W]</p>
+<p class="equation-flow" style="margin:.55rem 0"><strong>표면결로 계산 흐름</strong> ① 벽체 각 층과 실내외 표면의 열저항 합산 → ② 열유속 → ③ 실내측 표면온도 → ④ 실내공기의 노점과 비교.</p><p class="equation-label"><strong>재료 한 층의 단위면적당 열저항</strong></p><div class="equation formula-memory"><span class="math-text">\[R_j=\frac{d_j}{\lambda_j}=\frac{L_j}{k_j}\]</span></div><p class="symbol">\(R_j\) : 재료층의 단위면적당 열저항 [m²·K/W]</p><p class="symbol">\(d_j=L_j\) : 재료층 두께 [m]</p><p class="symbol">\(\lambda_j=k_j\) : 재료의 열전도율 [W/(m·K)]</p><p>단열재가 두꺼워지거나 열전도율이 낮아지면 열저항은 커진다. 여러 층이면 각 층의 열저항을 더한다.</p><p class="equation-label"><strong>선행 계산: 벽체의 면적 기준 전체 열저항</strong></p><div class="equation"><span class="math-text">\[R=R_{si}+\sum_j \frac{L_j}{k_j}+R_{so}\]</span></div><p class="symbol">\(L_j\) : 벽체 \(j\)층의 두께 [m]</p><p class="symbol">\(k_j\) : 벽체 \(j\)층의 열전도율 [W/(m·K)]</p><p class="symbol">\(R_{so}\) : 실외측 표면 열저항 [m²·K/W]</p><p class="symbol">\(R\) : 면적 기준 총 열저항 [m²·K/W]</p>
 <p class="symbol">\(R_{si}\) : 실내측 표면의 단위면적당 열저항 [m²·K/W]</p><p>노점은 실내 건구온도·상대습도로 습공기선도에서 읽거나, 수증기 분압과 포화수증기압이 같아지는 온도를 찾음. 내부결로 판정은 실내 노점 하나를 벽체 전 구간에 적용하지 않음.</p><p class="equation-label"><strong>표면결로 판정용 열유속·실내측 표면온도 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p53-28"><span class="math-text">\[q^{\prime\prime}=\frac{T_i-T_o}{R},\qquad T_s=T_i-q^{\prime\prime}R_{si}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p53-28" height="38" loading="lazy" style="--crop-width:229.7px" width="575"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(q^{\prime\prime}\) : 벽체 열유속(실내→실외 +) [W/m²]</p>
@@ -263,7 +263,14 @@
 <p class="bullet">• 일시적 결로: 건조 가능한 조건인지 확인. 지속결로는 곰팡이·부식·재료 열화 유발.</p>
 <p class="bullet">• 내부결로를 막는 방습층의 위치는 냉난방 방식과 기후를 고려해 정한다. 계절에 따라 수증기 이동 방향이 달라질 수 있으므로 항상 실내측에 두는 것은 아니다.</p>
 <figure class="study-figure original-block figure compact-source"><img alt="원본 그림·도식 또는 복합표" class="original-figure" src="study-crops/ch02-p53-26.webp" height="186" loading="lazy" style="--crop-width:516.0px" width="1290"/></figure></section><section class="source-section" data-page="54"><figure class="study-figure original-block figure compact-source"><img alt="원본 그림·도식 또는 복합표" class="original-figure" src="study-crops/ch02-p54-30.webp" height="40" loading="lazy" style="--crop-width:516.0px" width="1290"/></figure>
-<h3>5. 기술사 차별점 포인트</h3>
+<h3>4. 표면결로 방지 단열재 두께 계산</h3>
+<p class="equation-flow" style="margin:.55rem 0"><strong>계산 순서</strong> 실내 노점온도 → 필요한 총열저항 → 기존 벽체 열저항을 뺌 → 단열재 두께 → 표면온도 재확인.</p>
+<p>겨울철 실내가 실외보다 따뜻할 때 실내측 표면온도가 노점보다 낮아지지 않게 해야 한다. 최소 두께는 \(T_s=T_{dp}\)가 되는 조건으로 구한다.</p>
+<p class="equation-label"><strong>결로 방지에 필요한 최소 총열저항</strong></p><div class="equation formula-memory"><span class="math-text">\[R_{\mathrm{req}}=\frac{(T_i-T_o)R_{si}}{T_i-T_{\mathrm{dp}}}\]</span></div>
+<p class="symbol">\(R_{\mathrm{req}}\) : 결로 방지에 필요한 총열저항 [m²·K/W]</p><p>기존의 \(T_s=T_i-(T_i-T_o)R_{si}/R\)에 \(T_s=T_{dp}\)를 넣어 정리한 식이다.</p>
+<p class="equation-label"><strong>추가 단열재 두께 계산식</strong></p><div class="equation formula-memory"><span class="math-text">\[d=\lambda(R_{\mathrm{req}}-R_{\mathrm{existing}})\]</span></div>
+<p class="symbol">\(d\) : 추가 단열재 두께 [m]</p><p class="symbol">\(\lambda\) : 추가할 단열재의 열전도율 [W/(m·K)]</p><p class="symbol">\(R_{\mathrm{existing}}\) : 기존 벽체 및 양쪽 표면의 총열저항 [m²·K/W]</p>
+<p class="bullet">• 기존 열저항이 필요한 값 이상이면 이 계산상 추가 두께는 0이다.</p><p class="bullet">• 실제 설계는 표면온도가 노점보다 높게 되도록 여유를 두고, 열교와 습도변화도 고려하여 표준 단열재 두께를 선정한다.</p><h3>5. 기술사 차별점 포인트</h3>
 <p>벽 전체의 평균 단열이 좋아도 모서리나 창틀은 유난히 차가울 수 있다. 가장 차가운 표면의 온도를 실내 공기의 이슬점과 비교해 단열을 더할 곳을 정한다. 벽 속 결로는 수증기가 지나갈 수 있는 틈과 방습층이 끊긴 곳을 따로 찾는다.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (공조 관련 6개 회차 확인; 확인 범위 기준)</p>
@@ -273,7 +280,7 @@
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 25점: 종류·원인·방지 / 계산: 표면온도·단열두께 / 10점: 열교.</p>
 <h3>7. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·그림</td><td class="marked">표면결로 Ts vs Tdp, 내부결로 pv vs pws</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">q''=ΔT/ΣR, Ts=Ti-q''Rsi, 필요한 열저항 Rreq를 구한 뒤 그 값을 만족하는 단열 두께 L을 결정</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">단열·열교·방습·기밀·환기·제습</td><td>필수 암기</td></tr><tr><td>계산</td><td class="marked">단열두께 및 안전여유</td><td>필수 암기</td></tr><tr><td>이해</td><td>냉배관 외측 방습, 계절별 수증기 이동</td><td>이해</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>정의·그림</td><td class="marked">표면결로 Ts vs Tdp, 내부결로 pv vs pws</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(R_j=d_j/\lambda_j\), \(q''=\Delta T/R\), \(T_s=T_i-q''R_{si}\), \(R_{\mathrm{req}}=(T_i-T_o)R_{si}/(T_i-T_{\mathrm{dp}})\), \(d=\lambda(R_{\mathrm{req}}-R_{\mathrm{existing}})\)</td><td>필수 암기</td></tr><tr><td>키워드</td><td class="marked">단열·열교·방습·기밀·환기·제습</td><td>필수 암기</td></tr><tr><td>계산</td><td class="marked">단열두께 및 안전여유</td><td>필수 암기</td></tr><tr><td>이해</td><td>냉배관 외측 방습, 계절별 수증기 이동</td><td>이해</td></tr></table></div>
 
 <p>핵심 답안 흐름: 개요 → 종류·판정 → 원인·대책 → 단열두께</p></section>
 <details class="hvac-review" id="q05-review"><summary>이 문제 복습 · 객관식 5 + 핵심 암기 6</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
