@@ -356,13 +356,18 @@
 <p>※ 부분 중복: 제1편 CH09 Q10 Pitot·Q11 초음파 유량계, CH07 배관 유동.</p>
 <h3>1. 개요</h3>
 <p class="abbr-guide"><strong>약어:</strong> TAB(시험·조정·균형)는 현장 유량을 설계값에 맞추는 작업이고, BEMS(건물에너지관리시스템)는 계측값을 모아 설비의 에너지 사용을 분석한다.</p>
-<p>유량계는 단위시간에 흐르는 부피(m³/h)나 질량(kg/h)을 재는 기기다. 차압식은 관을 좁힌 곳의 압력차를, <mark>전자</mark>식은 전도성 액체가 자기장을 지날 때 생기는 전압을 이용한다. 유체의 특성과 허용 압력손실, 설치에 필요한 직관 길이를 보고 고른다.</p>
+<p class="bullet">• <strong>정의:</strong> 유량계는 배관·덕트의 단면을 단위시간에 통과하는 유체의 체적 또는 질량을 측정하는 계측기임.</p>
+<p class="bullet">• <strong>체적유량:</strong> 단위시간에 흐르는 부피 [m³/s, m³/h, L/min]. <strong>질량유량:</strong> 단위시간에 흐르는 질량 [kg/s, kg/h]. 질량유량은 체적유량에 운전 상태의 밀도를 곱하여 구함.</p>
+<p class="bullet">• <strong>원리:</strong> 차압식은 단면 축소 전후 압력차, <mark>전자</mark>식은 전기가 통하는 액체의 유도전압 등으로 유속을 검출함.</p>
+<p class="bullet">• <strong>목적:</strong> 공조기 냉온수 유량 및 열량계측, TAB, 펌프·냉동기의 운전상태와 에너지 효율 확인.</p>
 <h3>2. 종류 및 특징</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p415-18" width="1376" height="193" loading="lazy" alt="Float" style="--crop-width:458.6px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 차압식은 관을 좁힌 곳의 앞뒤 압력차(Δp)를, 용적식은 일정한 부피가 통과한 횟수를 잰다. 면적식의 Float(부자)는 유량이 늘면 관의 더 넓은 곳까지 올라간다. 이 높이를 눈금으로 읽는다.</p>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p415-19" width="606" height="125" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:302.7px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 전자식은 전기가 통하는 액체가 자석 사이를 지날 때 생기는 전압을 재고, 와류식은 장애물 뒤에서 소용돌이(와류)가 반복해서 생기는 횟수를 센다. 두 방식 모두 그 신호가 흐름의 속도에 따라 달라지는 점을 이용한다.</p>
-<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리·특징</th></tr><tr><td>차압식</td><td>오리피스·노즐·Venturi에서 차압 측정. 구조 단순, 압력손실 및 직관부 필요</td></tr><tr><td>용적식</td><td>정해진 용적의 반복 통과 횟수. 점성액·소유량 정밀, 이물·마모 관리</td></tr><tr><td>면적식</td><td>테이퍼관 내 Float의 부력·중력·항력 평형으로 유량 표시. 수직설치·밀도 보정</td></tr><tr><td>전자식</td><td>도전성 액체의 Faraday 유도기전력. 압력손실 적고 유동 방해 없음, 접지·전도도·만 관 필요</td></tr><tr><td>와류식</td><td>장애물 뒤에서 생기는 소용돌이의 횟수로 증기·액체·기체의 유량을 잰다. 너무 느리면 신호가 약하므로 최소 유속을 확인하고, 배관 진동과 상류 교란을 피한다.</td></tr></table></div>
-<p class="bullet">• 초음파식은 전파시간차나 주파수 변화를, 터빈식은 회전속도를 이용해 유량을 구한다. 코리올리식은 질량유량을 직접 잰다. 이들은 교재의 기본 5종과 구분한 실무 예다.</p>
+<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">측정원리</th><th scope="col">장점</th><th scope="col">단점·적용</th></tr><tr><td>차압식</td><td>오리피스·노즐·벤투리 관의 축소 전후 압력차로 유속 산정</td><td>구조 단순, 액체·기체·증기 측정 가능</td><td>압력손실 및 직관부 필요, 밀도 변화 보정</td></tr><tr><td>용적식</td><td>일정 체적의 유체를 나누어 통과시키고 횟수 측정</td><td>소유량·고점도 액체의 정밀 계측, 누적량 직접 측정</td><td>회전체 마모·막힘, 압력손실, 이물 여과 필요</td></tr><tr><td>면적식</td><td>위로 갈수록 넓어지는 관에서 부자(플로트)의 높이 측정</td><td>구조 단순, 현장 눈금 판독 용이</td><td>수직설치 및 밀도·점도 보정, 높은 유량 제한</td></tr><tr><td>전자식</td><td>도전성 액체가 자기장을 가로지를 때 발생하는 전압 측정(패러데이 법칙)</td><td>관 내 유동 방해가 적어 압력손실 낮음, 양방향 측정 가능</td><td>전도성 액체에 한정, 접지·전도도·만관 확인</td></tr><tr><td>와류식</td><td>장애물 양쪽에 번갈아 생성되는 와류의 주파수 측정</td><td>가동부 적고 증기·액체·기체 적용</td><td>최소 유속 필요, 배관 진동·와류 교란 영향</td></tr></table></div>
+<h4>차압식 3종 비교</h4><div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">구조</th><th scope="col">압력손실·선정</th></tr><tr><td>오리피스(Orifice)</td><td>구멍이 뚫린 판으로 유로를 급격히 축소</td><td>설치 간단하고 저렴하나 영구 압력손실 큼</td></tr><tr><td>유량노즐(Flow Nozzle)</td><td>곡면으로 축소된 노즐</td><td>오리피스보다 매끄러운 유동, 고속 증기 등에 적용</td></tr><tr><td>벤투리(Venturi)</td><td>완만한 확대부로 유속을 낮추고 압력을 회복</td><td>영구 압력손실 작으나 비교적 크고 고가</td></tr></table></div><p class="bullet">• 축소부에서는 속도가 증가하고 정압이 낮아짐. 유체가 다시 확대되면 압력의 일부가 회복되지만 난류와 마찰에 의한 에너지 손실은 남음.</p>
+<p class="bullet">• <strong>용적식:</strong> 1회 통과체적×단위시간당 횟수 = 체적유량. 회전수가 아니라 실제 분할된 체적을 이용함.</p>
+<p class="bullet">• <strong>면적식:</strong> 유량이 늘면 항력이 증가해 부자가 상승함. 넓어진 유로에서 속도가 조정되어 중력·부력·항력이 다시 평형을 이룰 때 높이로 유량을 읽음.</p><h4>기타 실무 유량계</h4><div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리</th><th scope="col">적용 및 유의</th></tr><tr><td>초음파식</td><td>순·역방향 전파시간차 또는 반사파 주파수 변화</td><td>클램프온은 배관 외부 부착 가능. 만관·기포·음로 확인</td></tr><tr><td>터빈식</td><td>유체에 의해 회전하는 날개 회전수</td><td>깨끗한 유체와 정해진 유속범위에서 정밀, 마모·오염 주의</td></tr><tr><td>코리올리식</td><td>진동하는 관에 유체가 흐를 때 생기는 비틀림·위상차</td><td>질량유량 직접 측정, 고가·압력손실 검토</td></tr></table></div>
 <h3>3. 대표 공식</h3>
 <p class="equation-label"><strong>차압식 유량계의 비압축성 유량 산정</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p415-21"><span class="math-text">\[Q=C_dA_2\sqrt{\frac{2\Delta p}{\rho(1-\beta^4)}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p415-21" width="234" height="57" loading="lazy" alt="수식" style="--crop-width:116.3px"><figcaption>수식</figcaption></figure></div>
@@ -371,7 +376,7 @@
 <p class="symbol">\(A_2\) : 축소부 유로 단면적 [m²]</p>
 <p class="symbol">\(\Delta p\) : 상류와 축소부 사이의 차압 [Pa]</p>
 <p class="symbol">\(\rho\) : 측정 유체의 밀도 [kg/m³]</p>
-<p class="symbol">\(\beta\) : 축소부 내경/상류 관 내경 [무차원]</p>
+<p class="symbol">\(\beta\) : 축소부 내경/상류 관 내경 [무차원]</p><h4>간략 유도(연속식과 베르누이식)</h4><p class="bullet">• 같은 높이에서 비압축성 유체의 연속식 \(A_1V_1=A_2V_2\). 원형 관에서 \(A_2/A_1=\beta^2\)이므로 \(V_1=\beta^2 V_2\).</p><p class="bullet">• 손실을 무시한 베르누이식: \(\Delta p=\rho(V_2^2-V_1^2)/2=\rho V_2^2(1-\beta^4)/2\).</p><p class="bullet">• 이를 \(Q=A_2V_2\)에 대입한 후 실제 수축·마찰 등의 영향을 보정하는 유량계수 \(C_d\)를 곱하면 위 식이 됨. 압축성 유체는 팽창 보정 등 추가 조건 필요.</p>
 <p class="equation-label"><strong>전자유량계 유도전압·와류주파수·연속식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p415-22"><span class="math-text">\[E=B\ell V,\quad f=St\frac{V}{d},\quad Q=AV\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p415-22" width="386" height="40" loading="lazy" alt="수식" style="--crop-width:192.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(E\) : 전자유량계의 유도전압 [V]</p>
@@ -382,14 +387,19 @@
 <p class="symbol">\(St\) : 스트로할 수 [무차원]</p>
 <p class="symbol">\(d\) : 와류 발생체의 대표 폭 [m]</p>
 <p class="symbol">\(A\) : 유로 단면적 [m²]</p>
-<p class="symbol">\(Q\) : 체적유량 [m³/s]</p></section><section class="source-section" data-page="416"><h3>4. 선정·설치</h3>
-<p>먼저 유체의 압력·온도·점도·전도성과 기포 유무를 확인한다. 그 조건에서 필요한 유량 범위와 정확도를 만족하는 계측기 중에서 압력손실, 직관 길이, 교정·유지 비용을 비교해 선정한다. 체적유량을 질량유량으로 바꿀 때는 운전 상태의 밀도를 곱한다. [D]</p><p>점도는 액체가 얼마나 끈적하게 흐르는지, 전도성은 전기가 얼마나 잘 통하는지를 나타낸다. 직관부는 앞뒤에 꺾인 곳이 없는 곧은 배관 구간이다.</p>
+<p class="symbol">\(Q\) : 체적유량 [m³/s]</p><p class="bullet">• <strong>전자식:</strong> 유도전압 E는 자속밀도 B와 전극 간 거리 ℓ이 일정하면 유속 V에 비례함. 전압으로 유속을 구한 뒤 단면적을 곱함.</p>
+<p class="bullet">• <strong>와류식:</strong> 와류 방출주파수 f는 일정한 스트로할 수(St) 범위에서 유속에 비례함. 형상과 레이놀즈수에 따라 보정계수가 달라질 수 있음.</p>
+<p class="bullet">• 예: 자속밀도 0.2 T, 전극 사이 0.1 m, 유도전압 0.04 V → 평균 유속 2 m/s. 내경 0.1 m 원형 관이면 유량 약 0.0157 m³/s(56.5 m³/h).</p></section><section class="source-section" data-page="416"><h3>4. 선정·설치</h3>
+<h4>유량계 선정 순서</h4><div style="display:grid;gap:.4rem;max-width:650px;margin:1rem auto;text-align:center"><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">1. 유체 특성 확인<br><small>액체·기체·증기, 밀도·점도·전도도·기포·이물</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">2. 설계 조건 확인<br><small>최소·최대 유량, 온도·압력, 정확도, 허용 압력손실</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">3. 계측방식 선정<br><small>차압·전자·초음파 등 유체 및 조건에 적합한 방식</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">4. 설치·검증<br><small>직관, 만관, 접지·교정 상태 확인 및 기준값 비교</small></div></div><p class="bullet">• 점도: 유체가 흐르는 데 저항하는 정도. 전도도: 전류가 잘 흐르는 정도. 직관부: 엘보나 밸브 등 유동을 교란하는 구조물이 없는 곧은 구간.</p>
+<p class="bullet">• 측정범위비(Rangeability)는 최대 측정유량/최소 측정유량으로, 저부하부터 최대부하까지 반복 측정 가능한 범위를 선정하는 데 활용함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>최소 운전유량이 유량계의 측정 하한보다 낮으면 저부하 사용량을 놓칠 수 있다. 액체의 전도성·점도와 설치할 직관 길이를 확인해 방식과 크기를 고르고, 계기에 드는 압력손실이 허용되는지 본다.</p>
+<p class="bullet">• <strong>저부하:</strong> VAV 및 변유량 냉온수계통의 최소유량이 계측기의 측정 하한보다 낮지 않도록 선정함.</p>
+<p class="bullet">• <strong>압력손실:</strong> 차압식 유량계의 영구 압력손실이 크면 펌프 동력이 증가하므로 장기 운영비까지 비교함.</p>
+<p class="bullet">• <strong>검증:</strong> 열량계의 유량과 공급·환수 온도차가 동시에 정확히 측정되는지 확인하여 냉동기 COP가 잘못 계산되지 않도록 함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 확인 범위 기준)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>128회</td><td>유량계의 종류별 개념 및 특징, 동작원리에 대하여 설명하시오.</td></tr></table></div>
-<p>타 종목·연계 기출: 건축 88회: 물분배계통 TAB 수행 시 사용 가능한 유량계측방법 5가지. 공조 139회 4교시 4번: 물분배계통 유량측정 방법 3가지(연계). 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>128회</td><td><a href="https://www.q-net.or.kr/cst006.do?artlSeq=5210582&brdId=Q006&code=1203&gId=&gSite=Q&id=cst00602">4교시 4번</a>: 유량계의 종류별 개념 및 특징, 동작원리에 대하여 설명하시오.</td></tr></table></div>
+<p>타 종목·연계 기출: 건축 88회: 물분배계통 TAB 수행 시 사용 가능한 유량계측방법 5가지. 공조 <a href="https://www.q-net.or.kr/cst006.do?artlSeq=5263542&brdId=Q006&code=1203&gId=&gSite=Q&id=cst00602">139회 4교시 4번</a>: 물분배계통의 TAB 작업 시 유량측정방법 3가지에 대하여 설명하시오. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 유량계 5종 / 25점: 측정원리·장단점·선정.</p>
 <h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표·그림</td><td class="marked">차압/용적/면적/전자/와류식 원리 및 특징</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">Q∝√Δp, E=BℓV, f∝V</td><td>필수 암기</td></tr><tr><td>이해</td><td>전도성이 없으면 전자식이 맞지 않는다. 점도·만관·직관 조건과 계기 압력손실을 보고 방식을 고른다.</td><td>이해</td></tr><tr><td>참고</td><td>Coriolis·초음파·터빈식 세부 특징</td><td>참고</td></tr></table></div>
@@ -408,20 +418,21 @@
 <p>※ 부분 중복: 제1편 CH05 Q35 덕트 접속·보강 및 Q49 시공도, CH09 Q06 TAB.</p>
 <h3>1. 개요</h3>
 <p class="abbr-guide"><strong>약어:</strong> CAV(정풍량)는 일정 풍량을 공급하고, VAV(가변풍량)는 부하에 맞춰 풍량을 바꾼다. TAB(시험·조정·균형)는 실제 풍량을 설계값에 맞추는 작업이다. DW143은 덕트 누기시험 지침, EN은 유럽 표준을 뜻한다.</p>
-<p>덕트 누기시험은 시험 구간을 밀폐하고 공기를 넣어 지정 압력을 유지하는 데 필요한 풍량을 재는 시험이다. 장비 연결부 자체의 누설을 확인한 뒤, 측정 누기량을 덕트 표면적과 시험압력에 따른 허용값과 비교한다.</p>
+<p class="bullet">• <strong>정의:</strong> 덕트 누기 압력시험(Duct Leakage Test)은 시험할 덕트 구간을 밀폐하고 일정한 시험압력을 유지하는 데 필요한 공기량을 측정하여 덕트의 기밀성(공기가 새지 않는 성능)을 확인하는 시험임.</p>
+<p class="bullet">• <strong>목적:</strong> 덕트 접합부·점검구 등의 누설 여부를 찾아 보수하고 설계풍량과 실내압력 확보, 에너지절감, 오염공기 유입·확산 방지를 달성함.</p>
+<p class="bullet">• <strong>원리:</strong> 압력이 안정되고 구간 내 공기 축적량이 변하지 않을 때 공급(또는 흡입)하는 시험풍량이 누기량과 같음. 시험장비 접속부 자체 누설은 제외함.</p>
 <h3>2. 시험장치</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p417-24" width="1470" height="304" loading="lazy" alt="폐쇄판" style="--crop-width:489.6px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 시험 송풍기로 공기를 넣기 전에 시험하지 않을 덕트 끝을 폐쇄판으로 막는다. 시험압력을 일정하게 유지하려고 보충하는 공기량이 그 구간에서 새는 양이다.</p>
 
 <p class="bullet">• 시험 <mark>송풍기,</mark> 교정된 풍량계, <mark>정압</mark> 측정기(마노미터), 덕트 폐쇄판·연결부 기밀재.</p>
-<p class="bullet">• 시험압력이 일정할 때, 시험 송풍기가 보충하는 공기의 양이 새어나가는 양과 같다. 시험장비 연결부에서 새는 공기는 덕트 누기량과 구분한다.</p><p>누기는 덕트 밖으로 공기가 새는 것이고, 누기율은 기준 풍량에 견줘 얼마나 새는지를 퍼센트로 나타낸 값이다.</p>
+<p class="bullet">• 시험압력이 일정할 때, 시험 송풍기가 보충하는 공기의 양이 새어나가는 양과 같다. 시험장비 연결부에서 새는 공기는 덕트 누기량과 구분한다.</p><p class="bullet">• 양압덕트는 공기가 밖으로 새어 말단 공급량이 줄고, 음압덕트는 주변 공기가 들어와 오염물질 혼입 또는 배기량 부족을 일으킬 수 있음.</p>
+<p class="bullet">• 누기량은 새는 공기 체적유량 [L/s 또는 m³/h], 누기율은 계통 설계풍량에 대한 누기량의 백분율 [%], 면적당 누기량은 덕트 표면적 1 m²당 새는 공기량 [L/(s·m²)]임.</p>
 <h3>3. 시험절차 및 <mark>교재</mark> <mark>기준</mark></h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 시험구간을 격리해 압력을 일정하게 유지하는 데 필요한 공급 풍량을 누기량으로 본다는 원리를 쓴다. 보수 뒤에는 재시험으로 판정한다.</p>
-<p class="bullet">• 시험할 구간과 압력을 정하고 허용 누기량을 계산한다. 구간을 막아 계기를 설치한 뒤, 시험압력을 일정하게 유지하는 데 필요한 풍량을 잰다. 허용값을 넘으면 새는 곳을 보수하고 다시 시험한다.</p>
+<h4>덕트 누기시험 절차</h4><div style="display:grid;gap:.4rem;max-width:650px;margin:1rem auto;text-align:center"><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">1. 시험 구간 및 기준 설정<br><small>표면적·설계풍량·덕트 압력등급·시험압력·허용 누기량 결정</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">2. 구간 밀폐 및 계측장비 연결<br><small>취출구·흡입구·연결부 폐쇄, 교정된 풍량계·정압계 연결</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">3. 시험 송풍기 가동<br><small>덕트 변형 방지, 정해진 시험압력까지 점진적으로 상승 또는 하강</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">4. 압력 안정 후 풍량 측정<br><small>시험압력 유지에 필요한 보충풍량과 시험장비 자체 누설 확인</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">5. 판정 및 보수·재시험<br><small>측정량과 허용량 비교, 불합격 이음부 보수 후 재시험 및 기록</small></div></div>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p417-25" width="1022" height="107" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:510.7px"></figure>
-<p>5% 초과~10% 미만 비공조 공간 환기</p>
-<p>5% 이하 CAV 공조, 제연덕트</p>
-<p>3% 이하 VAV, 주방·정화조·화장실 배기</p>
-<p>1% 이하 수술실·청정실 등 특수용도</p>
+<div class="table-wrap"><table><tr><th scope="col">교재 누기율</th><th scope="col">적용 예</th></tr><tr><td>5% 초과~10% 미만</td><td>비공조 공간 환기</td></tr><tr><td>5% 이하</td><td>CAV(정풍량) 공조, 제연덕트</td></tr><tr><td>3% 이하</td><td>VAV(가변풍량), 주방·정화조·화장실 배기</td></tr><tr><td>1% 이하</td><td>수술실·청정실 등 특수용도</td></tr></table></div><p class="bullet">• 위 수치는 교재 적용 예시이며 해당 설비에 일률 적용되는 현행 법정수치로 보지 않음. 국내 기준 및 설계 시방의 시험압력·안정 유지시간·허용량 확인.</p>
+<p class="bullet">• 교재 핵심표의 250/500 Pa 및 15분은 교재 시험조건의 암기 예시이며, 영국 DW/143의 공통 시험조건으로 혼동하지 않음. BESA의 DW/143 공개 시험 안내는 해당 시험압력을 최소 30초 유지하도록 설명함.</p>
 <h3>4. 허용누기량 산정</h3>
 <p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 계통 풍량과 허용 누기율을 곱해 전체 허용 누기량 → 계통 덕트 표면적으로 나눠 면적당 허용량 → 시험 대상 면적을 곱함. 허용률은 %를 100으로 나눈 소수로 넣는다. 유량을 m³/h에서 L/s로 바꿀 때는 3.6으로 나눈다.</p><p class="equation-label"><strong>계통의 허용 누기율을 시험구간의 허용 누기량으로 환산</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p417-27"><span class="math-text">\[f_a=\frac{Qr}{3.6A},\qquad q_a=f_aA_t\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p417-27" width="417" height="50" loading="lazy" alt="수식" style="--crop-width:208.3px"><figcaption>수식</figcaption></figure></div>
@@ -431,18 +442,24 @@
 <p class="symbol">\(A\) : 계통 덕트 표면적 [m²]</p>
 <p class="symbol">\(A_t\) : 시험구간 덕트 표면적 [m²]</p>
 <p class="symbol">\(q_a\) : 시험구간 허용 누기량 [L/s]</p><p>3.6은 m³/h를 L/s로 환산하는 분모임. 누기율이 %로 주어지면 100으로 나눈 소수로 대입함.</p>
-<p class="bullet">• 식에 허용 누기율 3%를 넣을 때는 0.03으로 대입한다.</p></section><section class="source-section" data-page="418">
+<p class="bullet">• <strong>유도:</strong> 전체 허용 누기량은 Q×r [m³/h] → 1 m³/h=1,000/3,600 L/s이므로 Q×r/3.6 [L/s]. 전체 표면적 A로 나누고 시험구간 표면적 Aₜ를 곱하면 구간 허용 누기량을 얻음.</p>
+<p class="bullet">• 예: 계통풍량 3,600 m³/h, 허용률 3%, 전체 표면적 100 m², 시험구간 20 m² → 전체 허용 30 L/s, 면적당 0.3 L/(s·m²), 시험구간 허용 6 L/s. 실측 5 L/s이면 이 기준에 적합함.</p>
+<p class="bullet">• 이 산식은 동일 면적당 허용량을 각 시험구간에 배분하는 경우임. 구간별 운전압력이 다른 계통에서는 적용 시방에 따라 압력별 누기등급을 따로 정함.</p></section><section class="source-section" data-page="418">
 <div class="table-wrap"><table><tr><th scope="col">교재 누기등급</th><th scope="col">권장 적용 정압</th></tr><tr><td>A</td><td>500 Pa 이하</td></tr><tr><td>B</td><td>750 Pa 이하</td></tr><tr><td>C</td><td>1,500 Pa 이하</td></tr></table></div>
 <div class="table-wrap"><table><tr><th scope="col">교재 누기등급</th><th scope="col">권장 적용 정압</th></tr><tr><td>D</td><td>1,501 Pa 이상</td></tr></table></div>
-<p>교재 등급별 허용 누기량 예시: 500 Pa에서 A 1.10, B 0.57 L/(s·m²); 1,000 Pa에서 B 0.89, C 0.45. 1,300 Pa에 서 C 0.53, D 0.26. 수치는 교재 표이며 DW143/EN 적용 판 및 시험 시방 확인.</p>
+<h4>기밀등급별 누기량과 시험압력</h4><p class="equation-label"><strong>면적당 누기량의 압력 의존식</strong></p><div class="equation formula-memory">\[f_{\max}=C_L |p_t|^{0.65},\qquad q_{\max}=f_{\max} A_t\]</div><p class="symbol">\(f_{\max}\) : 기밀등급 기준 허용 누기량 [L/(s·m²)]</p><p class="symbol">\(C_L\) : 적용 기밀등급 누기계수 [L/(s·m²·Pa\(^{0.65}\))]</p><p class="symbol">\(p_t\) : 시험 정압(주위와의 차압) [Pa]</p><p class="symbol">\(q_{\max}\) : 시험구간 허용 누기량 [L/s]</p><p class="bullet">• 덕트 이음부 누설량은 시험압력이 증가할수록 커지므로 같은 등급에서도 압력에 따라 허용량을 산정함. 지수 0.65는 실제 덕트 누설을 표현하는 경험적 지수임.</p><p class="bullet">• 교재 등급별 수치 예시는 적용 판 확인이 필요한 자료임. EN 1507/12237의 일반적인 계수 예(A: 0.027, B: 0.009, C: 0.003, D: 0.001, 압력 Pa 기준)와 교재의 표 수치를 혼용하지 않음. 예: EN 계수 C=0.003, 500 Pa, 면적 20 m² → 약 3.41 L/s. 설계에서 해당 등급과 계통 누기율을 모두 요구한다면 각각 계산하여 더 작은 허용량으로 판정함.</p><p class="bullet">• 위 교재의 권장 정압표는 기밀도 자체와 덕트의 허용 구조압력을 같은 것으로 볼 수 없으며, 실제 등급·양음압 범위 및 유지시간은 적용 판과 설계 시방을 확인함. <a href="https://www.thebesa.com/besa-blogs/ductwork-leakage-test-procedure">BESA DW/143 시험절차</a> · <a href="https://itsolution.lindab.com/LindabWebProductsDoc/pdf/documentation/ads/dk/brochure/CADventPlugin_1_6_ENGELSK.pdf">EN 등급별 계수 예시</a></p>
 <p class="bullet">• 계통의 누기율 기준과 덕트 기밀 등급 기준으로 허용 누기량을 각각 계산한다. 두 기준을 모두 만족하려면 둘 중 더 작은 값을 적용한다.</p>
 <h3>5. 판정 및 보수</h3>
-<p>측정 누기량이 허용 누기량 이하이면 적합. 불합격 시 플랜지·이음·댐퍼 접속·점검구 등 확인 후 기밀보수·재시험. 시험압력을 너무 높이면 덕트가 변형될 수 있으므로 시험 시방과 덕트가 견딜 수 있는 압력을 먼저 확인한다.</p>
+<p class="bullet">• 적합: 측정 누기량 ≤ 허용 누기량. 불합격: 측정 누기량이 허용량 초과.</p>
+<p class="bullet">• 점검부위: 플랜지·이음매·접속부·점검구·댐퍼 축 등에서 누기 확인. 덕트가 가려지기 전에 보수하고 동일 시험조건으로 재시험함.</p>
+<p class="bullet">• 시험압력이 덕트와 폐쇄판의 허용압력을 초과하면 변형 또는 파손될 수 있어 안전조건을 확인함.</p>
 <h3>6. 기술사 차별점 포인트</h3>
-<p>천장이나 보온재로 덕트를 가리기 전에 시험하면 새는 이음부를 찾아 바로 보수하고 다시 잴 수 있다. 판정할 때는 적용 규격에 따라 계통 설계풍량 대비 기준인지, 단위 덕트 면적 기준인지 구분한다.</p>
+<p class="bullet">• <strong>시공 단계:</strong> 보온 및 천장 마감 전에 검사하고 보수 완료 후 재시험함.</p>
+<p class="bullet">• <strong>에너지:</strong> 급기 누기는 말단 부족을 보상하는 송풍기 동력을 증가시키므로 기밀시공이 반송 에너지 절약으로 이어짐.</p>
+<p class="bullet">• <strong>판정:</strong> 계통 설계풍량 대비 누기율과 압력·면적 기준 기밀등급을 구분하고 시험 구간·압력·시간·실측값을 보고서에 기록함.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 확인 범위 기준)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>129회</td><td>3교시 3번: DW143에 따른 덕트누기시험 목적·효과·방법(공개 문제지 전재 확인; 요지).</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>129회</td><td><a href="https://www.q-net.or.kr/cst006.do?artlSeq=5211602&brdId=Q006&code=1203&gId=&gSite=Q&id=cst00602">3교시 3번</a>: 덕트누기시험(Duct Leakage Test) 중 영국공조건설협회규격(DW143)에 따른 시험 목적 및 효과, 방법에 대하여 설명하시오.</td></tr></table></div>
 <p>타 종목·연계 기출: 건축 91·120·106회 및 건축용어 95회: 덕트 압력시험, 장비 casing, 시험장치, 누기테스트. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 목적·허용누기량 / 25점: 장치도·절차·판정.</p>
 <h3>8. 노트 핵심 포인트</h3>
@@ -461,16 +478,13 @@
 </article><article id="q09" data-frequency="하" data-source-pages="419–421" data-importance="A"><h2>Q09. 자동제어밸브에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="419"><p class="frequency">기출 빈도: 하</p>
 <p>※ 부분 중복: 제1편 CH07 Q09 차압유량조절밸브, CH09 Q03 자동제어.</p>
 <h3>1. 개요</h3>
-<p>자동제어밸브는 제어기 신호에 따라 유로를 열고 닫아 열교환기나 코일 유량을 조절한다. 실내온도가 설정값보다 높을 때 냉방코일의 냉수밸브를 더 여는 식이다. 필요한 유량과 차압에 맞춰 크기와 유량 특성을 고르고, 전원 상실 시 열릴지 닫힐지도 정한다.</p>
+<p class="bullet">• <strong>정의:</strong> 자동제어밸브(Control Valve)는 제어기의 전기·공기압 신호에 따라 밸브 개도(열리는 정도)를 조절하여 냉온수·증기 등 유체의 유량·압력·온도를 제어하는 밸브임.</p>
+<p class="bullet">• <strong>작동 원리:</strong> 냉방 요구 증가 → 온도조절기의 냉방 명령 → 구동기가 냉수밸브를 더 개방 → 냉수유량 증가 → 코일 냉방능력 증가.</p>
+<p class="bullet">• <strong>목적:</strong> 설정 온도를 유지하고 과잉 유량을 줄여 에너지를 절약하며 전원·신호 이상 시에도 안전한 동작이 이루어지도록 선정함.</p>
 <h3>2. <mark>분류</mark> 및 구조</h3>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p419-28" width="1543" height="473" loading="lazy" alt="2방 3방 혼합 3방 분류" style="--crop-width:514px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 위는 유로: 2방은 한 줄, 3방 혼합은 두 흐름이 합쳐지고, 3방 분류는 한 흐름이 갈라진다. 아래 그래프의 가로축 개도는 밸브가 열린 정도다. 급개방은 조금만 열어도 유량이 크게 늘고, 등비율은 같은 크기로 더 열 때 유량이 비슷한 비율로 늘어난다.</p>
-<p>작동원 전동, 전기유압, 전자(Solenoid), 공기압, 유압</p>
-<p>재질 주철·주강·스테인리스 등(압력·온도·부식 기준)</p>
-<p>접속 나사·플랜지·용접</p>
-<p>유로 2방: 유량 조절 / 3방 <mark>혼합:</mark> 2유입 1유출 / 3방 분류: 1유입 2유출</p>
-<p>형식 글로브, 볼, 버터플라이, 전자식. 밸브 고유 유량특성 및 제어범위 고려</p>
-<p>유량특성 선형·등비율·급개방(Quick Opening)</p>
+<div class="table-wrap"><table><tr><th scope="col">분류 기준</th><th scope="col">종류·특징</th></tr><tr><td>작동원</td><td>전동식(모터), 전기유압식, 전자식(Solenoid, 전자석), 공기압식, 유압식</td></tr><tr><td>재질</td><td>주철, 주강, 스테인리스 등 유체 압력·온도·부식성에 따라 선택</td></tr><tr><td>접속</td><td>나사, 플랜지, 용접 등 배관 조건에 따라 선택</td></tr><tr><td>유로</td><td>2방: 1유입 1유출 / 3방 <mark>혼합:</mark> 2유입 1유출 / 3방 분류: 1유입 2유출</td></tr><tr><td>밸브 형식</td><td>글로브, 볼, 버터플라이, 솔레노이드 등 유량특성·차압·작동방식에 따라 선정</td></tr></table></div><div class="table-wrap"><table><tr><th scope="col">유로 형식</th><th scope="col">역할</th><th scope="col">공조 적용</th></tr><tr><td>2방(2-way)</td><td>한 유로의 유량 증감·차단</td><td>냉온수 변유량 계통, VFD 펌프와 연동</td></tr><tr><td>3방 혼합</td><td>두 유체를 한 유로로 합침</td><td>온도가 다른 물을 섞어 공급온도 조절</td></tr><tr><td>3방 분류</td><td>한 유체를 두 유로로 분배</td><td>코일 유량과 우회(바이패스) 유량 분배, 분기 저항을 조정하면 계통 전체 유량을 근사적으로 일정하게 유지</td></tr></table></div><div class="table-wrap"><table><tr><th scope="col">고유 유량특성(차압 일정)</th><th scope="col">개도 변화와 유량</th><th scope="col">적용</th></tr><tr><td>선형(Linear)</td><td>같은 개도 증가량마다 유량이 같은 양만큼 증가</td><td>압력차 일정한 유량제어</td></tr><tr><td>등비율(Equal Percentage)</td><td>같은 개도 증가량마다 유량이 같은 비율로 증가, 작은 개도에서 완만한 증가</td><td>냉온수 코일 열량제어에 유리: 작은 유량 증가에도 열량이 급격히 증가하는 특성 보완</td></tr><tr><td>급개방(Quick Opening)</td><td>낮은 개도에서 유량이 급격히 증가</td><td>ON/OFF 개폐 등 빠른 개방</td></tr></table></div><p class="bullet">• 고유 유량특성은 밸브 차압을 일정하게 유지한 시험 특성임. 실제 설치 후에는 배관·코일 압력손실과 펌프제어로 차압이 변하여 유량특성도 달라짐.</p>
 <h3>3. 선정방법</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 설계유량과 차압으로 밸브를 고른 뒤, 너무 큰 밸브가 작은 개도에 제어를 몰아 불안정해질 수 있는 이유를 덧붙인다.</p>
 <p class="bullet">• <mark>유체</mark>의 종류·온도·압력·부식성을 확인한 뒤 설계유량과 차압으로 Cv 또는 Kv를 구한다. 그 값으로 밸브 크기와 유량특성을 고르고, 구동기와 <mark>고장 시 밸브 위치(Fail Position)</mark>를 정한 후 소음·캐비테이션 가능성을 확인한다.</p>
@@ -481,7 +495,7 @@
 <p class="symbol">\(C_v\) : 미국식 유량계수(물·1 psi) [US gal/min]</p>
 <p class="symbol">\(\Delta p_b\) : 밸브 전후 차압 [bar]</p>
 <p class="symbol">\(\mathrm{SG}\) : 물 기준 액체 비중 [무차원]</p>
-<p class="bullet">• 밸브 유량계수 식은 비압축성 액체 기준이며, 계수에 맞춰 유량과 차압 단위를 통일한다.</p>
+<p class="bullet">• 밸브 유량계수 식은 비압축성 액체의 일반적인 난류, 비캐비테이션 조건에 적용함. 기체·증기나 캐비테이션이 발생하는 유체는 별도 제조사 산정식 적용.</p><p class="bullet">• 유도: 고정된 개도에서 유량은 차압의 제곱근에 비례함. \(\Delta p\propto \rho Q^2\)에서 유량을 정리하면 \(Q\propto\sqrt{\Delta p/\rho}\). 단위를 맞추고 기준 물의 밀도로 무차원화한 비중 SG와 유량계수를 적용함.</p><p class="bullet">• Kv는 기준 물이 1 bar 차압에서 흐르는 m³/h, Cv는 기준 물이 1 psi 차압에서 흐르는 US gal/min의 값임. 1 m³/h = 4.403 US gal/min, 1 bar ≈ 14.504 psi이므로 Cv/Kv = 4.403/√14.504 ≈ 1.156.</p>
 <p class="equation-label"><strong>SI 유량계수 A_v의 정의</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p419-31"><span class="math-text">\[A_v=Q_s\sqrt{\frac{\rho}{\Delta p_p}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p419-31" width="213" height="52" loading="lazy" alt="수식" style="--crop-width:106.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(A_v\) : SI 유량계수(실제 면적 아님) [m²]</p>
@@ -489,27 +503,35 @@
 <p class="symbol">\(\rho\) : 측정 액체 밀도 [kg/m³]</p>
 <p class="symbol">\(\Delta p_p\) : 밸브 전후 차압 [Pa]</p></section><section class="source-section" data-page="420">
 
-<p>IEC 계수 정의 및 제조사 자료 확인.</p>
-<p class="term-note">밸브 압력손실비(Authority)는 설계유량에서 회로 전체 압력손실 중 밸브가 차지하는 비율이다. <a href="https://www.auric.or.kr/User/Rdoc/DocRdoc.aspx?dn=3575&amp;returnVal=RD_T">국내 설비 연구의 용례</a>.</p>
+<p class="bullet">• Av의 단위는 m²이지만 밸브의 실제 개구면적이 아니라 SI 유량계수임. 기준 차압과 밀도로 환산한 유량을 나타냄.</p>
+<p class="bullet">• Kv·Cv는 기준 물과 특정 압력단위를 사용하고 Av는 m³/s, Pa, kg/m³의 SI 단위를 사용하므로 수치만 비교하지 않음.</p>
+<p class="bullet">• <strong>밸브 압력손실비(Valve Authority):</strong> 설계유량에서 밸브 전개 시 유량이 변하는 회로의 전체 압력손실 중 밸브가 차지하는 비율임. 밸브가 유량조절을 얼마나 안정적으로 할 수 있는지를 나타냄.</p>
 <p class="equation-label"><strong>밸브 압력손실비(Authority) 계산식 (설계 운전점 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p420-32"><span class="math-text">\[a=\frac{\Delta p_v}{\Delta p_v+\Delta p_r}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p420-32" width="161" height="46" loading="lazy" alt="수식" style="--crop-width:80.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(a\) : 밸브 압력손실비 [무차원]</p>
 <p class="symbol">\(\Delta p_v\) : 설계유량에서 전개 밸브의 압력손실 [Pa]</p>
 <p class="symbol">\(\Delta p_r\) : 나머지 회로 압력손실 [Pa]</p>
-<p>밸브의 압력손실이 회로 전체에서 차지하는 비율이 너무 작으면 밸브를 움직일 때 밸브 전후 차압도 크게 변한다. 그 결과 설치 후 실제 유량 변화가 밸브 자체의 설계 특성과 달라진다.</p>
-<h3>4. 적용 유의</h3>
+<p class="bullet">• 예: 설계유량 10 m³/h, 밸브 차압 25 kPa(0.25 bar), 물 SG=1 → 필요 Kv=10/√0.25=20 m³/h, Cv≈23.1. 전체 분기 압력손실이 50 kPa이면 Authority=25/50=0.5.</p>
+<p class="bullet">• 밸브가 지나치게 크면 전개 차압이 작고 작은 개도에서만 조절하게 되어 유량 변화가 급격하거나 제어가 반복 진동(Hunting)할 수 있음. 반대로 밸브가 너무 작으면 전개해도 유량이 부족하거나 압력손실이 커짐.</p>
+<p class="bullet">• 압력손실비가 0.5라는 것은 설계유량에서 밸브가 분기 전체 압력손실의 절반을 차지한다는 뜻임. 예시로 활용하고 모든 밸브에 일률적인 정답으로 적용하지 않음.</p>
+<h4>제어밸브 선정 순서</h4><div style="display:grid;gap:.4rem;max-width:650px;margin:1rem auto;text-align:center"><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">1. 운전조건 확인<br><small>유체 종류, 온도, 정격압력, 점도·부식성</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">2. 설계유량 및 가용차압 계산<br><small>코일·배관 압력손실과 분기 설계유량</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">3. 필요 유량계수 계산<br><small>Kv·Cv·Av 중 단위에 맞춰 산정</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">4. 밸브 종류·특성·구동기 선정<br><small>2방/3방, 등비율/선형, 제어범위 및 차압 검토</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">5. 안전성 및 기능 확인<br><small>닫힘차압, 정전 안전위치, 소음·캐비테이션, 최소유량</small></div></div><h3>4. 적용 유의</h3>
 <p class="bullet">• 2방 밸브를 쓰는 변유량 계통에서는 여러 밸브가 닫히면 전체 유량이 줄고 차압이 높아질 수 있다. 펌프 차압을 제어하고 열원기기 등이 요구하는 최소유량을 확보한다.</p>
 <p class="bullet">• 3방 밸브는 두 흐름을 합치는 혼합용과 한 흐름을 둘로 나누는 분류용의 포트 방향을 확인한다. 정유량으로 구성할 때는 코일을 지나는 길과 우회하는 길의 저항이 맞도록 바이패스 유량을 조정한다.</p>
-<p class="bullet">• 밸브의 최대 차압·<mark>닫힘차압,</mark> 정격 압력·온도, 구동력 및 정전 안전 위치 확인. [B]</p>
+<p class="bullet">• <strong>닫힘차압(Close-off Pressure):</strong> 구동기가 밸브를 완전히 닫아 누설 기준을 만족시킬 수 있는 최대 전후 차압임. 밸브의 최대 운전차압과 <mark>닫힘차압,</mark> 정격 압력·온도 및 구동력 확인.</p>
+<p class="bullet">• <strong>캐비테이션:</strong> 밸브 축소부에서 압력이 액체의 포화증기압 아래로 내려가 증기 기포가 발생하고 압력 회복부에서 기포가 붕괴하여 소음·진동·침식을 일으키는 현상임. 기기 허용 차압 및 유체 온도에 맞추어 선정함.</p>
+<p class="bullet">• <strong>고장 시 안전위치:</strong> 정전·구동신호 상실 시 고장 시 열림(FO, Fail Open), 고장 시 닫힘(FC, Fail Close), 위치유지 등을 설비 안전목적에 맞게 정함. 동결 위험 난방코일 등은 현장 조건에 따라 결정함.</p>
+<p class="bullet">• <strong>압력독립형 밸브(PICV):</strong> 밸브 내 차압조절부와 유량조절부를 이용해 허용 차압범위 내에서 설정 유량을 유지함. 제조사 최소·최대 차압을 확인함.</p>
 <h3>5. 참고 기출문제 (건축 106회)</h3>
 <p class="bullet">• 열교환기 6,285 MJ/h, 공급/환수 392/332 K, 물의 비열 4.19 kJ/(kg・K), 밀도 1,000 kg/m³.</p>
 <p class="bullet">• 밸브 전단 500 kPa, 후단 570 kPa 조건에서 밸브 유량계수를 구하시오.</p>
 <p class="bullet">• 주의: 전단 압력이 후단보다 낮으므로 원문 압력 방향 확인 필요.</p>
 <h3>6. 기술사 차별점 포인트</h3>
-<p>밸브 앞뒤 압력차가 부족하면 끝까지 열어도 설계 유량이 나오지 않는다. 반대로 차압이 운전 중 크게 달라지면 같은 개도에서도 유량이 달라진다. 가장 불리한 코일에서 필요한 차압을 확보하면서 펌프 제어 또는 차압조절로 변동을 줄인다.</p>
+<p class="bullet">• <strong>펌프 연동:</strong> 2방 밸브가 닫혀 유량이 감소하면 펌프 차압을 낮춰 과도한 밸브 차압·소음 및 소비동력을 줄임. 최불리 코일은 필요한 차압을 확보함.</p>
+<p class="bullet">• <strong>밸브 과대선정 방지:</strong> 배관과 같은 관경만으로 선정하지 않고 설계유량 및 차압으로 Kv를 구하여 적절한 유량특성을 확보함.</p>
+<p class="bullet">• <strong>3방 계통:</strong> 코일과 바이패스 회로의 저항을 조정하고 포트 방향을 확인하여 의도한 물 분배 및 전체 유량이 유지되도록 함.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 확인 범위 기준)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>129회</td><td>3교시 2번: 자동제어 밸브(Control Valve) 선정 시 고려사항(공개 문제지 전재 확인; 요지).</td></tr><tr><td>129회</td><td>밸브의 유량계수(Flow Coefficient Value)에 대하여 설명하시오.</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>129회</td><td><a href="https://www.q-net.or.kr/cst006.do?artlSeq=5211602&brdId=Q006&code=1203&gId=&gSite=Q&id=cst00602">3교시 2번</a>: 자동제어 밸브(Control Valve) 선정 시 고려사항에 대하여 설명하시오.</td></tr><tr><td>129회</td><td><a href="https://www.q-net.or.kr/cst006.do?artlSeq=5211602&brdId=Q006&code=1203&gId=&gSite=Q&id=cst00602">1교시 2번</a>: 밸브의 유량계수(Flow Coefficient Value)에 대하여 설명하시오.</td></tr></table></div>
 <p>타 종목·연계 기출: 건축 109회: 2-way/3-way 비교 및 선정, 115회: PDCV/PDV, 106회: Cv·Kv·Av 및 열교환기 밸브 계산. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: Cv·Kv·종류 / 25점: 비교·선정·Authority / 계산형: 유량계수.</p>
 <h3>8. 노트 핵심 포인트</h3>
@@ -532,8 +554,10 @@
 </article><article id="q10" data-frequency="중" data-source-pages="422–423" data-importance="B"><h2>Q10. 마노미터(Manometer)와 피토튜브(Pitot Tube)를 이용한 유량 측정방법에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="422"><p class="frequency">기출 빈도: 중</p>
 <p>※ 부분 중복: 제1편 CH01 Q05 베르누이, CH05 Q58 덕트압력, CH09 Q07 유량계.</p>
 <h3>1. 개요</h3>
-<p>피토튜브를 흐름에 맞추고 <mark>전압</mark>과 <mark>정압</mark>의 차이(동압)를 마노미터로 읽는다. 액주식 마노미터에서는 이 차이가 액체 기둥의 높이차로 나타난다. 덕트 단면의 여러 지점에서 유속을 구해 평균한 뒤 단면적을 곱하면 유량이 된다.</p>
-<h3>2. 원리</h3>
+<p class="bullet">• <strong>정의:</strong> 마노미터(Manometer, 액주계)는 액체 기둥의 높이차 또는 압력센서를 이용해 압력차를 측정하는 계측기임. 피토튜브(Pitot Tube, 피토관)는 흐르는 유체의 <mark>전압</mark>과 <mark>정압</mark>의 차(동압)를 이용해 유속을 측정함.</p>
+<p class="bullet">• <strong>원리:</strong> 흐르던 유체를 정면 구멍에서 정지시키면 운동에너지가 압력으로 전환되어 전압이 됨. 측면 구멍의 정압과 비교하면 동압을 얻을 수 있음.</p>
+<p class="bullet">• <strong>목적:</strong> 덕트 단면의 여러 위치에서 유속을 측정하여 평균유속 및 풍량을 산정하고 TAB에서 설계풍량과 비교함.</p>
+<h3>2. 원리</h3><div class="table-wrap"><table><tr><th scope="col">압력 종류</th><th scope="col">뜻</th><th scope="col">측정 위치</th></tr><tr><td>정압(Static Pressure)</td><td>유체 자체가 벽면 등에 가하는 압력</td><td>기류 방향과 평행한 측면 구멍</td></tr><tr><td>동압(Velocity Pressure)</td><td>유체의 운동에 해당하는 압력, ρV²/2</td><td>전압에서 정압을 뺌</td></tr><tr><td>전압(Total Pressure)</td><td>정압+동압, 비압축성 유동에서 정지시킨 압력</td><td>흐름 정면을 향하는 구멍</td></tr></table></div>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p422-33" width="1277" height="326" loading="lazy" alt="pt / Δh" style="--crop-width:425.6px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> pₜ는 공기 흐름을 정면으로 받아 멈추게 했을 때의 압력(전압), Δh는 두 액체 기둥의 높이차다. 전압과 관 옆면에서 잰 정압을 마노미터 양쪽에 연결하면 높이차로 동압을 읽을 수 있다.</p>
 
@@ -545,14 +569,16 @@
 <p class="symbol">\(g\) : 중력가속도 [m/s²]</p>
 <p class="symbol">\(\Delta h\) : 액주 높이차 [m]</p>
 
-<p>같은 높이의 압력취출점을 가정.</p>
+<p class="bullet">• 유도: 같은 높이의 압력취출점에서 액주계 내부에 밀도가 다른 두 유체가 정지해 있으면 높이차에 대응하는 정수압 차이가 \(\rho_m g\Delta h-\rho_f g\Delta h\)가 되므로 위 식이 됨.</p><p class="bullet">• 예: 공기밀도 1.2 kg/m³, 물 액주계 밀도 1,000 kg/m³, 높이차 5 mm(0.005 m) → 약 49 Pa. 공기 측정 시 공기 밀도항을 작다고 보고 1 mmAq≈9.81 Pa로 환산할 수 있음.</p><p class="bullet">• 두 취출점의 높이가 같고 액주계액이 측정유체보다 무거운 일반 U자관을 가정함. 높이가 다르면 위치에 따른 정수압도 반영함.</p>
 <p class="equation-label"><strong>피토튜브 유속 계산식 (전압−정압 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p422-36"><span class="math-text">\[p_t=p_s+p_v,\qquad V=C\sqrt{\frac{2(p_t-p_s)}{\rho}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p422-36" width="389" height="53" loading="lazy" alt="수식" style="--crop-width:194.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(p_t,p_s,p_v\) : 전압·정압·동압 [Pa]</p>
 <p class="symbol">\(V\) : 측정점의 유속 [m/s]</p>
 <p class="symbol">\(C\) : 피토튜브 교정계수 [무차원]</p>
 <p class="symbol">\(\rho\) : 측정유체 밀도 [kg/m³]</p>
-<p class="bullet">• 이상적인 피토튜브의 교정계수는 약 1이다.</p><p>교정계수는 실제 기기로 잰 값과 기준값의 차이를 맞추는 계수다.</p>
+<p class="bullet">• 피토관 교정계수 C는 이론 계산값과 실제 측정값의 차이를 보정하는 계수임. 일반 피토정압관의 이상적인 값은 약 1이나 실제 교정값을 적용함.</p>
+<p class="bullet">• 유도: 높이 변화·에너지손실·압축성 영향을 무시한 베르누이식에서 흐르던 공기가 정체되는 지점(유속 0)의 전압은 \(p_t=p_s+\rho V^2/2\)임. 이를 유속에 대하여 정리하면 위 식이 됨.</p>
+<p class="bullet">• 정압과 전압은 각각 대기압을 기준으로 음수가 될 수 있지만 같은 기준으로 측정한 동압은 정상적인 순방향 측정에서 음수가 되지 않음.</p>
 <h3>3. 측정방법</h3>
 <p class="bullet">• 전압은 피토튜브에서 기류를 정면으로 받는 구멍으로 잰다.</p>
 <p class="bullet">• 정압은 기류가 정면으로 부딪치지 않는 피토튜브 측면 구멍이나 관 벽의 정압 구멍으로 잰다.</p>
@@ -562,20 +588,24 @@
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p423-37" width="1237" height="316" loading="lazy" alt="원형: 직경별 측정 장방형: 측점 배열(개념도)" style="--crop-width:412px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 여러 점에서 유속을 재는 이유는 덕트의 가운데와 벽 가까이에서 공기 속도가 다를 수 있기 때문이다. 원형은 지름을 가로질러, 장방형은 단면에 바둑판처럼 측정점을 잡는다.</p>
 
 <div class="table-wrap"><table><tr><th scope="col">교재 방법</th><th scope="col">측정점 및 조건</th></tr><tr><td>등면적 분할법</td><td>원형덕트 2직경 방향 등면적 배치(교재 20점 이상), 장방형 16점 이상, 측정점 간격 등 해당 규격 확인</td></tr><tr><td>대수선형 분할법(Log-T)</td><td>장방형 각 방향 대수적 분할, 벽 근처 속도분포 반영. 교재는 25점 이상 예시</td></tr></table></div>
-<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 피토튜브를 여러 지점에 대어 각 동압에서 개별 유속을 먼저 구한 뒤, 단면적 가중평균으로 전체 유량을 구함. 동압과 유속은 비례하지 않으므로 동압을 먼저 평균하면 같은 값이 나오지 않는다.</p><p class="equation-label"><strong>유속의 면적가중 평균과 체적유량</strong></p>
+<h4>피토관 풍량 산정 절차</h4><div style="display:grid;gap:.4rem;max-width:650px;margin:1rem auto;text-align:center"><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">1. 측정 단면 선정<br><small>엘보·댐퍼·분기 등 유동 교란부에서 충분히 떨어진 직관부</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">2. 단면 측정점 설정<br><small>원형은 직경 방향, 장방형은 등면적 또는 Log-T 규칙</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">3. 각 점의 동압 측정<br><small>전압구와 정압구를 차압계 양쪽에 연결</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">4. 측점별 유속 환산<br><small>동압의 제곱근으로 유속을 각각 계산</small></div><div aria-hidden="true" style="font-size:1.3em;color:#287695">↓</div><div style="border:1.5px solid #6991a6;border-radius:7px;background:#eaf4f8;color:#193b4a;padding:.65rem .8rem">5. 평균유속·풍량 산정<br><small>적용 분할법의 평균 규칙 및 전체 덕트 단면적 적용</small></div></div><p class="equation-label"><strong>유속의 면적가중 평균과 체적유량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p423-38"><span class="math-text">\[\bar V=\frac{\sum_i V_iA_i}{\sum_i A_i},\qquad Q=A\bar V\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p423-38" width="239" height="87" loading="lazy" alt="수식" style="--crop-width:119.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\bar V\) : 단면 전체의 면적가중 평균유속 [m/s]</p>
 <p class="symbol">\(V_i\) : i번 대표 구역의 측정 유속 [m/s]</p>
 <p class="symbol">\(A_i\) : i번 측정값의 대표 면적 [m²]</p>
 <p class="symbol">\(A\) : 전체 유로 단면적 [m²]</p>
 <p class="symbol">\(Q\) : 체적유량 [m³/s]</p>
-<p>각 측정점이 같은 면적을 대표한다면 지점별로 계산한 유속을 더해 측정점 수로 나눈다. 유속과 동압은 정비례하지 않으므로 동압을 먼저 평균하면 같은 결과가 나오지 않는다.</p>
+<p class="bullet">• 등면적 분할법에서 각 측정점의 대표면적이 같으면 유속을 더해 측정점 수로 나눔. Log-T 방식은 정해진 측점 배치가 벽면 쪽 속도감소를 반영하며 해당 규격의 평균 규칙을 적용함.</p>
+<p class="bullet">• 예: 동일 면적을 대표하는 측정점의 동압 24 Pa, 54 Pa(공기밀도 1.2 kg/m³, C=1) → 유속 각각 6.32 m/s, 9.49 m/s → 평균 7.91 m/s. 덕트 0.5×0.4 m이면 풍량 1.58 m³/s(약 5,692 m³/h).</p>
+<p class="bullet">• 동압을 먼저 평균하면 39 Pa → 8.06 m/s로 실제 유속 평균과 달라짐. 유속은 동압의 제곱근에 비례하므로 반드시 측점별 유속을 먼저 산정함.</p>
 <p class="bullet">• 엘보·댐퍼·분기 근처는 기류가 치우치므로 충분한 직관 길이를 확보한다. 측정점과 피토튜브의 방향, 공기 밀도, 차압계 영점을 확인한다. 구체적인 직관 길이와 측정점 수는 적용 기준에 따른다. [D]</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>덕트 굴곡이나 댐퍼 뒤에서는 속도가 고르지 않으므로 가능하면 곧은 구간에서 여러 점을 잰다. 동압이 작으면 차압계의 오차가 유량에 크게 반영되므로 저압 범위의 교정된 계기를 쓰고 실제 공기 밀도로 계산한다.</p>
+<p class="bullet">• <strong>측정단면:</strong> 엘보·댐퍼·분기 직후는 유동이 치우쳐 있으므로 규격상 적합한 직관을 확보하고 측점별 유속을 측정함.</p>
+<p class="bullet">• <strong>저풍속:</strong> 동압이 속도의 제곱에 비례하여 저속일 때 차압이 매우 작으므로 정밀 차압계 또는 적합한 열선풍속계를 선택함.</p>
+<p class="bullet">• <strong>오차 방지:</strong> 영점·누설·피토관 방향·실제 공기밀도 및 측정점 위치를 확인하고, 풍량조정 후 다시 측정함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차; 확인 범위 기준)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>87회</td><td>피토튜브(Pitot Tube)에 의한 유량측정 원리를 설명하시오.</td></tr><tr><td>95회</td><td>피토관(Pitot Tube)의 유량측정원리에 대하여 설명하시오.</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>87회</td><td><a href="https://www.q-net.or.kr/cst006.do?artlSeq=5010849&brdId=Q006&code=1203&gSite=Q&id=cst00602">1교시 13번</a>: 피토튜브(Pitot Tube)에 의한 유량측정 원리를 설명하시오.</td></tr><tr><td>95회</td><td>피토관(Pitot Tube)의 유량측정원리에 대하여 설명하시오.</td></tr></table></div>
 <p>타 종목·연계 기출: 113회 유량측정법의 종류에 대해 설명하시오(연계). / 건축용어 111회: 마노미터로 정압·동압·전압 측정방법 도시. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 동압·유속식 / 25점: 압력 측정도 및 Traverse.</p>
 <h3>7. 노트 핵심 포인트</h3>
@@ -597,11 +627,13 @@
 <p>※ 부분 중복: 제1편 CH09 Q07 유량계·Q06 TAB.</p>
 <h3>1. 개요</h3>
 <p class="abbr-guide"><strong>약어:</strong> TAB(시험·조정·균형)에서는 측정한 배관 유량이 설계값과 맞는지 확인하고 밸브 등을 조정한다.</p>
-<p>초음파 유량계는 흐름 방향과 역방향의 초음파 도달 시간 차이 또는 반사파 주파수 변화를 이용한다. 배관을 자르지 않는 외장형은 시공에 유리하지만 만관, 센서 간격·접촉, 배관 제원과 유동 상태를 확인해야 한다.</p>
+<p class="bullet">• <strong>정의:</strong> 초음파 유량계(Ultrasonic Flow Meter)는 배관을 흐르는 유체에서 초음파의 전파시간 또는 반사파의 주파수 변화를 검출하여 평균유속과 유량을 산정하는 계측기임.</p>
+<p class="bullet">• <strong>원리:</strong> 흐름을 따라 전달되는 신호는 빠르고 거슬러 전달되는 신호는 느린 점을 이용하는 전파시간차식과, 이동하는 부유물·기포에 반사되는 신호의 주파수가 변하는 점을 이용하는 도플러식으로 분류함.</p>
+<p class="bullet">• <strong>목적:</strong> 냉온수·급수·배수의 유량 측정, 열량계 및 TAB에 활용함. 외장형(Clamp-on)은 배관을 절단하지 않고 설치 가능함.</p>
 <h3>2. 종류 및 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 순방향과 역방향 전파시간이 왜 달라지는지 쓰고, 직관 길이·충만 여부·기포가 측정을 흔드는 이유를 덧붙인다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p424-39" width="900" height="181" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:449.7px"></figure><p class="figure-guide" style="margin:.4rem 0 1rem;padding:.45rem .65rem;border-inline-start:3px solid var(--accent);font-size:.95em"><strong>그림 읽기:</strong> 물 흐름을 따라가는 초음파와 거슬러 가는 초음파의 경로를 비교한다. 순방향은 먼저, 역방향은 나중에 도착한다. 이 전파시간 차로 유속을 구한다.</p>
-<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">원리·적용</th></tr><tr><td class="marked"><mark>전파시간차(</mark>Transit-time)</td><td>순·역방향 전파시간차를 측정. 비교적 깨끗한 액체, 냉온수·급수</td></tr><tr><td><mark>Doppler</mark></td><td>부유물·<mark>기포</mark>에 의해 반사된 초음파 주파수 변화 측정. 반사체가 필요한 오염수·슬러 리 등</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col"><mark>전파시간차(</mark>Transit-time)</th><th scope="col">도플러식(<mark>Doppler</mark>)</th></tr><tr><td>검출값</td><td>순·역방향 신호의 전파시간</td><td>부유물·<mark>기포</mark>에 반사된 신호의 주파수 변화</td></tr><tr><td>작동 원리</td><td>순방향은 c+유속성분, 역방향은 c−유속성분에 따라 전파시간 차이</td><td>움직이는 반사체의 이동속도에 따라 반사파 주파수가 변화</td></tr><tr><td>적합 유체</td><td>초음파가 잘 전달되는 비교적 깨끗한 냉온수·급수</td><td>부유물·기포 등 반사체가 적절히 포함된 오폐수·슬러리</td></tr><tr><td>장점</td><td>일반 공조 냉온수 계측에 적합, 관 외부 부착 가능</td><td>반사 신호를 활용하여 깨끗하지 않은 액체 측정 가능</td></tr><tr><td>주의</td><td>다량 기포·고형분과 음로 차단 주의</td><td>반사체가 없으면 신호 부족, 반사체 속도가 유체 평균속도를 대표해야 함</td></tr></table></div>
 <p class="equation-label"><strong>초음파의 순방향·역방향 전파시간</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p424-41"><span class="math-text">\[t_d=\frac{L}{c+V\cos\theta},\qquad t_u=\frac{L}{c-V\cos\theta}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p424-41" width="345" height="39" loading="lazy" alt="수식" style="--crop-width:172.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(t_d\) : 순방향 초음파 전파시간 [s]</p>
@@ -609,26 +641,28 @@
 <p class="symbol">\(L\) : 유체 내 초음파 전파 거리 [m]</p>
 <p class="symbol">\(c\) : 유체 내 음속 [m/s]</p>
 <p class="symbol">\(V\) : 환산 유속 [m/s]</p>
-<p class="symbol">\(\theta\) : 초음파 경로와 유동 방향 사이의 각 [°]</p>
+<p class="bullet">• 초음파가 흐름방향과 각 θ를 이루므로 그 경로 방향의 유속성분은 Vcosθ임. 음속에 그 성분을 더하거나 빼면 순·역방향 전파속도가 됨. 시간=거리/속도 적용.</p><p class="symbol">\(\theta\) : 초음파 경로와 유동 방향 사이의 각 [°]</p>
 
 <p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 순·역 전파시간의 역수 차를 계산하면 두 식에 공통인 음속 c가 상쇄됨 → 경로 방향 성분을 실제 유속으로 환산 → 단면적을 곱해 유량.</p><p class="equation-label"><strong>전파시간차로 구하는 평균 유속과 체적유량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p424-42"><span class="math-text">\[V=\frac{L}{2\cos\theta}\left(\frac{1}{t_d}-\frac{1}{t_u}\right),\qquad Q=AV\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p424-42" width="344" height="42" loading="lazy" alt="수식" style="--crop-width:171.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(A\) : 유로 단면적 [m²]</p>
 <p class="symbol">\(Q\) : 체적유량 [m³/s]</p>
 
-<p class="bullet">• 초음파 경로 평균유속을 단면 평균유속으로 환산할 때 필요에 따라 유속분포 보정을 적용한다.</p>
+<p class="bullet">• 간략 유도: 두 전파시간식의 역수를 취하면 \(1/t_d=(c+V\cos\theta)/L\), \(1/t_u=(c-V\cos\theta)/L\). 두 식을 빼면 \(1/t_d-1/t_u=2V\cos\theta/L\)로 음속 c가 상쇄됨. V에 대하여 정리하고 단면적을 곱함.</p><p class="bullet">• 위 식은 음로상 평균유속을 이용한 이상적 산정식임. 실제 유량계는 배관벽·라이닝에서의 반사와 굴절, 음로 평균유속과 단면 평균유속 차이를 보정함.</p><p class="equation-label"><strong>도플러식 반사파 주파수 변화(이상적인 단일 송수신 경로)</strong></p><div class="equation formula-memory">\[\Delta f\simeq\frac{2f_0 V\cos\theta}{c}\]</div><p class="symbol">\(\Delta f\) : 송신 주파수 대비 반사 주파수 변화량 [Hz]</p><p class="symbol">\(f_0\) : 송신 초음파 주파수 [Hz]</p><p class="symbol">\(V\) : 반사체의 유동 방향 속도 [m/s]</p><p class="symbol">\(\theta\) : 음로와 유동 방향 사이 각 [°]</p><p class="symbol">\(c\) : 유체 내 음속 [m/s]</p><p class="bullet">• 송신파가 이동하는 반사체에 도달할 때와 반사파가 돌아올 때 각각 도플러 효과가 발생하며 반사체 속도가 음속에 비해 매우 작을 때 계수 2로 근사함. 주파수 변화의 크기로 유속을 산정하고, 방향은 부호에 따라 판단함. 실제 송수신 각과 유속분포를 기기별로 보정함.</p>
 <h3>3. 특징</h3>
-<p class="bullet">• 클램프온 방식은 검출기를 배관 바깥에 붙인다. 배관을 자르거나 운전을 멈출 필요가 적고, 계측기 자체 때문에 생기는 압력손실은 거의 없다.</p>
-<p class="bullet">• 관 재질과 두께, 라이닝, 유체의 음속이 달라지면 초음파 전파시간 계산에 영향을 준다. 기포와 슬러지는 신호를 약하게 만들고, 유속이 낮을수록 작은 측정오차의 영향이 커질 수 있다.</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">외장형(Clamp-on)</th><th scope="col">삽입/인라인형</th></tr><tr><td>검출기</td><td>배관 외벽에 부착</td><td>배관 내부 또는 전용 측정관에 설치</td></tr><tr><td>시공</td><td>배관 절단 및 유체 배출 필요 없음</td><td>전용 관체 또는 설치 공간 필요</td></tr><tr><td>장점</td><td>운전 중 임시 측정 가능, 검출기 직접 접촉으로 인한 추가 저항 없음</td><td>음로를 일정하게 유지하여 정밀 계측에 유리</td></tr><tr><td>단점</td><td>배관 재질·두께·라이닝·접촉 상태와 유체 조건 영향</td><td>설치 비용, 배관 가공 및 정비 고려</td></tr></table></div><p class="bullet">• 공통 장점: 유동을 막는 회전부품이 없고 응답이 빠르며 양방향 유량 측정 가능(기종별 확인).</p>
+<p class="bullet">• 저유량에서 순·역방향 전파시간차가 작아지거나 배관 진동·기포 등으로 신호 품질이 낮아질 수 있으므로 측정 하한을 확인함.</p>
 <h3>4. 측정 및 설치 주의</h3>
 <p class="bullet">• 관이 액체로 가득 차 있고 기포·침전물의 영향이 적은 곳을 고른다. 수평관에서는 위쪽의 기포와 아래쪽의 침전물을 피해 측면에 검출기를 설치하는 편이 좋다.</p>
 <p class="bullet">• 관의 외경·두께·재질, 라이닝과 유체 정보를 계기에 입력한다. 부착면을 청소하고 초음파가 잘 전달되도록 접촉매질(<mark>Couplant</mark>)을 바른다.</p>
-<p class="bullet">• 음로는 초음파가 두 검출기 사이를 지나가는 경로다. V 방식은 관 벽에서 반사시켜 같은 쪽에서 받고, Z 방식은 관을 가로질러 반대쪽에서 받는다. 선정한 방식에 맞춰 검출기 방향과 <mark>간격</mark>을 정하고, 유속 분포를 흐트러뜨리는 밸브나 펌프에서 충분히 떨어진 직관부에 설치한다.</p></section><section class="source-section" data-page="425"><p class="bullet">• 신호강도·전파시간·영점·온도·케이블 연결 확인, 교정 및 비교 측정.</p>
+<p class="bullet">• 음로는 초음파가 두 검출기 사이를 지나가는 경로다. V 방식은 관 벽에서 반사시켜 같은 쪽에서 받고, Z 방식은 관을 가로질러 반대쪽에서 받는다. 선정한 방식에 맞춰 검출기 방향과 <mark>간격</mark>을 정하고, 유속 분포를 흐트러뜨리는 밸브나 펌프에서 충분히 떨어진 직관부에 설치한다.</p></section><section class="source-section" data-page="425"><figure class="study-figure" style="margin:1rem auto;max-width:660px"><svg role="img" aria-label="V 방식은 센서 두 개가 같은 쪽, Z 방식은 센서 두 개가 반대쪽에 위치" viewBox="0 0 640 345" style="display:block;width:100%;height:auto;background:#f9fcff;border:1px solid #bfd3df;border-radius:8px"><defs><marker id="q11arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#277396"/></marker></defs><g font-family="sans-serif" font-size="15" fill="#22394a"><text x="22" y="27" font-weight="bold">V 방식 · 동일한 배관 면에 부착</text><rect x="75" y="65" width="490" height="90" rx="7" fill="#e1f1f8" stroke="#496678" stroke-width="2"/><rect x="130" y="42" width="60" height="23" rx="4" fill="#3185ac"/><rect x="450" y="42" width="60" height="23" rx="4" fill="#3185ac"/><text x="160" y="58" text-anchor="middle" fill="white" font-size="13">센서 A</text><text x="480" y="58" text-anchor="middle" fill="white" font-size="13">센서 B</text><path d="M160 65 L320 155 L480 65" fill="none" stroke="#dc7537" stroke-width="3"/><circle cx="320" cy="155" r="4" fill="#dc7537"/><text x="320" y="175" text-anchor="middle">반사점</text><path d="M95 110 H245" stroke="#277396" stroke-width="2" marker-end="url(#q11arr)"/><text x="100" y="102">물 흐름</text><text x="22" y="207" font-weight="bold">Z 방식 · 배관의 서로 반대쪽에 부착</text><rect x="75" y="245" width="490" height="76" rx="7" fill="#e1f1f8" stroke="#496678" stroke-width="2"/><rect x="130" y="222" width="60" height="23" rx="4" fill="#3185ac"/><rect x="450" y="321" width="60" height="23" rx="4" fill="#3185ac"/><text x="160" y="238" text-anchor="middle" fill="white" font-size="13">센서 A</text><text x="480" y="337" text-anchor="middle" fill="white" font-size="13">센서 B</text><path d="M160 245 L480 321" fill="none" stroke="#dc7537" stroke-width="3"/><path d="M95 295 H245" stroke="#277396" stroke-width="2" marker-end="url(#q11arr)"/><text x="100" y="287">물 흐름</text></g></svg><figcaption>주황선: 초음파 경로. V 방식은 관벽에서 한 번 반사, Z 방식은 관을 직접 가로지름(개념도).</figcaption></figure><div class="table-wrap"><table><tr><th scope="col">조건</th><th scope="col">확인 이유</th></tr><tr><td>만관 및 센서 위치</td><td>관 내부가 액체로 가득 차야 정상 음로가 확보됨. 수평관의 측면은 상부 기포 및 하부 침전물 영향 감소</td></tr><tr><td>배관 외경·두께·라이닝</td><td>관벽의 굴절·전파시간과 실제 유체 단면적을 결정</td></tr><tr><td>접촉매질</td><td>센서와 관 표면 사이 공기층 제거 → 초음파 전달 개선</td></tr><tr><td>검출기 방향·간격</td><td>기기에서 산정한 음로를 정확히 맞춰 신호 수신</td></tr><tr><td>직관 확보</td><td>밸브·펌프·엘보 뒤의 비대칭 유속분포로 인한 오차 감소</td></tr><tr><td>신호 및 영점·교정</td><td>신호강도, 전파시간, 영점, 온도·케이블 상태 및 기준유량 비교</td></tr></table></div>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>외장형 센서는 배관 벽과 라이닝을 통과해 신호를 보낸다. 실제 외경·두께·라이닝에 맞춰 센서 간격을 설정하고, 신호가 약하면 접촉 상태와 기포부터 살핀다. 가능하면 기준 유량과 비교한다.</p>
+<p class="bullet">• <strong>TAB 활용:</strong> 배관 절단 없이 냉온수 분기유량을 측정할 수 있으나 분기 밸브·엘보 가까이가 아닌 제조사에서 권장하는 측정 위치 선정.</p>
+<p class="bullet">• <strong>음로 선택:</strong> V 방식의 신호 감쇠가 크거나 관경이 큰 경우 Z 방식 등 기기에서 허용하는 음로를 선택함. 실제 관경·관재질로 센서 간격 산정.</p>
+<p class="bullet">• <strong>오차 검증:</strong> 신호강도가 낮거나 유량이 크게 흔들리면 기포·접촉매질·센서 위치를 점검하고 가능한 경우 교정된 기준계측기와 비교함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차; 확인 범위 기준)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>101회</td><td>초음파 유량계의 특징과 측정 시 주의사항을 설명하시오.</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>101회</td><td><a href="https://www.q-net.or.kr/cst006.do?artlSeq=5074610&brdId=Q006&code=1203&gId=&gSite=Q&id=cst00602">1교시 2번</a>: 초음파 유량계의 특징과 측정시 주의사항을 설명하시오.</td></tr></table></div>
 <p>타 종목·연계 기출: 공조 139회 4교시 4번: 물분배계통의 TAB 작업 시 유량측정방법 3가지(연계).</p>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 두 원리·주의점 / 25점: 계측 배치 및 오차원인.</p>
