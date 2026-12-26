@@ -2869,7 +2869,10 @@
 </article><article id="q57" data-frequency="중" data-source-pages="280–281" data-importance="B"><h2>Q57. 비속도와 펌프 임펠러의 형식</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="280"><p class="frequency">기출 빈도: 중</p>
 <p>※ 제1편 CH05 Q21·22·34</p>
 <h3>1. 개요</h3>
-<p>비속도는 펌프가 실제로 도는 속도가 아니라, 최고효율점의 회전수·유량·양정을 조합해 임펠러 형태를 비교하는 지표다. 일반적으로 작으면 방사류, 커지면 사류·축류에 해당한다. 단위나 단당 양정을 다르게 적용하면 숫자를 직접 비교할 수 없다.</p>
+<p class="bullet">• <strong>비속도(Specific Speed, 비교회전수):</strong> 펌프의 최고효율점에서 회전수, 유량, 양정을 이용하여 임펠러의 형식과 성능 특성을 비교하는 지표임.</p>
+<p class="bullet">• <strong>원리:</strong> 기하학적으로 닮은 펌프는 크기나 회전수가 달라도 대응하는 운전점의 비속도가 같음.</p>
+<p class="bullet">• <strong>최고효율점(BEP, Best Efficiency Point):</strong> 펌프가 물에 전달하는 동력을 축동력으로 나눈 효율이 가장 높은 운전점임.</p>
+<p class="bullet">• <strong>목적:</strong> 요구 유량과 양정을 만족할 수 있는 임펠러 형식을 우선 결정하고 제조사 성능곡선에서 실제 운전점을 선정함.</p>
 <h3>2. 관계식</h3>
 <p class="equation-label"><strong>펌프 비속도 계산식 (최고효율점·단위 관례 적용)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p280-128"><span class="math-text">\[N_s=\frac{N\sqrt Q}{H^{3/4}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p280-128" width="110" height="50" loading="lazy" alt="수식" style="--crop-width:54.7px"><figcaption>수식</figcaption></figure></div>
@@ -2878,23 +2881,35 @@
 <p class="symbol">\(Q\) : 최고효율점 유량 [m³/s 또는 m³/min]</p>
 <p class="symbol">\(H\) : 최고효율점의 양정 [m]</p>
 
-<p>비속도의 수치를 비교할 때는 동일한 유량 단위 관례를 사용. 다단펌프는 단당 양정, 양흡입형은 적용 정의에 따른 유량으로 산정.</p>
+<h4>1) 비속도의 유도 및 단위</h4>
+<p class="bullet">• <strong>상사법칙:</strong> 기하학적으로 닮은 임펠러의 직경 D, 회전수 N에 대해 대응 운전점에서 유량은 ND³, 양정은 N²D²에 비례함.</p>
+<p class="symbol">\(Q\propto ND^3,\quad H\propto N^2D^2\)</p>
+<p class="symbol">\(\frac{N\sqrt Q}{H^{3/4}}\propto\frac{N\cdot N^{1/2}D^{3/2}}{N^{3/2}D^{3/2}}=\text{일정}\)</p>
+<p class="bullet">• <strong>단위:</strong> 회전수 rpm, 유량 m³/min을 사용하는 교재 관례와 m³/s를 사용하는 HI 관례를 혼용하지 않음. 분당 단위로 계산한 수치는 초당 단위의 √60배임.</p>
+<p class="bullet">• <strong>다단펌프:</strong> 전체 양정이 아닌 한 단의 양정을 적용함.</p>
+<p class="bullet">• <strong>양흡입펌프:</strong> 전체 유량 기준과 한쪽 흡입구 유량(Q/2) 기준이 모두 있으므로 제조사 또는 문제의 정의에 따름. 후자이면 비속도는 전체 유량 기준의 1/√2배임.</p>
+<h4>2) 무차원 비속도</h4>
 <p class="equation-label"><strong>펌프 무차원 비속도 계산식 (중력가속도·각속도 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p280-129"><span class="math-text">\[\Omega_s=\frac{\omega\sqrt Q}{(gH)^{3/4}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p280-129" width="126" height="53" loading="lazy" alt="수식" style="--crop-width:62.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\Omega_s\) : 무차원 비속도 [무차원]</p>
 <p class="symbol">\(\omega\) : 각속도 [rad/s]</p>
 <p class="symbol">\(g\) : 중력가속도 [m/s²]</p>
 
-<h3>3. 임펠러 형식</h3>
+<p class="bullet">• <strong>무차원식 적용:</strong> Q는 m³/s, H는 m, ω=2πN/60 [rad/s], g≈9.81 m/s²로 적용함. 유량과 양정의 기준(전체/한 흡입구, 단당)을 통일함.</p>
+<p class="bullet">• <strong>계산 예:</strong> N=1,800 rpm, Q=0.05 m³/s(3 m³/min), H=20 m이면 초당 유량 기준 비속도는 약 42.6, 분당 유량 기준은 약 329.7임. 같은 펌프라도 숫자가 다름.</p>
+<h3>3. 임펠러 형식과 적용</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p280-127" width="1319" height="293" loading="lazy" alt="그림·도식 또는 복합표 · 원심 사류 축류 비속도 증가 → 고유량·저양정 경향" style="--crop-width:439.5px"></figure>
-<p class="figure-reading"><strong>그림 읽기:</strong> 작은 비속도는 물을 옆으로 내보내 압력을 높이는 형상, 큰 비속도는 축 방향으로 많은 물을 보내는 형상과 연결된다. 원심·사류·축류의 유동 방향을 비교한다.</p>
-
-<div class="table-wrap"><table><tr><th scope="col">형식</th><th scope="col">비속도</th><th scope="col">적용 경향</th></tr><tr><td>원심(반경류)</td><td>작음</td><td>소유량·고양정</td></tr><tr><td>사류</td><td>중간</td><td>중유량·중양정</td></tr><tr><td>축류</td><td>큼</td><td>대유량·저양정</td></tr></table></div>
-<p>정확한 경계값은 제조사·단위 관례에 따라 달라진다.</p>
-<h3>4. 선정</h3>
-<p>요구유량·양정→회전수→비속도→임펠러 형식과 최고효율점(BEP) 확인→흡입성능·운전영역 검토.</p>
+<p class="figure-reading"><strong>그림 읽기:</strong> 임펠러에서 물이 나가는 방향을 비교함. 방사류는 회전축에 직각, 축류는 축에 평행, 사류는 그 중간 방향으로 물을 보냄.</p>
+<div class="table-wrap"><table><tr><th scope="col">형식</th><th scope="col">비속도</th><th scope="col">유동 방향</th><th scope="col">유량·양정</th><th scope="col">대표 적용</th></tr><tr><td>원심(방사류)</td><td>작음</td><td>축에 직각</td><td>소유량·고양정</td><td>건물 순환수, 급수</td></tr><tr><td>사류</td><td>중간</td><td>사선 방향</td><td>중유량·중양정</td><td>취수, 배수</td></tr><tr><td>축류</td><td>큼</td><td>축 방향</td><td>대유량·저양정</td><td>저양정 대량 배수</td></tr></table></div>
+<p class="bullet">• <strong>비교 조건:</strong> 상대적인 경향이며 수치 경계는 단위 관례와 임펠러 설계에 따라 달라짐.</p>
+<h3>4. 펌프 선정 절차</h3>
+<div role="img" aria-label="요구 유량·양정 → 회전수 결정 → 비속도 계산 → 임펠러 형식 후보 → 성능곡선·BEP 확인 → 흡입성능·동력 검토" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem;margin:.8rem 0"><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">요구 유량·양정</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">회전수 결정</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">비속도 계산</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">임펠러 형식 후보</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">성능곡선·BEP 확인</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">흡입성능·동력 검토</span></div>
+<p class="bullet">• <strong>운전점:</strong> 펌프 양정곡선과 배관의 저항곡선이 만나는 지점에서 유량이 결정되며 최고효율점에 가까운 펌프를 선정함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>유량을 초당 단위로 넣은 값과 분당 단위로 넣은 값은 그대로 비교하지 않는다. 다단 펌프는 전체 양정이 아니라 한 단의 양정으로 기준을 맞춘다.</p>
+<p class="bullet">• <strong>다단 선정:</strong> 단수를 늘리면 단당 양정이 감소하여 임펠러 형식 비교 시 전체 양정 기준과 결과가 달라짐.</p>
+<p class="bullet">• <strong>성능 검증:</strong> 비속도만으로 공동현상 발생 여부를 판정하지 않고 흡입 유효수두(NPSH)를 별도로 비교함.</p>
+<p class="bullet">• <strong>자료 비교:</strong> 제조사 비속도의 유량 단위와 양흡입 유량 기준을 일치시킨 후 비교함.</p>
+<p class="symbol">참고: <a href="https://datatool.pumps.org/pump-fundamentals/pump-principles.html">Hydraulic Institute 펌프 원리 및 단위 관례</a></p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 중 (직접 관련 공조 2개 회차, 확인 범위 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>137회</td><td>비속도와 펌프 임펠러 형식</td></tr><tr><td>139회</td><td>3교시 2번: 펌프 상사법칙, 비속도, 공동현상 (공개 전재 확인)</td></tr></table></div></section><section class="source-section" data-page="281"><p>타 종목·연계: 건축 117회 및 건축용어 134회 관련. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
@@ -2914,7 +2929,10 @@
 </article><article id="q58" data-frequency="미확인" data-source-pages="282–283" data-importance="B"><h2>Q58. 덕트 내 정압·동압·전압의 변화</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="282"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 제1편 CH05 Q27·39·40</p>
 <h3>1. 개요</h3>
-<p>정압은 덕트 벽에 작용하는 압력, 동압은 공기 속도에 해당하는 압력, 전압은 두 값의 합이다. 팬이 없는 구간에서는 마찰·국부손실로 전압이 내려간다. 확대부에서 속도가 떨어져 동압이 줄어도, 그 감소분이 전압손실보다 커야 정압이 올라간다.</p>
+<p class="bullet">• <strong>정압(Static Pressure):</strong> 공기가 덕트 벽을 미는 압력으로 송풍기 흡입측에서는 대기압 기준 음압일 수도 있음.</p>
+<p class="bullet">• <strong>동압(Velocity Pressure):</strong> 공기 유속에 따른 단위 체적당 운동에너지임. 유속이 커지면 제곱에 비례해 증가함.</p>
+<p class="bullet">• <strong>전압(Total Pressure):</strong> 정압과 동압을 합한 압력으로, 같은 높이에서 팬을 통과하면 증가하고 실제 덕트의 마찰·국부저항을 통과하면 감소함.</p>
+<p class="bullet">• <strong>적용 조건:</strong> 일반 저속 공조 덕트에서 밀도 변화와 높이 차이를 무시한 관계임.</p>
 <h3>2. 압력 관계</h3>
 <p class="equation-label"><strong>덕트의 전압·정압·동압 관계</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p282-132"><span class="math-text">\[p_t=p_s+p_v,\qquad p_v=\frac{\rho v^2}{2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p282-132" width="302" height="45" loading="lazy" alt="수식" style="--crop-width:151.0px"><figcaption>수식</figcaption></figure></div>
@@ -2924,26 +2942,42 @@
 <p class="symbol">\(\rho\) : 공기 밀도 [kg/m³]</p>
 <p class="symbol">\(v\) : 공기 유속 [m/s]</p>
 
-<p>정압 재취득은 속도를 낮추어 동압 일부를 정압으로 바꾸는 것이다. 회수될 수 있는 정압에서 실제 유동 손실을 빼야 정압의 순증가량을 알 수 있다.</p>
+<h4>1) 압력 변화의 원리</h4>
+<p class="bullet">• <strong>연속방정식:</strong> 공기 밀도와 유량이 일정하고 분기·누기가 없으면 단면적 A와 유속 v의 곱이 일정함.</p>
+<p class="symbol">\(Q=A_1v_1=A_2v_2\)</p>
+<p class="bullet">• <strong>축소부:</strong> 면적 감소 → 유속과 동압 증가 → 정압 감소.</p>
+<p class="bullet">• <strong>확대부:</strong> 면적 증가 → 유속과 동압 감소 → 정압이 회복될 수 있음(정압 재취득).</p>
+<h4>2) 정압 재취득 계산식</h4>
 <p class="equation-label"><strong>정압 변화식 (동압 변화·전압손실을 반영한 정압 재취득 검토)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p282-133"><span class="math-text">\[\Delta p_s=p_{v1}-p_{v2}-\Delta p_l\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p282-133" width="290" height="28" loading="lazy" alt="수식" style="--crop-width:145.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\Delta p_s\) : 정압 변화량(후단 − 전단) [Pa]</p>
 <p class="symbol">\(\Delta p_l\) : 전압 손실량(전단 − 후단) [Pa]</p>
 
-<p>첨자 1은 전단, 2는 후단이며 전압 손실량은 양수임.</p>
+<p class="bullet">• <strong>첨자:</strong> 1은 전단, 2는 후단이며 Δpₗ은 양수인 전압손실임.</p>
+<h4>유도: 베르누이식에 실제 손실 반영</h4>
+<p class="symbol">\(p_{s1}+p_{v1}=p_{s2}+p_{v2}+\Delta p_l\)</p>
+<p class="symbol">\(p_{s2}-p_{s1}=p_{v1}-p_{v2}-\Delta p_l\)</p>
+<p class="bullet">• <strong>판정:</strong> 동압 감소량이 전압손실보다 클 때만 정압이 상승함. 손실이 없다면 감소한 동압 전체가 정압으로 바뀜.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p282-130" width="942" height="56" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:470.7px"></figure>
 <p class="figure-reading"><strong>그림 읽기:</strong> 화살표는 공기 흐름이다. 덕트가 좁아지는 구간에서는 유속·동압이 커지고, 넓어지는 구간에서는 동압이 줄어 정압이 일부 회복될 수 있다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p282-131" width="1426" height="256" loading="lazy" alt="전압(주황) 감소 / 동압(파랑) / 정압(청록)" style="--crop-width:475px"></figure>
 <p class="figure-reading"><strong>그림 읽기:</strong> 팬이 없는 구간에서 주황 전압은 손실 때문에 낮아진다. 속도가 줄어 파란 동압이 감소하면 청록 정압이 일부 회복될 수 있다.</p>
 
 <h3>3. 구간별 변화</h3>
-<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 덕트 단면이 바뀔 때 정압과 동압이 서로 바뀔 수 있다고 쓰고, 손실이 있는 실제 덕트에서는 전압이 감소한다는 점과 구분한다.</p>
-<div class="table-wrap"><table><tr><th scope="col">구간</th><th scope="col">동압</th><th scope="col">정압</th><th scope="col">전압</th></tr><tr><td>동일 단면 직관</td><td>일정</td><td>감소</td><td>감소</td></tr><tr><td>축소부</td><td>증가</td><td>감소</td><td>감소</td></tr><tr><td>좁은 직관</td><td>일정</td><td>감소</td><td>감소</td></tr><tr><td>확대부</td><td>감소</td><td>동압 감소량이 전압손실보다 클 때 상승</td><td>감소</td></tr><tr><td>넓은 직관</td><td>일정</td><td>감소</td><td>감소</td></tr></table></div>
-<p>확대부에서 유속이 떨어지면 동압이 줄어든다. 이 감소량이 확대부의 전압손실보다 클 때만 정압이 회복된다. 급확대처럼 손실이 크면 회복량이 작거나 정압이 오히려 떨어진다.</p>
-<h3>4. 설계</h3>
-<p>정압재취득 원리를 이용하되 변형부·분기부 손실계수를 반영하고 팬은 전체 경로 저항에 맞춰 선정한다.</p>
+<p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 동일 유량·밀도 조건에서 단면 변화로 동압이 바뀌고, 실제 덕트에서는 마찰 및 국부손실로 전압이 감소함을 구분함.</p>
+<div class="table-wrap"><table><tr><th scope="col">구간</th><th scope="col">유속</th><th scope="col">동압</th><th scope="col">정압</th><th scope="col">전압</th></tr><tr><td>동일 단면 직관</td><td>일정</td><td>일정</td><td>감소</td><td>감소</td></tr><tr><td>축소부</td><td>증가</td><td>증가</td><td>감소</td><td>감소</td></tr><tr><td>좁은 직관</td><td>일정</td><td>일정</td><td>감소</td><td>감소</td></tr><tr><td>확대부</td><td>감소</td><td>감소</td><td>손실이 작으면 상승</td><td>감소</td></tr><tr><td>넓은 직관</td><td>일정</td><td>일정</td><td>감소</td><td>감소</td></tr><tr><td>송풍기</td><td>단면에 따라 달라짐</td><td>유속에 따라 달라짐</td><td>전압 상승과 동압 변화에 따름</td><td>증가</td></tr></table></div>
+<h4>계산 예: 확대부</h4>
+<p class="bullet">• <strong>조건:</strong> 공기밀도 1.2 kg/m³, 전단 유속 10 m/s, 후단 유속 5 m/s, 전압손실 15 Pa.</p>
+<p class="symbol">\(p_{v1}=60\,\mathrm{Pa},\quad p_{v2}=15\,\mathrm{Pa}\)</p>
+<p class="symbol">\(\Delta p_s=60-15-15=30\,\mathrm{Pa}\)</p>
+<p class="bullet">• <strong>해석:</strong> 동압 45 Pa가 감소했지만 실제 손실 15 Pa를 빼면 정압은 30 Pa만 상승함.</p>
+<h3>4. 덕트 설계 적용</h3>
+<p class="bullet">• <strong>정압재취득법:</strong> 분기 후 주덕트 유량이 감소할 때 유속을 낮춰 얻는 정압으로 다음 구간의 압력손실을 보상하도록 단면을 정함.</p>
+<p class="bullet">• <strong>변형부 설계:</strong> 급격한 확대는 유동 박리와 소용돌이로 전압손실이 커지므로 점진적인 확대부와 적정 손실계수를 적용함.</p>
+<p class="bullet">• <strong>팬 선정:</strong> 가장 불리한 급기 경로의 직관·부속·필터·코일 등 전체 전압손실과 필요한 말단 압력을 합산하여 선정함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>덕트가 넓어질 때 줄어든 동압이 모두 정압으로 바뀌지는 않는다. 급확대에서 잃는 전압을 빼고도 분기에 필요한 정압이 남는지 확인한다.</p>
+<p class="bullet">• <strong>압력 측정:</strong> 피토관으로 전압과 정압의 차를 측정하여 동압과 유속을 구하고 실제 풍량을 확인함.</p>
+<p class="bullet">• <strong>분기 풍량:</strong> 정압 회복량이 예상보다 작으면 말단 급기량이 부족해질 수 있으므로 손실계수와 댐퍼 조정 상태를 확인함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
 <p>직접 관련 공조기출 미확인. 저빈출을 의미하지 않음.</p>
@@ -2958,23 +2992,32 @@
 <li class="hvac-review-item"><p class="hvac-review-stem">3. 확대부 전후 동압이 60→20 Pa이고 전압손실이 15 Pa이면 정압은 어떻게 변하는가?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>15 Pa 감소</span></button><button type="button" class="hvac-review-opt"><span>②</span> <span>40 Pa 증가</span></button><button type="button" class="hvac-review-opt" data-key><span>③</span> <span>25 Pa 증가</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>55 Pa 감소</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>동압은 40 Pa 줄고 전압은 15 Pa 줄므로 정압은 40−15=25 Pa 증가한다.</span></p></li>
 <li class="hvac-review-item"><p class="hvac-review-stem">4. 팬이 없는 덕트 구간에서 마찰손실이 생길 때 전압은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>유속이 떨어지면 언제나 일정하다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>감소한다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>정압과 동일한 값으로 고정된다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>증가한다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>기류 에너지가 마찰로 소산되므로 전압이 떨어진다.</span></p></li>
 <li class="hvac-review-item"><p class="hvac-review-stem">5. 정압 재취득이 실제 순증가로 나타나는 조건은?</p><div class="hvac-review-options"><button type="button" class="hvac-review-opt"><span>①</span> <span>동압과 정압이 항상 같은 값이다</span></button><button type="button" class="hvac-review-opt" data-key><span>②</span> <span>동압 감소분이 전압손실보다 크다</span></button><button type="button" class="hvac-review-opt"><span>③</span> <span>동압 감소분이 전압손실보다 작다</span></button><button type="button" class="hvac-review-opt"><span>④</span> <span>동압 감소분과 전압손실이 같다</span></button></div><p class="hvac-review-feedback" role="status" hidden><strong></strong><span class="hvac-review-key"></span><span>속도를 낮추어 회수한 성분에서 실제 손실을 빼고도 남아야 정압이 증가한다.</span></p></li>
-</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div><section class="hvac-core-recall" aria-label="핵심 암기 추가 문제" style="margin:1.1rem 0 .1rem"><h4 style="margin:0 0 .35rem">핵심 암기 추가 문제 · 4문항</h4><p style="margin:0 0 .4rem;padding:0">시험에 필요한 개념·원리·적용조건을 직접 설명해 보세요. 답을 말하거나 쓴 뒤 문항을 펼쳐 확인하세요. 위 객관식 점수에는 포함되지 않습니다.</p><h5 style="margin:.9rem 0 .25rem">필수 핵심 개념·적용 (2문항)</h5><ol style="padding:0;margin:0;list-style:none"><li style="margin:.55rem 0"><details style="padding:.35rem .55rem;border:1px solid #ccd8e4;border-radius:.4rem;background:#fff;color:#172c42"><summary style="cursor:pointer;line-height:1.55"><span><strong>1.</strong> 덕트의 전압·정압·동압 관계와 밀도·유속으로 동압을 계산하는 식을 쓰시오.</span></summary><div style="margin:.48rem 0 .12rem;padding:.4rem .55rem;border-left:3px solid #6987a2;background:#f0f6fa"><small>정답 요점</small><p style="margin:.25rem 0;padding:0">분모는 2다. pₜ=pₛ+pᵥ에서 전압은 정압과 동압의 합이며, 동압 pᵥ=ρv²/2에서 ρ는 공기밀도[kg/m³], v는 유속[m/s], 결과는 Pa다.</p></div></details></li>
+</ol><div class="hvac-review-foot"><span class="hvac-review-score" aria-live="polite">푼 문제 0/5</span><button type="button" class="hvac-review-reset">이 5문항 다시 풀기</button></div><section class="hvac-core-recall" aria-label="핵심 암기 추가 문제" style="margin:1.1rem 0 .1rem"><h4 style="margin:0 0 .35rem">핵심 암기 추가 문제 · 4문항</h4><p style="margin:0 0 .4rem;padding:0">시험에 필요한 개념·원리·적용조건을 직접 설명해 보세요. 답을 말하거나 쓴 뒤 문항을 펼쳐 확인하세요. 위 객관식 점수에는 포함되지 않습니다.</p><h5 style="margin:.9rem 0 .25rem">필수 핵심 개념·적용 (2문항)</h5><ol style="padding:0;margin:0;list-style:none"><li style="margin:.55rem 0"><details style="padding:.35rem .55rem;border:1px solid #ccd8e4;border-radius:.4rem;background:#fff;color:#172c42"><summary style="cursor:pointer;line-height:1.55"><span><strong>1.</strong> 덕트의 전압·정압·동압 관계와 밀도·유속으로 동압을 계산하는 식을 쓰시오.</span></summary><div style="margin:.48rem 0 .12rem;padding:.4rem .55rem;border-left:3px solid #6987a2;background:#f0f6fa"><small>정답 요점</small><p style="margin:.25rem 0;padding:0">pₜ=pₛ+pᵥ (pₜ: 전압, pₛ: 정압, pᵥ: 동압; 단위 Pa). 동압 pᵥ=ρv²/2에서 ρ는 공기밀도[kg/m³], v는 유속[m/s]임. 전압은 정압과 동압의 합이다.</p></div></details></li>
 <li style="margin:.55rem 0"><details style="padding:.35rem .55rem;border:1px solid #ccd8e4;border-radius:.4rem;background:#fff;color:#172c42"><summary style="cursor:pointer;line-height:1.55"><span><strong>2.</strong> 덕트 축소 전·후 유속, 동압, 정압, 전압의 변화를 표시하고 실제 압력손실을 설명하시오.</span></summary><div style="margin:.48rem 0 .12rem;padding:.4rem .55rem;border-left:3px solid #6987a2;background:#f0f6fa"><small>정답 요점</small><p style="margin:.25rem 0;padding:0">축소부는 단면을 좁게 그려 하류에서 유속·동압이 커진다고 표시한다. 마찰·국부손실로 전압은 감소하고, 전압에서 더 커진 동압을 빼므로 정압도 감소한다.</p></div></details></li></ol><h5 style="margin:.9rem 0 .25rem">필수 산정식 (2문항)</h5><ol style="padding:0;margin:0;list-style:none"><li style="margin:.55rem 0"><details style="padding:.35rem .55rem;border:1px solid #ccd8e4;border-radius:.4rem;background:#fff;color:#172c42"><summary style="cursor:pointer;line-height:1.55"><span><strong>3. 덕트의 전압·정압·동압 관계</strong> · 식과 주요 기호의 뜻·단위를 써 보세요.</span></summary><div style="margin:.48rem 0 .12rem;padding:.4rem .55rem;border-left:3px solid #6987a2;background:#f0f6fa"><small>산정식과 기호</small><p style="margin:.25rem 0;padding:0">\[p_t=p_s+p_v,\qquad p_v=\frac{\rho v^2}{2}\]</p><ul style="margin:.25rem 0"><li>\(p_t\) : 전압 [Pa]</li><li>\(p_s\) : 정압 [Pa]</li><li>\(p_v\) : 동압 [Pa]</li><li>\(\rho\) : 공기 밀도 [kg/m³]</li><li>\(v\) : 공기 유속 [m/s]</li></ul></div></details></li>
 <li style="margin:.55rem 0"><details style="padding:.35rem .55rem;border:1px solid #ccd8e4;border-radius:.4rem;background:#fff;color:#172c42"><summary style="cursor:pointer;line-height:1.55"><span><strong>4. 정압 변화식 (동압 변화·전압손실을 반영한 정압 재취득 검토)</strong> · 식과 주요 기호의 뜻·단위를 써 보세요.</span></summary><div style="margin:.48rem 0 .12rem;padding:.4rem .55rem;border-left:3px solid #6987a2;background:#f0f6fa"><small>산정식과 기호</small><p style="margin:.25rem 0;padding:0">\[\Delta p_s=p_{v1}-p_{v2}-\Delta p_l\]</p><ul style="margin:.25rem 0"><li>\(\Delta p_s\) : 정압 변화량(후단 − 전단) [Pa]</li><li>\(\Delta p_l\) : 전압 손실량(전단 − 후단) [Pa]</li></ul></div></details></li></ol></section></div></details>
 </article><article id="q59" data-frequency="미확인" data-source-pages="284–284" data-importance="B"><h2>Q59. 레지오넬라균(Legionella)과 예방</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="284"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 제1편 CH05 Q16·46, CH07 <mark>급탕</mark></p>
 <h3>1. 개요</h3>
-<p>레지오넬라균은 물이 고이거나 생물막이 끼는 설비에서 증식할 수 있고, 오염된 미세 물방울(<mark>에어로졸</mark>)을 들이마시면 감염될 수 있다. 냉각탑에서는 균이 늘어나는 조건과 물방울이 공기 중으로 나가는 경로를 함께 관리한다. 1976년 미국 필라델피아 집단발생이 계기다(교재의 1974년 표기 정정).</p>
-<h3>2. 증식조건 및 발생장소</h3>
-<p class="bullet">• 온수계통·냉각탑·저수조 등 <mark>정체수,</mark> <mark>생물막,</mark> 침전물, 적절한 온도 및 소독제 잔류량 부족.</p>
-<p class="bullet">• 미국 질병통제예방센터(CDC)는 <mark>25~45℃</mark>를 대표 증식 유리 범위로 본다. 저온에서도 존재할 수 있다.</p>
-<p class="bullet">• 냉각탑 비산수, 샤워·분무수 등 에어로졸 발생설비를 중점 관리한다.</p>
+<p class="bullet">• <strong>정의:</strong> 레지오넬라균(Legionella)은 물이 있는 자연환경과 인공 수계시설에서 생존하며, 적정 수온·정체·생물막 등의 조건이 갖춰지면 증식하는 세균임.</p>
+<p class="bullet">• <strong>감염:</strong> 오염된 물의 미세 물방울(<mark>에어로졸</mark>)을 흡입할 때 주로 감염되며 폐렴을 일으킬 수 있음.</p>
+<p class="bullet">• <strong>배경:</strong> 1976년 미국 필라델피아 집단발생을 계기로 알려짐(교재 1974년 표기 정정).</p>
+<h3>2. 증식 조건 및 감염경로</h3>
+<div class="table-wrap"><table><tr><th scope="col">증식 조건</th><th scope="col">증식에 유리한 이유</th></tr><tr><td><mark>정체수,</mark> 느린 유속</td><td>물이 교체되지 않아 소독제 잔류량 감소</td></tr><tr><td><mark>생물막,</mark> 침전물</td><td>배관·탱크 표면의 미생물 층과 퇴적물에 균이 보호됨</td></tr><tr><td><mark>25~45℃</mark></td><td>대표적으로 증식하기 좋은 수온(범위 밖에서 생존할 수도 있음)</td></tr><tr><td>소독제 잔류 부족</td><td>미생물의 증식을 억제할 소독 효과 저하</td></tr></table></div>
+<h4>설비별 감염경로</h4>
+<p class="bullet">• <strong>냉각탑:</strong> 냉각수에서 균이 증식하고 오염된 비산수가 공기 중으로 날려 외기 취입구 또는 호흡기로 유입될 수 있음.</p>
+<p class="bullet">• <strong>급탕·급수:</strong> 저장탱크·배관·샤워기 등에 균이 증식하고 샤워 또는 분무 시 작은 물방울을 흡입할 수 있음.</p>
+<p class="bullet">• <strong>기타:</strong> 온수욕조, 장식 분수 등 물을 미세한 입자로 공기 중에 퍼뜨리는 시설도 관리 대상임.</p>
 <h3>3. 예방 및 관리</h3>
-<div class="table-wrap"><table><tr><th scope="col">대상</th><th scope="col">핵심 대책</th></tr><tr><td>급탕</td><td>사용하지 않아 물이 고이는 막다른 가지(Dead leg) 최소화, 저장/순환 온도 관리</td></tr><tr><td><mark>급수</mark></td><td>보온·외부 열취득 방지, 정기 유동·수질 확인</td></tr><tr><td>냉각탑</td><td>농축배수·청소·비산억제·전문 수처리</td></tr><tr><td>공통</td><td><mark>물관리계획,</mark> 온도·잔류소독제·pH 및 이탈 관리</td></tr></table></div>
-<p class="bullet">• 교재의 냉수 20℃ 이하·온수 50℃ 이상은 관리 예. CDC의 일반 권고는 냉수 25℃ 미만(20℃에서도 증식 가능), 온수 저장 60℃ 초과, 순환 49℃ 초과 등을 포함한다. 화상방지·시설별 규정과 함께 적용한다.</p>
-<p class="bullet">• 고정 소독농도·시간이나 균 사멸시간을 모든 설비에 적용하지 않는다. 이탈 및 검출 시 전문기관의 관리절차에 따른다.</p>
+<div class="table-wrap"><table><tr><th scope="col">대상</th><th scope="col">설계</th><th scope="col">운전·유지관리</th></tr><tr><td>급탕</td><td>막다른 가지 최소화, 순환배관·보온</td><td>저장·순환 및 말단 온도 확인, 장기 미사용 수전 관리</td></tr><tr><td><mark>급수</mark></td><td>냉수 배관 단열, 온수배관과 이격, 불필요한 저장용량 축소</td><td>정기적으로 물을 흐르게 하고 수온·수질 점검</td></tr><tr><td>냉각탑</td><td>비산방지판, 외기취입구와 배기 위치 이격, 세척 가능한 구조</td><td>농축배수, 침전물 제거, 전문 수처리, 장기 정지 후 재가동 관리</td></tr><tr><td>공통</td><td>정체구간 파악 및 관리 지점 선정</td><td><mark>물관리계획,</mark> 수온·잔류소독제·pH 측정 및 기준 이탈 시 조치</td></tr></table></div>
+<h4>수온 관리 기준(2026년 질병관리청 지침)</h4>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">국내 지침</th><th scope="col">미국 CDC 일반 권고</th></tr><tr><td>냉수</td><td>20℃ 이하</td><td>25℃ 미만, 20℃에서도 증식 가능</td></tr><tr><td>온수</td><td>50℃ 이상</td><td>저장 60℃ 초과, 순환 49℃ 이상 유지</td></tr><tr><td>측정</td><td>말단에서 1~2분간 물을 흘린 후 측정</td><td>저장부·순환부·말단 등 관리지점 측정</td></tr></table></div>
+<p class="bullet">• <strong>주의:</strong> 국내 지침과 미국 권고는 적용 대상과 관리방법이 다르므로 혼용하지 않음. 화상 방지를 위해 사용처 가까이에 온도조절 혼합밸브를 설치하는 등 안전조치를 함께 고려함.</p>
+<p class="bullet">• <strong>수처리:</strong> 모든 설비에 같은 소독제 농도나 균 사멸시간을 적용하지 않고 전문 수처리기관 및 시설별 지침에 따름. 일회성 고온 세척만으로 장기적인 재증식을 막을 수 없음.</p>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>설비도에서 물이 잘 흐르지 않는 가지와 멀리 떨어진 말단을 표시한다. 온도·잔류소독제를 그 지점에서도 확인하고 정한 관리 범위를 벗어날 때의 조치를 기록한다.</p>
+<p class="bullet">• <strong>정체구간:</strong> 설비도에서 사용하지 않는 분기와 멀리 떨어진 말단을 찾아 수온과 소독제 잔류량을 확인함.</p>
+<p class="bullet">• <strong>비산 관리:</strong> 냉각탑 수질을 관리해도 물방울이 외기취입구에 유입될 수 있으므로 비산방지판과 배치·풍향을 함께 검토함.</p>
+<p class="bullet">• <strong>운전 기록:</strong> 관리 범위를 벗어나면 원인·조치·재검사 결과를 기록하고 재발 여부를 확인함.</p>
+<p class="symbol">기준: <a href="https://www.kdca.go.kr/bbs/kdca/55/304993/download.do#page=54">질병관리청 2026년도 레지오넬라증 관리지침(44쪽)</a> · <a href="https://www.cdc.gov/control-legionella/php/guidance/monitor-water-guidance.html">CDC 수계 모니터링(2026.3.26)</a></p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
 <p>직접 관련 공조기출 미확인. 저빈출을 의미하지 않음.</p>
@@ -3000,22 +3043,31 @@
 </article><article id="q60" data-frequency="미확인" data-source-pages="285–286" data-importance="B"><h2>Q60. 완전공기조화방식(교재의 일체형 방식)</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="285"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 제1편 CH05 Q48·56</p>
 <h3>1. 개요</h3>
-<p>이 문항의 완전공기조화방식은 냉동회로와 송풍·여과·온습도 제어를 한 유닛에 묶는 일체형 방식을 뜻한다. 설치와 구역별 운전이 편하더라도 모든 제품이 외기 도입이나 가습·제습을 제공하는 것은 아니다. 현장에 필요한 기능이 유닛에 들어 있는지 확인한다.</p>
+<p class="bullet">• <strong>정의:</strong> 이 문항에서 완전공기조화방식은 냉동회로와 공기의 냉난방·송풍·여과·습도제어에 필요한 장비를 하나의 유닛으로 구성하는 일체형 공조방식임.</p>
+<p class="bullet">• <strong>원리:</strong> 냉매가 실내 공기와 직접 열교환하는 직접팽창식(DX, Direct Expansion)을 적용할 수 있으며 히트펌프형은 냉방과 난방을 전환할 수 있음.</p>
+<p class="bullet">• <strong>목적:</strong> 별도 중앙열원과 냉온수 배관을 줄이고 필요한 구역별로 운전함.</p>
+<p class="bullet">• <strong>조건:</strong> 일체형이라는 이유만으로 외기 도입·가습·제습·청정도 제어가 모두 가능하다는 뜻은 아님. 제품별 기능을 확인함.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p285-134" width="983" height="55" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:491.0px"></figure>
 <p class="figure-reading"><strong>그림 읽기:</strong> 화살표대로 외기와 환기가 필터→실내 코일→급기팬 순서로 흐른다. 먼지를 거른 다음 코일에서 공기 상태를 바꾸어 실에 보낸다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p285-135" width="1363" height="98" loading="lazy" alt="냉·난방 전환" style="--crop-width:454px"></figure>
 <p class="figure-reading"><strong>그림 읽기:</strong> 냉방 때 실내 코일은 냉매를 증발시켜 실내 열을 흡수한다. 난방 때는 냉매를 응축시켜 실내에 열을 내놓는다.</p>
 
 <h3>2. 구성 및 원리</h3>
-<p>압축기·응축기·증발기·팽창장치·4방밸브·급배기팬·필터·댐퍼 및 필요한 가습/제습 장치.</p>
-<p class="bullet">• 냉방: 실내코일 증발기, 실외코일 응축기.</p>
-<p class="bullet">• 난방: 4방밸브로 냉매 흐름을 전환하여 실내코일 응축기 역할.</p>
+<h4>1) 공기계통과 냉매계통</h4>
+<div class="table-wrap"><table><tr><th scope="col">계통</th><th scope="col">구성</th><th scope="col">역할</th></tr><tr><td>공기</td><td>외기댐퍼·환기댐퍼·필터</td><td>외기량 조절·먼지 제거</td></tr><tr><td>공기</td><td>실내 코일·가습장치(필요 시)</td><td>온도 및 습도 조절</td></tr><tr><td>공기</td><td>급기팬·배기팬(필요 시)</td><td>실내 송풍 및 배기</td></tr><tr><td>냉매</td><td>압축기·팽창장치</td><td>냉매 압력 상승 및 감압</td></tr><tr><td>냉매</td><td>실내·실외 코일</td><td>응축 또는 증발을 통한 열교환</td></tr><tr><td>냉매</td><td>4방밸브(히트펌프형)</td><td>냉매 유로를 전환하여 냉난방 모드 변경</td></tr></table></div>
+<h4>2) 냉방 및 난방</h4>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">압축기 토출 냉매</th><th scope="col">실내 코일</th><th scope="col">실외 코일</th></tr><tr><td>냉방</td><td>실외 코일로 이동</td><td>증발기: 실내 열 흡수(노점 이하이면 제습)</td><td>응축기: 실외로 방열</td></tr><tr><td>난방</td><td>실내 코일로 이동</td><td>응축기: 실내로 방열</td><td>증발기: 실외 열 흡수</td></tr></table></div>
+<p class="bullet">• <strong>냉방 냉매 순환:</strong> 압축기 → 실외 코일(응축) → 팽창장치 → 실내 코일(증발) → 압축기.</p>
+<p class="bullet">• <strong>난방 냉매 순환:</strong> 압축기 → 실내 코일(응축) → 팽창장치 → 실외 코일(증발) → 압축기. 실제 배관·4방밸브·팽창장치 배치는 제품에 따라 달라짐.</p>
 <h3>3. <mark>중앙식</mark> 대비 특징</h3>
-<div class="table-wrap"><table><tr><th scope="col">장점</th><th scope="col">단점 및 확인사항</th></tr><tr><td>수배관·별도 열원 설비 축소 가 능</td><td>용량·외기처리 능력 및 냉매 안전</td></tr><tr><td>장비 일체화, 설치공간·시공 감소 가능</td><td>유지관리·소음·제상 및 부분부하</td></tr><tr><td>실별 또는 구역별 제어 가능</td><td>필요 가습·환기·청정성능 별도 확인</td></tr></table></div>
-<h3>4. 적용</h3>
-<p>중소규모 건물, 개별 운전 구역 등. 모든 제품이 별도 구성 없이 완전한 습도·환기제어를 제공하는 것은 아니다.</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">중앙열원 방식(냉온수 공급 예)</th><th scope="col">일체형 직접팽창 방식</th></tr><tr><td>열원·열매체</td><td>냉동기·보일러와 냉온수 배관</td><td>장치 내부 냉동회로</td></tr><tr><td>설치</td><td>대형 기계실·배관공사 필요</td><td>중앙열원 공간·수배관 감소 가능</td></tr><tr><td>제어</td><td>구역별 공조기 및 말단 제어 필요</td><td>개별 유닛 기동·정지 용이</td></tr><tr><td>외기·습도</td><td>중앙 외기 처리·습도 조절에 유리</td><td>제품 기능에 따라 별도 외기처리·가습 필요</td></tr><tr><td>유지관리</td><td>집중 관리 가능, 중앙장비 고장 시 영향 큼</td><td>장비 분산, 개별 정비·소음·냉매 누설 확인</td></tr><tr><td>부분부하</td><td>복수 열원 대수제어·변유량</td><td>인버터 및 개별 운전, 최소용량 확인</td></tr></table></div>
+<h3>4. 적용 및 선정</h3>
+<p class="bullet">• <strong>적용:</strong> 중소 규모 건물, 층별·실별 사용 시간이 다른 공간, 중앙 냉온수 공급설비가 부족한 현장 등에 적합함.</p>
+<p class="bullet">• <strong>선정:</strong> 실별 냉난방부하, 외기량, 여과, 습도제어, 소음, 정비공간 및 냉매 안전을 함께 확인함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>일체형은 설치가 간편해도 원하는 외기량과 제습량이 자동으로 확보되지는 않는다. 난방 중 실외 코일의 성에를 제거할 때 난방이 얼마나 줄어드는지도 따로 확인한다.</p>
+<p class="bullet">• <strong>외기처리:</strong> 일체형 냉난방기의 용량이 충분해도 외기 도입 기능이 없으면 별도 환기설비를 설치함.</p>
+<p class="bullet">• <strong>잠열부하:</strong> 온도제어로 압축기가 정지하면 제습도 줄어들 수 있으므로 습도 요구가 큰 실은 별도 제습을 검토함.</p>
+<p class="bullet">• <strong>동절기 운전:</strong> 실외 코일에 성에가 끼면 난방능력이 저하되므로 제상 주기와 저온 운전 시 난방능력을 확인함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
 <p>직접 관련 공조기출 미확인. 저빈출을 의미하지 않음.</p>
@@ -3036,19 +3088,34 @@
 </article><article id="q61" data-frequency="미확인" data-source-pages="287–287" data-importance="B"><h2>Q61. 교육시설의 공조계획</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="287"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 제1편 CH05 Q28·30·32·33·38</p>
 <h3>1. 개요</h3>
-<p>학교 <mark>교실</mark>은 수업 중 재실 인원이 많고 시간표에 따라 부하가 바뀐다. 교실마다 냉난방을 조절하면서도 수업 중 필요한 외기량은 확보해야 한다. 조리실이나 화장실의 공기가 교실로 넘어오지 않게 분리하고, 교실에서는 수업을 방해할 소음과 기류도 확인한다.</p>
+<p class="bullet">• <strong>정의:</strong> 교육시설 공조계획은 학생과 교직원이 활동하는 각 공간에서 냉난방·환기·공기질·소음을 적절히 관리하기 위한 설비 계획임.</p>
+<p class="bullet">• <strong>특징:</strong> 학교 <mark>교실</mark>은 수업 중 학생이 밀집하고 시간표·방학에 따라 재실인원과 열부하가 크게 변함.</p>
+<p class="bullet">• <strong>목적:</strong> 교실별 냉난방과 필요 외기량을 확보하고 급식실·화장실·실험실의 오염물질이 교실로 확산되지 않도록 함.</p>
 <h3>2. <mark>부하특성</mark></h3>
-<p class="bullet">• 창호 일사 및 관류·침기, 교실 인체 현열/잠열·CO₂, 조명·기기, 운동장 먼지.</p>
-<p class="bullet">• 등하교·수업·방학·특별활동, 급탕의 동시 사용 등 시간대별 수요.</p>
-<p class="bullet">• 교재 채광·환기용 개구부 비율은 해당 건축기준의 대상·예외·현행 조문 확인이 필요한 수치이다.</p>
-<h3>3. 공간별 공조</h3>
-<p>전기식 히트펌프(EHP)는 전동기로, 가스엔진식 히트펌프(GHP)는 가스엔진으로 압축기를 구동한다. 팬코일 유닛(FCU)은 실내 공기를 냉·온수 코일에 통과시켜 냉난방한다.</p>
-<div class="table-wrap"><table><tr><th scope="col">구역</th><th scope="col">방식 및 고려사항</th></tr><tr><td>교실</td><td>개별 EHP/GHP 등 + <mark>외기</mark>처리<mark>/열회수,</mark> 외주부 대응, 여과·소음</td></tr><tr><td>교무<mark>·사무</mark></td><td>창가(외주부)는 팬코일로 일사·외기 영향을 따로 처리하고, 건물 안쪽(내주부)은 전공기 등으로 처리한다. 사용 시간에 맞춰 기동·정지한다.</td></tr><tr><td><mark>강당·</mark>체육관</td><td>대공간 성층·변동재실, 저속치환 등</td></tr><tr><td>과학실·급식실</td><td>오염원 <mark>국소배기</mark> 및 보충공기, 실간 차압</td></tr></table></div>
-<h3>4. 에너지 및 IAQ</h3>
-<p>실내공기질(IAQ)은 재실자가 마시는 실내 공기의 상태를 뜻한다. 교실에서는 인원 변화에 맞춰 외기량과 공기질을 확인한다.</p>
-<p>열회수·바이패스, 수업시간 스케줄, 공기질 계측 및 필요 외기량. 공기청정기는 외기 공급을 대체하지 않는다. 학교보건 관련 현행 기준의 해당 항목을 확인한다.</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">발생 원인</th><th scope="col">공조 고려사항</th></tr><tr><td>외부부하</td><td>일사·창호/벽체 열관류·틈새 외기</td><td>창가 별도 제어, 단열·차양</td></tr><tr><td>내부부하</td><td>학생·교직원 현열/잠열, 조명·전자기기</td><td>인원·시간표에 따른 부하 변화</td></tr><tr><td>환기부하</td><td>재실자의 CO₂ 발생과 외기 도입</td><td>필요 외기량 확보, 열회수</td></tr><tr><td>운영 특성</td><td>등하교·수업·행사·방학, 급탕의 동시 사용</td><td>스케줄과 구역별 제어</td></tr><tr><td>오염원</td><td>운동장 먼지, 실험·조리 오염물질</td><td>필터, 오염원 배기와 실간 공기 흐름</td></tr></table></div>
+<h3>3. 공간별 공조계획</h3>
+<p class="bullet">• <strong>EHP(Electric Heat Pump):</strong> 전동기로 압축기를 구동하는 전기식 히트펌프임.</p>
+<p class="bullet">• <strong>GHP(Gas Engine Heat Pump):</strong> 가스엔진으로 압축기를 구동하는 히트펌프임.</p>
+<p class="bullet">• <strong>FCU(Fan Coil Unit):</strong> 냉온수 코일과 팬으로 실내 공기를 냉난방하는 장치임.</p>
+<div class="table-wrap"><table><tr><th scope="col">구역</th><th scope="col">부하·오염 특성</th><th scope="col">방식 및 고려사항</th></tr><tr><td>교실</td><td>재실밀도 높음, 수업별 부하 변동</td><td>개별 EHP/GHP 등 + <mark>외기</mark>처리<mark>/열회수,</mark> 창가 대응, 여과·저소음</td></tr><tr><td>교무<mark>·사무</mark></td><td>사용 시간 비교적 일정, 창가·내부 부하 차이</td><td>창가 FCU·내부 전공기 방식 등 구역별 제어</td></tr><tr><td><mark>강당·</mark>체육관</td><td>높은 천장, 행사 시 인원 증가, 따뜻한 공기가 상부에 모임</td><td>사용 높이 중심 공조, 저속 치환환기 등 공기분포 검토</td></tr><tr><td>과학실·급식실</td><td>실험가스·조리열·냄새·유증기</td><td>발생원 <mark>국소배기</mark>, 별도 보충공기, 오염실 음압 고려</td></tr><tr><td>화장실</td><td>냄새·습기</td><td>독립 배기, 교실로 공기 역류 방지</td></tr></table></div>
+<h3>4. 환기·공기질 및 에너지</h3>
+<h4>1) 학교 환경위생 기준</h4>
+<div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">기준</th><th scope="col">대상·조건</th></tr><tr><td>환기량</td><td>21.6 m³/(h·인) 이상</td><td>창 개방 또는 기계환기</td></tr><tr><td>CO₂</td><td>1,000 ppm 이하</td><td>교사 및 급식시설(기계장치가 주된 환기수단이면 1,500 ppm 이하)</td></tr><tr><td>PM₁₀ / PM₂.₅</td><td>75 / 35 μg/m³ 이하</td><td>교사 및 급식시설; 체육관·강당 PM₁₀ 150 μg/m³ 이하</td></tr><tr><td>실내온도</td><td>18~28℃</td><td>난방 18~20℃, 냉방 26~28℃</td></tr><tr><td>상대습도</td><td>30~80%</td><td>조절기준</td></tr></table></div>
+<p class="symbol">법적 근거: <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029075019">학교보건법 시행규칙 제3조(2025.9.19 시행)</a>, <a href="https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=156413815&gubun=">별표 2</a>(2019.9.17 개정), <a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=156436485">별표 4의2</a>(2019.10.24 개정) 확인. 개구부 면적비는 건축물의 대상·예외에 따른 별도 규정 적용.</p>
+<h4>2) 필요한 외기량 계산</h4>
+<p class="equation-label"><strong>교실의 최소 환기량</strong></p><div class="equation formula-memory"><span class="math-text">\[Q=nq\]</span></div>
+<p class="symbol">\(Q\) : 환기량 [m³/h]</p>
+<p class="symbol">\(n\) : 재실인원 [인]</p>
+<p class="symbol">\(q\) : 1인당 환기량 [m³/(h·인)]</p>
+<p class="bullet">• <strong>예:</strong> 학생 30명과 교사 1명이 있는 교실은 위 환기량 기준에 따라 31×21.6=669.6 m³/h 이상 필요함. 실제 설계는 공기질과 다른 오염원에 필요한 환기량도 확인함.</p>
+<h4>3) 에너지 및 운전 관리</h4>
+<p class="bullet">• <strong>열회수 환기:</strong> 배기와 외기의 열을 교환하여 외기 냉난방부하를 줄이고 외기가 유리할 때 열교환기를 우회할 수 있음.</p>
+<p class="bullet">• <strong>인원·스케줄 제어:</strong> 수업시간에는 필요한 외기를 공급하고 미사용 교실은 불필요한 냉난방·환기 운전을 줄임.</p>
+<p class="bullet">• <strong>실내공기질(IAQ, Indoor Air Quality):</strong> CO₂·미세먼지 등 농도를 확인함. 공기청정기는 먼지 제거에 유효하지만 일반 필터로 CO₂를 제거하지 못하므로 외기 공급을 대체하지 않음.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>수업 중 이산화탄소 농도로 환기 부족을 의심할 수 있지만, 설계 풍량을 내는지는 외기량을 직접 재어 확인한다. 빈 교실 운전은 수업 일정에 맞춰 줄인다.</p>
+<p class="bullet">• <strong>풍량 검증:</strong> CO₂ 농도로 환기 부족을 판단할 수 있으나 실제 외기량은 급기구와 외기덕트의 풍량을 측정하여 확인함.</p>
+<p class="bullet">• <strong>공기 흐름:</strong> 조리실이나 실험실을 인접 교실보다 낮은 압력으로 유지하고 배기량만큼 보충공기를 확보하여 오염 확산과 과도한 음압을 방지함.</p>
+<p class="bullet">• <strong>학습 환경:</strong> 소음과 찬 바람이 학생에게 직접 도달하지 않도록 취출구 위치·풍속과 송풍기 소음을 확인함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 미확인 (직접 관련 공조 0개 회차, 확인 범위 기준)</p>
 <p>직접 관련 공조기출 미확인. 저빈출을 의미하지 않음.</p>
