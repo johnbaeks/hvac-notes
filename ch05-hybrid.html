@@ -956,13 +956,16 @@
 </article><article id="q22" data-frequency="최상" data-source-pages="210–211" data-importance="A"><h2>Q22. 펌프의 선정 시 고려사항</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="210"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 부분 중복: CH05 Q21·Q34·Q57, CH07 Q05, CH09 Q14.</p>
 <h3>1. 개요</h3>
-<p>필요 유량·양정·유체특성에 맞춰 펌프 형식, 회전수, 관경, <mark>동력</mark> 및 흡입조건을 선정함.</p>
-<p>펌프는 필요한 유량과 양정을 계산하고 계통곡선과 펌프곡선의 교점으로 선정한다. 통상 운전점이 최고효율점 부근인지, 변유량 구간에서도 안전한지 본다. 흡입측에서 이용 가능한 NPSH가 펌프 요구 NPSH보다 충분히 커야 캐비테이션을 피할 수 있다. 양정은 펌프가 물의 단위 중량당 더해 주는 에너지를 물기둥 높이로 나타낸 값이다.</p>
-<p>용어: NPSH(흡입수두): 펌프 입구에서 물이 증발하기까지 남은 압력 여유를 물기둥 높이로 나타낸 값. NPSHₐ는 설비에서 확보하는 여유, NPSHᵣ는 펌프가 요구하는 여유다. Q–H/Q–P: 유량에 따른 양정/동력 관계를 나타내는 곡선.</p>
+<p class="bullet">• <strong>정의:</strong> 펌프는 전동기의 회전력을 유체에 전달하여 유체의 압력과 위치·운동에너지를 높이는 장치임.</p>
+<p class="bullet">• <strong>선정 목적:</strong> 필요 유량과 양정을 만족하면서 소비 <mark>동력</mark>, 효율, 소음·진동 및 흡입조건이 적절한 펌프를 선정함.</p>
+<p class="bullet">• <strong>양정:</strong> 유체 단위 중량당 펌프가 공급한 에너지를 유체 기둥 높이(m)로 나타낸 값임.</p>
+<p class="bullet">• <strong>운전점:</strong> 펌프 특성곡선(Q–H)과 배관 계통곡선의 교점에서 실제 유량과 양정이 결정됨.</p>
 <h3>2. 선정 순서</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 필요한 유량과 양정을 어떻게 정하는지부터 쓰고, 선정한 운전점에서 효율과 흡입조건이 맞는지 확인한다.</p>
-<p class="bullet">• 부하 및 열매체 온도차 → 유량 → 필요 양정이 가장 큰 회로(최불리 회로)의 양정 → 형식·구경 → 동력·<mark>최고효율점(BEP)</mark> → 유효흡입수두(NPSHₐ)·제어·내압.</p>
-<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 열부하와 온도차로 유량 Q → 최불리 회로의 마찰·국부·기기 손실과 순 정수두로 H → Q·H로 수동력 → 펌프 효율로 나눠 축동력. 밀폐회로는 왕복 정수두를 더하지 않음.</p><p class="equation-label"><strong>열수송에 필요한 유량과 펌프 전양정</strong></p>
+<h4>1) 선정 절차</h4>
+<div role="img" aria-label="열부하·온도차 → 필요 유량 Q → 최불리 회로의 양정 H → 펌프 형식·관경 → 최고효율점(BEP)·동력 → NPSH·제어·내압" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem;margin:.8rem 0"><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">열부하·온도차</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">필요 유량 Q</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">최불리 회로의 양정 H</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">펌프 형식·관경</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center"><mark>최고효율점(BEP)</mark>·동력</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">NPSH·제어·내압</span></div><p class="bullet">• <strong>최불리 회로:</strong> 병렬 회로 중 설계유량을 보내는 데 필요한 양정이 가장 큰 회로임. 각 병렬 회로의 양정을 합하지 않음.</p>
+<h4>2) 유량 및 양정 산정</h4>
+<p class="equation-label"><strong>열수송에 필요한 유량과 펌프 전양정</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p210-47"><span class="math-text">\[Q=\frac{q}{\rho c_p\Delta T},\quad H=H_s+\sum h_f+\sum h_m+\sum h_e\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-47" width="526" height="46" loading="lazy" alt="수식" style="--crop-width:263.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q\) : 체적유량 [m³/s]</p>
 <p class="symbol">\(q\) : 열수송량 [kW]</p>
@@ -973,8 +976,9 @@
 <p class="symbol">\(H_s\) : 정수두 차 [m]</p>
 <p class="symbol">\(h_f\) : 직관 마찰손실수두 [m]</p>
 <p class="symbol">\(h_m\) : 국부손실수두 [m]</p>
-<p class="symbol">\(h_e\) : 기기 손실수두 [m]</p><p>밀폐 순환계통에서는 정수두가 상쇄되므로 순환 저항에 필요한 양정을 산정함.</p>
-<p class="bullet">• 개방회로에는 실제 정수두차를 반영한다.</p>
+<p class="symbol">\(h_e\) : 기기 손실수두 [m]</p><p class="bullet">• <strong>유량식 유도:</strong> 열수송량 q = 질량유량 × 비열 × 온도차 = ρQ cₚ ΔT이므로 유량 Q = q/(ρcₚΔT)임.</p>
+<div class="table-wrap"><table><tr><th scope="col">계통</th><th scope="col">양정 산정</th></tr><tr><td>밀폐 순환회로</td><td>왕복 높이차 상쇄 → 관·밸브·열교환기 등의 압력손실만 합산</td></tr><tr><td>개방회로</td><td>흡입·토출측 자유수면의 높이차 + 압력차(밀폐 탱크 등) + 배관·기기 손실. 속도수두 차가 있으면 반영</td></tr></table></div><h4>3) 관경 및 동력</h4>
+
 <p class="equation-label"><strong>유속 기준 관경 및 펌프 수동력·축동력</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p210-48"><span class="math-text">\[D=\sqrt{\frac{4Q}{\pi V}},\quad P_h=\rho gQH,\quad P=\frac{P_h}{\eta_p}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-48" width="442" height="50" loading="lazy" alt="수식" style="--crop-width:220.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(D\) : 관 내경 [m]</p>
@@ -983,7 +987,10 @@
 <p class="symbol">\(P\) : 펌프 축동력 [W]</p>
 <p class="symbol">\(g\) : 중력가속도 [m/s²]</p>
 <p class="symbol">\(\eta_p\) : 펌프 효율 [무차원]</p>
-<p class="bullet">• 전동기 입력을 구할 때는 축동력을 전동기 효율로 나눈다. 선정 시 동력 여유와 운전 범위를 확인한다.</p>
+<p class="bullet">• <strong>관경식 유도:</strong> 연속방정식 Q=AV, 원형관 단면적 A=πD²/4에서 관 내경 D를 구함.</p>
+<p class="bullet">• <strong>수동력 유도:</strong> 압력에 의한 단위 체적당 에너지 ρgH와 체적유량 Q를 곱하면 수동력 Pₕ=ρgQH임. 축동력은 펌프 자체의 손실이 있어 수동력보다 큼.</p>
+<p class="bullet">• <strong>전동기 입력:</strong> 축동력을 전동기 효율로 나눔. 선정한 펌프의 최대 운전 유량에서도 전동기에 과부하가 발생하지 않는지 확인함.</p>
+
 <p class="bullet">• 교재: 양수량 누수 여유 2~15%, 관내 유속 1.5~3m/s 예시. 실제 설계에서 근거 없이 여유 중복 가산하지 않음.</p>
 <h3>3. <mark>상사법칙</mark></h3>
 <p class="equation-label"><strong>펌프 상사법칙 (유량비·양정비)</strong></p>
@@ -995,17 +1002,29 @@
 <div class="equation original-math formula-memory" data-source-crop="p210-50"><span class="math-text">\[\frac{P_2}{P_1}=\left(\frac{N_2}{N_1}\right)^3\left(\frac{D_2}{D_1}\right)^5\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p210-50" width="172" height="43" loading="lazy" alt="수식" style="--crop-width:85.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(P\) : 축동력 [W]</p>
 
-<p>첨자 1·2는 비교할 두 운전조건이며 앞의 관 내경 D와 상사법칙의 임펠러 직경은 구분함.</p>
-<p>기하학적으로 상사인 펌프, 동일 유체·효율 가정. 동일 케이싱 임펠러 트리밍은 제조사 곡선 적용(위 직경 법칙과 구분).</p></section><section class="source-section" data-page="211"><figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p211-51" width="1218" height="435" loading="lazy" alt="효율-Q / Q · H" style="--crop-width:405.8px"></figure>
+<p class="bullet">• <strong>기호 구분:</strong> 첨자 1·2는 비교할 두 운전조건임. 상사식의 D는 임펠러 직경이며 관 내경과 구분함.</p>
+<p class="bullet">• <strong>유도 원리:</strong> 기하학적 상사에서 유속은 ND, 유로 단면적은 D²에 비례하므로 Q∝ND³임. 양정은 유속 제곱에 비례하여 H∝N²D², 축동력은 동일 유체·효율 조건에서 QH에 비례하여 P∝N³D⁵임.</p>
+<p class="bullet">• <strong>회전수 변화 예:</strong> 동일 펌프의 회전수를 80%로 줄인 상사점에서는 Q=80%, H=64%, P=51.2%임. 실제 운전점은 변경된 펌프곡선과 계통곡선의 교점으로 확인함.</p>
+
+<p>기하학적으로 상사인 펌프, 동일 유체·효율 가정. 동일 케이싱 임펠러 트리밍은 제조사 곡선 적용(위 직경 법칙과 구분).</p></section><section class="source-section" data-page="211"><h3>4. 특성곡선과 흡입조건</h3>
+<h4>1) 펌프 특성곡선</h4>
+<figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p211-51" width="1218" height="435" loading="lazy" alt="효율-Q / Q · H" style="--crop-width:405.8px"></figure>
 <p class="figure-reading"><strong>그림 읽기:</strong> 유량을 가로로, 펌프가 만드는 양정이나 효율을 세로로 읽는다. 시스템의 실제 교점이 효율이 가장 높은 유량 부근인지 확인한다.</p>
 
 
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p211-52" width="1032" height="134" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:516.0px"></figure>
-<p class="bullet">• 펌프 특성곡선(Q-H, Q-P, Q-η)에서 최고효율점(BEP) 근방 및 전 운전범위 확인. 유효흡입수두(NPSHₐ)가 필요흡입수두(NPSHᵣ)와 안전여유의 합보다 커야 함. 소음·진동 및 저유량 보호도 검토함. [A]</p>
+<div class="table-wrap"><table><tr><th scope="col">곡선</th><th scope="col">확인 사항</th></tr><tr><td>Q–H</td><td>유량에 따른 양정. 계통곡선과 교점이 운전점</td></tr><tr><td>Q–P</td><td>유량에 따른 축동력. 전동기 용량 및 과부하 확인</td></tr><tr><td>Q–η</td><td>유량에 따른 효율. 효율 최대 지점이 BEP(Best Efficiency Point, 최고효율점)</td></tr></table></div><h4>2) 캐비테이션 방지</h4>
+<p class="bullet">• <strong>NPSH(Net Positive Suction Head, 유효흡입수두):</strong> 펌프 흡입구의 절대 전수두에서 해당 온도의 포화증기압 수두를 뺀 압력 여유임. NPSHₐ는 설비가 확보한 값, NPSHᵣ는 펌프 제조사가 제시하는 필요값임.</p>
+<p class="equation-label"><strong>펌프 흡입구에서의 유효흡입수두</strong></p><div class="equation formula-memory"><span class="math-text">\[NPSH_a=\frac{p_s-p_v}{\rho g}+\frac{V_s^2}{2g}\]</span></div>
+<p class="symbol">\(p_s\) : 흡입구 절대압력 [Pa]</p>
+<p class="symbol">\(p_v\) : 액체의 포화증기압 [Pa]</p>
+<p class="symbol">\(V_s\) : 흡입구 평균유속 [m/s]</p>
+<p class="symbol">\(NPSH_a\) : 유효흡입수두 [m]</p>
+<p class="bullet">• <strong>선정 조건:</strong> NPSHₐ가 NPSHᵣ보다 충분히 커야 함. 흡입측 손실·액체온도 상승·수위 저하는 여유를 감소시킴.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>최대 유량만 맞추지 말고 평소 많이 쓰는 유량에서도 최고효율점에 가까운 펌프를 고른다. 흡입수위가 낮거나 물이 뜨거운 불리한 조건에서 흡입수두 여유를, 큰 유량에서는 모터 동력을 확인한다.</p>
-<p>식 적용: 물에 실제로 전달되는 동력이 수동력이고, 펌프 축에 들어가는 동력은 손실이 있어 더 크다. 모터 입력전력까지 구하려면 모터 효율도 별도로 반영한다.</p>
+<p class="bullet">• <strong>변유량 운전:</strong> 평상시 운전점이 BEP 근방이 되도록 선정하고 최소유량과 최대 축동력을 확인해 저유량 진동 및 모터 과부하를 방지함.</p>
+<p class="bullet">• <strong>흡입배관:</strong> 낮은 수위·높은 액체온도의 조건에서 NPSH 여유를 확인하고 흡입관 손실을 최소화함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (직접 관련 공조 5개 회차, 확인 범위 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>104회</td><td>회전차 직경·회전수에 따른 유량·양정·동력 변화, 회전수 80% 시 동력 변화</td></tr><tr><td>111회</td><td>펌프 양정과 양수량, 구경 결정에 대해 설명하시오.</td></tr><tr><td>114회</td><td>유량, 양정, 동력 및 효율의 관계를 나타내는 펌프 특성곡선</td></tr><tr><td>89회</td><td>지역난방 온수 360m³/h, 압력손실 10bar, 효율 50%의 펌프동력 계산</td></tr><tr><td>95회</td><td>냉각수 펌프 양정 산정 시 고려사항</td></tr></table></div>
@@ -1031,12 +1050,14 @@
 </article><article id="q23" data-frequency="최상" data-source-pages="212–213" data-importance="A"><h2>Q23. 공기정화장치(공기여과기)</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="212"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 부분 중복: CH05 Q12 클린룸·Q53 바이오클린룸.</p>
 <h3>1. 개요</h3>
-<p>외기 및 재순환공기의 입자상·<mark>가스</mark>상 오염물질을 제거하는 설비임. 필터, 집진기, 흡착·흡수 장치 등을 오염 특성에 맞게 조합함.</p>
-<p>공기여과기는 대상 입자 크기와 요구 효율을 기준으로 고른다. 굵은 필터를 앞에 두면 뒤쪽 고효율 필터의 수명을 늘릴 수 있다. 여재 성능이 좋아도 틈새로 공기가 우회하면 효과가 떨어지므로 밀봉과 차압, 교체 접근성을 함께 확인한다. 기체 오염물에는 입자 여과 대신 대상 물질에 맞는 흡착·흡수를 검토한다.</p>
-<p>용어: UVGI: 자외선으로 미생물을 불활성화하는 방식. EPA/HEPA/ULPA: 입자 포집 등급 기준이 차례로 높은 고효율/고성능/초고성능 필터군. NBS: 과거 미국의 국가표준국. MERV: 일반 공조용 필터의 입자 크기별 포집성능을 나타내는 등급. ISO/KS: 국제표준화기구/한국산업표준.</p>
+<p class="bullet">• <strong>정의:</strong> 외기 및 재순환공기에 포함된 분진, <mark>가스</mark>상 오염물 및 미생물을 목적에 따라 제거하거나 불활성화하는 장치임.</p>
+<p class="bullet">• <strong>원리:</strong> 입자는 여재(공기가 통과하는 섬유 등)에 포집하거나 전기력으로 집진하며, 가스는 흡착·흡수·화학반응을 이용하여 제거함.</p>
+<p class="bullet">• <strong>선정:</strong> 대상 입경, 요구 청정도, 압력손실, 교체주기 및 가스 종류를 고려함.</p>
 <h3>2. 분류</h3>
-<div class="table-wrap"><table><tr><th scope="col">목적</th><th scope="col">방식</th></tr><tr><td><mark>분진</mark></td><td>여과식(롤·패널·유닛), 정전집진, 충돌점착</td></tr><tr><td>가스</td><td>활성탄 흡착, 흡수, 화학반응</td></tr><tr><td><mark>미생물</mark></td><td>여과·UVGI 등. 교재의 건열·고압증기·가스멸균은 별도 멸균 공정이며 재실공간에 직접 적용하지 않음</td></tr></table></div>
-<p class="bullet">• <mark>HEPA:</mark> 미국식 대표 기준 0.3μm에서 99.97% 이상. ULPA: 교재 99.9997% 예시. 실제 ISO 등급은 <mark>MPPS(</mark>최대 투과 입경) 및 <mark>총합/국부</mark> <mark>효율</mark>로 구분. 교재 254~500Pa는 압손 예시.</p>
+<div class="table-wrap"><table><tr><th scope="col">목적</th><th scope="col">방식</th></tr><tr><td><mark>분진</mark></td><td>여과식(롤·패널·유닛), 정전집진, 충돌점착</td></tr><tr><td>가스</td><td>활성탄 흡착, 흡수, 화학반응</td></tr><tr><td><mark>미생물</mark></td><td>여과로 포집하거나 UVGI(Ultraviolet Germicidal Irradiation, 자외선 살균)로 불활성화. 건열·고압증기·가스멸균은 별도 멸균 공정임</td></tr></table></div>
+<h4>고성능 필터 분류</h4>
+<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">의미 및 기준</th></tr><tr><td>EPA</td><td>Efficient Particulate Air filter: 고효율 입자 필터</td></tr><tr><td><mark>HEPA:</mark></td><td>High Efficiency Particulate Air filter: 고성능 입자 필터. 미국식 대표 기준 0.3 μm 입자 99.97% 이상</td></tr><tr><td>ULPA</td><td>Ultra Low Penetration Air filter: 초고성능 입자 필터. 교재 효율 예시 99.9997%</td></tr></table></div><p class="bullet">• <strong>ISO 등급:</strong> <mark>MPPS(</mark>Most Penetrating Particle Size, 최대 투과 입경)는 입자가 가장 잘 통과하는 크기임. 이 입경에서 <mark>총합/국부</mark> <mark>효율</mark>을 기준으로 등급을 구분함.</p>
+<p class="bullet">• <strong>일반 공조용 필터:</strong> MERV(Minimum Efficiency Reporting Value, 최소효율보고값) 또는 ISO 16890에 따른 입경별 성능 분류를 사용함. 고성능 필터 등급과 직접 환산하지 않음.</p>
 <h3>3. 포집 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 입자가 크냐 작으냐에 따라 관성충돌·확산 등 지배적인 포집 원리가 달라진다고 풀어 쓴다. 효율만 아니라 압력손실도 선정에 연결한다.</p>
 
@@ -1045,8 +1066,9 @@
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p212-54" width="774" height="153" loading="lazy" alt="중력 정전기" style="--crop-width:258px"></figure>
 <p class="figure-reading"><strong>그림 읽기:</strong> 중력식은 입자가 아래로 가라앉는 성질, 정전식은 전기력으로 입자를 끌어당기는 성질을 쓴다.</p>
-<div class="table-wrap"><table><tr><th scope="col">원리</th><th scope="col">특징</th></tr><tr><td>관성충돌</td><td>큰 입자·높은 속도에서 관성으로 섬유 충돌</td></tr><tr><td>확산</td><td>미세입자 Brown 운동, 작은 입경·낮은 속도에서 유리</td></tr><tr><td>차단</td><td>유선을 따라가다가 입자 반경만큼 섬유에 접근하여 포집</td></tr><tr><td>중력</td><td>큰 입자 침강, 낮은 속도에서 유리</td></tr><tr><td>정전기</td><td>전하 및 전기적 인력. 전하 감소에 따른 성능 변화 고려</td></tr></table></div>
-<p>MPPS는 확산과 관성·차단 효과가 상대적으로 약한 중간 입경에서 나타남. 정전기의 효율을 일률적으로 최저라고 단 정하지 않음.</p>
+<div class="table-wrap"><table><tr><th scope="col">원리</th><th scope="col">특징</th></tr><tr><td>관성충돌</td><td>큰 입자·높은 속도에서 관성으로 섬유 충돌</td></tr><tr><td>확산</td><td>작은 입자의 불규칙 운동(브라운 운동)으로 섬유에 접근·충돌. 작은 입경·낮은 속도에서 유리</td></tr><tr><td>차단</td><td>유선을 따라가다가 입자 반경만큼 섬유에 접근하여 포집</td></tr><tr><td>중력</td><td>큰 입자 침강, 낮은 속도에서 유리</td></tr><tr><td>정전기</td><td>전하 및 전기적 인력. 전하 감소에 따른 성능 변화 고려</td></tr></table></div>
+<p class="bullet">• <strong>입경과 포집효율:</strong> 아주 작은 입자는 확산, 큰 입자는 차단·관성충돌이 잘 일어남. 그 사이 입경에서는 포집효율이 가장 낮을 수 있으며 이것이 MPPS임. MPPS는 여재와 유속·전하 등에 따라 달라짐.</p>
+
 <h3>4. 성능과 시험</h3>
 <p class="equation-label"><strong>여과효율 계산식 (입구·출구 농도 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p212-55"><span class="math-text">\[\eta=(1-C_2/C_1)\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p212-55" width="269" height="28" loading="lazy" alt="수식" style="--crop-width:134.0px"><figcaption>수식</figcaption></figure></div>
@@ -1054,12 +1076,17 @@
 <p class="symbol">\(C_1\) : 여과기 입구 농도(동일 입경·기준) [개/m³ 또는 mg/m³]</p>
 <p class="symbol">\(C_2\) : 여과기 출구 농도 [개/m³ 또는 mg/m³]</p>
 
-</section><section class="source-section" data-page="213"><div class="table-wrap"><table><tr><th scope="col">시험</th><th scope="col">특징</th></tr><tr><td><mark>질량</mark>법</td><td>시험분진 질량 포집률, 조대입자</td></tr><tr><td><mark>비색법</mark></td><td>여과지 착색·불투명도 비교, 과거 NBS</td></tr><tr><td><mark>계수</mark>법</td><td>입경별 입자수 농도 비교, HEPA 등</td></tr></table></div>
-<p class="bullet">• 분진유지용량(g/m² 또는 g/개): 규정 종말압손까지 포집한 분진 질량. 교재 초기압손 1.5배는 해당 시험 예시. 공기저항(Pa), 미생물 제거 성능 및 기밀·누설검사.</p>
+<p class="bullet">• <strong>효율식 유도:</strong> 입구 농도 C₁ 중 제거된 농도는 C₁−C₂임. 동일 풍량·같은 입경과 농도 단위에서 제거 비율 (C₁−C₂)/C₁에 100을 곱함.</p>
+</section><section class="source-section" data-page="213"><h4>시험 방법 및 평가항목</h4>
+<div class="table-wrap"><table><tr><th scope="col">시험</th><th scope="col">특징</th></tr><tr><td><mark>질량</mark>법</td><td>시험분진 질량 포집률, 조대입자</td></tr><tr><td><mark>비색법</mark></td><td>여과지 착색·불투명도 비교, 과거 NBS(National Bureau of Standards, 미국 국가표준국) 시험</td></tr><tr><td><mark>계수</mark>법</td><td>입경별 입자수 농도 비교, HEPA 등</td></tr></table></div>
+<p class="bullet">• <strong>분진유지용량:</strong> 규정된 최종 압력손실에 도달할 때까지 필터가 포집한 분진 질량(g/m² 또는 g/개)임. 교재 초기 압력손실의 1.5배는 해당 시험의 예시임.</p>
+<p class="bullet">• <strong>압력손실:</strong> 필터 전후 압력차(Pa)이며 먼지가 쌓일수록 증가함. 교재 254~500 Pa는 예시로, 제품의 초기 및 최종 압력손실을 확인함.</p>
+
 <p class="bullet">• ISO 29463 계열: 총합 효율은 필터 전체, <mark>국부</mark> 효율은 주사검사로 국부 누설 평가. ISO 29463-1:2024 공개표 예시(총합/국부): ISO 35 H 99.95/99.75%, ISO 45 H 99.995/99.975%. E/H/U 그룹은 EPA/HEPA/ULPA. 138회는 KS B ISO 29463-1:2017이므로 해당 판의 상세 등급표는 별도 확인. 일반 공조 필터 ISO 16890/MERV 와 직접 환산하지 않음. [B]</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>필터 등급은 여재가 잡는 입자량을 뜻하고, 설치 누설시험은 공기가 틀과 이음부를 돌아가는지 확인한다. 필터가 먼지로 막혀 교체 직전에 가장 큰 압력손실이 생겨도 팬이 설계 풍량을 내는지 확인한다.</p>
-<p>식 적용: C₁과 C₂는 같은 입자 크기 범위의 필터 전·후 농도다. 필터를 지난 농도의 비율을 빼므로 남은 입자가 아니라 제거한 입자의 비율이 된다.</p>
+<p class="bullet">• <strong>다단 여과:</strong> 전처리 필터로 큰 입자를 먼저 제거하면 고성능 필터 수명이 늘어남.</p>
+<p class="bullet">• <strong>누설 관리:</strong> 여재의 포집효율이 높아도 프레임 틈으로 공기가 우회하면 청정도가 저하되므로 설치 후 누설시험을 시행함.</p>
+<p class="bullet">• <strong>팬 선정:</strong> 필터 최종 압력손실에서도 설계풍량이 유지되도록 팬을 선정하고 차압계로 교체시기를 판단함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (직접 관련 공조 9개 회차, 확인 범위 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>89회</td><td>공기필터 성능을 나타내는 중량법과 계수법</td></tr><tr><td>90회</td><td>제진장치 포집 방식 5가지와 원리</td></tr><tr><td>119회</td><td>에어필터 성능 분류·포집효과·시험방법</td></tr><tr><td>127회</td><td>공기필터 성능시험방법</td></tr><tr><td>138회</td><td>4교시 1번: KS B ISO 29463-1:2017 총합·국부 효율 및 필터 분류(공개 전재 확인)</td></tr><tr><td>125회</td><td>HEPA Filter와 ULPA Filter</td></tr><tr><td>133회</td><td>가스류·분진류·세균류 제거방법</td></tr><tr><td>98회</td><td>입자 크기별 포집 메커니즘과 효율</td></tr><tr><td>113회</td><td>HEPA 필터 포집원리</td></tr></table></div>
@@ -1088,15 +1115,19 @@
 </article><article id="q24" data-frequency="상" data-source-pages="214–215" data-importance="B"><h2>Q24. 가습장치</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="214"><p class="frequency">기출 빈도: 상</p>
 <p>※ 부분 중복: CH04 Q06·Q11 가습과정.</p>
 <h3>1. 개요</h3>
-<p>증기 가습은 수증기를 공급하고, 물분무·기화 가습은 물을 공기 중에서 증발시킨다. 증발에 필요한 열을 공기에서 가져오면 온도가 내려가므로 온도 보상이 필요할 수 있다. 수질·위생과 덕트 안에서 물기가 남지 않을 거리도 확인한다. 공기 중 수분량 그대로 온도만 높이면 상대습도가 낮아진다. 가습은 쾌적성뿐 아니라 정전기와 제품 품질 관리에도 쓰며, 교재의 RH 40~70%는 용도와 결로 위험에 따라 달라지는 예시다.</p>
-<p>용어: RH: 같은 온도에서 공기가 포화 상태가 될 때의 수증기량에 대한 현재 수증기량의 비율(상대습도).</p>
+<p class="bullet">• <strong>정의:</strong> 가습장치는 물을 증발시키거나 증기를 직접 공급하여 공기 중 수증기의 질량(습도비)을 증가시키는 설비임.</p>
+<p class="bullet">• <strong>목적:</strong> 실내 쾌적성 확보, 정전기 발생 억제, 건조에 민감한 제품의 품질 유지 등에 사용함.</p>
+<p class="bullet">• <strong>상대습도(RH, Relative Humidity):</strong> 해당 온도의 포화수증기압에 대한 실제 수증기분압의 백분율임. 수증기량이 같아도 가열하면 상대습도가 낮아짐.</p>
+<p class="bullet">• <strong>설계 조건:</strong> 교재의 상대습도 40~70%는 용도별 예시임. 실제 목표값은 용도·계절·결로 위험에 따라 선정함.</p>
 <h3>2. 종류 및 원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 물을 증발시키는 방식과 증기를 직접 넣는 방식을 선도에서 비교한다. 위생 관리가 왜 필요한지도 한 문장으로 쓴다.</p>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p214-56" width="1265" height="360" loading="lazy" alt="DB · x" style="--crop-width:421.5px"></figure>
 <p class="figure-reading"><strong>그림 읽기:</strong> DB는 건구온도, x는 건공기 1 kg에 섞인 수증기의 질량이다. 물이 공기에서 열을 빼앗아 증발하면 온도는 내려가면서 x가 늘고, 증기를 공급하면 큰 냉각 없이 x를 늘릴 수 있다.</p>
 
-<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">종류</th><th scope="col">특징</th></tr><tr><td><mark>수분무</mark></td><td>원심·초음파·노즐</td><td>미세수적 <mark>증발,</mark> 단열가습·냉각. 수질·비산 관 리</td></tr><tr><td class="marked"><mark>증기발생</mark></td><td>전열팬·전극·적외선</td><td>물 가열로 증기 발생. 정밀제어, 전력·스케일</td></tr><tr><td class="marked"><mark>증기공급</mark></td><td>과열증기·직접분사</td><td>증기 공급원 이용, 응축·흡수거리 검토</td></tr><tr><td>증발식</td><td>회전·모세관·적하</td><td>젖은 매체에 공기 통과, 포화 접근, 세척</td></tr><tr><td class="marked"><mark>Air</mark> <mark>Washer</mark></td><td>체임버 내 분무</td><td>물온도≈습구온도이면 단열가습 근사</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">방식</th><th scope="col">종류</th><th scope="col">원리 및 특징</th></tr><tr><td><mark>수분무</mark></td><td>원심·초음파·노즐</td><td>물을 미세한 물방울로 만들어 공기 중에서 <mark>증발,</mark> 가습과 냉각이 동시에 일어남. 물방울 비산과 수질 관리 필요</td></tr><tr><td><mark>증기발생</mark></td><td>전열식·전극식·적외선식</td><td>장치 내부에서 물을 가열하여 증기 생성. 전열식은 히터, 전극식은 물의 전기저항을 이용함. 정밀 제어 가능, 전력 및 물때 관리</td></tr><tr><td><mark>증기공급</mark></td><td>직접분사·증기취출식</td><td>보일러 등 외부에서 발생시킨 증기를 분사함. 증기 품질 및 응축수 관리 필요</td></tr><tr><td>증발식(기화식)</td><td>회전·모세관·적하</td><td>젖은 매체를 통과하는 공기에 물이 증발함. 물방울이 직접 분무되지 않으며 세척 필요</td></tr><tr><td><mark>Air</mark> <mark>Washer</mark>(에어워셔)</td><td>분무실과 물 순환 장치</td><td>공기와 물을 직접 접촉시킴. 분무수온이 습구온도에 가까우면 단열가습에 근접함. 물온도에 따라 냉각감습도 가능</td></tr></table></div><h4>가습 과정 비교</h4>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">건구온도</th><th scope="col">습도비</th><th scope="col">엔탈피</th><th scope="col">선도 방향</th></tr><tr><td>단열가습(분무·기화)</td><td>감소</td><td>증가</td><td>거의 일정</td><td>좌상향</td></tr><tr><td>증기가습</td><td>거의 일정 또는 소폭 변화</td><td>증가</td><td>증가</td><td>거의 수직 상향</td></tr></table></div><p class="bullet">• <strong>단열가습 원리:</strong> 물이 증발할 때 필요한 잠열을 공기의 현열에서 공급받아 온도가 낮아짐. 외부 열교환과 분무수의 엔탈피를 무시하면 엔탈피가 거의 일정함.</p>
+<p class="bullet">• <strong>증기가습 원리:</strong> 외부 에너지로 만든 증기가 열과 수분을 함께 공급하므로 공기의 엔탈피가 증가함. 실제 온도 변화는 증기의 엔탈피와 공기 상태에 따라 달라짐.</p>
 <h3>3. 성능 및 가습량</h3>
 <p class="equation-label"><strong>수분수지에 따른 가습량과 분무 가습효율</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p214-57"><span class="math-text">\[G_w=\dot m_{da}(x_2-x_1),\qquad\eta_h=\frac{G_e}{G_s}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p214-57" width="484" height="50" loading="lazy" alt="수식" style="--crop-width:241.7px"><figcaption>수식</figcaption></figure></div>
@@ -1105,13 +1136,13 @@
 <p class="symbol">\(x_1,x_2\) : 가습 전후 습도비 [kg/kgDA]</p>
 <p class="symbol">\(\eta_h\) : 가습효율 [%]</p>
 <p class="symbol">\(G_e\) : 실제 증발한 물의 질량유량 [kg/h]</p>
-<p class="symbol">\(G_s\) : 분무한 물의 질량유량 [kg/h]</p><p>수분무식의 가습효율은 공급수 중 증발한 비율임. 증기분사는 수분 공급 효율이 거의 100%일 수 있으나 에너지효율과는 구분함.</p>
-<p class="bullet">• 수분무/기화: 온도↓, x↑, h≈일정(단열·물 엔탈피 무시). 증기분사: x↑, h↑, 건구온도 거의 일정하거나 소폭 변화.</p>
-<h3>4. 선정 및 위생</h3>
-<p>필요 수분량·증기/전력·급수 수질, 흡수거리, 드레인 및 동결·결로·비산·미생물 관리. 증기분사 전에 예열하면 상대습도를 낮춰 흡수 여유 확보. [C]</p>
-<h3>5. 기술사 차별점 포인트</h3>
-<p>가습기에서 나온 증기가 공기에 섞이기 전에 굴곡이나 필터를 만나면 표면에 물이 맺힐 수 있다. 분무부 후단에 제조사가 요구하는 흡수거리를 두고, 덕트 표면온도가 습해진 공기의 이슬점보다 높은지 점검한다.</p>
-<p>식 적용: 가습량은 건공기 유량에 가습 전후 습도비 차를 곱한다. 물 분무 방식에서 뿌린 물이 모두 증발하지는 않으므로, 분무수량과 실제 증발량을 구분한다.</p>
+<p class="symbol">\(G_s\) : 분무한 물의 질량유량 [kg/h]</p><p class="bullet">• <strong>가습량 유도:</strong> 건공기 1 kg당 증가한 수분은 x₂−x₁임. 건공기 질량유량을 곱하면 시간당 실제 증가한 수증기 질량을 구할 수 있음.</p>
+<p class="bullet">• <strong>분무 가습효율:</strong> 분무수 중 실제 증발한 물의 비율임. 증기분사는 수분 전달효율이 높지만 증기를 만드는 에너지까지 모두 효율적인 것은 아님.</p>
+<p class="bullet">• <strong>예시:</strong> 필요 가습량 10 kg/h, 분무수의 증발효율 80%이면 분무수량은 10/0.8=12.5 kg/h임.</p>
+<h3>4. 선정 및 위생관리</h3>
+<div role="img" aria-label="외기·실내 조건 → 목표 습도·필요 가습량 → 가습방식 선정 → 흡수거리·급수·배수 → 제어·시운전" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem;margin:.8rem 0"><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">외기·실내 조건</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">목표 습도·필요 가습량</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">가습방식 선정</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">흡수거리·급수·배수</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">제어·시운전</span></div><div class="table-wrap"><table><tr><th scope="col">고려 사항</th><th scope="col">대책</th></tr><tr><td>흡수거리</td><td>분사된 물이나 증기가 공기 중에 완전히 섞일 때까지 필요한 거리 확보. 후단 필터·굴곡과 간섭 방지</td></tr><tr><td>급수·스케일</td><td>분무식은 광물질 비산과 수질, 증기발생식은 물때와 전극·히터 관리</td></tr><tr><td>위생</td><td>고인 물의 배수·세척, 미생물 증식 방지</td></tr><tr><td>동결·결로</td><td>급수관 보온·동결 방지, 가습 후 공기 노점보다 덕트 표면온도가 높도록 유지</td></tr><tr><td>제어</td><td>습도센서, 송풍 정지 시 가습기 정지, 덕트 고습도 제한</td></tr></table></div><h3>5. 기술사 차별점 포인트</h3>
+<p class="bullet">• <strong>예열:</strong> 저온 공기에 증기를 분사할 경우 포화에 접근해 물방울이 생길 수 있으므로 예열로 상대습도를 낮추고 흡수 여유를 확보함.</p>
+<p class="bullet">• <strong>선정:</strong> 겨울철 가습에 필요한 에너지뿐 아니라 단열가습 후 온도 보상·수질관리 비용을 비교함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (직접 관련 공조 4개 회차, 확인 범위 기준)</p></section><section class="source-section" data-page="215"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>132회</td><td>공조용 가습장치의 종류와 특징</td></tr><tr><td>101회</td><td>증기취출식, 물분무식 및 기화식 가습기의 특징</td></tr></table></div>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>117회</td><td>증기취출식, 물분무식, 기화식 각각의 특징</td></tr><tr><td>135회</td><td>3방식 특징·종류·작동원리 및 전극식/전열식 유니트형 가습기</td></tr></table></div>
@@ -1136,35 +1167,40 @@
 </article><article id="q25" data-frequency="최상" data-source-pages="216–217" data-importance="B"><h2>Q25. 제습 방식</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="216"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 부분 중복: CH04 Q05·Q11, CH05 Q26.</p>
 <h3>1. 개요</h3>
-<p>냉각제습은 공기를 이슬점 아래로 식혀 수분을 물로 빼고, 흡착·흡수제습은 제습재가 수분을 잡는다. 일반 냉방과 제습을 겸하면 냉각식이 단순하고, 낮은 이슬점이 필요하면 제습재를 검토한다. 재열·재생에 드는 에너지까지 비교한다. 가열만 하면 상대습도는 떨어져도 습도비(건공기 1 kg당 수증기 질량)는 그대로다.</p>
-<h3>2. 필요성(교재 10가지)</h3>
-<p>쾌적, 결로 방지, 흡습제품 품질, 녹 방지, 착상 방지, 건조, 극저온 배관실 수분 제거, 에너지 절약 가능, 미생물 번식 억제, 불쾌지수 저감. 에너지 절약은 시스템별 검증 필요.</p>
-<h3>3. 제습방법</h3>
+<p class="bullet">• <strong>정의:</strong> 제습은 습공기에서 수증기를 제거하여 습도비(건공기 1 kg당 수증기 질량)를 낮추는 과정임.</p>
+<p class="bullet">• <strong>원리:</strong> 공기를 노점온도 이하로 냉각하여 물로 응축시키거나 제습제에 수분을 이동시켜 제거함.</p>
+<p class="bullet">• <strong>가열과 구분:</strong> 공기를 가열할 때에는 상대습도만 감소하고 수분량은 변하지 않으므로 제습과 구분함.</p>
+<h3>2. 제습의 필요성(교재 10가지)</h3>
+<div class="table-wrap"><table><tr><th scope="col">목적</th><th scope="col">효과</th></tr><tr><td>쾌적</td><td>실내 과도한 습기로 인한 불쾌감 감소</td></tr><tr><td>결로 방지</td><td>공기 노점온도를 낮춰 창·벽에서 수증기 응축 억제</td></tr><tr><td>흡습제품 품질</td><td>분말·식품·약품 등 수분 흡수에 따른 품질 저하 방지</td></tr><tr><td>녹 방지</td><td>금속 부식 억제</td></tr><tr><td>착상 방지</td><td>냉각코일과 냉동실 표면의 서리 형성 억제</td></tr><tr><td>건조</td><td>제품·재료의 수분 제거 촉진</td></tr><tr><td>극저온 배관실</td><td>외기 수분에 의한 배관 결로·착상 감소</td></tr><tr><td>에너지 절약 가능</td><td>착상·불필요한 과냉/재열을 줄일 가능성(시스템별 검증)</td></tr><tr><td>미생물 번식 억제</td><td>곰팡이 등 습기로 인한 증식 위험 감소</td></tr><tr><td>불쾌지수 저감</td><td>높은 습도로 땀이 잘 증발하지 않는 문제 완화</td></tr></table></div><h3>3. 제습방법</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 냉각제습은 노점 이하로 내려 수분을 응축시킨다고 설명하고, 제습제 방식은 공기에서 수분을 옮긴다는 차이를 쓴다.</p>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p216-58" width="1310" height="360" loading="lazy" alt="DB · x" style="--crop-width:436.5px"></figure>
 <p class="figure-reading"><strong>그림 읽기:</strong> DB는 건구온도, x는 습도비다. 단순히 공기를 식히는 동안에는 x가 그대로이고, 수증기가 응축하기 시작하면 x도 내려간다.</p>
 
-<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">원리 및 특징</th></tr><tr><td><mark>냉각식</mark></td><td>노점 이하 냉각·응축. 일반 공조, 과냉·재열과 저온 착상 고려</td></tr><tr><td><mark>압축식</mark></td><td>압축 후 냉각하여 수분 응축·제거. 압축공기 설비에 적합, 동력 큼</td></tr><tr><td><mark>흡수식</mark></td><td>LiCl 등 액체 흡습제 수증기압차 이용, 대풍량 적용 가능, 비산·부식</td></tr><tr><td><mark>흡착식</mark></td><td>실리카겔·제올라이트·활성알루미나, 2탑/다탑/회전로터. 저노점, 재생열·압손</td></tr></table></div>
-<p>교재 고체 재생 150~200℃는 특정 흡착제 예시(저온재생 제품도 존재).</p>
+<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">작동 원리</th><th scope="col">적용 및 고려사항</th></tr><tr><td><mark>냉각식</mark></td><td>냉각면을 공기 노점 이하로 유지해 수증기를 응축·배수</td><td>일반 공조. 낮은 노점에서는 착상 위험, 과냉 후 재열 필요 가능</td></tr><tr><td><mark>압축식</mark></td><td>압축하면 수증기분압이 올라가므로 냉각 시 수분이 응축하기 쉬워짐. 응축수 분리 후 필요시 감압</td><td>압축공기 설비. 압축 동력 필요</td></tr><tr><td><mark>흡수식</mark></td><td>염화리튬(LiCl) 등 용액의 낮은 수증기압으로 공기 중 수분이 액체 내부에 이동. 묽어진 용액은 재생</td><td>대풍량·온습도 제어 가능. 부식·액체 비산 관리</td></tr><tr><td><mark>흡착식</mark></td><td>실리카겔·제올라이트·활성알루미나 표면에 수증기가 붙음. 가열로 탈착해 재생</td><td>2탑·다탑·회전로터. 낮은 노점에 적합, 재생열·압력손실 고려</td></tr></table></div><p class="bullet">• <strong>재생온도:</strong> 교재 고체 제습제 150~200℃는 특정 재료의 예시이며 제품에 따라 낮은 온도의 폐열로도 재생 가능함.</p>
+<h4>표준형 냉각식 제습기</h4>
+<div role="img" aria-label="습한 공기 유입 → 증발기 냉각·응축 → 응축수 배수 → 응축기로 재열 → 건조한 공기 토출" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem;margin:.8rem 0"><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">습한 공기 유입</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">증발기 냉각·응축</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">응축수 배수</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">응축기로 재열</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">건조한 공기 토출</span></div><p class="bullet">• <strong>상태변화:</strong> 냉각코일에서 건구온도와 습도비가 감소함. 이후 응축열로 재열하면 습도비는 일정하고 건구온도만 상승함. 상대습도는 더 낮아짐.</p>
 <h3>4. 습공기선도 및 제습효율</h3>
 <p class="equation-label"><strong>냉각감습의 제습효율 계산식 (제거열량 중 잠열 비율)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p216-59"><span class="math-text">\[\eta_d=\frac{(x_1-x_2)r}{h_1-h_2}\times100\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p216-59" width="229" height="46" loading="lazy" alt="수식" style="--crop-width:114.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\eta_d\) : 냉각감습 중 제거한 잠열/전열의 비 [%]</p>
-<p class="symbol">\(x_1\) : 처리 전 [kg/kgDA]</p>
+<p class="symbol">\(x_1\) : 처리 전 습도비 [kg/kgDA]</p>
 <p class="symbol">\(x_2\) : 후 습도비 [kg/kgDA]</p>
-<p class="symbol">\(h_1\) : 처리 전 [kJ/kgDA]</p>
+<p class="symbol">\(h_1\) : 처리 전 습공기 비엔탈피 [kJ/kgDA]</p>
 <p class="symbol">\(h_2\) : 후 습공기 비엔탈피 [kJ/kgDA]</p>
 <p class="symbol">\(r\) : 물의 비증발잠열 [kJ/kg]</p>
-<p>냉각감습의 잠열 비율을 뜻하며 장치의 전력 효율이 아님. 재열이 포함될 때는 평가 경계에 주의.</p>
+<p class="bullet">• <strong>유도:</strong> 건공기 1 kg에서 제거한 수분량 (x₁−x₂)에 물의 증발잠열 r을 곱하면 잠열 제거량이 됨. 전체 제거열량은 h₁−h₂로 근사하므로 그 비율에 100을 곱함.</p>
+<p class="bullet">• <strong>적용조건:</strong> 교재 제습효율은 냉각감습에서 제거된 전열 중 잠열의 비율임. 소비전력 대비 제습성능과 구분하며 재열 이전 코일 경계를 기준으로 산정함.</p>
+
 <p class="equation-label"><strong>제습량 계산식 (건공기 기준)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p216-60"><span class="math-text">\[G_w=\dot m_{da}(x_1-x_2)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p216-60" width="224" height="31" loading="lazy" alt="수식" style="--crop-width:111.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(G_w\) : 제거 수분 질량유량 [kg/h]</p>
 <p class="symbol">\(\dot m_{da}\) : 건공기 질량유량 [kgDA/h]</p>
-<p>냉각감습 후 재열은 습도비가 일정하고 건구온도가 상승. 냉각식 제습기는 응축열로 재열할 수 있음. [D]</p>
+<p class="bullet">• <strong>제습량 유도:</strong> 건공기 1 kg에서 제거된 수분 x₁−x₂에 건공기 질량유량을 곱함. 예를 들어 1,000 kgDA/h의 공기가 0.014에서 0.009 kg/kgDA로 제습되면 제거량은 5 kg/h임.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>먼저 목표 이슬점을 정하고 냉각코일만으로 가능한지 본다. 부하가 낮아도 습기가 계속 들어오면 코일을 충분히 차갑게 유지할 수 있는지 확인한다. 수분을 뺀 뒤 공기가 너무 차갑거나 코일에 얼음이 생기면 재열·데시칸트 방식의 소비에너지를 비교한다.</p>
-<p>식 적용: 입구 습도비에서 출구 습도비를 뺀 값이 건공기 1 kg에서 빠진 수분이다. 건공기 질량유량을 곱하면 시간당 제거량이 된다.</p>
+<p class="bullet">• <strong>저노점 설계:</strong> 목표 노점이 냉각코일의 착상 한계보다 낮으면 냉각제습 단독보다 데시칸트 등 제습재 방식의 적용을 검토함.</p>
+<p class="bullet">• <strong>부분부하 운전:</strong> 실내 온도가 만족되어도 습기가 계속 유입되면 독립적인 습도 제어 또는 재열을 적용해 제습을 유지함.</p>
+<p class="bullet">• <strong>에너지 절약:</strong> 과냉·재열에 필요한 에너지와 제습재의 재생열·팬 전력을 같은 조건에서 비교함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 최상 (직접 관련 공조 7개 회차, 확인 범위 기준)</p></section><section class="source-section" data-page="217"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>88회</td><td>표준형 냉각식 제습기 습공기선도 및 원리·특징</td></tr><tr><td>90회</td><td>제습기 사용 목적 10가지</td></tr></table></div>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>93회</td><td>감습장치 종류 및 특징</td></tr><tr><td>101회</td><td>회전형 고체 흡착식과 액체 흡수식 제습기 비교</td></tr><tr><td>104회</td><td>냉각식 제습기 상태변화 선도와 국내 적용</td></tr><tr><td>118회</td><td>4교시 2번: 습공기 제습의 필요성과 제습 방법에 대하여 설명하시오(공개 전재 확인)</td></tr><tr><td>125회</td><td>제습 목적·공조용 제습방법 문제점 및 해결방안</td></tr></table></div>
@@ -1190,31 +1226,37 @@
 </article><article id="q26" data-frequency="하" data-source-pages="218–219" data-importance="B"><h2>Q26. 데시칸트 공조시스템</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="218"><p class="frequency">기출 빈도: 하</p>
 <p>※ 부분 중복: CH05 Q25, CH09 Q02 DOAS.</p>
 <h3>1. 개요</h3>
-<p><mark>흡착</mark> 또는 <mark>흡수</mark> 성질을 이용하여 공기 중 수분을 제거하고 흡습제를 열 등으로 <mark>재생</mark>하는 제습공조방식임.</p>
-<p>데시칸트는 공기 중 수분을 제습재에 옮긴 뒤 열로 제습재를 말려 반복 사용하는 방식이다. 처리 공기는 건조해지면서 더워질 수 있으므로 후단 냉각을 검토한다. 사용할 재생에 쓸 폐열이 있거나 목표 이슬점이 낮을 때 유리한지 확인한다. 고체 표면에 붙는 것은 흡착, 재료 내부로 들어가는 것은 흡수다.</p>
+<p class="bullet">• <strong>정의:</strong> 데시칸트(Desiccant, 제습제) 공조는 제습재의 <mark>흡착</mark> 또는 <mark>흡수</mark> 성질로 공기 중 수증기를 제거하고, 흡습제에서 수분을 빼내어 <mark>재생</mark>한 뒤 반복 사용하는 방식임.</p>
+<p class="bullet">• <strong>원리:</strong> 수증기가 공기에서 제습재로 이동하여 습도비와 노점온도가 감소함. 흡착·흡수 과정에서 열이 발생할 수 있어 제습 후 냉각이 필요할 수 있음.</p>
+<p class="bullet">• <strong>목적:</strong> 일반 냉각식 제습이 어려운 저노점 환경이나 잠열부하가 큰 공간의 습도를 별도로 제어함.</p>
 <h3>2. 흡습제와 방식</h3>
-<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col"><mark>재료</mark> 및 구조</th></tr><tr><td>고체 흡착</td><td>실리카겔, 합성제올라이트, 활성알루미나; 2탑·다탑·회전<mark>로터</mark></td></tr><tr><td>흡수</td><td>조해성 CaCl₂ 등, <mark>액체</mark> LiCl·트리에틸렌글리콜; 수증기압차</td></tr><tr><td>화학반응</td><td>교재 P₂O 등 비재 생성 흡습제 예시. 일반 재생식 공조와 구분</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col"><mark>재료</mark> 및 구조</th></tr><tr><td>고체 흡착</td><td>실리카겔, 합성제올라이트, 활성알루미나; 2탑·다탑·회전<mark>로터</mark></td></tr><tr><td>흡수</td><td>조해성 CaCl₂ 등, <mark>액체</mark> LiCl·트리에틸렌글리콜; 수증기압차</td></tr><tr><td>화학반응</td><td>오산화인(P₂O₅) 등 화학반응으로 물을 제거하는 제습제. 일반 재생식 공조와 구분</td></tr></table></div>
 
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p218-61" width="1500" height="228" loading="lazy" alt="그림·도식 또는 복합표 · 고체 로터" style="--crop-width:500px"></figure>
 <p class="figure-reading"><strong>그림 읽기:</strong> 로터를 지나는 처리 공기와 재생 공기를 구분해 따라간다. 처리 쪽에서 로터가 잡은 수분을 재생 쪽의 가열공기가 가져간다.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="p218-62" width="993" height="112" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:496.0px"></figure>
 <p class="figure-reading"><strong>그림 읽기:</strong> 액체식에서는 수분을 받은 흡습액이 묽어졌다가 재생기에서 가열되어 다시 진해진다. 공기 흐름과 용액 순환을 따로 따라가면 이해하기 쉽다.</p>
-<p class="bullet">• 고체 로터: <mark>처리</mark>측에서 수분 흡착(온도 상승), 재생측 가열공기로 탈착. 현열회수·후냉각으로 급기 상태 조절.</p>
-<p class="bullet">• 액체식: 농용액이 수분 흡수→희용액→재생기 가열→농용액 회수. 기액 열·물질전달, 비산방지.</p>
-<h3>3. 비교</h3>
-<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">고체</th><th scope="col">액체</th></tr><tr><td>장점</td><td><mark>저노점·</mark>구성 단순, 흡습제 비산 위험 작음</td><td>온습도 동시조절 가능, 낮은 재생온도 가능, 낮은 압손 가능</td></tr><tr><td>단점</td><td>압손·재생열, 흡착열 후냉각, 전환식 충격</td><td>부식·비산, 농도·용액 <mark>순환</mark> 관리</td></tr></table></div>
-<p>교재 소풍량/대풍량, 고체 재생 150~200℃는 장치별 사례이며 절대적 우열 아님.</p>
-<h3>4. 적용 및 성능</h3>
-<p class="bullet">• 지하공간: 저온에서도 노점 저감·곰팡이 예방. 아이스링크: 안개·결로. 냉동창고: 착상. 슈퍼마켓: 쇼케이스 결로· 제상. 극장: 재실 변동 잠열.</p>
+<h4>1) 고체 흡착식 로터</h4>
+<div role="img" aria-label="처리공기 유입 → 로터 흡착(수분 제거) → 현열회수·후냉각 → 건조공기 급기" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem;margin:.8rem 0"><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center"><mark>처리</mark>공기 유입</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">로터 흡착(수분 제거)</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">현열회수·후냉각</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">건조공기 급기</span></div><div role="img" aria-label="재생 외기 → 히터 가열 → 로터 수분 탈착 → 습한 재생공기 배기" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem;margin:.8rem 0"><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">재생 외기</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">히터 가열</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">로터 수분 탈착</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">습한 재생공기 배기</span></div><p class="bullet">• <strong>회전 원리:</strong> 로터가 천천히 회전하며 처리 구간에서 수분을 잡고 재생 구간에서 이를 방출한 뒤 다시 처리 구간으로 돌아옴.</p>
+<h4>2) 액체 흡수식</h4>
+<div role="img" aria-label="농용액(진한 제습액) → 흡수기에서 수증기 흡수 → 희용액(묽은 제습액) → 재생기 가열·수분 방출 → 농용액 회수" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem;margin:.8rem 0"><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">농용액(진한 제습액)</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">흡수기에서 수증기 흡수</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">희용액(묽은 제습액)</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">재생기 가열·수분 방출</span><span style="color:#47657b;font-weight:bold">→</span><span style="border:1px solid #b1c6d6;border-radius:.45rem;background:#eff7fa;color:#153e55;padding:.5rem .6rem;font-size:.94em;text-align:center">농용액 회수</span></div><p class="bullet">• <strong>흡수 원리:</strong> 제습액의 평형 수증기압이 공기의 수증기분압보다 낮으면 수분이 제습액으로 이동함. 흡수열로 용액 온도가 올라가면 제습능력이 떨어질 수 있어 용액을 냉각함.</p>
+<h3>3. 제습방식 비교</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">고체 흡착</th><th scope="col">액체 흡수</th></tr><tr><td>제습 원리</td><td>고체 표면에 수분 부착</td><td>수분이 액체 내부로 이동</td></tr><tr><td>장점</td><td><mark>저노점·</mark>제습에 유리, 액체 비산 위험 없음</td><td>용액 냉각으로 온습도 동시 제어 가능, 낮은 재생온도 가능</td></tr><tr><td>단점</td><td>압력손실, 재생열 및 흡착열 제거 필요</td><td>부식·비산, 농도·용액 <mark>순환</mark> 관리 필요</td></tr></table></div><p class="bullet">• <strong>선정:</strong> 고체·액체식 풍량 범위 및 재생온도는 재료와 장비에 따라 다름. 교재의 고체 재생 150~200℃는 특정 장치 예시임.</p>
+<h4>냉각제습(에어컨)과 데시칸트 비교</h4>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">냉각제습</th><th scope="col">데시칸트 제습</th></tr><tr><td>원리</td><td>노점 이하로 냉각하여 응축</td><td>제습재에 수분 이동</td></tr><tr><td>공기 온도</td><td>낮아짐</td><td>흡착열·흡수열로 상승 가능</td></tr><tr><td>적용</td><td>일반 냉방·제습</td><td>저노점 제습, 온도·습도 분리 제어</td></tr><tr><td>에너지</td><td>냉동기 동력 및 필요시 재열</td><td>재생열·팬·펌프 및 후냉각</td></tr></table></div><h3>4. 적용 및 성능</h3>
+<div class="table-wrap"><table><tr><th scope="col">적용처</th><th scope="col">효과</th></tr><tr><td>지하공간</td><td>저온에서도 노점을 낮춰 벽체 결로와 곰팡이 억제</td></tr><tr><td>아이스링크</td><td>빙면 주위의 응축으로 인한 안개·결로 억제</td></tr><tr><td>냉동창고</td><td>유입되는 공기의 수분을 미리 제거하여 냉각코일 착상 감소</td></tr><tr><td>슈퍼마켓</td><td>냉장 쇼케이스 결로·착상 및 제상부하 감소</td></tr><tr><td>극장</td><td>이용자 수 증가에 따른 잠열부하를 별도로 처리</td></tr></table></div>
 <p class="equation-label"><strong>습도비 감소로 구하는 데시칸트 수분 제거량</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p218-63"><span class="math-text">\[G_w=\dot m_{da}(x_1-x_2)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p218-63" width="247" height="31" loading="lazy" alt="수식" style="--crop-width:123.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(G_w\) : 제거 수분 질량유량 [kg/h]</p>
 <p class="symbol">\(\dot m_{da}\) : 건공기 질량유량 [kgDA/h]</p>
 <p class="symbol">\(x_1,x_2\) : 데시칸트 입구·출구의 습도비 [kg/kgDA]</p>
-<p>냉각식과 비교할 때 재생열·팬·펌프·후냉각을 포함하는 에너지 경계를 일치시킴. 폐열·태양열 이용 가능. [D]</p>
+<p class="bullet">• <strong>제습량 유도:</strong> 처리 공기 건공기 1 kg당 x₁−x₂의 물이 제거됨. 건공기 질량유량을 곱하면 시간당 제습량을 산정함.</p>
+<p class="bullet">• <strong>에너지 평가:</strong> 재생 공기의 가열량 및 풍량은 제습량식만으로 결정할 수 없음. 재생 공기의 온습도와 열수지를 별도로 계산함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>폐열로 제습재를 말릴 수 있어도 처리 공기가 뜨거워지면 뒤에서 다시 식혀야 한다. 회전 로터의 틈새로 재생 공기가 넘어오는지와 코일·로터의 압력손실까지 확인하고, 재생열·후냉각·팬 전력의 합계로 방식을 고른다.</p>
-<p>식 적용: 처리 공기에서 빠진 수분량을 구하는 식이다. 재생 공기의 풍량이나 가열량은 이 식만으로 정할 수 없고 재생 쪽 온습도와 열수지를 따로 본다.</p></section><section class="source-section" data-page="219"><h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="bullet">• <strong>폐열 활용:</strong> 재생에 이용 가능한 폐열·태양열의 온도와 공급시간을 확인해 재생 에너지를 절감함.</p>
+<p class="bullet">• <strong>공기 누설:</strong> 회전로터의 처리 공기와 재생 공기 사이에 누설이 발생하면 제습된 공기가 다시 습해질 수 있으므로 밀봉과 압력차를 관리함.</p>
+<p class="bullet">• <strong>운전비 비교:</strong> 재생열뿐 아니라 처리공기 후냉각 및 팬·펌프 소비전력까지 같은 경계에서 비교함.</p>
+</section><section class="source-section" data-page="219"><h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 하 (직접 관련 공조 1개 회차, 확인 범위 기준)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">출제 내용(교재 목록 요지 또는 공개 전재)</th></tr><tr><td>135회</td><td>데시칸트 제습과 에어컨 제습의 차이 및 지하공간·아이스링크·냉동창고·슈퍼마켓·극장 적용효과(공개 전재 요지)</td></tr></table></div>
 <p>타 종목·연계: 건축 89·92·98·103회: 개요·장점, 급배기 구성도 및 기존 공조와 차이. 별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
