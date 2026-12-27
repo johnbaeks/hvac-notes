@@ -398,7 +398,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="bullet">• <strong>브라인 배관:</strong> 저온에서 브라인(냉각용 부동액)의 점성이 증가하면 동일 유량을 보내는 데 필요한 압력손실이 커질 수 있으므로 실제 농도와 운전온도의 물성으로 Re와 마찰손실을 구함.</p>
 <p class="bullet">• <strong>냉동유 회수:</strong> 저온에서 오일 점성이 증가하고 냉매 유속이 부족하면 배관에 오일이 쌓일 수 있으므로 냉매와 오일의 특성, 배관경 및 구배를 함께 검토함.</p><p class="source-note">개념 대조: <a href="https://www.energy.gov/ehss/articles/doe-hdbk-10123-92">DOE 유체 물성·마찰손실</a> · <a href="https://www.q-net.or.kr/cst006.do?artlSeq=5212830&amp;brdId=Q006&amp;gSite=Q&amp;id=cst00602">Q-Net 제132회 문제지</a>.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 중 (공조 관련 2개 회차 확인; 교재·공개 확인 범위)</p>
+<p class="frequency">기출 빈도: 중 (공조 관련 3개 회차 확인; 교재·공개 확인 범위)</p>
 <div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr></table></div></section><section class="source-section" data-page="18"><div class="table-wrap"><table><tr><td>132회</td><td>1교시 6번: 점도(점성계수)와 동점성계수에 대하여 SI단위와 공학단위를 각각 쓰고, 각각에 대하여 차원식으로 나타내시오(10점, 공식 문제지 확인).</td></tr><tr><td>98회</td><td>뉴턴 점성법칙의 공식 유도와 점성법칙 설명</td></tr></table></div>
 <p>타 종목·연계 기출: 97회 점성·동점성의 단위 및 차원(건축용어)</p>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
@@ -931,33 +931,42 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <article data-frequency="상" id="q16" data-importance="B"><h2>Q16. 비열비(κ)에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="37"><p class="frequency">기출 빈도: 상</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q03 이상기체(부분 중복)</p>
 <h3>1. 개요</h3>
-<p>비열비는 정압비열을 정적비열로 나눈 값이다. 이상기체를 정압으로 가열하면 팽창하면서 외부에 일을 하므로, 부피를 고정했을 때보다 같은 온도 상승에 열이 더 필요하다. 비열비를 일정하게 볼 수 있으면 가역 단열 압축·팽창을 계산할 때 쓴다.</p>
+<p class="bullet">• <strong>정의:</strong> 비열비(κ, Ratio of Specific Heat)는 정압비열을 정적비열로 나눈 값임.</p>
+<p class="bullet">• <strong>원리:</strong> 압력을 일정하게 유지하며 기체를 가열하면 기체 온도를 높이는 데 필요한 열 외에도 팽창하여 외부에 일을 하는 데 필요한 열이 추가됨.</p>
+<p class="bullet">• <strong>활용:</strong> 이상기체의 가역 단열 압축·팽창에서 압력, 체적 및 온도 변화를 계산하는 데 활용함.</p>
 <h3>2. 비열 및 비열비</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">정적비열 cᵥ</th><th scope="col">정압비열 cₚ</th></tr><tr><td>조건</td><td>체적 일정</td><td>압력 일정</td></tr><tr><td>정의</td><td>단위 질량의 온도를 1 K 높이는 데 필요한 열량</td><td>단위 질량의 온도를 1 K 높이는 데 필요한 열량</td></tr><tr><td>이상기체 가열</td><td>내부에너지 증가</td><td>내부에너지 증가 + 팽창일</td></tr><tr><td>상태량 변화</td><td>du=cᵥdT</td><td>dh=cₚdT</td></tr><tr><td>공기(상온 근사) [kJ/(kg·K)]</td><td>0.718</td><td>1.005</td></tr></table></div>
 <p class="equation-label"><strong>이상기체의 비열비와 마이어 관계</strong></p>
 <div class="equation formula-memory" data-source-page="37"><span class="math-text">\[\kappa=\frac{c_p}{c_v}&gt;1,\qquad c_p-c_v=R\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="209.33,226.67,386.00,250.67" data-p="37" role="img" style="--crop-w:176.67;--crop-h:24.00">원본 수식 불러오는 중</span></div>
-<p class="symbol">c<sub>p</sub>, c<sub>v</sub> : 정압비열·정적비열 [kJ/(kg·K)]</p><p class="symbol">R : 기체상수 [kJ/(kg·K)]</p><p class="symbol">κ : 비열비 [무차원]</p><p>이상기체의 정압 과정에서는 팽창일이 필요하므로 c<sub>p</sub>&gt;c<sub>v</sub>임.</p>
+<p class="symbol">c<sub>p</sub>, c<sub>v</sub> : 정압비열·정적비열 [kJ/(kg·K)]</p><p class="symbol">R : 기체상수 [kJ/(kg·K)]</p><p class="symbol">κ : 비열비 [무차원]</p><p class="bullet">• <strong>마이어 관계 유도:</strong> 이상기체에서 h=u+pv=u+RT. 온도에 따른 변화량을 비교하면 dh=du+RdT → cₚdT=cᵥdT+RdT → cₚ−cᵥ=R임.</p>
+<p class="bullet">• <strong>비열 계산:</strong> 비열비와 기체상수를 알면 정압·정적비열을 각각 계산할 수 있음.</p><p class="equation-label"><strong>비열비로 정압·정적비열 산정</strong></p><div class="equation formula-memory"><span class="math-text">\[c_v=\frac{R}{\kappa-1},\qquad c_p=\frac{\kappa R}{\kappa-1}\]</span></div><p class="symbol">기호와 단위는 위 식과 동일함.</p>
 <h3>3. 가역 단열 관계(이상기체·일정 비열)</h3>
-<p class="equation-flow" style="margin:.55rem 0"><strong>계산 흐름</strong> 비열로 κ 계산 → 문제에서 주어진 상태량에 맞춰 p–V 또는 T–p 관계를 선택. 가역 단열·이상기체·일정 비열 조건이며, 실제 압축기 토출온도는 효율을 별도로 반영.</p><p class="equation-label"><strong>가역 단열과정의 압력–체적 관계</strong></p>
+<p class="bullet">• <strong>적용조건:</strong> 이상기체, 일정 질량 및 일정 비열, 가역·단열 과정(등엔트로피 과정).</p>
+<p class="bullet">• <strong>유도:</strong> 가역 단열 과정에서 열출입이 없으므로 δq=du+p dv=0. 이상기체에서 p=RT/v이고 du=cᵥdT이므로 cᵥdT/T+Rdv/v=0. 양변을 적분하면 Tv<sup>κ−1</sup>=일정임. 이상기체 상태방정식을 대입하면 pv<sup>κ</sup>=일정 및 T–p 관계식이 얻어짐.</p><p class="equation-label"><strong>가역 단열과정의 압력–체적 관계</strong></p>
 <div class="equation formula-memory" data-source-page="37"><span class="math-text">\[p_1V_1^\kappa=p_2V_2^\kappa\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="255.33,316.33,340.00,334.00" data-p="37" role="img" style="--crop-w:84.67;--crop-h:17.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">p : 절대압력 [Pa 또는 kPa(같은 단위)]</p>
 <p class="symbol">V : 전체 체적 [m³]</p>
 <p class="symbol">v : 비체적 [m³/kg]</p>
 <p class="symbol">\(\kappa\) : 비열비 \(c_p/c_v\) [무차원]</p>
 
+<p class="equation-label"><strong>가역 단열과정의 온도–체적 관계</strong></p><div class="equation formula-memory"><span class="math-text">\[\frac{T_2}{T_1}=\left(\frac{V_1}{V_2}\right)^{\kappa-1}\]</span></div><p class="symbol">T : 절대온도 [K]</p><p class="symbol">나머지 기호는 위와 동일함.</p>
 <p class="equation-label"><strong>가역 단열과정의 온도–압력 관계</strong></p>
 <div class="equation formula-memory" data-source-page="37"><span class="math-text">\[\frac{T_2}{T_1}=\left(\frac{p_2}{p_1}\right)^{(\kappa-1)/\kappa}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="246.33,340.33,349.00,365.00" data-p="37" role="img" style="--crop-w:102.67;--crop-h:24.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">T : 절대온도 [K]</p>
 
-<p>질량이 일정한 이상기체에서 pV<sup>κ</sup>=일정과 pv<sup>κ</sup>=일정은 동등하며, 가역 단열·비열 일정 조건에서 적용함.</p>
-<p>같은 압력비로 가역단열 압축할 때 비열비가 클수록 지수 \((\kappa-1)/\kappa\)가 커지므로 토출온도 상승이 커진다(초기온도 동일, 일정 비열 가정).</p><h3>4. 물질별 비열비(교재 예시, 상태에 따라 변화)</h3>
+
+<p class="bullet">• <strong>압축·팽창 해석:</strong> 압축하면 체적은 감소하고 압력과 온도는 상승함. 초기온도 및 압력비가 동일할 때, 비열비가 클수록 압축 후 온도가 더 높아짐.</p>
+<p class="bullet">• <strong>계산 예:</strong> 공기(κ=1.4)를 300 K, 100 kPa에서 400 kPa까지 가역 단열 압축하면 T₂ₛ=300×4<sup>0.4/1.4</sup>≈445.8 K(172.6℃)임.</p><p class="equation-label"><strong>실제 단열 압축기의 등엔트로피 효율</strong></p><div class="equation formula-memory"><span class="math-text">\[\eta_c=\frac{h_{2s}-h_1}{h_2-h_1}=\frac{T_{2s}-T_1}{T_2-T_1}\]</span></div><p class="symbol">η<sub>c</sub> : 압축기 등엔트로피 효율 [무차원]</p><p class="symbol">h<sub>1</sub>, h<sub>2s</sub>, h<sub>2</sub> : 입구, 이상적 출구, 실제 출구 비엔탈피 [kJ/kg]</p><p class="symbol">T<sub>1</sub>, T<sub>2s</sub>, T<sub>2</sub> : 입구, 이상적 출구, 실제 출구 절대온도 [K]</p><p class="bullet">• 온도차로 효율을 구하는 식은 이상기체·일정 정압비열일 때 적용함. 위 예에서 효율 0.8이면 실제 토출온도는 300+(445.8−300)/0.8≈482.2 K(209.1℃)임.</p>
+<h3>4. 물질별 비열비(교재 예시, 상태에 따라 변화)</h3>
 <div class="table-wrap"><table><tr><th scope="col">물질</th><th scope="col">κ 근사</th></tr><tr><td><mark>공기</mark></td><td><mark>1.4</mark>0</td></tr><tr><td>R-12</td><td>1.14</td></tr><tr><td>R-22</td><td>1.18</td></tr><tr><td>NH₃</td><td>1.31</td></tr><tr><td>O₂</td><td>1.39</td></tr><tr><td>He</td><td>1.66</td></tr><tr><td>CO₂</td><td>교재 1.41, 상온 저압 근사 약 1.29</td></tr></table></div>
 <p class="bullet">• CO₂: 상온 저압 약 1.29, 온도・압력에 따라 변동. 단원자 약 1.67, 이원자 약 1.40(상온).</p>
-<p class="bullet">• 액체・고체는 정압・정적비열 차가 작아 비열비가 대체로 1에 가까움. 실제 냉매는 물성값 사용.</p>
+<div class="table-wrap"><table><tr><th scope="col">물질의 상태</th><th scope="col">비열비의 특징</th><th scope="col">이유</th></tr><tr><td>기체</td><td>일반적으로 1보다 큼</td><td>가열 시 팽창에 필요한 일이 큼</td></tr><tr><td>액체</td><td>대체로 1에 가까움</td><td>체적 변화가 작아 정압·정적비열 차이가 작음</td></tr><tr><td>고체</td><td>대체로 1에 가까움</td><td>체적 변화가 매우 작음</td></tr></table></div><p class="bullet">• 표의 냉매별 수치는 교재 참고값임. 실제 냉매는 온도·압력에 따라 비열이 달라지므로 물성표를 사용함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>일정 비열비를 쓴 가역 단열식은 토출온도 계산의 기준값이지 실제 압축기 측정값이 아니다. 압축비가 크거나 냉매가 포화에 가까우면 실제 물성으로 등엔트로피 상태점을 찾고 압축 효율을 별도로 반영한다.</p>
+<p class="bullet">• <strong>토출온도 관리:</strong> 압축비가 커지면 토출온도가 상승하므로 냉매와 윤활유의 허용온도를 고려해 압축비 및 냉각방식을 결정함.</p>
+<p class="bullet">• <strong>실제 냉매:</strong> 포화상태에 근접하거나 압력이 높은 냉매는 일정 비열 이상기체식보다 물성표에서 등엔트로피 출구 엔탈피를 구하고 압축효율을 반영함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 상 (공조 관련 3개 회차 확인; 교재·공개 확인 범위)</p></section><section class="source-section" data-page="38"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>138회</td><td>정압비열과 정적비열</td></tr><tr><td>116회</td><td>정압비열이 정적비열보다 큰 이유와 기체·액체·고체의 비열비</td></tr><tr><td>128회</td><td>비열비(Ratio of Specific Heat) 설명</td></tr></table></div>
-<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p class="frequency">기출 빈도: 상 (공조 관련 3개 회차 확인; 교재·공개 확인 범위)</p></section><section class="source-section" data-page="38"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>138회 1교시 2번</td><td>정압비열과 정적비열에 대하여 설명하시오.</td></tr><tr><td>116회 1교시 6번</td><td>정압비열(Cp)이 정적비열(Cv) 보다 큰 이유와 기체, 액체, 고체의 비열비(k)에 대하여 설명하시오.</td></tr><tr><td>128회 1교시 1번</td><td>비열비(Ratio of Specific heat : K)를 설명하시오.</td></tr></table></div>
+<p>세 문항은 Q-Net 공조냉동기계기술사 공개 기출문제에서 원문 확인함.</p>
 <p>예상 출제 유형: 10점: 정의·관계식 / 계산: 가역 단열 압축 토출온도.</p>
 <h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">κ=cp/cv, cp-cv=R, T2/T1 압력비식</td><td>필수 암기</td></tr><tr><td>수치</td><td class="marked">공기 1.4, 단원자 1.67</td><td>필수 암기</td></tr><tr><td>이해</td><td>정압비열이 큰 이유, 압축온도와 κ</td><td>이해</td></tr><tr><td>참고</td><td>냉매별 교재 수치는 상태 의존</td><td>참고</td></tr><tr><td>적용</td><td>압력비를 넣을 때는 가역 단열과 일정 비열 가정을 먼저 확인한다.</td><td>이해</td></tr></table></div>
@@ -974,28 +983,30 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <article data-frequency="중" id="q17" data-importance="B"><h2>Q17. 물의 열역학적 상태량 선도를 그리시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="39"><p class="frequency">기출 빈도: 중</p>
 <p>※ 관련·중복 표기: 제1편 CH01 Q12 P-T선도, CH08 Q09 표준 냉동사이클(연계)</p>
 <h3>1. 개요</h3>
-<p>물의 열역학적 상태량은 압력·온도·비체적·엔탈피·엔트로피 중 두 가지를 축으로 잡아 나타낸다. 상평형을 나타낸 그림에서는 포화액선과 포화증기선만 먼저 찾으면 압축액·습증기·과열증기 영역을 구분하기 쉽다. 두 포화선 사이에서 건도는 전체 질량 중 증기 질량의 비율이다.</p>
-<p>가로축/세로축: T-s는 s/T, P-h는 h/P, T-v는 v/T, P-v는 v/P, h-s는 s/h이다. T는 온도, P는 압력, s는 비엔트로피, h는 비엔탈피, v는 비체적을 나타낸다.</p><h3>2. 주요 5개 선도(개념도)</h3>
+<p class="bullet">• <strong>정의:</strong> 물의 열역학적 상태량 중 두 가지를 축으로 표시하여 물·수증기의 상태와 상태변화를 나타낸 선도임.</p>
+<p class="bullet">• <strong>목적:</strong> 증기보일러, 터빈 및 냉동장치에서 가열·압축·팽창·응축 등의 과정을 작도하고 열량과 일량을 구하는 데 활용함.</p>
+<p class="bullet">• <strong>상태량:</strong> T=온도, P=절대압력, v=비체적, h=비엔탈피, s=비엔트로피임.</p>
+<h3>2. 주요 5개 선도(개념도)</h3>
 <figure class="study-figure"><span aria-label="물의 상태량 선도 5종" class="source-crop figure" data-box="42.00,240.00,553.00,481.00" data-p="39" role="img" style="--crop-w:511.00;--crop-h:241.00">원본 도식 불러오는 중</span><figcaption><strong>그림 읽기.</strong> C는 액체와 증기의 구분이 끝나는 임계점이다. 돔 왼쪽 경계는 증기가 막 생기기 전의 포화액, 오른쪽 경계는 액체가 막 사라진 포화증기, 안쪽은 액체와 증기가 섞인 상태다. P-v 선도 하단의 삼중선에서는 고체·액체·기체가 함께 존재할 수 있다.</figcaption></figure>
-<p class="bullet">• T-s: 포화돔, 등압 상변화는 수평, 가역 열전달은 ∫Tds.</p>
-<p class="bullet">• P-h: 포화돔, 등압 수평·등엔탈피 수직. 냉동사이클 해석에 적합.</p>
-<p class="bullet">• T-v: 포화돔, 포화영역 등압선은 수평.</p>
-<p class="bullet">• P-v: 포화돔, 등온 상변화 수평, 가역 경계일은 ∫p dv.</p>
-<p class="bullet">• h-s(Mollier): 등엔트로피 수직, 등엔탈피 수평, 포화 혼합영역의 등압선은 기울기 T.</p>
+<div class="table-wrap"><table><tr><th scope="col">선도</th><th scope="col">가로축 / 세로축</th><th scope="col">그림에서 확인할 내용</th><th scope="col">주요 활용</th></tr><tr><td>T-s</td><td>s [kJ/(kg·K)] / T [K]</td><td>포화영역의 등압 상변화는 수평선, 등엔트로피는 수직선</td><td>가역 열량 q=∫T ds</td></tr><tr><td>P-h</td><td>h [kJ/kg] / P [kPa]</td><td>등압 수평선, 등엔탈피 수직선</td><td>냉동사이클의 증발·응축열 및 압축일</td></tr><tr><td>T-v</td><td>v [m³/kg] / T [K]</td><td>포화영역의 등압 상변화는 수평선</td><td>가열에 따른 체적 변화</td></tr><tr><td>P-v</td><td>v [m³/kg] / P [kPa]</td><td>포화영역의 등온 상변화는 수평선</td><td>가역 경계일 w=∫p dv, 삼중선</td></tr><tr><td>h-s(Mollier 선도)</td><td>s [kJ/(kg·K)] / h [kJ/kg]</td><td>등엔트로피 수직선, 등엔탈피 수평선, 포화혼합영역의 등압선 기울기는 T</td><td>증기터빈 및 압축기 해석</td></tr></table></div><p class="bullet">• <strong>작도:</strong> 먼저 각 축을 표시하고 포화액선·포화증기선·임계점 C를 표시함. h-s 선도의 포화혼합 영역은 T-s 선도의 대칭적인 돔 모양과 다르므로 원본 선도의 형태를 그대로 익힘.</p>
+<p class="bullet">• <strong>면적의 의미:</strong> T-s 선도의 면적은 내부 가역 과정에서 전달된 열량, P-v 선도의 면적은 준정적 과정에서 체적 변화로 발생한 일량을 나타냄.</p>
 <h3>3. 상태점 및 <mark>건도</mark></h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 포화돔이 있는 선도에서는 포화액선·포화증기선과 습증기 영역을 표시하고, 건도는 습증기 영역에서만 정의한다고 쓴다.</p>
-<p class="bullet">• P-v 선도에서 삼중점 압력의 3상 공존은 비체적에 따라 삼중선으로 나타남(약 611.657 Pa).</p>
-<p class="bullet">• 포화액선 x=0, 포화증기선 x=1, 사이 습증기(0＜x＜1). 외부는 압축액·과열증기. 임계점에서 두 선 만남.</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">의미</th><th scope="col">건도</th></tr><tr><td>압축액(과냉액)</td><td>같은 압력에서 포화온도보다 낮은 액체</td><td>정의하지 않음</td></tr><tr><td>포화액</td><td>증발하기 직전의 액체</td><td>0</td></tr><tr><td>습증기</td><td>포화액과 포화증기가 공존함</td><td>0＜x＜1</td></tr><tr><td>포화증기</td><td>응축하기 직전의 증기</td><td>1</td></tr><tr><td>과열증기</td><td>같은 압력에서 포화온도보다 높은 증기</td><td>정의하지 않음</td></tr><tr><td>임계점</td><td>액체와 증기의 밀도가 같아져 두 상의 구분이 사라지는 점</td><td>정의하지 않음</td></tr></table></div><p class="bullet">• <strong>삼중점과 삼중선:</strong> 물의 고체·액체·증기가 동시에 평형을 이루는 온도·압력은 0.01℃, 약 611.657 Pa로 일정함. P-T 선도에서는 하나의 점이고, P-v 선도에서는 각 상의 질량비에 따라 비체적이 달라져 수평선으로 나타남. 삼중선은 액체·증기만의 습증기 영역과 구분함.</p><p class="equation-label"><strong>건도(습증기 중 증기 질량의 비율)</strong></p><div class="equation formula-memory"><span class="math-text">\[x=\frac{m_g}{m_f+m_g}\]</span></div><p class="symbol">m<sub>g</sub> : 포화증기 질량 [kg]</p><p class="symbol">m<sub>f</sub> : 포화액 질량 [kg]</p><p class="symbol">x : 건도 [무차원]</p><p class="bullet">• 예: 총 10 kg의 습증기 중 액체 2 kg, 증기 8 kg이면 건도는 0.8(80%)임.</p>
 <p class="equation-label"><strong>기액 포화혼합물의 건도와 상태량</strong></p>
 <div class="equation formula-memory" data-source-page="39"><span class="math-text">\[y=y_f+x(y_g-y_f),\qquad y=v,h,s\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="186.33,643.33,409.00,662.00" data-p="39" role="img" style="--crop-w:222.67;--crop-h:18.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">x : 건도(증기 질량/전체 질량) [무차원]</p><p class="symbol">y : 상태량(v, h 또는 s) [m³/kg, kJ/kg 또는 kJ/(kg·K)]</p><p class="symbol">\(f\) : 포화액 상태를 나타내는 첨자 [무차원]</p>
 <p class="symbol">\(g\) : 포화증기 상태를 나타내는 첨자 [무차원]</p>
-<p>같은 포화 조건의 액체와 증기 상태량을 표에서 찾은 뒤 건도로 보간한다. 이미 과열증기인 상태에는 적용하지 않는다.</p><p>건도에 따른 상태량 관계식은 포화 혼합영역에서만 적용함.</p>
+<p class="bullet">• <strong>유도:</strong> 습증기의 전체 엔탈피 H=m<sub>f</sub>h<sub>f</sub>+m<sub>g</sub>h<sub>g</sub>. 전체 질량으로 나누면 h=(1−x)h<sub>f</sub>+xh<sub>g</sub>=h<sub>f</sub>+x(h<sub>g</sub>−h<sub>f</sub>)임. 비체적 및 비엔트로피도 같은 방식으로 구함.</p>
+<p class="bullet">• <strong>계산 예:</strong> 포화액 비엔탈피 h<sub>f</sub>=420 kJ/kg, 포화증기 비엔탈피 h<sub>g</sub>=2,676 kJ/kg인 조건에서 건도가 0.8이면 h=420+0.8×(2,676−420)=2,224.8 kJ/kg임.</p>
+<p class="bullet">• <strong>적용:</strong> 두 상태량은 같은 포화온도(또는 포화압력)의 증기표에서 찾아야 함. 압축액 및 과열증기에는 건도 보간식을 사용하지 않음.</p>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>같은 온도라도 압력과 상이 달라지면 물성값이 달라진다. 상태점을 먼저 포화선의 어느 쪽에 있는지 확인한 뒤, 혼합 영역에서만 건도를 적용하고 한 가지 상의 영역에서는 해당 물성표를 읽는다.</p>
+<p class="bullet">• <strong>냉동사이클:</strong> P-h 선도에 각 장치 입출구 상태를 표시하면 엔탈피 차이로 냉동효과와 압축일을 계산할 수 있음.</p>
+<p class="bullet">• <strong>증기터빈:</strong> h-s 선도에서 등엔트로피 팽창 상태를 찾고 실제 효율을 반영하여 출력과 출구 건도를 계산함.</p>
+<p class="bullet">• <strong>물성값 선정:</strong> 압력과 온도를 기준으로 상태가 포화혼합물인지 판단한 후 혼합영역에서만 건도를 적용함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 중 (공조 관련 2개 회차 확인; 교재·공개 확인 범위)</p></section><section class="source-section" data-page="40"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>120회</td><td >물의 열역학적 상태량 선도(T-s, P-h, T-v, P-v, h-s) 도시(공조용어)</td></tr><tr><td>128회</td><td>물의 삼중점(P-T 선도)과 삼중선(P-v 선도)을 도시하고 설명</td></tr></table></div>
-<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
+<p class="frequency">기출 빈도: 중 (공조 관련 2개 회차 확인; 교재·공개 확인 범위)</p></section><section class="source-section" data-page="40"><div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>120회 1교시 4번</td><td>물의 열역학적 상태량 선도(T-s, P-h, T-v, P-v, h-s)를 그리시오.</td></tr><tr><td>128회 1교시 13번</td><td>물의 열역학적 상태량 선도에서 물의 삼중점(P-T 선도)과 삼중선(P-v 선도)을 도시하고 설명하시오.</td></tr></table></div>
+<p>위 문항은 Q-Net 공개 기출에서 원문 확인함. 138회 1교시 1번에서도 T-s, P-h, T-v, P-v 선도 작도를 요구함.</p>
 <p>예상 출제 유형: 10점: 5개 선도 도시 / 25점: 상태점·등압·등온선 및 열역학적 해석.</p>
 <h3>6. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>그림 전체 암기</td><td class="marked">T-s, P-h, T-v, P-v, h-s의 축·포화선·임계점</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">\(y=y_f+x(y_g-y_f)\), 건도 정의</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>등압·등온·등엔탈피·등엔트로피 방향</td><td>이해</td></tr><tr><td>참고</td><td>정밀 값은 증기표·실제 물성선도</td><td>참고</td></tr><tr><td>적용</td><td>포화 경계 안에서만 건도를 적용한다.</td><td>이해</td></tr></table></div>
@@ -1012,22 +1023,27 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <article data-frequency="미확인" id="q18" data-importance="B"><h2>Q18. 엑서지(Exergy)에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="41"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 관련·중복: CH01 Q02·Q14 열역학 및 엔트로피(연계)</p>
 <h3>1. 개요</h3>
-<p>엑서지는 주어진 주변 환경과 평형에 도달할 때 시스템에서 얻을 수 있는 최대 유용 일이다. 예를 들어 물질의 온도와 압력이 주변과 같아지면, 온도차와 압력차로는 더 이상 일을 얻을 수 없다. 에너지는 보존되지만, 마찰이나 큰 온도차의 열전달에서 엔트로피가 생성되면 엑서지는 줄어든다.</p>
+<p class="bullet">• <strong>정의:</strong> 엑서지(Exergy)는 시스템이 주변 환경과 평형에 도달할 때 가역적으로 얻을 수 있는 최대 유용일임.</p>
+<p class="bullet">• <strong>원리:</strong> 시스템과 주위 사이에 온도·압력·조성 등의 차이가 있으면 일을 얻을 수 있음. 주변과 완전히 평형을 이루면 더 이상 일을 얻을 수 없는 상태(사상태, Dead State)가 됨.</p>
+<p class="bullet">• <strong>목적:</strong> 에너지 총량뿐 아니라 실제로 일을 할 수 있는 능력을 평가하여 냉동기, 보일러, 열교환기의 손실 원인을 파악함.</p><div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">에너지</th><th scope="col">엑서지</th></tr><tr><td>의미</td><td>열·일 등 에너지 총량</td><td>유용한 일로 바꿀 수 있는 최대량</td></tr><tr><td>법칙</td><td>열역학 제1법칙 → 보존</td><td>열역학 제2법칙 → 비가역성에 따라 파괴</td></tr><tr><td>기준</td><td>에너지 수지의 기준 상태</td><td>주변 온도 T₀, 압력 p₀ 및 조성</td></tr><tr><td>예</td><td>같은 100 kJ의 열</td><td>온도가 높을수록 주위에 대해 더 많은 일을 얻을 수 있음(T＞T₀)</td></tr></table></div>
 <h3>2. 엑서지 및 효율</h3>
-<p class="bullet">• 유동하는 물질의 물리적 엑서지: 현재 상태와 주변 기준 상태의 엔탈피 차에서 주변 온도와 엔트로피 차의 곱을 뺀 값.</p>
+<div class="table-wrap"><table><tr><th scope="col">종류</th><th scope="col">일을 얻는 원인</th><th scope="col">예</th></tr><tr><td>물리적 엑서지</td><td>주위와 온도·압력 차</td><td>고온수, 압축공기</td></tr><tr><td>화학적 엑서지</td><td>주위와 화학적 조성 차</td><td>연료의 연소</td></tr><tr><td>운동·위치 엑서지</td><td>속도·높이 차</td><td>유체의 운동에너지·수력</td></tr></table></div><p class="bullet">• 공조·냉동에서는 주로 물리적 엑서지를 계산함.</p>
 <p class="equation-label"><strong>단위 질량당 유동 물리적 엑서지</strong></p>
 <div class="equation formula-memory" data-source-page="41"><span class="math-text">\[e_x=(h-h_0)-T_0(s-s_0)\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="178.00,269.00,417.00,287.00" data-p="41" role="img" style="--crop-w:239.00;--crop-h:18.00">원본 수식 불러오는 중</span></div>
 <p class="symbol">e<sub>x</sub> : 단위 질량당 유동 물리적 엑서지 [kJ/kg]</p>
 <p class="symbol">h, h<sub>0</sub> : 현재·기준 비엔탈피 [kJ/kg]</p>
 <p class="symbol">s, s<sub>0</sub> : 현재·기준 비엔트로피 [kJ/(kg·K)]</p>
 <p class="symbol">T<sub>0</sub> : 주변 환경의 절대온도 [K]</p>
-<p>장치의 상태만으로 정하지 말고 주변 환경의 온도와 압력을 정한 뒤 비교한다.</p>
+<p class="bullet">• <strong>기준 상태:</strong> T₀와 p₀에서 동일한 조성의 유체가 갖는 h₀, s₀를 사용함.</p>
+<p class="bullet">• <strong>식의 의미:</strong> 엔탈피 차이(h−h₀)에서 주위로 가역적으로 열을 전달하는 데 해당하는 T₀(s−s₀)를 빼면 얻을 수 있는 최대 유용일이 됨.</p>
+<p class="bullet">• <strong>간단 유도:</strong> 정상 유동에서 현재 상태를 주위 상태까지 가역적으로 변화시키고 주위 T₀와만 열교환하면, 엔트로피 수지 q=T₀(s₀−s) 및 에너지수지 w<sub>rev</sub>=h−h₀+q에서 위 식이 얻어짐.</p>
 <p class="bullet">• 적용조건: 운동·위치에너지와 화학적 엑서지는 무시함.</p>
-<p class="bullet">• 엑서지 비: 기준 상태 대비 엔탈피 증가량 중 유용한 일로 얻을 수 있는 비율.</p>
+<p class="bullet">• <strong>엑서지 비:</strong> 기준 상태보다 엔탈피가 큰 유체에서 엔탈피 증가량에 대한 물리적 엑서지의 비율을 나타냄.</p>
 <p class="equation-label"><strong>기준 상태 대비 엔탈피 증가량에 대한 엑서지 비</strong></p>
 <div class="equation formula-memory" data-source-page="41"><span class="math-text">\[\varepsilon=\frac{e_x}{h-h_0}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="178.00,393.00,417.00,411.00" data-p="41" role="img" style="--crop-w:239.00;--crop-h:18.00">원본 수식 불러오는 중</span></div>
 <p class="symbol">ε : 엑서지 비 [무차원]</p>
-<p class="bullet">• 분모는 기준 상태 대비 엔탈피 차이며, 0이 아닌 경우 적용. 설비의 제2법칙 효율(유용한 엑서지 / 투입 엑서지)과 구분함.</p>
+<p class="bullet">• 분모가 0이면 정의되지 않으며, 엔탈피 증가량이 양수인 경우에 비율로 해석함. 저온 유체처럼 엔탈피 차가 음수인 상태까지 설비 효율로 해석하면 안 됨.</p>
+<p class="bullet">• <strong>제2법칙 효율:</strong> 장치가 만들어낸 유용한 엑서지를 그 장치에 넣은 엑서지로 나눈 값이며, 위의 단순 엑서지 비와는 다른 지표임.</p>
 <h3>3. 비가역 과정에서의 엑서지 손실</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 엑서지는 주어진 환경을 기준으로 얻을 수 있는 최대 유용일이라고 풀고, 비가역 과정에서는 에너지가 사라지는 게 아니라 일할 수 있는 능력이 줄어든다는 차이를 쓴다.</p>
 <p class="bullet">• 마찰·교축·온도차에 의한 열전달 등은 엔트로피를 생성하므로, 유용한 일을 얻을 수 있는 능력이 감소함.</p>
@@ -1036,6 +1052,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">E<sub>d</sub> : 엑서지 손실량 [kJ]</p>
 <p class="symbol">S<sub>gen</sub> : 비가역 과정에서 생성된 엔트로피 [kJ/K]</p>
 <p class="bullet">• 마찰이나 유한한 온도차의 열전달로 엔트로피가 생성되면, 에너지는 보존되지만 그중 유용한 일로 바꿀 수 있는 양은 줄어든다.</p>
+<p class="bullet">• <strong>계산 예:</strong> 주변 온도 300 K에서 비가역적으로 엔트로피 0.1 kJ/K가 생성되면 손실 엑서지는 300×0.1=30 kJ임. 에너지가 30 kJ 사라졌다는 뜻이 아니라 최대 30 kJ의 일을 얻을 기회가 사라졌다는 뜻임.</p>
 <figure class="study-figure"><span aria-label="엑서지와 에너지의 관계" class="source-crop figure" data-box="42.00,595.00,553.00,710.00" data-p="41" role="img" style="--crop-w:511.00;--crop-h:115.00">원본 도식 불러오는 중</span><figcaption>투입 에너지 중 주변 환경과 평형에 이를 때 일로 바꿀 수 있는 부분이 엑서지다. 손실이 생겨도 총에너지는 보존되지만, 얻을 수 있는 일은 줄어든다.</figcaption></figure></section><section class="source-section" data-page="42"><h3>4. 열의 엑서지 및 적용</h3>
 <p class="bullet">• 일정한 온도에서 전달되는 열 중 주변 환경의 온도를 기준으로 이론적으로 일로 바꿀 수 있는 최대량.</p>
 <p class="equation-label"><strong>일정한 경계온도에서 전달되는 열의 엑서지</strong></p>
@@ -1043,9 +1060,14 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">E<sub>x,Q</sub> : 열전달에 따른 엑서지 [kJ]</p>
 <p class="symbol">Q : 전달 열량 [kJ]</p>
 <p class="symbol">T : 열이 전달되는 경계의 절대온도 [K]</p>
-<p class="bullet">• 적용: 일정한 열전달 경계온도. 냉동기의 압축·팽창·열교환 과정에서 손실량을 비교하여 개선 대상을 결정함.</p>
+<p class="bullet">• <strong>유도:</strong> 온도 T의 열원과 주위 온도 T₀ 사이에서 가역 열기관이 작동할 때 카르노 효율 η=1−T₀/T임. 열량 Q에 이 효율을 곱하면 열로부터 얻을 수 있는 최대 일이 됨(T＞T₀).</p>
+<p class="bullet">• <strong>예:</strong> 주변 300 K, 열원 600 K에서 100 kJ의 열을 공급하면 최대 일은 100×(1−300/600)=50 kJ임. 열량이 같아도 온도가 주위에 가까울수록 얻을 수 있는 일이 작음.</p>
+<p class="bullet">• <strong>부호:</strong> 계로 들어오는 열을 Q＞0으로 정의함. 주위보다 낮은 온도(T＜T₀)에서 들어오는 열의 엑서지는 음수이며, 냉방 효과를 만들려면 일을 공급해야 한다는 뜻임.</p><p class="equation-label"><strong>냉동기의 제2법칙 효율(같은 저온·고온 열원 기준)</strong></p><div class="equation formula-memory"><span class="math-text">\[\eta_{II}=\frac{COP_{\mathrm{actual}}}{COP_{\mathrm{Carnot}}},\qquad COP_{\mathrm{Carnot}}=\frac{T_L}{T_H-T_L}\]</span></div><p class="symbol">η<sub>II</sub> : 제2법칙 효율 [무차원]</p><p class="symbol">COP : 성적계수(냉동효과/투입일) [무차원]</p><p class="symbol">T<sub>L</sub>, T<sub>H</sub> : 저온·고온 열원의 절대온도 [K]</p><p class="bullet">• 예: 동일 온도조건에서 실제 COP가 3, 카르노 COP가 6이면 제2법칙 효율은 0.5(50%)임. 단순히 COP가 클수록 좋다는 판단을 넘어 온도조건에 의한 이론적 한계와 실제 손실을 함께 평가함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p class="bullet">• 압축기·교축밸브·열교환기별 엔트로피 생성을 같은 주변 온도 조건으로 비교한다. 엑서지를 가장 많이 잃는 장치부터 손실의 원인을 찾아 개선 우선순위를 정한다.</p>
+<p class="bullet">• <strong>압축기:</strong> 마찰, 압축과정의 비가역성으로 엑서지가 파괴되므로 효율이 높은 압축기를 선정하고 압축비를 낮추는 방안을 검토함.</p>
+<p class="bullet">• <strong>열교환기:</strong> 열교환 유체 간 온도차가 지나치게 크면 엑서지 손실이 증가하므로 적정 면적과 온도차를 선정함.</p>
+<p class="bullet">• <strong>교축밸브:</strong> 엔탈피는 일정하지만 엔트로피가 증가하므로 에너지수지만으로 파악하기 어려운 손실을 엑서지 수지로 평가함.</p>
+<p class="bullet">• <strong>폐열 활용:</strong> 낮은 온도의 폐열을 같은 온도 수준의 난방·급탕에 활용하면 고품질 전력이나 연료의 사용을 줄일 수 있음.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 미확인 (직접 공조 관련 0회 확인; 기존 확인 범위)</p>
 <p>타 종목·연계 기출: 131회 엑서지 개념·효율·응용방안(건축용어) / 139회 에너지와 엑서지 비교 및 건축물 열원설비의 엑서지 효율 향상 설계방향(건축용어).</p>
