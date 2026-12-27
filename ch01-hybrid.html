@@ -627,7 +627,7 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">τ : 톰슨계수 [V/K]</p>
 <p class="symbol">I : 전류 [A]</p>
 <p class="symbol">ΔT : 도체 양쪽의 온도차 [K]</p>
-<p class="bullet">• 톰슨계수와 전류가 일정하다고 가정한 식임. 열의 부호는 전류 방향과 온도차의 정의에 따라 결정됨. 전류 방향을 바꾸면 톰슨 열의 부호가 반대로 바뀜.</p><p class="equation-label"><strong>줄열 발생률 계산식</strong></p><div class="equation formula-memory"><span class="math-text">\[\dot Q_J=I^2R\]</span></div><p class="symbol">Q̇<sub>J</sub> : 줄열 발생률 [W]</p><p class="symbol">I : 전류 [A]</p><p class="symbol">R : 전기저항 [Ω]</p><p class="bullet">• 전류를 제곱하므로 방향과 무관하게 발열하며, 전류가 2배가 되면 줄열은 4배가 됨.</p><h4>3) 열전효과의 구분</h4><div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">발생 조건</th><th scope="col">현상</th></tr><tr><td>제벡효과(Seebeck)</td><td>서로 다른 두 도체의 접합부에 온도차</td><td>기전력 발생</td></tr><tr><td>펠티어효과(Peltier)</td><td>서로 다른 두 도체의 접합부에 전류</td><td>접합부에서 흡열·발열</td></tr><tr><td>톰슨효과(Thomson)</td><td>같은 도체에 온도차와 전류</td><td>도체 내부에서 흡열·발열</td></tr></table></div><p class="bullet">• 열전냉동에서는 주로 펠티어효과를 이용함. 톰슨효과는 열전소자 내부의 온도분포와 열수지에 영향을 줌.</p>
+<p class="bullet">• 톰슨계수와 전류가 일정하다고 가정한 식임. 열의 부호는 전류 방향과 온도차의 정의에 따라 결정됨. 전류 방향을 바꾸면 톰슨 열의 부호가 반대로 바뀜.</p><p class="equation-label"><strong>줄열 발생률 계산식</strong></p><div class="equation formula-memory"><span class="math-text">\[\dot Q_J=I^2R\]</span></div><p class="symbol">Q̇<sub>J</sub> : 줄열 발생률 [W]</p><p class="symbol">I : 전류 [A]</p><p class="symbol">R : 전기저항 [Ω]</p><p class="bullet">• 전류를 제곱하므로 방향과 무관하게 발열하며, 전류가 2배가 되면 줄열은 4배가 됨.</p><h4>3) 열전효과의 구분</h4><div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">발생 조건</th><th scope="col">현상</th></tr><tr><td>제백효과(Seebeck, 제벡효과)</td><td>서로 다른 두 도체의 접합부에 온도차</td><td>기전력 발생</td></tr><tr><td>펠티에효과(Peltier, 펠티어효과)</td><td>서로 다른 두 도체의 접합부에 전류</td><td>접합부에서 흡열·발열</td></tr><tr><td>톰슨효과(Thomson)</td><td>같은 도체에 온도차와 전류</td><td>도체 내부에서 흡열·발열</td></tr></table></div><p class="bullet">• 열전냉동에서는 주로 펠티에효과를 이용함. 톰슨효과는 열전소자 내부의 온도분포와 열수지에 영향을 줌.</p>
 <h3>3. 줄-톰슨효과(Joule–Thomson Effect)</h3>
 <h4>1) 교축의 원리와 등엔탈피 과정</h4><p class="bullet">• 교축은 팽창밸브 또는 좁은 유로를 통과시켜 유체의 압력을 낮추는 과정임. 팽창기처럼 축일을 발생시키지 않음.</p>
 <p class="bullet">• 정상유동에서 밸브 외부와의 열교환 및 축일이 없고 입·출구 운동에너지와 위치에너지 변화를 무시하면 엔탈피가 일정함.</p><p class="equation-label"><strong>교축 전후의 정상유동 에너지식</strong></p><div class="equation formula-memory"><span class="math-text">\[q-w_s=h_2-h_1+\frac{V_2^2-V_1^2}{2\times1000}+\frac{g(z_2-z_1)}{1000}\]</span></div><p class="symbol">q, w<sub>s</sub> : 단위 질량당 열유입량, 축일 [kJ/kg]</p><p class="symbol">h<sub>1</sub>, h<sub>2</sub> : 입·출구 비엔탈피 [kJ/kg]</p><p class="symbol">V<sub>1</sub>, V<sub>2</sub> : 입·출구 유속 [m/s]</p><p class="symbol">g : 중력가속도 [m/s²]</p><p class="symbol">z<sub>1</sub>, z<sub>2</sub> : 입·출구 높이 [m]</p><p class="bullet">• <strong>유도:</strong> q=0, w<sub>s</sub>=0, 운동·위치에너지 변화≈0을 대입함.</p><p class="equation-label"><strong>등엔탈피 교축</strong></p><div class="equation formula-memory"><span class="math-text">\[h_1=h_2,\qquad p_2\lt p_1\]</span></div><p class="symbol">p<sub>1</sub>, p<sub>2</sub> : 입·출구 압력 [kPa]</p><h4>2) 줄-톰슨계수</h4>
@@ -758,40 +758,46 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <article data-frequency="상" id="q13" data-importance="B"><h2>Q13. 열전냉동(Thermoelectric Refrigeration)을 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="31"><p class="frequency">기출 빈도: 상</p>
 <p>※ 관련·중복 표기: 중복 문제: 제3편 CH01 Q11 전자냉동(열전냉동). 부분 중복: 제1편 CH01 Q10 <mark>Thomson</mark> Effect.</p>
 <h3>1. 개요</h3>
-<p>열전냉동은 P형·N형 열전재료에 직류를 흘려 한쪽 접합부에서 열을 흡수하고 다른 쪽에서 열을 방출하는 냉각 방식이다. 이 작동 원리가 펠티에 효과(<mark>Peltier</mark> Effect)다. 뜨거운 면에서 열을 제대로 내보내지 못하면 차가운 면의 냉각 성능도 떨어진다.</p>
-<p class="bullet">• 약어: DC: 직류.</p>
+<p class="bullet">• <strong>열전냉동(Thermoelectric Refrigeration):</strong> P형과 N형 반도체로 구성된 열전소자에 직류(DC, Direct Current)를 공급하여 저온부의 열을 흡수하고 고온부로 방출하는 냉각방식임.</p>
+<p class="bullet">• <strong>작동 원리:</strong> 펠티에효과(<mark>Peltier</mark> Effect)를 이용함. 서로 다른 전도성 재료의 접합부에 전류가 흐르면 열을 흡수하거나 방출함.</p>
+<p class="bullet">• <strong>특징:</strong> 압축기나 냉매 없이 전기에너지로 열을 운반함. 전류 방향을 반대로 하면 냉각면과 가열면이 바뀜.</p>
 <h3>2. 구성 및 작동원리</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 전류를 흘리면 한쪽 접합부에서 열을 흡수하고 다른 쪽에서 방출한다고 설명한 뒤, 고온부 방열이 왜 필요한지 쓴다.</p>
+<h4>1) 열전모듈의 구성</h4><p class="bullet">• P형 반도체는 정공(전자 부족으로 양전하처럼 작용하는 자리)이, N형 반도체는 전자가 주된 전하 운반체임.</p>
+<p class="bullet">• P형·N형 반도체를 금속 전극으로 연결하고 위아래를 전기가 통하지 않으면서 열은 전달할 수 있는 세라믹판으로 고정함.</p>
 <figure class="study-figure"><span aria-label="열전냉동 원리" class="source-crop figure" data-box="42.00,262.00,553.00,380.00" data-p="31" role="img" style="--crop-w:511.00;--crop-h:118.00">원본 도식 불러오는 중</span><figcaption>P형·N형 열전재료는 전기적으로 직렬, 열적으로 병렬로 연결되어 있다. 저온면이 흡수한 열과 공급한 전력은 시간이 지나 상태가 일정해지면 고온면에서 방출하는 열과 같다.</figcaption></figure>
-<p class="bullet">• P/N 반도체는 전기적으로 직렬, 열적으로 병렬 연결.</p>
-<p class="bullet">• 전류가 흐르면 저온면은 열을 흡수하고 고온면은 열을 방출한다. 전류의 방향을 뒤집으면 두 면의 역할도 바뀐다.</p>
-<p class="bullet">• 방열판·팬 등으로 고온면 방열이 필요함.</p>
+<p class="bullet">• <strong>전기적 직렬:</strong> 전류가 P형과 N형 소자를 차례대로 통과하여 모든 소자에 같은 방향의 냉각 효과가 발생하도록 전극을 연결함.</p>
+<p class="bullet">• <strong>열적 병렬:</strong> 각 소자가 공통의 저온판과 고온판 사이에 나란히 위치하므로 각 소자가 이동시키는 열량이 합쳐짐.</p><h4>2) 작동 원리</h4><p class="bullet">• ① 직류 전원 공급 → ② 저온면의 접합부에서 열 흡수 → ③ 반도체 내부를 통해 열 이동 → ④ 고온면에서 흡수열과 공급전력에 해당하는 열을 방출함.</p>
+<p class="bullet">• 고온면에서 열을 제때 내보내지 못하면 고온면 온도가 상승하고 다시 저온면으로 돌아오는 열전도량이 증가하여 냉각능력이 감소함. 방열판·팬 또는 수냉방열기로 열을 방출함.</p><h4>3) 냉각능력과 소비전력</h4>
 <p class="equation-label"><strong>열전소자 저온면의 순흡열률</strong></p>
 <div class="equation formula-memory" data-source-page="31"><span class="math-text">\[\dot Q_c=\alpha IT_c-\frac12 I^2R-K(T_h-T_c)\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="200.67,436.67,393.67,458.33" data-p="31" role="img" style="--crop-w:193.00;--crop-h:21.67">원본 수식 불러오는 중</span></div>
-<p class="symbol">α : 소자 유효 Seebeck 계수 [V/K]</p>
+<p class="symbol">α : 열전소자 제백계수(온도차에 따른 기전력) [V/K]</p>
 <p class="symbol">I : 전류 [A]</p>
 <p class="symbol">T<sub>c</sub>, T<sub>h</sub> : 저온면·고온면 절대온도 [K]</p>
 <p class="symbol">R : 소자 전기저항 [Ω]</p>
-<p class="symbol">K : 소자 열컨덕턴스 [W/K]</p>
+<p class="symbol">K : 소자의 열전도 능력(단위 온도차당 전도열량) [W/K]</p>
 <p class="symbol">Q̇<sub>c</sub> : 냉각능력(저온면 흡열률) [W]</p>
-<p>접합부에서 흡수하는 열에서 저항 발열의 일부와 고온면에서 되돌아오는 전도열을 뺀 값이 순흡열률이다.</p>
+<div class="table-wrap"><table><tr><th scope="col">식의 항</th><th scope="col">의미</th></tr><tr><td>\(\alpha IT_c\)</td><td>펠티에 흡열량: 전류가 열을 저온면에서 이동시킴</td></tr><tr><td>\(\frac12 I^2R\)</td><td>줄열 중 저온면으로 유입되는 양: 단순 모형에서 고온·저온면에 절반씩 전달</td></tr><tr><td>\(K(T_h-T_c)\)</td><td>고온면에서 저온면으로 돌아오는 전도열</td></tr></table></div><p class="bullet">• 소자의 물성이 일정한 단순 모형임. 전류를 늘리면 흡열량은 전류에 비례하지만 줄열은 전류의 제곱에 비례하므로 전류가 너무 크면 오히려 순흡열량이 감소할 수 있음.</p><p class="equation-label"><strong>열전소자 입력전력</strong></p><div class="equation formula-memory"><span class="math-text">\[\dot W_{in}=IV=I\{\alpha(T_h-T_c)+IR\}\]</span></div><p class="symbol">Ẇ<sub>in</sub> : 소자 입력전력 [W]</p><p class="symbol">V : 소자 단자 전압 [V]</p><p class="symbol">I : 전류 [A]</p><p class="symbol">α : 제백계수 [V/K]</p><p class="bullet">• 온도차에 의한 역기전력(전류를 공급할 때 극성이 냉각에 맞춰진 전압)과 전기저항에 의한 전압을 합한 것이 단자 전압임.</p>
 
 <p class="equation-label"><strong>열전냉동기 성적계수(COP) 계산식</strong></p>
 <div class="equation formula-memory" data-source-page="31"><span class="math-text">\[COP=\frac{\dot Q_c}{\dot W_{in}}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="262.67,466.33,330.00,493.33" data-p="31" role="img" style="--crop-w:67.33;--crop-h:27.00">원본 수식 불러오는 중</span></div>
 <p class="symbol">Ẇ<sub>in</sub> : 입력전력 [W]</p>
 <p class="symbol">COP : 성적계수 [무차원]</p>
 
-<p>일정 물성의 단순 소자 모형(외부 보완 [TE]).</p>
+<p class="bullet">• COP(Coefficient of Performance, 성적계수)는 입력전력 1 W에 대해 저온면에서 얼마만큼의 열을 빼내는지 나타냄. 냉각능력과 소비전력의 운전조건이 같아야 함.</p>
 <h3>3. 열전<mark>효과</mark> 비교</h3>
-<div class="table-wrap"><table><tr><th scope="col">효과</th><th scope="col">현상</th></tr><tr><td>Seebeck</td><td>양 끝 온도가 다르면 전압이 생긴다.</td></tr><tr><td>Peltier</td><td>서로 다른 재료의 접합부에 전류가 흐르면 열을 흡수하거나 내놓는다. 전류 방향을 바꾸면 역할도 바뀐다.</td></tr><tr><td>Thomson</td><td>한 재료 안에서도 위치에 따라 온도가 다르고 전류가 흐르면 열을 흡수하거나 내놓을 수 있다.</td></tr></table></div>
-<p class="equation-label"><strong>열전소자의 정상상태 열수지</strong></p><div class="equation formula-memory"><span class="math-text">\[\dot Q_h=\dot Q_c+\dot W_{in}\]</span></div><p class="symbol">\(\dot Q_h\) : 고온면에서 방출하는 열량률 [W]</p><p>정상상태에서 별도 열손실이 없으면 고온측은 저온측에서 흡수한 열과 공급 전력을 모두 방출한다.</p><h3>4. 장단점·적용</h3>
-<p class="bullet">• 장점: 냉매·압축기 불필요, 무진동·<mark>저소음,</mark> 소형·정밀제어, 냉온 전환.</p>
-<p class="bullet">• 단점: <mark>낮은</mark> <mark>COP</mark>, 큰 온도차·용량에 불리(대형화 시 전류·Joule 손실·<mark>방열면</mark>적 및 비용 증가), 고온부 방열에 민감.</p>
-<p class="bullet">• 적용: 소형 냉장고, 전자기기·센서 냉각, 정밀 항온.</p>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">발생 조건</th><th scope="col">현상·적용</th></tr><tr><td>제백효과(Seebeck, 제벡효과)</td><td>서로 다른 두 재료의 접합부 사이에 온도차</td><td>기전력 발생 / 열전대, 열전발전</td></tr><tr><td>펠티에효과(Peltier, 펠티어효과)</td><td>서로 다른 두 재료의 접합부에 전류</td><td>접합부의 흡열·발열 / 열전냉동</td></tr><tr><td>톰슨효과(Thomson)</td><td>동일한 도체 내부에 온도차와 전류</td><td>도체 내부의 흡열·발열 / 소자 내부 열수지</td></tr></table></div>
+<p class="equation-label"><strong>열전소자의 정상상태 열수지</strong></p><div class="equation formula-memory"><span class="math-text">\[\dot Q_h=\dot Q_c+\dot W_{in}\]</span></div><p class="symbol">\(\dot Q_h\) : 고온면에서 단위시간당 방출하는 열량 [W]</p><p class="bullet">• 정상상태에서 소자 자체에 에너지가 축적되지 않고 다른 열손실이 없다면 저온부 흡열량과 전력의 합을 고온부에서 모두 방출해야 함.</p>
+<p class="bullet">• 예: 제백계수 0.05 V/K, 저온면 280 K, 고온면 300 K, 전류 4 A, 저항 2 Ω, 열전도 능력 0.5 W/K인 소자(예시 가정).</p><div class="table-wrap"><table><tr><th scope="col">계산</th><th scope="col">결과</th></tr><tr><td>냉각능력 = 0.05×4×280−0.5×4²×2−0.5×20</td><td>30 W</td></tr><tr><td>소비전력 = 4×(0.05×20+4×2)</td><td>36 W</td></tr><tr><td>고온면 방열량 = 30+36</td><td>66 W</td></tr><tr><td>냉동 COP = 30÷36</td><td>0.83</td></tr></table></div><p class="bullet">• 30 W 냉각을 위해 고온면에서는 66 W의 열을 제거할 수 있도록 방열기를 선정해야 함.</p><h3>4. 장단점·적용</h3>
+<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">내용</th><th scope="col">이유·고려사항</th></tr><tr><td>장점</td><td>냉매·압축기 불필요, 무진동·<mark>저소음,</mark> 소형·정밀제어, 냉온 전환</td><td>열전소자 자체에 기계적으로 움직이는 부분이 없음. 전류 제어로 온도 조절 및 가열·냉각 전환 가능</td></tr><tr><td>단점</td><td><mark>낮은</mark> <mark>COP</mark>, 대용량·큰 온도차에 불리</td><td>전기저항에 따른 줄열과 저온면으로 역류하는 전도열로 냉각성능 저하. 대형화 시 전력과 <mark>방열면</mark>적 및 비용 증가</td></tr><tr><td>적용</td><td>소형 냉장고, 전자기기·센서 냉각, 정밀 항온</td><td>작은 공간에서 진동 없이 온도를 정밀하게 유지할 때 유리함. 방열 팬을 사용하면 팬 소음 발생 가능</td></tr></table></div><h4>대형화가 어려운 이유</h4><p class="bullet">• ① 용량을 키우기 위해 열전소자를 늘리면 전원용량 및 설치면적이 커지고 비용이 증가함.</p>
+<p class="bullet">• ② 큰 전류에서 줄열이 급격히 늘어나 냉각에 사용되지 못하는 전력이 증가함.</p>
+<p class="bullet">• ③ 대량의 흡수열과 공급전력을 모두 고온부에서 방출해야 하므로 방열기 용량도 함께 증가함.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>전류를 늘리면 흡열 효과뿐 아니라 저항에 의한 발열도 커진다. 목표 냉각온도에서 고온면의 방열이 충분한지 먼저 확인한 뒤, 목표 냉각량을 내는 공급전류와 전력 소비를 함께 비교한다.</p></section><section class="source-section" data-page="32"><h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="bullet">• <strong>전류 선정:</strong> 제조사 성능곡선에서 실제 고온면 온도와 목표 냉각온도를 적용하여 요구 냉각능력과 소비전력을 만족하는 전류를 선정함.</p>
+<p class="bullet">• <strong>방열설계:</strong> 소자의 저온면 냉각능력뿐 아니라 공급전력까지 더한 고온면 방열량으로 방열판 또는 냉각수 용량을 정함.</p>
+<p class="bullet">• <strong>결로 방지:</strong> 냉각면이 주변공기의 노점온도보다 낮으면 결로가 발생하므로 단열·기밀·수분 침투 방지 등을 적용함.</p></section><section class="source-section" data-page="32"><h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (공조 관련 4개 회차 확인; 교재·공개 확인 범위)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>130회</td><td>열전냉동의 원리와 열전 모듈을 대형화하기 어려운 이유</td></tr><tr><td>134회</td><td>3교시 4번: 열전현상에 대하여 Seebeck·Peltier·Thomson 효과를 각각 설명(25점, 공개 전재 확인; 요지).</td></tr><tr><td>133회</td><td>1교시 4번: 제백효과(Seebeck Effect)와 펠티어효과(Peltier Effect)에 대하여 설명하시오(10점, 공개 전재 확인).</td></tr><tr><td>137회</td><td>열전냉동기의 열전소자 구동원리 중 제백(Seebeck) 효과 설명</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>130회 1교시 4번</td><td>열전냉동 원리 및 모듈 대형화가 어려운 이유(공단 원문 확인)</td></tr><tr><td>134회</td><td>3교시 4번: 제백·펠티에·톰슨효과를 각각 설명(공단 원문 확인).</td></tr><tr><td>133회</td><td>1교시 4번: 제백효과(Seebeck Effect)와 펠티어효과(Peltier Effect)에 대하여 설명하시오(10점, 공개 전재 확인).</td></tr><tr><td>137회 1교시 7번</td><td>열전냉동기 열전소자 구동원리 중 제백효과 설명(공단 원문 확인)</td></tr></table></div>
 <p>타 종목·연계 기출: 109회 열전냉동 설명(건축용어)</p>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 효과 정의 / 25점: 구조·원리·장단점 및 적용.</p>
@@ -813,8 +819,12 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <article data-frequency="상" id="q14" data-importance="A"><h2>Q14. 엔탈피와 엔트로피에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="33"><p class="frequency">기출 빈도: 상</p>
 <p>※ 관련·중복 표기: 제1편 CH04 Q17 습공기 엔탈피(부분 중복), CH01 Q02 열역학 법칙(연계)</p>
 <h3>1. 개요</h3>
-<p>엔탈피는 내부에너지에 압력과 부피의 곱을 더한 상태량으로, 흐르는 냉매의 에너지 수지에 유용하다. 엔트로피는 열전달로 옮겨 갈 수 있고 실제 비가역 과정에서 생성되는 상태량이다.</p>
+<p class="bullet">• <strong>엔탈피(Enthalpy):</strong> 물질이 가지고 있는 내부에너지에 유체가 공간을 차지하며 흐르기 위해 필요한 유동에너지(pV)를 더한 열역학적 상태량임.</p>
+<p class="bullet">• <strong>엔트로피(Entropy):</strong> 에너지가 열로 전달되거나 분산되는 정도를 나타내며, 열의 전달 방향과 실제 과정의 비가역성을 판단하는 데 사용하는 열역학적 상태량임.</p>
+<p class="bullet">• <strong>공통:</strong> 두 상태량의 변화량은 처음과 마지막 상태에 의해 결정됨. 열량과 일처럼 과정에 따라 달라지는 양과 구분함.</p>
 <h3>2. 엔탈피(Enthalpy)</h3>
+<h4>1) 정의와 유동일</h4><p class="bullet">• 내부에너지 U는 물질 내부 분자의 운동 및 상호작용 등에 의해 저장된 에너지임. 펌프·압축기·열교환기처럼 유체가 흐르는 장치에서는 유체를 장치 안으로 밀어 넣고 밖으로 밀어내는 일도 함께 고려해야 함.</p>
+<p class="bullet">• 유체가 단면적 A인 배관에서 거리 L만큼 이동하면 압력에 의한 힘 pA가 한 일은 pAL=pV임. 내부에너지와 이 유동일을 묶은 상태량이 엔탈피 H임.</p>
 <p class="equation-label"><strong>엔탈피와 비엔탈피의 정의</strong></p>
 <div class="equation formula-memory" data-source-page="33"><span class="math-text">\[H=U+pV,\qquad h=u+pv\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="206.00,239.33,389.33,256.00" data-p="33" role="img" style="--crop-w:183.33;--crop-h:16.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">H, U : 엔탈피, 내부에너지 [kJ]</p>
@@ -822,27 +832,28 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <p class="symbol">p : 압력 [kPa]</p>
 <p class="symbol">V : 체적 [m³]</p>
 <p class="symbol">v : 비체적 [m³/kg]</p>
-<p>기체 상태가 바뀌는 흐름에서는 비엔탈피를 비교하고, 질량유량을 곱하면 에너지 전달률이 된다.</p>
-<p class="bullet">• 정상류 열교환기의 열량은 운동·위치에너지와 회전축을 통한 일 무시 시 q=h2-h1.</p>
-<p class="bullet">• 포화혼합물: h=hf+xhfg (x: 건도, 습공기 습도비와 구분).</p>
+<h4>2) 엔탈피를 이용한 열량 계산</h4><p class="bullet">• 엔탈피 자체가 열량인 것은 아님. 정상류 열교환기에서 축일이 없고 유속 및 높이 변화에 의한 에너지를 무시하면 유체의 엔탈피 변화가 공급되거나 제거되는 열량과 같음.</p><p class="equation-label"><strong>정상류 열교환기 열전달률</strong></p><div class="equation formula-memory"><span class="math-text">\[\dot Q=\dot m(h_2-h_1)\]</span></div><p class="symbol">Q̇ : 유체에 공급되는 단위시간당 열량 [kW]</p><p class="symbol">ṁ : 질량유량 [kg/s]</p><p class="symbol">h<sub>1</sub>, h<sub>2</sub> : 입·출구 비엔탈피 [kJ/kg]</p><p class="bullet">• 냉각하는 경우 출구에서 엔탈피가 감소하므로 위 식의 Q̇는 음수임. 제거한 열량의 크기는 ṁ(h<sub>1</sub>−h<sub>2</sub>)로 계산함.</p>
+<p class="bullet">• 예: 냉매 0.1 kg/s가 증발기에서 200 kJ/kg에서 350 kJ/kg으로 변하면 냉동능력은 0.1×(350−200)=15 kW임.</p><p class="equation-label"><strong>포화혼합물의 비엔탈피</strong></p><div class="equation formula-memory"><span class="math-text">\[h=h_f+xh_{fg}\]</span></div><p class="symbol">h : 습증기 비엔탈피 [kJ/kg]</p><p class="symbol">h<sub>f</sub> : 포화액의 비엔탈피 [kJ/kg]</p><p class="symbol">h<sub>fg</sub> : 증발잠열(포화증기와 포화액의 비엔탈피 차) [kJ/kg]</p><p class="symbol">x : 건도(전체 질량 중 증기의 질량비, 무차원)</p><p class="bullet">• 액체와 증기가 공존할 때 적용함. 건도 x=0이면 포화액, x=1이면 포화증기임. 습공기의 습도비 x와 구분함.</p>
 <h3>3. 엔트로피(Entropy)</h3>
+<h4>1) 가역과정과 실제 과정</h4><p class="bullet">• 가역과정은 계와 주위 환경을 모두 처음 상태로 되돌릴 수 있는 이상적인 과정임. 마찰, 교축, 유한한 온도차의 열전달 등은 원래 상태로 완전히 되돌릴 수 없는 비가역과정임.</p>
+<p class="bullet">• 같은 열량이라도 낮은 절대온도에서 전달될 때 엔트로피 변화가 더 큼. 엔트로피는 열과 함께 이동할 수도 있고 계 내부에서 새롭게 생성될 수도 있음.</p>
 <p class="equation-label"><strong>가역 열전달의 엔트로피 변화 및 엔트로피 생성 조건</strong></p>
 <div class="equation formula-memory" data-source-page="33"><span class="math-text">\[dS=\frac{\delta Q_{rev}}{T},\qquad S_{gen}\ge0\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="208.33,484.33,387.00,503.33" data-p="33" role="img" style="--crop-w:178.67;--crop-h:19.00">원본 수식 불러오는 중</span></div>
-<p class="symbol">\(S_{\mathrm{gen}}\) : 비가역 과정에서 생성된 엔트로피 [kJ/K]</p>
+<p class="symbol">S : 엔트로피 [kJ/K]</p><p class="symbol">δQ<sub>rev</sub> : 가역적으로 전달되는 미소 열량 [kJ]</p><p class="symbol">T : 절대온도 [K]</p><p class="symbol">S<sub>gen</sub> : 계 내부에서 발생한 엔트로피 [kJ/K]</p><p class="bullet">• 가역과정에서는 S<sub>gen</sub>=0이며 비가역과정에서는 S<sub>gen</sub>&gt;0임. 다만 가역과정이라도 열을 받거나 방출하면 계의 엔트로피가 변할 수 있음.</p><p class="equation-label"><strong>폐쇄계 엔트로피 수지</strong></p><div class="equation formula-memory"><span class="math-text">\[\Delta S=\int_1^2\frac{\delta Q}{T_b}+S_{gen}\]</span></div><p class="symbol">ΔS : 계의 엔트로피 변화량 [kJ/K]</p><p class="symbol">δQ : 계로 들어오는 미소 열량 [kJ]</p><p class="symbol">T<sub>b</sub> : 열이 통과하는 경계의 절대온도 [K]</p><p class="bullet">• 고립계는 외부와 열·일·물질을 주고받지 않으므로 ΔS=S<sub>gen</sub>≥0임. 가역 단열과정은 열의 출입과 엔트로피 생성이 모두 없으므로 등엔트로피 과정임.</p>
+<p class="bullet">• 예: 400 K 물체에서 300 K 물체로 120 kJ가 이동하면 고온부 엔트로피 −120/400=−0.3 kJ/K, 저온부 +120/300=+0.4 kJ/K이므로 전체 엔트로피는 0.1 kJ/K 증가함.</p><h4>2) 이상기체의 엔트로피 변화식</h4><p class="bullet">• 단순압축성 물질의 상태량 관계 Tds=dh−vdp에 이상기체 관계 dh=c<sub>p</sub>dT, pv=RT를 대입하고 양변을 T로 나누면 다음 관계가 됨.</p><p class="equation-label"><strong>이상기체 비엔트로피 미분식</strong></p><div class="equation formula-memory"><span class="math-text">\[ds=c_p\frac{dT}{T}-R\frac{dp}{p}\]</span></div><p class="symbol">s : 비엔트로피 [kJ/(kg·K)]</p><p class="symbol">c<sub>p</sub> : 정압비열 [kJ/(kg·K)]</p><p class="symbol">R : 기체상수 [kJ/(kg·K)]</p><p class="symbol">p : 절대압력 [kPa]</p><p class="bullet">• 정압비열이 일정하다고 가정하고 초기상태(1)에서 최종상태(2)까지 적분하면 아래 식이 됨.</p>
 <p class="equation-label"><strong>정압비열 일정 이상기체의 비엔트로피 변화</strong></p>
 <div class="equation formula-memory" data-source-page="33"><span class="math-text">\[\Delta s=c_p\ln\frac{T_2}{T_1}-R\ln\frac{p_2}{p_1}\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="251.33,509.33,342.67,527.67" data-p="33" role="img" style="--crop-w:91.33;--crop-h:18.33">원본 수식 불러오는 중</span></div>
-<p class="symbol">S : 엔트로피 [kJ/K]</p>
-<p class="symbol">s : 비엔트로피 [kJ/(kg·K)]</p>
-<p class="symbol">T : 절대온도 [K]</p>
-<p class="symbol">c<sub>p</sub> : 정압비열 [kJ/(kg·K)]</p><p class="symbol">R : 기체상수 [kJ/(kg·K)]</p><p class="symbol">δQ<sub>rev</sub> : 가역 열전달의 미소 열량 [kJ]</p><p class="bullet">• 두 번째 식: 비열이 일정한 이상기체에 적용하며, 온도와 압력은 각각 절대온도(K), 절대압력으로 대입함.</p>
-<p class="bullet">• 고립계에서 ΔS≥0, 가역 단열이면 ΔS=0. 실제 압축·교축 등 비가역 과정에서 엔트로피 생성. 단열 팽창밸브는 h1=h2, s2&gt;s1(실제 비가역).</p>
-<p>가역이면 생성 엔트로피 \(S_{\mathrm{gen}}=0\), 비가역이면 \(S_{\mathrm{gen}}>0\)이다. 비엔트로피 변화식의 \(T_1,T_2\)는 변화 전후 절대온도 [K], \(p_1,p_2\)는 변화 전후 절대압력 [Pa 또는 kPa, 같은 단위]이다.</p><h3>4. 비교 및 활용</h3>
+<p class="symbol">Δs : 비엔트로피 변화량 [kJ/(kg·K)]</p><p class="symbol">T<sub>1</sub>, T<sub>2</sub> : 변화 전후 절대온도 [K]</p><p class="symbol">p<sub>1</sub>, p<sub>2</sub> : 변화 전후 절대압력 [Pa 또는 kPa, 동일 단위]</p><p class="bullet">• 위 식은 이상기체·정압비열 일정 조건에서 적용함. ln은 자연로그이고 온도와 압력은 모두 절대값을 사용함.</p>
+<p class="bullet">• 예: 이상기체인 공기가 단열 교축되어 절대압력이 200 kPa에서 100 kPa으로 감소할 때 h 일정이므로 T 일정임. Δs=−0.287ln(100/200)≈0.199 kJ/(kg·K)로 양수임. 즉 엔탈피가 일정해도 비가역인 교축에서 엔트로피가 증가함.</p>
+<h3>4. 비교 및 활용</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 엔탈피는 코일·냉동기의 열수지, 엔트로피는 비가역성 판단에 쓰는 식으로 서로 다른 활용을 예로 든다.</p>
 <div class="table-wrap"><table><tr><th scope="col">항목</th><th scope="col">엔탈피</th><th scope="col">엔트로피</th></tr><tr><td>용도</td><td>열전달량·압축기 및 터빈 일 계산</td><td>유용한 일의 손실과 상태변화 방향</td></tr><tr><td>선도</td><td><mark>P-h,</mark> h-s</td><td><mark>T-s,</mark> h-s</td></tr><tr><td>냉동 적용</td><td>냉동효과·압축일·응축열</td><td>등엔트로피 효율· 엑서지 손실</td></tr></table></div></section><section class="source-section" data-page="34"><h3>5. 기술사 차별점 포인트</h3>
-<p>장치에 들어오고 나가는 에너지는 엔탈피 차에 유량을 곱해 구한다. 같은 열을 전달해도 마찰이나 큰 온도차에서 엔트로피가 더 생길 수 있으므로, 어느 장치를 개선할지는 엔트로피 생성이나 엑서지 손실로 따로 비교한다.</p>
+<p class="bullet">• <strong>열교환기:</strong> 입·출구 엔탈피 차와 질량유량을 이용하여 열교환량을 구하고, 유체 간 불필요하게 큰 온도차를 줄여 엔트로피 생성을 감소시킴.</p>
+<p class="bullet">• <strong>압축기:</strong> 실제 압축에서 얻어진 토출 엔탈피와 가역 단열(등엔트로피) 압축에서의 토출 엔탈피를 비교하여 압축효율을 평가함.</p>
+<p class="bullet">• <strong>팽창밸브:</strong> 냉매 교축 전후 엔탈피는 일정하지만 실제 비가역과정이므로 엔트로피는 증가함. P-h 선도와 T-s 선도에서 두 점을 구분함.</p>
 <h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (공조 관련 4개 회차 확인; 교재·공개 확인 범위)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>90회</td><td>엔탈피·엔트로피 설명 및 팽창밸브에서 두 상태량의 변화</td></tr><tr><td>111회</td><td>엔탈피와 엔트로피 설명(공조용어)</td></tr><tr><td>121회</td><td>엔탈피와 엔트로피 설명(공조용어)</td></tr><tr><td>130회</td><td>엔트로피 개념 및 엔탈피 관련 설명(공조용어)</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>90회</td><td>엔탈피·엔트로피 설명 및 팽창밸브에서 두 상태량의 변화</td></tr><tr><td>111회 1교시 8번</td><td>엔탈피와 엔트로피 설명(공단 원문 확인)</td></tr><tr><td>121회</td><td>엔탈피와 엔트로피 설명(공조용어)</td></tr><tr><td>130회 1교시 7번</td><td>엔트로피의 정의와 관련 식 설명(공단 원문 확인)</td></tr></table></div>
 <p>타 종목·연계 기출: 128회 엔트로피의 개념 및 에너지 사례(건축용어)</p>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 정의·단위 / 25점: 냉동선도에서 엔탈피·엔트로피 적용.</p>
@@ -862,9 +873,11 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <article data-frequency="상" id="q15" data-importance="B"><h2>Q15. 각종 온도에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="35"><p class="frequency">기출 빈도: 상</p>
 <p>※ 관련·중복 표기: 제1편 CH04 Q04 습공기선도<mark>(노점</mark>온도 연계)</p>
 <h3>1. 개요</h3>
-<p>온도는 열이 어느 쪽으로 흐를지를 결정하는 상태량이다. 섭씨·화씨와 절대온도인 켈빈·랭킨은 같은 온도를 서로 다른 눈금으로 표시한다. 습공기에서는 무엇을 읽으려는지에 따라 건구·습구·노점온도를 구분한다.</p>
-<p class="bullet">• 약어: RH: 상대습도.</p>
+<p class="bullet">• <strong>온도(Temperature):</strong> 물체의 열적 상태를 나타내는 상태량으로, 서로 온도가 다르면 외부의 일이나 다른 변화 없이 열은 높은 온도에서 낮은 온도로 이동함.</p>
+<p class="bullet">• <strong>온도 척도:</strong> 섭씨·화씨는 기준점에 대한 상대적인 온도를, 켈빈·랭킨은 절대영도(열역학적 온도의 최저 기준 0 K)를 기준으로 표시함.</p>
+<p class="bullet">• <strong>공조:</strong> 공기의 온도뿐 아니라 수분의 증발 및 응축이 발생하는 조건을 평가하기 위해 건구·습구·노점온도를 사용함.</p>
 <h3>2. 온도 척도와 환산</h3>
+<div class="table-wrap"><table><tr><th scope="col">온도 척도</th><th scope="col">의미</th><th scope="col">주요 기준</th></tr><tr><td>섭씨(℃)</td><td>물의 어는점에 가까운 기준을 0으로 표시</td><td>1℃ 간격=1 K, 표준대기압에서 끓는점 약 100℃</td></tr><tr><td>화씨(℉)</td><td>미국 등에서 사용하는 온도 눈금</td><td>물의 어는점 약 32℉, 끓는점 약 212℉</td></tr><tr><td>켈빈(K)</td><td>국제단위계 절대온도</td><td>절대영도=0 K, 0℃=273.15 K</td></tr><tr><td>랭킨(°R)</td><td>화씨와 눈금 간격이 같은 절대온도</td><td>절대영도=0°R, 0℉=459.67°R</td></tr></table></div><p class="bullet">• 현재 켈빈은 볼츠만상수의 고정값으로 정의함. 물의 삼중점은 대표적 기준 상태이지만 현대 SI에서 켈빈을 정의하는 값은 아님.</p>
 <figure class="study-figure"><span aria-label="온도 척도 비교" class="source-crop figure" data-box="42.00,223.00,553.00,329.00" data-p="35" role="img" style="--crop-w:511.00;--crop-h:106.00">원본 도식 불러오는 중</span><figcaption><strong>그림 읽기.</strong> 예를 들어 물의 어는점(0℃)은 32℉, 273.15 K로 적혀도 같은 온도다. 켈빈과 랭킨에서는 절대영도가 0이며, 눈금 간격은 각각 섭씨와 화씨와 같다.</figcaption></figure>
 <p class="equation-label"><strong>섭씨온도를 켈빈으로 환산</strong></p>
 <div class="equation formula-memory" data-source-page="35"><span class="math-text">\[T_K=t_C+273.15\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="239.00,333.33,356.33,350.00" data-p="35" role="img" style="--crop-w:117.33;--crop-h:16.67">원본 수식 불러오는 중</span></div>
@@ -876,20 +889,28 @@ article p.frequency:first-of-type{font-weight:700;color:var(--accent)}.source-se
 <div class="equation formula-memory" data-source-page="35"><span class="math-text">\[t_F=\frac95t_C+32,\qquad t_C=\frac59(t_F-32)\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="187.33,356.33,408.00,378.67" data-p="35" role="img" style="--crop-w:220.67;--crop-h:22.33">원본 수식 불러오는 중</span></div>
 <p class="symbol">\(t_F\) : 화씨온도 [℉]</p>
 
+<p class="bullet">• 화씨 눈금에서 물의 어는점과 끓는점 사이의 차이는 212−32=180℉, 섭씨에서는 100℃임. 따라서 눈금 간격의 비는 180/100=9/5이고, 섭씨 0℃가 화씨 32℉이므로 32를 더함.</p>
 <p class="equation-label"><strong>화씨·켈빈에서 랭킨 절대온도로 환산</strong></p>
 <div class="equation formula-memory" data-source-page="35"><span class="math-text">\[T_R=t_F+459.67=\frac95T_K\]</span><span aria-label="PDF 원본 수식" class="source-crop formula-fallback" data-box="219.33,385.00,376.00,407.67" data-p="35" role="img" style="--crop-w:156.67;--crop-h:22.67">원본 수식 불러오는 중</span></div>
 <p class="symbol">\(T_R\) : 랭킨 절대온도 [°R]</p>
 
 <div class="table-wrap"><table><tr><th scope="col">기준</th><th scope="col">℃</th><th scope="col">℉</th><th scope="col">K</th><th scope="col">°R</th></tr><tr><td><mark>절대영도</mark></td><td >-273.15</td><td>-459.67</td><td>0</td><td>0</td></tr><tr><td>물의 표준 어는점</td><td>0</td><td>32</td><td>273.15</td><td>491.67</td></tr><tr><td>물의 표준 끓는점(근사)</td><td>100</td><td>212</td><td>373.15</td><td>671.67</td></tr></table></div>
-<p>온도차 1 K=1℃, 1 K=1.8°R=1.8℉ 차. 절대온도 비율은 K 또는 °R.</p>
-<h4>습공기에서 사용하는 3가지 온도</h4><div class="table-wrap"><table><tr><th>구분</th><th>의미</th></tr><tr><td>건구온도(DB)</td><td>일반 온도계로 잰 공기의 온도.</td></tr><tr><td>습구온도(WB)</td><td>젖은 심지에서 수분이 증발하며 냉각된 온도계가 나타내는 온도.</td></tr><tr><td>노점온도(DP)</td><td>일정 압력에서 수분량을 바꾸지 않고 공기를 냉각할 때 처음 포화되는 온도.</td></tr></table></div><p>일반적인 불포화공기는 DB&gt;WB&gt;DP, 포화공기(RH=100%)는 DB=WB=DP이다. 차가운 벽 표면 가까이의 공기가 표면온도까지 식기 때문에 결로는 실내 평균온도가 아니라 표면온도와 노점을 비교한다.</p><p class="equation-flow"><strong>노점온도 계산 순서</strong> 습도비·전압 → 수증기분압 → 포화수증기압 표에서 같은 압력의 온도 확인 → 필요한 경우 보간.</p><p class="equation-label"><strong>습도비를 이용한 수증기분압 계산식</strong></p><div class="equation formula-memory"><span class="math-text">\[p_v=\frac{xP}{0.622+x}\]</span></div><p class="symbol">\(p_v\) : 수증기분압 [kPa]</p><p class="symbol">\(x\) : 습도비 [kg수증기/kg건공기]</p><p class="symbol">\(P\) : 전체 절대압력 [kPa]</p><p>포화수증기압이 실제 수증기분압과 같아지는 온도가 노점이다. 표에 정확한 압력이 없으면 가까운 두 값 사이를 보간한다.</p><p class="equation-label"><strong>노점온도 선형 보간식</strong></p><div class="equation formula-memory"><span class="math-text">\[T_{dp}\simeq t_1+(t_2-t_1)\frac{p_v-p_1}{p_2-p_1}\]</span></div><p class="symbol">\(T_{dp}\) : 노점온도 [℃]</p><p class="symbol">\(t_1,t_2\) : 표에서 수증기분압에 가까운 두 포화온도 [℃]</p><p class="symbol">\(p_1,p_2\) : 각 포화온도에서의 포화수증기압 [kPa]</p><h3>3. 참고 기출문제 (139회)</h3>
+<p class="bullet">• <strong>온도차:</strong> 1 K와 1℃의 온도차는 같고, 화씨와 랭킨의 온도차는 섭씨의 1.8배임. 예: 10℃에서 20℃로 상승하면 ΔT=10 K=18℉ 차임.</p>
+<p class="bullet">• <strong>절대온도:</strong> 이상기체 방정식, 카르노 사이클 등 온도의 비율이나 절대온도를 이용하는 식에는 K(또는 일관된 영미 단위계에서는 °R)를 사용함.</p>
+<h4>습공기에서 사용하는 3가지 온도</h4><div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">정의</th><th scope="col">주요 활용</th></tr><tr><td>건구온도(DB, Dry Bulb)</td><td>일반 온도계로 측정한 공기의 실제 온도</td><td>실내 온도제어, 현열부하 계산</td></tr><tr><td>습구온도(WB, Wet Bulb)</td><td>온도계의 감온부를 젖은 심지로 감싸고 공기를 흘려 물을 증발시킬 때 측정되는 온도</td><td>증발냉각·냉각탑 성능 검토</td></tr><tr><td>노점온도(DP, Dew Point)</td><td>일정한 전체 압력에서 습도비를 유지하며 공기를 냉각할 때 처음 포화되는 온도</td><td>표면결로 및 냉각코일 제습 여부 판정</td></tr></table></div><p class="bullet">• 불포화 습공기에서는 일반적으로 DB&gt;WB&gt;DP임. 포화공기(상대습도 RH=100%)에서는 증발에 의한 냉각이 일어나지 않으므로 DB=WB=DP임.</p>
+<p class="bullet">• 노점온도 이하로 표면 가까이의 공기가 냉각되어 포화 후 추가로 냉각되면 수증기가 응축함.</p><h4>노점온도 산정 절차</h4><figure class="study-figure" aria-label="노점온도와 상대습도 산정 흐름"><svg viewBox="0 0 680 372" role="img" aria-label="노점온도와 상대습도 산정 흐름" style="max-width:680px;width:100%;height:auto;display:block;margin:auto" xmlns="http://www.w3.org/2000/svg"><rect width="680" height="372" rx="12" fill="#f8fafc"/><g font-family="sans-serif" font-size="19" text-anchor="middle" fill="#102b40"><g stroke="#28678f" stroke-width="2" fill="#e2f0fc"><rect x="44" y="18" width="275" height="62" rx="8"/><rect x="361" y="18" width="275" height="62" rx="8"/><rect x="200" y="113" width="280" height="55" rx="8"/><rect x="30" y="216" width="300" height="64" rx="8"/><rect x="350" y="216" width="300" height="64" rx="8"/></g><text x="181" y="43">습도비 x와 전체 압력 P</text><text x="181" y="66" font-size="16">pᵥ = Px/(0.622+x)</text><text x="498" y="43">건구온도 t와 상대습도 RH</text><text x="498" y="66" font-size="16">pᵥ = p_ws × RH/100</text><g fill="none" stroke="#28678f" stroke-width="3"><path d="M181 80 V94 H340 V112"/><path d="M498 80 V94 H340"/><path d="M340 168 V193 H180 V215"/><path d="M340 193 H500 V215"/></g><g fill="#28678f"><path d="M334 103 L340 113 346 103 Z"/><path d="M174 206 L180 216 186 206 Z"/><path d="M494 206 L500 216 506 206 Z"/></g><text x="340" y="147" font-weight="bold">실제 수증기분압 pᵥ</text><text x="180" y="240">포화수증기압 표에서</text><text x="180" y="263">pᵥ와 같은 압력의 온도 찾기</text><text x="500" y="240">건구온도의 포화수증기압</text><text x="500" y="263">p_ws를 표에서 읽음</text><g fill="#e6f5e7" stroke="#397448" stroke-width="2"><rect x="30" y="309" width="300" height="45" rx="8"/><rect x="350" y="309" width="300" height="45" rx="8"/></g><g stroke="#397448" fill="none" stroke-width="3"><path d="M180 280 V308"/><path d="M500 280 V308"/></g><g fill="#397448"><path d="M174 299 L180 309 186 299 Z"/><path d="M494 299 L500 309 506 299 Z"/></g><text x="180" y="336" font-weight="bold">노점온도(필요시 선형보간)</text><text x="500" y="336" font-weight="bold">RH = 100pᵥ/p_ws</text></g></svg><figcaption>습도비 또는 상대습도로 수증기분압을 먼저 구함. 노점온도는 수증기분압에 해당하는 포화온도이며, 상대습도는 현재 건구온도의 포화수증기압과 비교하여 산정함.</figcaption></figure><p class="equation-label"><strong>습도비를 이용한 수증기분압 계산식</strong></p><div class="equation formula-memory"><span class="math-text">\[p_v=\frac{xP}{0.622+x}\]</span></div><p class="symbol">\(p_v\) : 수증기분압 [kPa]</p><p class="symbol">\(x\) : 습도비 [kg수증기/kg건공기]</p><p class="symbol">\(P\) : 전체 절대압력 [kPa]</p><p class="equation-label"><strong>상대습도 계산식</strong></p><div class="equation formula-memory"><span class="math-text">\[RH=\frac{p_v}{p_{ws}}\times100\]</span></div><p class="symbol">RH : 상대습도 [%]</p><p class="symbol">p<sub>ws</sub> : 현재 건구온도의 포화수증기압 [kPa]</p><p class="bullet">• 습도비 대신 상대습도가 주어지면 p<sub>v</sub>=RH×p<sub>ws</sub>/100으로 실제 수증기분압을 먼저 구함.</p>
+<p class="bullet">• 선형보간법은 표에 주어진 이웃한 두 값 사이가 직선적으로 변한다고 가정하여 그 사이의 미지 값을 추정하는 방법임. 간격이 좁을수록 일반적으로 오차가 작아지며 표 범위 밖의 외삽과 구분함.</p><p class="equation-label"><strong>노점온도 선형 보간식</strong></p><div class="equation formula-memory"><span class="math-text">\[T_{dp}\simeq t_1+(t_2-t_1)\frac{p_v-p_1}{p_2-p_1}\]</span></div><p class="symbol">\(T_{dp}\) : 노점온도 [℃]</p><p class="symbol">\(t_1,t_2\) : 표에서 수증기분압에 가까운 두 포화온도 [℃]</p><p class="symbol">\(p_1,p_2\) : 각 포화온도에서의 포화수증기압 [kPa]</p><h3>3. 참고 기출문제 (139회)</h3>
 <p class="bullet">• 건구온도 25℃, 습도비 0.008 kg/kgDA, 절대압력 101.5 kPa인 습공기의 노점온도와 상대습도를 소수 첫째 자리까지 구하시오.</p>
-<p class="bullet">• 포화수증기압: 10℃에서 1.228 kPa, 15℃에서 1.706 kPa.</p>
-<p class="bullet">• 건공기 기체상수 0.2870, 수증기 기체상수 0.4615 kJ/(kg・K).</p></section><section class="source-section" data-page="36"><h3>4. 기술사 차별점 포인트</h3>
-<p>센서 표시 단위와 제어기 입력 단위를 맞춘다. 창이나 벽의 결로를 확인할 때는 방의 공기온도 대신 그 표면의 온도를 공기의 노점온도와 비교한다.</p>
+<p class="bullet">• 포화수증기압: 10℃에서 1.228 kPa, 15℃에서 1.706 kPa, 25℃에서 3.169 kPa.</p>
+<p class="bullet">• 건공기 기체상수 0.2870, 수증기 기체상수 0.4615 kJ/(kg・K).</p></section><section class="source-section" data-page="36"><div class="table-wrap"><table><tr><th scope="col">계산 순서</th><th scope="col">계산</th><th scope="col">결과</th></tr><tr><td>① 수증기분압</td><td>101.5×0.008÷(0.2870/0.4615+0.008)</td><td>1.2891 kPa</td></tr><tr><td>② 노점온도(선형보간)</td><td>10+(15−10)×(1.2891−1.228)/(1.706−1.228)</td><td>10.6℃</td></tr><tr><td>③ 상대습도</td><td>100×1.2891/3.169</td><td>40.7%</td></tr></table></div><p class="bullet">• 139회 1교시 7번 출제 조건에 따라 소수점 첫째 자리까지 반올림함.</p>
+<p class="bullet">• <strong>136회 1교시 10번:</strong> 25℃, 상대습도 50%인 공기라면 수증기분압은 3.169×0.5=1.5845 kPa임. 같은 표로 보간하면 10+(15−10)×(1.5845−1.228)/(1.706−1.228)≈13.7℃임.</p>
+<h3>4. 기술사 차별점 포인트</h3>
+<p class="bullet">• <strong>온도 제어:</strong> 센서 표시 단위와 제어기 설정 단위를 통일하며 온도차와 절대온도를 구분하여 입력함.</p>
+<p class="bullet">• <strong>결로 예방:</strong> 외벽과 창호의 국부 표면온도를 실내공기의 노점온도와 비교하여 응축 위험을 파악하고, 부족한 단열이나 과도한 습도를 개선함.</p>
+<p class="bullet">• <strong>냉각탑:</strong> 외기 습구온도가 상승하면 냉각수의 이론적 최저온도도 상승하므로 설계 외기 습구온도 및 냉각탑 접근온도를 확인함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 (공조 관련 4개 회차 확인; 교재·공개 확인 범위)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>104회</td><td>섭씨·화씨·켈빈·랭킨 온도의 정의</td></tr><tr><td>130회</td><td>27℃, RH 50%, 101.3 kPa 습공기의 노점온도(표·선형보간)</td></tr><tr><td>139회</td><td>1교시 7번: 25℃, x=0.008 kg/kgDA, 101.5 kPa 습공기의 노점온도와 RH를 소수 첫째 자리까지 산 정(10점, 공개 전재 확인; 요지).</td></tr><tr><td>136회</td><td>1교시 10번: 25℃, RH 50% 공기의 노점온도를 선형보간으로 구하고 선형보간법정의·특징 설명(공 개 전재 출제이력; 요지)</td></tr><tr><td>130회</td><td>열전쌍(Thermocouple)의 온도 측정 원리</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>104회</td><td>섭씨·화씨·켈빈·랭킨 온도의 정의</td></tr><tr><td>교재 기재(회차 미확인)</td><td>27℃, RH 50%, 101.3 kPa 습공기의 노점온도(표·선형보간)</td></tr><tr><td>139회</td><td>1교시 7번: 25℃, x=0.008 kg/kgDA, 101.5 kPa 습공기의 노점온도 및 상대습도 계산(공단 원문 확인).</td></tr><tr><td>136회</td><td>1교시 10번: 25℃, RH 50% 공기의 노점온도와 선형보간법 정의·특징 설명(공단 원문 확인)</td></tr><tr><td>교재 기재(회차 미확인)</td><td>열전쌍(Thermocouple)의 온도 측정 원리</td></tr></table></div>
 <p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
 <p>예상 출제 유형: 10점: 온도 4종 / 계산: 온도 환산 및 노점 보간.</p>
 <h3>6. 노트 핵심 포인트</h3>
