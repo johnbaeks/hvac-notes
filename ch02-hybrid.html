@@ -289,7 +289,7 @@
 <p class="bullet">• 방습층은 투습저항이 큰 층으로 수증기 이동을 줄임. 기밀층은 틈새로 습한 공기가 통째로 이동하는 것을 막는 층으로, 기능을 구분함.</p>
 <h4>2) 표면결로 계산</h4>
 <p class="equation-flow" style="margin:.55rem 0"><strong>표면결로 계산 흐름</strong> ① 벽체 각 층과 실내외 표면의 열저항 합산 → ② 단위면적당 열전달률 → ③ 실내측 표면온도 → ④ 실내공기의 노점과 비교.</p><p class="equation-label"><strong>재료 한 층의 단위면적당 열저항</strong></p><div class="equation formula-memory"><span class="math-text">\[R_j=\frac{d_j}{\lambda_j}=\frac{L_j}{k_j}\]</span></div><p class="symbol">\(R_j\) : 재료층의 단위면적당 열저항 [m²·K/W]</p><p class="symbol">\(d_j=L_j\) : 재료층 두께 [m]</p><p class="symbol">\(\lambda_j=k_j\) : 재료의 열전도율 [W/(m·K)]</p><p class="bullet">• 단열재가 두껍거나 열전도율이 낮을수록 열저항이 증가함. 직렬로 놓인 여러 층의 면적 기준 열저항은 합산함.</p><p class="equation-label"><strong>선행 계산: 벽체의 면적 기준 전체 열저항</strong></p><div class="equation"><span class="math-text">\[R=R_{si}+\sum_j \frac{L_j}{k_j}+R_{so}\]</span></div><p class="symbol">\(L_j\) : 벽체 \(j\)층의 두께 [m]</p><p class="symbol">\(k_j\) : 벽체 \(j\)층의 열전도율 [W/(m·K)]</p><p class="symbol">\(R_{so}\) : 실외측 표면 열저항 [m²·K/W]</p><p class="symbol">\(R\) : 면적 기준 총 열저항 [m²·K/W]</p>
-<p class="symbol">\(R_{si}\) : 실내측 표면의 단위면적당 열저항 [m²·K/W]</p><p class="bullet">• 실내 노점은 실내 건구온도와 상대습도로 습공기선도에서 읽거나 수증기분압과 포화수증기압이 같아지는 온도를 구함.</p><p class="equation-label"><strong>표면결로 판정용 단위면적당 열전달률·실내측 표면온도 계산식</strong></p>
+<p class="symbol">\(R_{si}\) : 실내측 표면의 단위면적당 열저항 [m²·K/W]</p><p class="bullet">• <strong>실내 노점온도 계산:</strong> ① 실내 건구온도에서 포화수증기압 \(p_{ws}\)를 찾음 → ② 상대습도 RH[%]를 이용하여 실제 수증기분압 \(p_v=(RH/100)p_{ws}\) 계산 → ③ 포화수증기압이 \(p_v\)와 같아지는 온도가 노점온도임. 예: 20℃·60%이면 \(p_{ws}\approx2.34\) kPa, \(p_v\approx1.40\) kPa이므로 노점은 약 12℃임. <a href="ch04-hybrid.html#q04">습도비·상대습도 공식 및 유도(CH04 Q04)</a> 참조. 내부결로는 벽체 각 위치의 수증기분압을 사용함.</p><p class="equation-label"><strong>표면결로 판정용 단위면적당 열전달률·실내측 표면온도 계산식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p53-28"><span class="math-text">\[q^{\prime\prime}=\frac{T_i-T_o}{R},\qquad T_s=T_i-q^{\prime\prime}R_{si}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p53-28" height="38" loading="lazy" style="--crop-width:229.7px" width="575"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(q^{\prime\prime}\) : 벽체 단위면적당 열전달률(실내→실외 +) [W/m²]</p>
 <p class="symbol">\(T_i\) : 실내 공기온도 [℃]</p>
@@ -936,6 +936,7 @@
 <p class="bullet">• <strong>정의:</strong> 상당외기온도(SAT, Sol-Air Temperature)는 외벽·지붕이 받는 햇빛과 주변으로 내보내는 열의 효과를 실제 외기온도에 반영한 <mark>가상의 바깥 공기 온도</mark>임.</p>
 <p class="bullet">• <strong>원리:</strong> 낮에는 외벽이 <mark>햇빛을 흡수</mark>하여 열을 얻고, 맑은 밤에는 벽·지붕에서 <mark>하늘 쪽으로 적외선을 내보내</mark> 열을 잃을 수 있음. 이 효과를 외기온도에 더하거나 빼서 외벽에 들어오는 열을 온도차로 계산함.</p>
 <p class="bullet">• <strong>목적:</strong> 외벽·지붕의 열취득 계산에 사용함. 실제 측정한 외기온도나 외벽 표면온도와는 다르며, 유리를 통과하는 일사열은 SHGC를 이용해 따로 계산함.</p>
+<p class="bullet">• 용어 구분: 질문 제목은 교재 표기를 유지함. 상당외기온도의 표준 영어 명칭은 Sol-Air Temperature(SAT)이며 Solar Air Temperature보다 이 표현을 사용함. 온열환경지표의 유효온도(ET, Effective Temperature)와는 다른 개념임.</p>
 <h3>2. 산출식</h3>
 <h4>1) 햇빛의 영향만 반영</h4>
 <p class="equation-label"><strong>상당외기온도 계산식 (벽이 흡수한 햇빛만 반영)</strong></p>
@@ -991,10 +992,11 @@
 </article><article data-frequency="최상" data-source-pages="75–76" id="q16" data-importance="B"><h2>Q16. 건축물의 온열환경지표에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="75"><p class="frequency">기출 빈도: 최상</p>
 <p>※ 부분 중복: 제1편 CH02 Q07 열쾌적·Q08 <mark>PMV/PPD·</mark>Q14 EDT/ADPI.</p>
 <h3>1. 개요</h3>
-<p>온열환경지표는 공기온도만으로 알기 어려운 더위·추위와 쾌적함을 비교하기 위해 여러 조건을 하나로 묶은 값이다. 실내 쾌적을 볼 때와 고온 작업의 열스트레스를 평가할 때는 목적에 맞게 다른 지표를 고른다.</p>
+<p class="bullet">• <strong>정의:</strong> 온열환경지표는 공기온도뿐 아니라 습도·기류·주변 표면온도 등 사람이 느끼는 더위와 추위에 영향을 주는 요소를 종합하여 수치로 나타낸 것임.</p>
+<p class="bullet">• <strong>필요성:</strong> 같은 공기온도라도 차가운 창 옆에서는 복사열손실이 커져 더 춥게 느끼고, 습도가 높으면 땀의 증발이 어려워 더 덥게 느낄 수 있음.</p>
+<p class="bullet">• <strong>목적:</strong> 실내 열쾌적 및 공조설비의 성능은 ET·OT·PMV·PPD 등으로 평가하며, 지표별 평가 요소와 사용 목적을 구분함.</p>
 <h3>2. 온도 기반 지표</h3>
-<div class="table-wrap"><table><tr><th scope="col">지표</th><th scope="col">정의 및 구성</th></tr><tr><td><mark>ET</mark> 유효온도</td><td>온도·습도·기류의 종합 감각온도(습기가 가득하고 공기가 움직이지 않는 기준 환경), 복사 미고려</td></tr><tr><td><mark>CET</mark> 수정유효온도</td><td>유효온도(ET)에 주변 표면에서 받는 열의 영향을 더한 값. 검은 공 모양 온도계로 잰 흑구온도를 쓴다.</td></tr><tr><td><mark>ET*</mark> 신유효온도</td><td>상대습도 50% 기준 환경에서 동일 열생리 효과를 나타내는 온도</td></tr><tr><td><mark>SET*</mark> 표준신유효온도</td><td>표준화한 착의·활동·기류·복사·상대습도(RH) 조건에서 동등 열생리 효과</td></tr><tr><td><mark>OT</mark> 작용온도</td><td>공기 온도와 주변 표면의 영향이 반영된 평균복사온도(MRT)를, 두 열전달의 비중에 따라 평균한 온도</td></tr><tr><td><mark>DI</mark> 불쾌지수</td><td>건구·습구온도 등을 이용한 여름 체감 불쾌 정도</td></tr></table></div>
-
+<div class="table-wrap"><table><tr><th scope="col">지표</th><th scope="col">정의 및 평가 요소</th><th scope="col">특징</th></tr><tr><td><mark>ET</mark> 유효온도<br>Effective Temperature [℃]</td><td>기온·습도·기류가 다른 환경에서 느끼는 온열감과 같은 감각을 주는, 상대습도 100%·정지 공기의 온도</td><td>기본적인 온열감 비교, 복사열 영향은 고려하지 않음</td></tr><tr><td><mark>CET</mark> 수정유효온도<br>Corrected Effective Temperature [℃]</td><td>ET에서 건구온도 대신 검은 구형 온도계로 측정한 흑구온도를 이용하여 주변 표면에서 받는 복사열까지 반영</td><td>복사열이 큰 환경에서 ET 보완</td></tr><tr><td><mark>ET*</mark> 신유효온도<br>New Effective Temperature [℃]</td><td>실제 환경과 인체 피부에서 방출하는 총 열량이 같아지는 상대습도 50%의 기준 환경 온도</td><td>습도 기준을 50%로 변경하고 인체 열수지 고려</td></tr><tr><td><mark>SET*</mark> 표준신유효온도<br>Standard Effective Temperature [℃]</td><td>표준화된 환경·착의 조건에서 실제 환경과 같은 피부온도 및 피부의 젖은 정도를 나타내는 온도(상대습도 50%)</td><td>활동량과 의복량 등이 다른 조건 사이의 온열환경을 비교</td></tr><tr><td><mark>OT</mark> 작용온도<br>Operative Temperature [℃]</td><td>공기와 주변 표면으로 인체에서 대류·복사에 의해 전달되는 열량이 실제 환경과 같아지는 균일한 환경의 온도</td><td>공기온도와 평균복사온도의 가중평균, 복사냉난방 평가</td></tr><tr><td><mark>DI</mark> 불쾌지수<br>Discomfort Index [무차원]</td><td>건구온도·습구온도로 여름철 더위로 인한 불쾌 정도를 수치화</td><td>기온·습도 중심이며 복사·풍속·착의 및 개인차를 직접 반영하지 않음</td></tr></table></div><p class="bullet">• ET와 CET는 기준 상태에서의 감각온도이며, ET*·SET*는 인체 열수지와 피부의 반응을 기초로 평가함. OT는 대류·복사에 의한 열손실 비교에 초점을 둠.</p><h4>1) 작용온도(OT)</h4>
 <p class="equation-label"><strong>작용온도(OT)의 복사·대류 가중평균식</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p75-112"><span class="math-text">\[\mathrm{OT}=\frac{h_r\mathrm{MRT}+h_ct_a}{h_r+h_c}\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p75-112" height="62" loading="lazy" style="--crop-width:98.7px" width="247"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{OT}\) : 작용온도 [℃]</p>
@@ -1002,31 +1004,33 @@
 <p class="symbol">\(\mathrm{MRT}\) : 평균복사온도 [℃]</p>
 <p class="symbol">\(t_a\) : 실내 공기온도 [℃]</p>
 
+<p class="bullet">• <strong>유도:</strong> 옷 표면온도를 \(t_{cl}\)[℃]라 하면 실제 환경의 대류·복사 방열량은 \(h_c(t_{cl}-t_a)+h_r(t_{cl}-\mathrm{MRT})\)임. 이와 동일한 열손실을 내는 균일 온도 OT는 \((h_c+h_r)(t_{cl}-\mathrm{OT})\)를 만족함. 두 식을 같게 놓고 정리하면 위 식이 됨.</p>
+<p class="bullet">• 공기온도와 주변 표면의 평균복사온도가 다르더라도 두 열전달계수가 같으면 OT는 두 온도의 산술평균임.</p>
+<p class="bullet">• 예: 실내 공기온도 24℃, 평균복사온도 18℃, 대류·복사 열전달계수 h_c=h_r인 경우 OT=21℃임. 공기온도가 24℃로 적정해도 차가운 벽 때문에 춥게 느낄 수 있음.</p><h4>2) 불쾌지수(DI)</h4>
 <p class="equation-label"><strong>건구·습구온도를 이용한 불쾌지수(DI)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p75-113"><span class="math-text">\[\mathrm{DI}=0.72(t_{db}+t_{wb})+40.6\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p75-113" height="36" loading="lazy" style="--crop-width:176.7px" width="443"/><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(\mathrm{DI}\) : 교재식 불쾌지수 [무차원]</p>
 <p class="symbol">\(t_{db}\) : 건구온도 [℃]</p>
 <p class="symbol">\(t_{wb}\) : 습구온도 [℃]</p>
-<p>DI 산정식은 사용하는 기준을 명시.</p>
+<p class="bullet">• 건구온도와 습구온도가 높아질수록 불쾌지수가 증가함. 같은 기온이라도 상대습도가 높으면 습구온도가 높아져 불쾌지수가 커짐.</p>
+<p class="bullet">• 예: 건구온도 30℃, 습구온도 25℃이면 DI=0.72×(30+25)+40.6=80.2임. 지표의 구간 기준은 교재 또는 문제에서 제시된 기준을 적용함.</p><h4>3) 겨울철 체감온도(Wind Chill Temperature)</h4><p class="bullet">• 차가운 공기에서 바람이 강해지면 피부의 대류 열손실이 증가하여 같은 기온에서도 더 춥게 느끼는 현상을 온도 값으로 나타냄.</p><p class="equation-label"><strong>풍속을 고려한 겨울철 체감온도 산정식 (기상청)</strong></p><div class="equation formula-memory"><span class="math-text">\[T_{wc}=13.12+0.6215T_a-11.37V^{0.16}+0.3965T_aV^{0.16}\]</span></div><p class="symbol">\(T_{wc}\) : 겨울철 체감온도 [℃]</p><p class="symbol">\(T_a\) : 기온 [℃]</p><p class="symbol">\(V\) : 10분 평균풍속 [km/h] (m/s로 주어지면 3.6을 곱함)</p><p class="bullet">• 위 경험식은 기상청 예보업무규정 별표 10의 풍속을 고려한 체감온도식임. <a href="https://data.kma.go.kr/climate/windChill/selectWindChillChart.do">기상청 기상자료개방포털</a>의 관측값 기준은 기온 10℃ 이하, 풍속 1.3 m/s 이상임.</p>
+<p class="bullet">• 예: 기온 −5℃, 풍속 5 m/s(18 km/h)이면 체감온도는 약 −11.2℃임. 한파 예보·외부 작업환경 등에 사용하며 실내 PMV나 냉량 계산에 직접 적용하는 식은 아님.</p>
 <h3>3. 온열감 기반 지표</h3>
-<p class="bullet">• PMV: -3~+3 평균 온열감. 환경4+개인2 요소.</p>
-<p class="bullet">• PPD: 불만족률. PMV=0에서 5%, ±0.5에서 약 10%.</p>
+<div class="table-wrap"><table><tr><th scope="col">지표</th><th scope="col">정의 및 적용</th></tr><tr><td>PMV<br>Predicted Mean Vote<br>예상 평균 온열감</td><td>환경요소 4가지(공기온도·습도·평균복사온도·기류속도)와 개인요소 2가지(활동량·착의량)를 이용해 사람들의 평균 온열감을 −3(매우 춥다)~+3(매우 덥다)으로 예측</td></tr><tr><td>PPD<br>Predicted Percentage of Dissatisfied<br>예상 불만족률 [%]</td><td>PMV에 따른 예상 불만족자의 비율임. PMV=0이어도 약 5%는 불만족하며, 일반적인 쾌적 범위 PMV ±0.5에서 PPD 약 10%임.</td></tr></table></div><p class="bullet">• 상세 산정식과 국부 불쾌감은 <a href="#q08">Q08 PMV·PPD</a>, 온도·풍속에 따른 공기분포 성능은 <a href="#q14">Q14 EDT·ADPI</a>에서 학습함.</p>
 
 <figure class="study-figure original-block figure"><img alt="원본 그림·도식 또는 복합표 · PPD(%)100 · 50 · 10 · 0 -3 -2 -1 0 1 2 3 PMV" class="original-figure" data-crop="diagram2-p75-110" height="393" loading="lazy" style="--crop-width:418px" width="1254"/><figcaption><strong>그림 읽기.</strong> 이 곡선은 온열환경지표 중 PMV와 PPD의 관계를 보여주는 예다. PMV는 가로축의 평균 온열감, PPD는 세로축의 예상 불만족률이다. PMV가 0인 곳에서도 PPD가 5% 남는다.</figcaption></figure>
 
 
 
-<p class="bullet">• 체감온도는 기온·풍속 등을 고려하되 지표별 적용 대상이 다름. 국부 불쾌감은 EDT/ADPI 등 별도 평가.</p>
+<p class="bullet">• 참고: 습구흑구온도지수(WBGT, Wet Bulb Globe Temperature)는 고온 작업환경에서 인체가 받는 열스트레스의 평가에 사용함. 실내 온열 쾌적성을 판단하는 PMV·PPD와 목적이 다름.</p>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>천장이나 바닥을 데우거나 식히는 공간은 공기 온도가 같아도 주변 표면 온도에 따라 몸이 느끼는 온도가 달라진다. 공기와 표면의 영향을 합친 작용온도를 보고, 발만 춥거나 한쪽 몸만 뜨거운 자리도 따로 확인한다.</p></section><section class="source-section" data-page="76"><h3>5. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 최상 (공조 관련 5개 회차 확인; 확인 범위 기준)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>134회</td><td>인체 열수지차에 의한 OT(관련식), ET, CET 각각 설명</td></tr><tr><td>89회</td><td>체감온도</td></tr><tr><td>134회</td><td>풍속을 고려한 체감온도 및 관련식</td></tr><tr><td>105회</td><td>체감온도와 불쾌지수</td></tr><tr><td>93회</td><td>불쾌지수(DI)</td></tr><tr><td>116회</td><td>불쾌지수 및 관련식</td></tr></table></div>
-
-<p>타 종목·연계 기출: 136회 ET·OT·UI의 인체 온열감 평가(건축용어)</p>
-<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
-<p>예상 출제 유형: 10점: ET/CET/OT/DI 비교 / 25점: 여러 지표 정의·식·적용.</p>
+<p class="bullet">• <strong>복사냉난방:</strong> 바닥·천장을 냉각하거나 가열하는 공간에서는 공기온도만으로 쾌적성을 판단하지 않고 작용온도(OT)를 고려하여 온도 설정값을 결정함.</p>
+<p class="bullet">• <strong>전체와 국부 평가:</strong> PMV·PPD가 적정한 공간에서도 발목의 찬 바람이나 머리·발 높이의 온도차가 있을 수 있으므로 EDT·ADPI 등으로 국부 공기분포를 확인함.</p>
+<p class="bullet">• <strong>외부 작업:</strong> 겨울철 체감온도나 고온 작업장의 열스트레스 지표는 일반적인 실내 쾌적 지표와 구분하여 사용함.</p>
+</section><section class="source-section" data-page="76"><h3>5. 기출 빈도 및 출제 유형</h3>
+<p class="frequency">기출 빈도: 최상 (Q-Net 공조냉동기계기술사 원문 4개 회차 확인)</p><div class="table-wrap"><table><tr><th scope="col">회차·문항</th><th scope="col">실제 기출문제</th></tr><tr><td>89회 1교시 3번</td><td>체감온도에 대하여 설명하시오.</td></tr><tr><td>93회 1교시 3번</td><td>불쾌지수(DI)에 대하여 설명하시오.</td></tr><tr><td>116회 1교시 2번</td><td>불쾌지수(Discomfort Index)와 관련식을 설명하시오.</td></tr><tr><td>134회 1교시 4번</td><td>열환경지표에서 풍속을 고려한 체감온도를 관련식을 포함하여 설명하시오.</td></tr><tr><td>134회 2교시 1번</td><td>사람 신체의 열수지차에 의한 온열환경지표에 대하여 각각 설명하시오, 1) OT(Operative Temperature) (단, 관련식 포함하여 설명하시오.) 2) ET(Effective Temperature) 3) CET(Corrected Effective Temperature)</td></tr></table></div><p class="bullet">• 예상 출제 유형: ET·CET·OT·DI 비교, 체감온도 계산, PMV·PPD 적용. 105회 교재 목록의 관련 출제는 원문 미확인임.</p>
 <h3>6. 노트 핵심 포인트</h3>
-<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td class="marked">ET·CET·ET*·SET*·OT·DI·PMV·PPD</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">OT 가중평균, DI=0.72(DB+WB)+40.6<br>DB: 건구온도, WB: 습구온도</td><td>필수 암기</td></tr><tr><td>그림</td><td class="marked">PMV–PPD 곡선 및 범위</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>공기 온도만 보는지, 주변 표면·습도·옷차림·활동까지 보는지 지표별로 구분한다.</td><td>이해</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>표 암기</td><td class="marked">ET·CET·ET*·SET*·OT·DI·PMV·PPD·겨울 체감온도</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">OT 가중평균, DI=0.72(DB+WB)+40.6<br>DB: 건구온도, WB: 습구온도<br>겨울 체감온도식(풍속 km/h)</td><td>필수 암기</td></tr><tr><td>그림</td><td class="marked">PMV–PPD 곡선 및 범위</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>공기 온도만 보는지, 주변 표면·습도·옷차림·활동까지 보는지 지표별로 구분한다.</td><td>이해</td></tr></table></div>
 
 <p>핵심 답안 흐름: 개요 → 온도지표 비교 → OT/DI → PMV/PPD → 적용</p></section>
 <details class="hvac-review" id="q16-review"><summary>이 문제 복습 · 객관식 5 + 핵심 암기 4</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
@@ -1045,32 +1049,31 @@
 </article><article data-frequency="하" data-source-pages="77–78" id="q17" data-importance="C"><h2>Q17. 오존층(Ozon Layer)의 역할과 파괴원인에 대하여 설명하시오.</h2><p class="importance" data-level="C">학습 중요도 <strong>C · 마지막 확인</strong></p><section class="source-section" data-page="77"><p class="frequency">기출 빈도: 하</p>
 <p>※ 부분 중복: 제1편 CH08 Q08 냉매의 조건, 제3편 CH01 Q12 친환경 냉매·대체냉매.</p>
 <h3>1. 개요</h3>
-<p>오존층은 <mark>성층권</mark>에서 태양의 자외선, 특히 <mark>UV-</mark>B의 일부를 <mark>흡수</mark>해 지상의 생물을 보호한다. 염소가 든 예전 냉매인 염화불화탄소(CFC)나 소화약제인 할론에서 나온 염소·브롬은 오존을 연쇄적으로 분해한다. 오존의 역할은 위치에 따라 달라서, 지표에서 사람이 들이마시는 오존은 대기오염물질이다.</p>
+<p class="bullet">• <strong>정의:</strong> 오존층(Ozone Layer)은 지상 약 15~35 km의 <mark>성층권</mark>에 오존(O₃)이 집중적으로 존재하는 층임.</p>
+<p class="bullet">• <strong>역할:</strong> 태양의 자외선 중 생물에 유해한 <mark>UV-</mark>B의 상당 부분을 <mark>흡수</mark>하여 피부·눈 및 생태계를 보호함. UV-C는 대기 중 산소와 오존에 의해 거의 전부 차단됨.</p>
+<p class="bullet">• <strong>공조냉동과의 관계:</strong> 기존 냉매와 소화약제 일부에 포함된 염소·브롬은 성층권에 도달하여 오존을 반복적으로 분해할 수 있음. 지표면 가까이의 오존은 사람이 흡입하면 호흡기를 자극하는 대기오염물질로, 오존층과 구분함.</p>
 <h3>2. 파괴 원인 및 메커니즘</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 오존층 파괴는 원인 물질 방출 → 성층권에서 분해 → 오존 파괴의 순서로 쓰고, 온실효과와는 구분한다.</p>
-<p class="bullet">• <mark>CFC·HCFC·할론</mark>은 오존층을 파괴하는 물질이다. CFC는 염화불화탄소, HCFC는 수소가 포함된 수소염화불화탄소다. 이 물질들이 높은 대기에서 자외선을 받으면 염소나 브롬이 떨어져 나와 오존을 분해할 수 있다.</p>
+<h4>1) 대표 오존층 파괴 물질(ODS, Ozone-Depleting Substances)</h4><p class="bullet">• <mark>CFC·HCFC·할론</mark>은 성층권에서 자외선에 의해 분해되어 염소 또는 브롬을 방출할 수 있는 물질임.</p><div class="table-wrap"><table><tr><th scope="col">물질</th><th scope="col">구성 및 사용 예</th><th scope="col">오존층 영향</th></tr><tr><td>CFC<br>Chlorofluorocarbon<br>염화불화탄소</td><td>탄소·염소·불소, 기존 R-11·R-12 냉매</td><td>높은 오존층 파괴 영향</td></tr><tr><td>HCFC<br>Hydrochlorofluorocarbon<br>수소염화불화탄소</td><td>수소가 포함된 염소계 불화탄소, 기존 R-22</td><td>CFC보다 대체로 낮지만 오존층 파괴 영향 존재</td></tr><tr><td>할론</td><td>브롬 등 함유, 할론-1301 등 소화약제</td><td>브롬이 오존의 촉매 분해에 작용</td></tr></table></div><h4>2) 파괴 과정</h4><figure class="study-figure" aria-label="오존층 파괴 발생 흐름"><svg viewBox="0 0 650 170" role="img" aria-label="냉매 누출 및 성층권 도달, 자외선 분해, 염소와 브롬의 촉매 작용" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:650px;height:auto;background:#f8fafc;border-radius:8px"><defs><marker id="ozarr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#536e85"/></marker></defs><g font-size="15" text-anchor="middle" fill="#172554"><g fill="#e3eef7" stroke="#7395b1"><rect x="8" y="28" width="140" height="89" rx="7"/><rect x="172" y="28" width="140" height="89" rx="7"/><rect x="336" y="28" width="140" height="89" rx="7"/><rect x="500" y="28" width="140" height="89" rx="7"/></g><g font-weight="bold"><text x="78" y="57">냉매 누출</text><text x="242" y="57">성층권 도달</text><text x="406" y="57">자외선 분해</text><text x="570" y="57">오존 분해</text></g><text x="78" y="81">CFC·HCFC</text><text x="242" y="81">대기 중 이동</text><text x="406" y="81">염소·브롬 방출</text><text x="570" y="81">촉매 반복 반응</text><text x="325" y="148">오존 감소 → 지표 자외선(UV-B) 증가</text></g><g stroke="#536e85" stroke-width="2.5" marker-end="url(#ozarr)"><path d="M148 73H168"/><path d="M312 73H332"/><path d="M476 73H496"/></g></svg><figcaption>안정한 일부 냉매는 대기에서 분해되지 않고 성층권까지 도달함. 이후 자외선에 의해 활성 염소 등이 생겨 오존을 반복적으로 분해함.</figcaption></figure><p class="bullet">• 라디칼은 홀전자를 가진 반응성이 큰 화학종임. 아래는 염소 라디칼(Cl)이 오존을 파괴하고 재생되는 대표적인 촉매 반응임.</p>
 <p class="equation-label"><strong>염소 라디칼에 의한 오존 분해</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p77-120"><span class="math-text">\[\mathrm{Cl}+\mathrm{O}_3\rightarrow\mathrm{ClO}+\mathrm{O}_2\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p77-120" height="36" loading="lazy" style="--crop-width:124.3px" width="312"/><figcaption>수식</figcaption></figure></div>
+<p class="bullet">• Cl: 염소 라디칼, O₃: 오존 분자, ClO: 일산화염소 라디칼, O₂: 산소 분자. 염소가 오존에서 산소 원자 하나를 떼어내어 오존이 산소 분자로 바뀜.</p>
 <p class="equation-label"><strong>일산화염소와 산소 원자의 반응 및 염소 라디칼 재생</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p77-121"><span class="math-text">\[\mathrm{ClO}+\mathrm{O}\rightarrow\mathrm{Cl}+\mathrm{O}_2\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p77-121" height="36" loading="lazy" style="--crop-width:118.0px" width="296"/><figcaption>수식</figcaption></figure></div>
+<p class="bullet">• O: 산소 원자. ClO가 산소 원자와 반응하면 산소 분자가 생성되고 염소 라디칼이 다시 생성됨.</p>
 <p class="equation-label"><strong>염소 촉매 순환의 순반응</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p77-122"><span class="math-text">\[\mathrm{O}_3+\mathrm{O}\rightarrow2\mathrm{O}_2\]</span><figure class="study-figure original-block equation-source"><img alt="원본 수식" class="original-equation-source" data-crop="p77-122" height="35" loading="lazy" style="--crop-width:89.0px" width="224"/><figcaption>수식</figcaption></figure></div>
-<p>반응에서 염소가 다시 생기므로 한 염소 원자가 <mark>촉매</mark>처럼 여러 오존 분자를 연달아 분해할 수 있다. 극지 성층권 구름은 오존을 파괴하는 활성 염소가 늘어나는 데 영향을 준다.</p>
-<p class="bullet">• Cl은 염소 라디칼, ClO는 일산화염소 라디칼, O는 산소 원자, O₃는 오존, O₂는 산소 분자이다.</p>
+<p class="bullet">• 두 반응식의 양변을 더하면 Cl과 ClO가 서로 소거되어 위 순반응이 됨. Cl이 다시 생성되므로 <mark>촉매</mark>로 작용해 같은 과정이 반복됨.</p>
+<p class="bullet">• 남극 등 극지방은 매우 차가운 성층권에서 구름 입자가 형성되면 염소가 반응하기 쉬운 형태로 바뀌고, 봄에 햇빛이 돌아오면 활성 염소가 증가하여 오존이 빠르게 감소할 수 있음.</p>
 <h3>3. 영향 및 대책</h3>
-<p class="bullet">• UV-B 증가: 피부·안구 및 생태계 피해 위험.</p>
-<p class="bullet">• 몬트리올 의정서에 따라 오존층을 파괴하는 물질(ODS)을 단계적으로 줄인다. 기존 냉매는 새지 않게 관리하고 정비 때 회수한다.</p>
-<p class="bullet">• 대체냉매는 ODP뿐 아니라 GWP·독성·가연성·효율·운전압력 등 종합 검토.</p>
-<p class="bullet">• 오존층파괴지수(ODP)는 기준 물질인 CFC-11에 비해 오존층을 얼마나 파괴하는지 나타낸다. 지구온난화지수(GWP)는 같은 질량의 이산화탄소(C<mark>O₂</mark>)에 비해 일정 기간 온난화에 얼마나 영향을 주는지 나타낸다. 오존층을 파괴하지 않는 물질도 온실효과를 일으킬 수 있으므로, ODP가 0이어도 GWP는 0이 아닐 수 있다.</p>
+<h4>1) 영향</h4><p class="bullet">• 자외선 UV-B의 지표 도달량이 증가하여 피부암·백내장 및 생물의 성장·생태계 등에 피해가 발생할 수 있음.</p><h4>2) 냉매의 환경성 비교</h4><div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">오존층파괴지수(ODP)</th><th scope="col">지구온난화지수(GWP)</th></tr><tr><td>영어명</td><td>Ozone Depletion Potential</td><td>Global Warming Potential</td></tr><tr><td>의미</td><td>기준 냉매 대비 오존층 파괴 영향</td><td>같은 질량의 기준 기체 대비 일정 기간 누적 온난화 영향</td></tr><tr><td>기준 물질</td><td>CFC-11 = 1</td><td>이산화탄소(C<mark>O₂</mark>) = 1</td></tr><tr><td>냉매 적용</td><td>ODP=0인 냉매가 유리</td><td>낮은 GWP의 냉매가 유리(통상 100년 기준)</td></tr></table></div><div class="table-wrap"><table><tr><th scope="col">냉매 계열 및 예</th><th scope="col">ODP</th><th scope="col">GWP 특징</th></tr><tr><td>CFC (R-12)</td><td>있음</td><td>높은 편</td></tr><tr><td>HCFC (R-22)</td><td>있음</td><td>높은 편</td></tr><tr><td>HFC (수소불화탄소, R-134a)</td><td>0</td><td>냉매에 따라 높음</td></tr><tr><td>HFO (수소불화올레핀, R-1234yf)</td><td>대표 제품 0</td><td>일반적으로 낮음</td></tr><tr><td>자연냉매 (CO₂, NH₃, 프로판)</td><td>0</td><td>낮음</td></tr></table></div><p class="bullet">• ODP가 0이라고 GWP도 0인 것은 아님. 대체냉매는 두 지표와 별도로 독성·가연성·운전압력 및 에너지효율도 비교함.</p><h4>3) 방지대책</h4><p class="bullet">• <strong>몬트리올 의정서(1987):</strong> 오존층을 파괴하는 물질의 생산·소비를 단계적으로 줄이는 국제협약임.</p>
+<p class="bullet">• <strong>키갈리 개정서(2016):</strong> 오존층을 직접 파괴하지 않지만 지구온난화에 영향을 주는 HFC도 단계적으로 감축함. <a href="https://ozone.unep.org/treaties/montreal-protocol">UNEP 오존사무국</a>의 몬트리올 의정서와 구분하여 기억함.</p>
+<p class="bullet">• <strong>냉동설비 관리:</strong> 냉매 누설을 점검하고 수리·폐기 시 회수하여 적정 처리함. 대체냉매를 적용할 때는 기기와 배관의 압력·안전성·효율까지 검토함.</p>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>냉매를 바꿀 때는 오존층을 덜 파괴하는지와 새었을 때 온난화에 미치는 영향을 따로 본다. 그 다음 새 냉매가 잘 타거나 유해한지, 같은 냉방에 전기를 더 쓰는지, 정비할 때 회수할 수 있는지를 확인해 고른다.</p>
+<p class="bullet">• <strong>환경평가:</strong> 냉매 누설량과 GWP에 따른 직접 온실가스 배출량뿐 아니라 압축기 등 전기 사용으로 발생하는 간접 배출도 비교함.</p>
+<p class="bullet">• <strong>안전·효율:</strong> 저GWP 냉매라도 가연성·독성이나 고압 조건이 달라질 수 있으므로 기기 사양 및 환기·가스 검지 등 안전설비를 함께 검토함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
-<p class="frequency">기출 빈도: 하 (공조 관련 1개 회차 확인; 확인 범위 기준)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차</th><th scope="col">실제 출제 항목(교재 목록 또는 공개 전재)</th></tr><tr><td>120회</td><td >오존층의 역할과 파괴원인 설명(공조용어)</td></tr></table></div>
-
-<p>타 종목·연계 기출: 127회 CFC계 냉매 오존층 파괴 메커니즘과 영향(건축용어)</p>
-<p>별도 확인 표시 외: 교재 요지(원문·문항 위치 미확인).</p>
-<p>예상 출제 유형: 10점: 역할·반응식 / 25점: 냉매 대체 및 환경영향.</p>
+<p class="frequency">기출 빈도: 하 (Q-Net 공조냉동기계기술사 원문 확인)</p><div class="table-wrap"><table><tr><th scope="col">회차·문항</th><th scope="col">실제 기출문제</th></tr><tr><td>120회 1교시 10번</td><td>오존층(Ozon layer)의 역할과 파괴 원인에 대하여 설명하시오.</td></tr></table></div><p class="bullet">• 예상 출제: 오존층의 역할과 대표 파괴물질, 염소 촉매 반응식, 냉매 대체 및 ODP·GWP 차이.</p>
 <h3>6. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>키워드</td><td class="marked">성층권 UV 흡수, CFC/HCFC/할론, Cl 촉매</td><td>필수 암기</td></tr><tr><td>식 암기</td><td class="marked">Cl+O₃→ClO+O₂, ClO+O→Cl+O₂</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>오존층을 얼마나 파괴하는지(ODP)와 지구를 얼마나 덥히는지(GWP)를 따로 본다. 냉매 방출을 막고 정비 때 회수한다.</td><td>이해</td></tr><tr><td>참고</td><td>물질별 규제 일정은 최신 법령·협약</td><td>참고</td></tr></table></div>
 </section><section class="source-section" data-page="78">
@@ -1086,17 +1089,20 @@
 </article><article data-frequency="미확인" data-source-pages="79–80" id="q18" data-importance="C"><h2>Q18. 생태건축에 대하여 설명하시오.</h2><p class="importance" data-level="C">학습 중요도 <strong>C · 마지막 확인</strong></p><section class="source-section" data-page="79"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 연계: 제1편 CH03 Q02 건축물 <mark>에너지</mark> 절약, CH10 신재생설비, CH11 Q01 제로에너지건축물.</p>
 <h3>1. 개요</h3>
-<p>생태건축은 건물의 계획부터 운영·철거까지 에너지·물·자원 사용과 주변 <mark>생태계</mark>의 훼손을 줄이면서 쾌적한 실내를 만드는 설계다. 배치·차양·단열·자연채광으로 필요한 에너지를 먼저 줄이고, 남은 수요는 효율적인 설비와 재생에너지로 충당한다.</p>
+<p class="bullet">• <strong>정의:</strong> 생태건축은 건물의 계획·시공·운영·철거에 이르는 전 과정에서 에너지·물·자원 사용과 주변 <mark>생태계</mark> 훼손을 줄이면서 쾌적한 생활환경을 확보하는 건축임.</p>
+<p class="bullet">• <strong>기본 원리:</strong> 건물의 배치·단열·차양·자연채광 등을 활용하여 에너지 요구량 자체를 감소시키고, 남은 에너지 요구량은 고효율 공조설비와 재생에너지로 충당함.</p>
+<p class="bullet">• <strong>목적:</strong> 냉난방 에너지뿐 아니라 물과 자재 사용량, 대기오염 및 온실가스 배출, 사람의 건강과 주변 자연환경까지 함께 개선함.</p>
 <h3>2. 원리와 필요성</h3>
-<p class="bullet">• 자연순환·환경<mark>보전,</mark> 재생가능 자원 활용, 에너지·물질 사용과 오염·폐기물 저감.</p>
-<p class="bullet">• 자연채광·환기·녹지·<mark>건강</mark>한 실내환경 확보, 운영비 및 탄소 감축.</p>
+<p class="bullet">• <strong>환경<mark>보전,</mark> 자원순환:</strong> 기존 수목과 토양을 보전하고 빗물 이용, 재활용 자재 활용, 폐기물 감소 등을 통해 자연환경에 미치는 영향을 줄임.</p>
+<p class="bullet">• <strong>실내환경:</strong> 자연채광·환기·열쾌적·녹지를 확보하여 <mark>건강</mark>한 실내환경을 조성함.</p>
+<p class="bullet">• <strong>에너지 및 비용:</strong> 불필요한 냉난방·조명부하를 줄이고 효율이 높은 설비를 사용하여 에너지비용 및 탄소배출량을 감소시킴.</p>
 <h3>3. 설계방법</h3>
-<div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">적용</th></tr><tr><td><mark>Passive</mark></td><td>햇빛과 바람에 맞춰 건물을 배치한다. 벽과 창의 단열·기밀을 높이고 자연채광, 외부 차양, 벽에 열을 저장하는 특성을 이용한다.</td></tr><tr><td><mark>Active</mark></td><td>효율이 높은 열원과 팬·펌프를 쓰고, 버리는 열을 회수한다. 필요한 에너지 일부는 재생에너지로 공급하고 운전 시간을 자동 조절한다.</td></tr><tr><td><mark>자원순환</mark></td><td>물 절약·우수/중수 재이용, 재활용·저탄소·저방출 자재</td></tr><tr><td><mark>환경관리</mark></td><td>녹지·열섬 완화, 실내공기질(IAQ)·열쾌적, 재료 생산부터 폐기까지 환경 영향을 보는 전과정평가(LCA)</td></tr></table></div>
-
-<p class="bullet">• Passive로 부하를 우선 줄이고 Active를 최적용량으로 적용한 뒤 실측 운영성과를 확인.</p>
-<p class="bullet">• 교재 Passive 5요소: 고단열, 고기밀, 고성능 창호, 열교환기, 열교 없는 디테일. 배치·평면·채광·환기·외부차양 계획과 연계.</p>
+<h4>1) 설계 요소별 적용 방법</h4><div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">구체적인 방법</th><th scope="col">적용 효과</th></tr><tr><td><mark>Passive</mark><br>패시브 설계</td><td>방위·형태·창면적의 최적화, 고단열·고기밀·고성능 창호, 외부 차양, 자연채광·자연환기, 축열</td><td>건축적 요소를 이용하여 냉난방·조명부하 자체 감소</td></tr><tr><td><mark>Active</mark><br>액티브 설계</td><td>고효율 냉동기·히트펌프, 가변속 팬·펌프, 열회수 환기, 부분부하 제어, 재실 감지 조명제어</td><td>에너지를 사용하더라도 필요한 냉난방·환기를 효율적으로 공급</td></tr><tr><td>재생에너지</td><td>태양광 발전·태양열 이용, 지열 히트펌프 등</td><td>외부에서 구매하는 에너지 및 화석연료 사용 감소</td></tr><tr><td><mark>자원순환</mark></td><td>빗물 저장·조경용수 활용, 중수 재이용, 재활용·저탄소·저방출 자재</td><td>물·신규 자재 사용 및 폐기물 감소</td></tr><tr><td><mark>환경관리</mark></td><td>녹지 조성, 열섬 완화, 실내공기질(IAQ, Indoor Air Quality) 및 열쾌적 관리, 전과정평가(LCA, Life Cycle Assessment)</td><td>사람과 주변 생태계의 건강을 보호하고 건물 전 과정 환경영향 감소</td></tr></table></div><h4>2) 패시브하우스의 5가지 핵심 요소</h4><div class="table-wrap"><table><tr><th scope="col">요소</th><th scope="col">방법 및 효과</th></tr><tr><td>고단열</td><td>외벽·지붕·바닥에 열이 잘 통하지 않는 재료를 연속 설치 → 열손실·열취득 감소</td></tr><tr><td>고기밀</td><td>창호·벽체 연결부와 배관 관통부 틈새를 막음 → 불필요한 외기 유입 및 냉난방부하 감소</td></tr><tr><td>고성능 창호</td><td>낮은 열관류율의 로이 복층·삼중유리와 단열 창틀 적용 → 열손실 및 창가 결로 감소</td></tr><tr><td>열교차단</td><td>벽 모서리·슬래브·창틀과 연결되는 부위의 단열을 끊김 없이 시공 → 국부 열손실·결로 방지</td></tr><tr><td>열회수 환기</td><td>배기공기의 열을 외기에 전달하여 외기 냉난방부하 감소, 적정 환기량 확보</td></tr></table></div><p class="bullet">• 열회수 환기는 송풍기 등 동력을 사용하는 기계설비이지만 에너지 요구량을 줄이는 패시브하우스의 핵심 요소 중 하나임. <a href="https://passivehouse.com/en/home/building-certification/">Passive House Institute 5대 원칙</a> 참조.</p><h4>3) 에너지 절감 설계 순서</h4><figure class="study-figure" aria-label="생태건축 에너지 절감 설계 절차"><svg viewBox="0 0 650 230" role="img" aria-label="건물부하 감소 후 고효율 설비, 재생에너지, 운영 성능 검증" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:650px;height:auto;background:#f8fafc;border-radius:8px"><defs><marker id="ecoa" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#536e85"/></marker></defs><g font-size="15" text-anchor="middle" fill="#172554"><g stroke="#6188a0" fill="#e3eef7"><rect x="10" y="30" width="145" height="83" rx="7"/><rect x="172" y="30" width="145" height="83" rx="7"/><rect x="334" y="30" width="145" height="83" rx="7"/><rect x="496" y="30" width="145" height="83" rx="7"/></g><g font-weight="bold"><text x="82" y="56">건물부하 감소</text><text x="244" y="56">고효율 설비</text><text x="406" y="56">재생에너지</text><text x="568" y="56">성능 확인</text></g><text x="82" y="81">단열·기밀·차양</text><text x="244" y="81">열원·열회수</text><text x="406" y="81">태양광·지열</text><text x="568" y="81">에너지·환경</text><rect x="15" y="145" width="620" height="52" rx="6" fill="#e9f5e9" stroke="#72a27a"/><text x="325" y="166" font-weight="bold">설계 전 과정에서 자원·생태계·실내환경 고려</text><text x="325" y="186">물 재이용 · 자재 환경성 · 녹지 · 환기</text></g><g stroke="#536e85" stroke-width="2.5" marker-end="url(#ecoa)"><path d="M155 71H167"/><path d="M317 71H329"/><path d="M479 71H491"/></g></svg><figcaption>에너지 요구량을 우선 줄인 뒤 필요한 설비 용량을 선정함. 재생에너지를 적용하고 실제 건물 운영 에너지와 실내환경을 평가함.</figcaption></figure>
 <h3>4. 기술사 차별점 포인트</h3>
-<p>단열과 고효율 장비로 운영 에너지를 줄인다. 재료를 만드는 과정에서 이미 나온 탄소(내재탄소)와 물 사용량도 따로 비교한다. 건물을 사용한 뒤에는 설계대로 에너지가 줄었는지, 실내 공기와 온도가 쾌적한지도 확인한다.</p>
+<p class="bullet">• <strong>설비 용량 최적화:</strong> 단열·창호·차양 개선 후의 냉난방부하를 재계산하여 열원과 공조설비를 과대 선정하지 않도록 함.</p>
+<p class="bullet">• <strong>기밀과 환기:</strong> 기밀성을 높이면 불필요한 침기가 줄지만 필요한 외기공급은 반드시 확보해야 하므로 열회수 환기설비를 적용함.</p>
+<p class="bullet">• <strong>전과정평가:</strong> 건물 운영에 사용하는 에너지뿐 아니라 자재 생산·운반·시공·폐기에서 발생하는 탄소(내재탄소 등을 포함)를 함께 평가하여 환경에 미치는 전체 영향을 줄임.</p>
+<p class="bullet">• <strong>운영 성과:</strong> 준공 후 실제 에너지 사용량과 실내 온습도·CO₂ 등을 확인하여 설계 목표의 만족 여부를 평가하고 운전을 개선함.</p>
 <h3>5. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 미확인 (공조 관련 0개 회차 확인; 확인 범위 기준)</p>
 <p>해당 교재 목록에서 공조 직접 기출 미확인. 실제 빈도 미확정.</p>
