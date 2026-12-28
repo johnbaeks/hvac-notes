@@ -1211,7 +1211,9 @@
 </article><article id="q17" data-frequency="중" data-source-pages="156–157" data-importance="B"><h2>Q17. 습공기의 엔탈피에 대해 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="156"><p class="frequency">기출 빈도: 중</p>
 <p>※ 부분 중복: 제1편 CH01 Q14 엔탈피 / CH04 Q04・Q11 습공기선도・과정</p>
 <h3>1. 개요</h3>
-<p>엔탈피는 내부에너지에 유동일을 더한 값이고, 습공기 엔탈피는 건공기 1 kg과 거기에 섞인 수증기가 가진 엔탈피의 합이다. 같은 온도라도 수증기가 많을수록 값이 크며, 냉각코일의 총 처리열량은 건공기 유량에 입출구 엔탈피차를 곱해 구한다.</p>
+<p class="bullet">• 정의: 엔탈피는 물질이 가진 내부에너지와 압력을 유지하면서 유동하는 데 필요한 에너지를 합한 상태량임.</p>
+<p class="bullet">• 습공기 엔탈피: 건공기 1 kg과 그 속에 포함된 수증기가 가진 엔탈피의 합임. 따라서 단위는 kJ/kgDA(DA: Dry Air, 건공기)임.</p>
+<p class="bullet">• 목적: 공기 상태변화에 따른 가열·냉각·가습·제습 열량과 공조기 냉각코일 용량을 산정함.</p>
 <p class="equation-label"><strong>비내부에너지와 유동일로 정의한 비엔탈피</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p156-87"><span class="math-text">\[h=u+pv\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p156-87" width="136" height="29" loading="lazy" alt="수식" style="--crop-width:67.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(h\) : 비엔탈피 [kJ/kg]</p>
@@ -1219,8 +1221,11 @@
 <p class="symbol">\(p\) : 절대압력 [kPa]</p>
 <p class="symbol">\(v\) : 비체적 [m³/kg]</p>
 
-<p>수분량은 건공기 1 kg당 값으로 맞춘다. 상대습도의 퍼센트를 수분량 자리에 바로 넣지 않는다.</p>
+<p class="bullet">• 일반적인 비엔탈피는 물질 1 kg 기준임. 압력×비체적은 kPa·m³/kg = kJ/kg로 내부에너지와 같은 단위임.</p>
+<p class="bullet">• 습공기선도에서는 건공기 1 kg을 기준으로 함. 상대습도(%)가 아니라 습도비(kg/kgDA)를 사용함.</p>
 <h3>2. 습공기 엔탈피의 구성</h3>
+<p class="bullet">• 기준: 0℃ 건공기와 0℃ 액체 물의 엔탈피를 0으로 놓음.</p>
+<p class="bullet">• 건공기는 온도 상승에 따른 현열, 수증기는 물이 증발할 때 필요한 잠열과 수증기의 온도 상승에 따른 현열을 가짐.</p>
 <p class="equation-label"><strong>건공기의 비엔탈피</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p156-88"><span class="math-text">\[h_a=c_{pa}t\simeq1.01t\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p156-88" width="220" height="32" loading="lazy" alt="수식" style="--crop-width:109.7px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(h_a\) : 건공기 비엔탈피 [kJ/kgDA]</p>
@@ -1233,27 +1238,35 @@
 <p class="symbol">\(c_{pv}\) : 수증기 정압비열 [kJ/(kg·K)]</p>
 <p class="symbol">\(r_0\) : 0℃ 기준 물의 증발잠열 [kJ/kg]</p>
 
+<h4>1) 습공기 엔탈피식 유도</h4><p class="equation-label"><strong>전체 엔탈피를 건공기 질량으로 나눈 식</strong></p><div class="equation formula-memory"><span class="math-text">\[H=m_a h_a+m_v h_v,\qquad \frac{H}{m_a}=h_a+\frac{m_v}{m_a}h_v\]</span></div><p class="symbol">\(H\) : 전체 엔탈피 [kJ]</p><p class="symbol">\(m_a,m_v\) : 건공기·수증기 질량 [kg]</p><p class="symbol">\(x=m_v/m_a\) : 습도비 [kg/kgDA]</p><p class="bullet">• 앞의 건공기·수증기 식을 대입하여 h = cpa·t + x(r₀ + cpv·t)를 얻음.</p>
 <p class="equation-label"><strong>건공기 단위질량 기준 습공기 비엔탈피</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p156-90"><span class="math-text">\[h=h_a+xh_v=1.01t+x(2501+1.85t)\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p156-90" width="503" height="28" loading="lazy" alt="수식" style="--crop-width:251.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(x\) : 습도비 [kg/kgDA]</p>
 <p class="symbol">\(h\) : 건공기 단위질량당 습공기 엔탈피 [kJ/kgDA]</p>
 
-<p class="bullet">• r0: 0℃ 기준 증발잠열 2501 kJ/kg. 교재 비열값 사용. 미국 냉난방공조학회(ASHRAE)의 근사값은 cpa=1.006, cpv=1.86 kJ/(kg·K). 문제의 제시값 우선.</p>
+<div class="table-wrap"><table><tr><th scope="col">구성</th><th scope="col">물리적 의미</th></tr><tr><td>1.01t</td><td>건공기의 온도에 따른 현열</td></tr><tr><td>2501x</td><td>0℃의 물을 수증기로 바꾸는 잠열</td></tr><tr><td>1.85xt</td><td>수증기의 온도에 따른 현열</td></tr></table></div><p class="bullet">• 1.01과 1.85는 교재의 건공기·수증기 정압비열, 2501은 0℃ 물의 증발잠열임. 계산값은 문제에서 제시한 상수를 우선 적용함.</p>
+<p class="bullet">• 온도가 같아도 습도비가 높으면 엔탈피가 증가함. 같은 온도에서 수증기를 제거하는 제습에도 열 제거가 필요함.</p>
 <h3>3. 참고 기출문제 (95회)</h3>
 <p class="bullet">• 건구온도 30℃, 건공기 1 kg에 수증기 15 g이 포함된 습공기의 엔탈피를 구하시오.</p>
 <p class="bullet">• 건공기 정압비열 1.01 kJ/(kg・K), 수증기 정압비열 1.85 kJ/(kg・K), 0℃ 물 증발잠열 2,501 kJ/kg.</p>
-<p>응용: 냉각코일 \(q=\dot m_{da}\Delta h\), 혼합공기 엔탈피는 건공기 질량가중 평균.</p>
-<p class="bullet">• 계산 예: 습도비 15 g/kgDA = 0.015 kg/kgDA. 30℃를 대입하면 습공기 엔탈피는 1.01×30 + 0.015×(2,501+1.85×30) = 68.65 kJ/kgDA이다.</p>
-<h3>4. 기술사 차별점 포인트</h3>
-<p>코일에서 물이 맺히면 온도차만으로는 수분을 빼는 데 들어간 열을 놓친다. 입출구 엔탈피차로 총부하를 구하고 습도비 차로 응축수량을 얻어 배수까지 확인한다.</p>
-<h3>5. 기출 빈도 및 출제 유형</h3>
+
+<p class="bullet">• ① 습도비: 15 g/kgDA = 0.015 kg/kgDA.</p>
+<p class="bullet">• ② 건공기 엔탈피: 1.01×30 = 30.30 kJ/kgDA.</p>
+<p class="bullet">• ③ 수증기 엔탈피 기여: 0.015×(2501+1.85×30) = 38.35 kJ/kgDA.</p>
+<p class="bullet">• ④ 합계: 30.30+38.35 = 68.65 kJ/kgDA.</p>
+<h3>4. 공조설비 적용</h3>
+<h4>1) 냉각코일의 총 냉방능력과 제습량</h4><p class="equation-label"><strong>냉각코일 전열 처리량</strong></p><div class="equation formula-memory"><span class="math-text">\[q=G(h_1-h_2)\]</span></div><p class="symbol">\(q\) : 전열 제거량 [kW]</p><p class="symbol">\(G\) : 건공기 질량유량 [kgDA/s]</p><p class="symbol">\(h_1,h_2\) : 코일 입구·출구 습공기 엔탈피 [kJ/kgDA]</p><p class="equation-label"><strong>냉각코일 응축수량</strong></p><div class="equation formula-memory"><span class="math-text">\[\dot m_w=G(x_1-x_2)\]</span></div><p class="symbol">\(\dot m_w\) : 응축수량 [kg/s]</p><p class="symbol">\(x_1,x_2\) : 입구·출구 습도비 [kg/kgDA]</p><p class="bullet">• 예: G=1 kgDA/s, 입·출구 h=65, 40 kJ/kgDA, x=0.014, 0.009라면 냉방능력 25 kW, 제습량 0.005 kg/s=18 kg/h임.</p>
+<p class="bullet">• 코일에서 나온 응축수의 엔탈피는 생략한 근사식임. 제습하지 않는 가열·냉각 과정에서는 습도비가 일정함.</p><h4>2) 공조기 혼합공기</h4><p class="equation-label"><strong>두 공기의 혼합 엔탈피</strong></p><div class="equation formula-memory"><span class="math-text">\[h_m=\frac{G_1h_1+G_2h_2}{G_1+G_2}\]</span></div><p class="symbol">\(G_1,G_2\) : 각 공기의 건공기 질량유량 [kgDA/s]</p><p class="symbol">\(h_1,h_2,h_m\) : 각 공기와 혼합공기의 엔탈피 [kJ/kgDA]</p><p class="bullet">• 외기와 환기가 외부와 열교환·응축 없이 혼합될 때 적용함. 체적유량이 아니라 건공기 질량유량으로 가중 평균함.</p>
+<p class="bullet">• 혼합공기의 엔탈피로 냉각코일 입구 상태를 정하고 출구 목표 엔탈피와의 차로 코일 용량을 산정함.</p>
+<h3>5. 기술사 차별점 포인트</h3><p class="bullet">• 냉각코일에서 수분이 응축되면 온도차만으로 냉방능력을 계산할 수 없으므로 입·출구 엔탈피 차를 이용하고, 습도비 차로 배수량까지 산정함.</p>
+<h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 중 | 관련 공조기출 2개 회차</p>
-<p>확인된 출제 문구 (교재 수록 문구 기준)</p></section><section class="source-section" data-page="157"><div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>95회</td><td >건구온도 30℃인 건공기 1kg에 수증기 15g이 포함된 습공기의 엔탈피를 구하시오. (건공 기 정압비열 1.01kJ/(kg·K), 0℃ 물 증발잠열 2,501kJ/kg, 수증기 정압비열 1.85kJ/(kg·K))</td></tr><tr><td>113회</td><td>습공기의 엔탈피에 대해 설명하시오.</td></tr></table></div>
-<p>교재 p.172. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
+<p>확인된 출제 문구 (교재 수록 문구 기준)</p></section><section class="source-section" data-page="157"><div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>95회 1교시 13번</td><td>건구온도 30℃인 건공기 1kg에 수증기 15g이 포함된 습공기의 엔탈피를 구하시오. (단, 건공기의 정압비열은 1.01kJ/kg·K, 0℃에서 물의 증발잠열은 2501kJ/kg, 수증기의 정압비열은 1.85kJ/kg·K이다.)</td></tr><tr><td>113회 1교시 3번</td><td>습공기의 엔탈피에 대해 설명하시오.</td></tr></table></div>
+<p>공조냉동기계기술사 95회 및 113회 시험문제 확인.</p>
 <p>예상 출제 유형 (실제 기출과 구분)</p>
 <p class="bullet">• 10점형: 습공기 엔탈피 정의·식·계산</p>
 <p class="bullet">• 25점형: 공조과정·혼합·냉각코일 열량 연계</p>
-<h3>6. 노트 핵심 포인트</h3>
+<h3>7. 노트 핵심 포인트</h3>
 <div class="table-wrap"><table><tr><th scope="col">암기 방법</th><th scope="col">암기 대상</th><th scope="col">구분</th></tr><tr><td>식 암기</td><td class="marked">ha=1.01t, hv=2501+1.85t, h=ha+xhv<br>건공기 자체의 엔탈피와, 건공기 1 kg에 섞인 수증기의 엔탈피를 합한다.</td><td>필수 암기</td></tr><tr><td>계산 반복</td><td class="marked">g/kg→kg/kgDA, 습공기 엔탈피 산정</td><td>필수 암기</td></tr><tr><td>원리 이해</td><td>건공기기준, 코일부하·혼합식 연계.</td><td>이해</td></tr><tr><td>참고</td><td>물성치 차이는 문제의 제시값 우선.</td><td>암기 불필요</td></tr></table></div>
 <p>핵심 답안 흐름: 엔탈피 정의 → 성분별 식 → 혼합물 공식 → 계산</p></section>
 <details class="hvac-review" id="q17-review"><summary>이 문제 복습 · 객관식 5 + 핵심 암기 2</summary><div class="hvac-review-body"><p class="hvac-review-intro">기출 원문이 아니라 이 문제의 개념을 확인하는 연습문제예요. 보기를 누르면 정답과 해설이 나와요.</p><ol class="hvac-review-list">
@@ -1267,35 +1280,45 @@
 </article><article id="q18" data-frequency="상" data-source-pages="158–159" data-importance="B"><h2>Q18. 공조부하 계산법 중 RTS(Radiant Time Series, 복 사시계열분석)법을 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="158"><p class="frequency">기출 빈도: 상</p>
 <p>※ 부분 중복: 제1편 CH04 Q08 최대부하 / Q19 냉방부하 계산법</p>
 <h3>1. <mark>개요</mark></h3>
-<p>RTS법은 열평형법(<mark>HB)</mark>에서 유도된 최대 <mark>냉방부하</mark> 계산법이다. 외피를 통과하는 전도열의 시간 <mark>지연</mark>을 먼저 반영한 뒤 실내 <mark>열취득</mark>을 대류분과 <mark>복사</mark>분으로 나눈다. 대류분은 즉시 냉방부하가 되고, 복사분은 벽·바닥에 저장됐다가 나오는 몫을 <mark>24시간</mark> 계수로 합산한다.</p>
+<p class="bullet">• 정의: 복사시계열법(RTS, Radiant Time Series)은 열평형법(<mark>HB)</mark>에서 유도된 시간별 설계 <mark>냉방부하</mark> 계산법임.</p>
+<p class="bullet">• 원리: 외벽·지붕을 통과하는 전도열의 시간 <mark>지연</mark>을 먼저 반영하고, 실내 <mark>열취득</mark>을 대류분과 <mark>복사</mark>분으로 나눔.</p>
+<p class="bullet">• 대류열은 현재 냉방부하, 복사열은 실내 벽·바닥에 흡수되었다가 방출되는 열을 <mark>24시간</mark> 계수로 계산함.</p>
+<p class="bullet">• 목적: 각 실의 냉방 피크 시각과 크기를 계산하여 공조기·냉동기 용량을 산정함.</p>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="restored-p158-91" width="1286" height="337" loading="lazy" alt="시간" style="--crop-width:428.3px"><figcaption><strong>그림 읽기.</strong> 주황색은 실내에 열이 들어오는 양, 청록색은 실내 조건을 유지하려고 그때 제거해야 하는 열이다. 복사열의 일부가 바닥·벽에 저장됐다가 공기를 데우므로 청록색 봉우리가 주황색보다 뒤에 나타난다.</figcaption></figure>
 
 <h3>2. <mark>가정</mark> 및 고려사항</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 복사 열취득은 표면에 저장됐다가 나중에 냉방부하로 나타난다는 점을 쓴다. 그래서 일사 피크와 냉방 피크가 같지 않을 수 있다.</p>
-<p class="bullet">• 실내온도 일정, 설계일의 기상·운전조건이 24시간 주기로 반복.</p>
-<p class="bullet">• 외피 전도시간지연<mark>(CTS)</mark>, 실내 복사열의 축열·방열 지연(RTS) 구분.</p>
-<p class="bullet">• 대류 열취득은 공기를 바로 데우므로 즉시 냉방부하에 들어간다. 복사 열취득은 바닥·벽 등에 먼저 흡수됐다가 공기를 데우므로 시간지연이 생긴다. 시계열 계수는 이렇게 흡수된 열 중 얼마가 바로 냉방부하가 되고 얼마가 몇 시간 뒤에 부하가 되는지 나누어 계산할 때 쓴다. 창을 직접 통과한 일사에는 solar RTS, 그 밖의 복사 취득에는 nonsolar RTS를 적용한다.</p>
+<p class="bullet">• 전도시계열<mark>(CTS)</mark>, Conduction Time Series: 건물 외벽·지붕 내부의 열전달 지연을 계산함.</p>
+<p class="bullet">• 복사시계열(RTS): 실내로 들어온 복사열이 표면에 흡수되고 이후 실내공기로 방출되는 지연을 계산함.</p>
+<p class="bullet">• 대류 열취득은 현재 시간에 바로 냉방부하로 반영하고, 잠열은 실내 습도를 일정하게 유지한다는 조건에서 현재 시간의 부하로 계산함.</p>
+<p class="bullet">• 실내온도 일정, 설계일의 기상·일사·재실·조명·기기 운전이 매일 동일한 24시간 주기로 반복된다고 가정함.</p><div class="table-wrap"><table><tr><th scope="col">열취득</th><th scope="col">시간지연 계산</th></tr><tr><td>외벽·지붕 전도열</td><td>CTS로 실내 유입열 산정 → 대류·복사 분리 → 복사분 RTS</td></tr><tr><td>창을 투과한 일사</td><td>일사 복사분에 solar RTS 적용</td></tr><tr><td>조명·인체·기기 및 기타 복사열</td><td>대류분 즉시 반영, 복사분은 nonsolar RTS 적용</td></tr><tr><td>실내로 직접 유입되는 외기·침기</td><td>현열·잠열 즉시 반영</td></tr><tr><td>인체 등 수분발생</td><td>잠열 즉시 반영</td></tr></table></div>
 <h3>3. 핵심 공식</h3>
-<figure id="q18-rts-calculation-flow" class="study-figure" style="margin:.75rem auto 1rem;max-width:29rem"><a href="ch04-q18-rts-calculation.svg?v=47ae18b" target="_blank" rel="noopener"><img src="ch04-q18-rts-calculation.svg?v=47ae18b" width="420" height="470" alt="외벽·지붕 전도열은 CTS, 실내 현열은 대류와 복사로 분리, 복사는 RTS를 적용. 대류부하·복사부하·잠열부하를 더해 시간별 총 냉방부하를 구한다." loading="lazy" style="display:block;width:100%;height:auto"></a><figcaption><strong>CTS:</strong> 열이 벽을 통과하는 시간 지연. <strong>RTS:</strong> 실내 바닥·벽에 저장된 복사열의 방출 시간 지연. 두 계수는 해당 시간과 이전 23시간의 열취득을 반영한다. 여러 실은 같은 시간의 부하끼리 합산한 뒤 최대값을 선택한다.</figcaption></figure><p class="equation-label"><strong>전도시계열 계수로 구하는 시간별 외피 전도열취득</strong></p>
+<figure id="q18-rts-calculation-flow" class="study-figure" style="margin:.75rem auto 1rem;max-width:29rem"><a href="ch04-q18-rts-calculation.svg?v=47ae18b" target="_blank" rel="noopener"><img src="ch04-q18-rts-calculation.svg?v=47ae18b" width="420" height="470" alt="외벽·지붕 전도열은 CTS, 실내 현열은 대류와 복사로 분리, 복사는 RTS를 적용. 대류부하·복사부하·잠열부하를 더해 시간별 총 냉방부하를 구한다." loading="lazy" style="display:block;width:100%;height:auto"></a><figcaption><strong>CTS:</strong> 열이 벽을 통과하는 시간 지연. <strong>RTS:</strong> 실내 바닥·벽에 저장된 복사열의 방출 시간 지연. 두 계수는 해당 시간과 이전 23시간의 열취득을 반영한다. 여러 실은 같은 시간의 부하끼리 합산한 뒤 최대값을 선택한다.</figcaption></figure><h4>1) 전도시계열(CTS)</h4><p class="bullet">• Q는 각 시간의 외피 입력열량으로, 열관류율×면적×(상당외기온도−실내온도)로 계산함. 상당외기온도란 외기온도에 외벽이 받은 일사와 복사열 교환 효과를 반영한 온도임.</p>
+<p class="bullet">• C는 현재 시간과 직전 23시간의 입력열 중 현재 실내에 전달되는 몫을 나타냄. 정상 주기 조건에서 24개 C의 합은 1임.</p>
+<p class="equation-label"><strong>전도시계열 계수로 구하는 시간별 외피 전도열취득</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p158-92"><span class="math-text">\[Q_k=\sum CQ\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p158-92" width="289" height="80" loading="lazy" alt="수식" style="--crop-width:144.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_k\) : 전도 열취득량 [W]</p>
 <p class="symbol">\(Q\) : 각 시간의 외피 입력열량 [W]</p>
 <p class="symbol">\(C\) : 전도시계열계수 [무차원]</p>
 <p class="symbol">Σ : 해당 시간과 직전 23시간, 총 24시간의 C×Q 합계</p><p>※ C와 Q는 같은 지연 시간에 대응하는 값끼리 곱한다.</p>
 
+<p class="bullet">• 예: 현재·1시간 전·2시간 전의 입력열이 각각 100, 200, 300 W이고 C가 0.2, 0.5, 0.3(나머지 0)이라면 현재 실내 전도열취득은 20+100+90=210 W임. 실제 계수는 벽체 구조별 자료를 사용함.</p><h4>2) 복사시계열(RTS)</h4><p class="bullet">• CTS로 구한 전도 열취득도 실내 표면에서 대류와 복사로 나뉨. 창을 투과한 일사와 실내 발열의 복사분에도 RTS를 적용함.</p>
+<p class="bullet">• R은 각 시간의 복사열 중 현재 냉방부하로 나타나는 몫임. 24개 R의 합은 1임. 창을 투과한 일사는 solar RTS, 나머지 복사열은 nonsolar RTS 계수를 사용함.</p>
 <p class="equation-label"><strong>복사시계열 계수로 구하는 시간별 복사 냉방부하</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p158-93"><span class="math-text">\[Q_r=\sum RQ\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p158-93" width="303" height="80" loading="lazy" alt="수식" style="--crop-width:151.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(R\) : 복사시계열계수 [무차원]</p>
 <p class="symbol">\(Q\) : 각 시간의 복사 열취득량 [W]</p>
 <p class="symbol">\(Q_r\) : 복사 냉방부하 [W]</p><p class="symbol">Σ : 해당 시간과 직전 23시간, 총 24시간의 R×Q 합계</p>
 
+<h4>3) 최종 냉방부하</h4><p class="bullet">• 현재 대류분에 이전 시간까지의 복사열 중 현재 방출된 몫과 현재 잠열을 합함. 전도열취득 전체를 또 더하면 중복 계산이 되므로 주의함.</p>
 <p class="equation-label"><strong>대류·복사·잠열 성분을 합산한 시간별 냉방부하</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p158-94"><span class="math-text">\[Q_t=Q_c+Q_r+Q_l\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p158-94" width="412" height="27" loading="lazy" alt="수식" style="--crop-width:205.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_c\) : 대류 냉방부하 [W]</p>
 <p class="symbol">\(Q_l\) : 잠열 냉방부하 [W]</p>
 <p class="symbol">\(Q_r\) : 복사 냉방부하 [W]</p><p class="symbol">\(Q_t\) : 총 냉방부하 [W]</p>
 
-<p>모든 단위시간당 열량의 단위를 동일하게 적용.</p>
+<p class="bullet">• 예: 현재 대류 냉방부하 300 W, RTS로 계산한 복사 냉방부하 150 W, 잠열부하 100 W라면 총 냉방부하 550 W임.</p>
+<p class="bullet">• 모든 열량률은 W 또는 kW로 단위를 통일함.</p>
 <h3>4. 입력자료·산출 절차 및 활용</h3>
 <figure id="q18-rts-procedure-flow" class="study-figure" style="margin:.75rem auto 1rem;max-width:29rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 484" width="420" height="484" style="display:block;width:100%;height:auto;background:#fbfdff;border-radius:12px" role="img" aria-label="입력자료, 실별 시간별 부하 계산, 같은 시각의 부하 합산, 산출 결과, 장비 선정 순서"><g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" text-anchor="middle" fill="#17334c">
 <rect x="12" y="12" width="396" height="108" rx="9" fill="#eaf3fc" stroke="#5680a4"/><text x="210" y="36" font-size="19" font-weight="700">① 입력자료</text><text x="210" y="59" font-size="16">설계외기 온도·일사 / 구조·재료·창호</text><text x="210" y="81" font-size="16">인원·조명·기기 발열</text><text x="210" y="103" font-size="16">운전시간·구역·공조방식</text>
@@ -1304,16 +1327,20 @@
 <rect x="12" y="310" width="396" height="62" rx="9" fill="#eaf3fc" stroke="#5680a4"/><text x="210" y="335" font-size="19" font-weight="700">④ 산출 결과</text><text x="210" y="358" font-size="16">시간별 부하·동시 최대부하·발생시각</text>
 <rect x="12" y="394" width="396" height="78" rx="9" fill="#e7f6ed" stroke="#4b8664"/><text x="210" y="419" font-size="19" font-weight="700">⑤ 활용</text><text x="210" y="442" font-size="16">냉동기·공조기 용량 선정</text><text x="210" y="463" font-size="16">풍량·유량 및 덕트·배관 용량 선정</text>
 <g stroke="#526579" stroke-width="2" fill="none"><path d="M210 120v16m-5-5 5 5 5-5M210 204v16m-5-5 5 5 5-5M210 288v16m-5-5 5 5 5-5M210 372v16m-5-5 5 5 5-5"/></g></g></svg><figcaption>각 실의 최대부하를 따로 뽑아 더하지 않고, 같은 시각의 부하를 합산한 후 가장 큰 값을 구한다. 연간 에너지 소비량은 시간별 날씨와 장비 효율을 반영해 별도로 계산한다.</figcaption></figure>
-<p class="bullet">• 동시 최대부하 예: 10시 A실 5 kW·B실 2 kW, 14시 A실 3 kW·B실 6 kW라면 합계는 각각 7 kW, 9 kW이다. 중앙 열원은 14시의 9 kW를 기준으로 선정하며 개별 피크를 더한 11 kW가 아니다. CTS(Conduction Time Series)는 전도시계열, RTS(Radiant Time Series)는 복사시계열을 뜻한다.</p>
+<p class="bullet">• 동시 최대부하 예: 10시 A실 5 kW·B실 2 kW, 14시 A실 3 kW·B실 6 kW라면 합계는 각각 7 kW, 9 kW이다. 두 시각만 비교하면 중앙설비 동시 실부하는 14시 9 kW이며 개별 피크 합 11 kW가 아님. 실제 용량은 24시간 전체와 외기·팬·덕트 등 계통 추가부하까지 반영함. CTS(Conduction Time Series)는 전도시계열, RTS(Radiant Time Series)는 복사시계열을 뜻한다.</p>
 <h3>5. HB·RTS·CLTD 비교</h3>
 <p class="bullet">• HB(Heat Balance): 열평형법 / RTS(Radiant Time Series): 복사시계열법 / CLTD(Cooling Load Temperature Difference): 냉방부하온도차법.</p><div id="q18-load-method-comparison" class="table-wrap"><table><thead><tr><th scope="col">구분</th><th scope="col">HB<br>열평형법</th><th scope="col">RTS<br>복사시계열법</th><th scope="col">CLTD<br>냉방부하온도차법</th></tr></thead><tbody><tr><th scope="row">원리</th><td>벽·바닥 등의 표면과 실내공기의 열평형을 프로그램으로 계산</td><td>전도열과 복사열의 시간 지연을 계수로 계산</td><td>시간 지연이 반영된 냉방부하온도차와 부하계수 표 이용</td></tr><tr><th scope="row">시간지연<br>반영</th><td>벽체 내부의 열전달과 표면의 축열·방열을 프로그램으로 상세 계산</td><td>CTS(전도)·RTS(복사) 계수로 해당 시간과 직전 23시간 반영</td><td>일사·외기온도·벽체 축열 영향을 미리 반영한 CLTD 값 사용</td></tr><tr><th scope="row">해석 상세도<br>·적용 범위</th><td><strong>1위 (가장 높음)</strong></td><td><strong>2위</strong></td><td><strong>3위 (가장 제한적)</strong></td></tr><tr><th scope="row">계산 방법</th><td>전용 해석 프로그램</td><td>프로그램·엑셀 등 시계열계수 계산</td><td>계수표를 이용한 간이 계산(손계산 가능)</td></tr><tr><th scope="row">계산 편의성</th><td>3위 (복잡)</td><td>2위</td><td>1위 (간편)</td></tr><tr><th scope="row">장점</th><td>다양한 건물 및 운전조건을 상세히 해석 가능</td><td>HB보다 간편하고 부하별로 계산 과정을 파악하기 쉬움</td><td>표와 간단한 식으로 계산 가능(손계산에 유리)</td></tr><tr><th scope="row">한계</th><td>입력자료가 많고 계산이 복잡함</td><td>일정 실내온도·24시간 반복 설계일 가정, 연간 해석에 부적합</td><td>표의 기준조건과 다른 건물은 보정 필요, 복잡한 조건에 한계</td></tr><tr><th scope="row">활용</th><td>상세 냉방부하 및 동적 에너지해석</td><td>시간별 설계냉방부하 및 최대부하 계산</td><td>일반 건물의 간이 냉방부하 계산</td></tr></tbody></table></div><p class="bullet">• CLTD/SCL/CLF법: 외벽·지붕의 관류 냉방부하는 CLTD(냉방부하온도차), 창의 일사 냉방부하는 SCL(Solar Cooling Load, 일사 냉방부하), 내부 발열의 냉방부하는 CLF(Cooling Load Factor, 냉방부하계수)를 이용한다.</p><p class="bullet">• 핵심 비교: <strong>해석 상세도는 HB &gt; RTS &gt; CLTD, 손계산의 편의성은 CLTD &gt; RTS &gt; HB.</strong></p><p class="bullet">• 선택 기준: 상세한 해석이 필요하면 HB, 일반적인 설계 최대 냉방부하 계산은 RTS, 간이 계산은 CLTD를 선택한다. 실제 계산 정확도는 입력자료와 적용조건에 따라 달라지므로 항상 HB의 계산값이 가장 정확하다고 단정하지 않는다.</p></section><section class="source-section" data-page="159">
+<p class="bullet">• HB와 RTS의 공통점: 외기·일사·재실·조명 등의 열취득과 축열·시간지연을 고려하고 시간별 냉방부하를 계산함.</p>
+<p class="bullet">• 차이점: HB는 실내외 표면의 열수지와 실내공기의 열수지를 연계하여 해석함. RTS는 HB로부터 얻은 CTS·RTS 계수로 열지연을 계산하므로 반복 계산을 줄이고 각 부하 성분을 추적하기 쉬움.</p>
 <h3>6. 기술사 차별점 포인트</h3>
-<p>열이 들어오는 시각과 냉방이 필요한 시각을 구분한다. 각 구역에서 복사 지연까지 반영한 시간별 부하를 구한 뒤 같은 시각끼리 합쳐 공조기와 열원 용량을 정한다.</p>
+<p class="bullet">• 구역별 말단 공조설비: 각 구역의 개별 최대부하에 맞춰 용량을 선정함.</p>
+<p class="bullet">• 중앙 열원: 동일 시각의 구역 부하를 합산하고 계통 추가부하를 반영하여 최대 용량을 정함.</p>
+<p class="bullet">• 연간 에너지: 실제 기상과 운전상태가 매일 달라지므로 RTS의 반복 설계일 가정 대신 동적 에너지 해석을 적용함.</p>
 <h3>7. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 상 | 관련 공조기출 4개 회차</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
-<div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>93회</td><td>최근에 제시된 부하계산법으로 RTS(Radiant Time Series)법에 대해 설명하시오.</td></tr><tr><td>104회</td><td>공조부하 계산법 중에서 RTS법을 설명하시오.</td></tr><tr><td>130회 4교시 1번</td><td>건물의 최대열부하계산방법으로 RTS(Radiant Time Series, 복사시계열)법과 열평형법의 유사점과 차이점을 설명하시오.</td></tr><tr><td>135회 2교시 2번</td><td>건축물의 최대열부하계산방법으로 RTS(Radiant Time Series, 복사시계열)법과 열평형법 을 비교하여 설명하시오.</td></tr></table></div>
-<p>교재 p.172. 130·135회 문항 위치 [K130, K135]. 교시·문항 미표기 건은 확인되지 않음. 그림·긴 소문항 일부는 요약 표기.</p>
+<div class="table-wrap"><table><tr><th scope="col">회차·교시·문항</th><th scope="col">출제 문구</th></tr><tr><td>93회 1교시 5번</td><td>최근에 제시된 부하계산법으로 RTS(radiant time series)법에 대해 설명하시오.</td></tr><tr><td>104회 1교시 10번</td><td>공조 부하 계산법 중에서 RTS법을 설명하시오.</td></tr><tr><td>130회 4교시 1번</td><td>건물의 최대열부하계산방법으로 RTS(Radiant Time Series, 복사시계열)법과 열평형법의 유사점과 차이점을 설명하시오.</td></tr><tr><td>135회 2교시 2번</td><td>건축물의 최대열부하계산방법으로 RTS(Radiant Time Series, 복사시계열)법과 열평형법을 비교하여 설명하시오.</td></tr></table></div>
+<p>공조냉동기계기술사 93·104·130·135회 시험문제 확인.</p>
 <p>예상 출제 유형 (실제 기출과 구분)</p>
 <p class="bullet">• 10점형: RTS 개념·가정</p>
 <p class="bullet">• 25점형: RTS 절차·열평형법 비교·시간지연</p>
@@ -1342,13 +1369,15 @@
 </article><article id="q19" data-frequency="미확인" data-source-pages="160–162" data-importance="A"><h2>Q19. 냉방부하 계산법에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="160"><p class="frequency">기출 빈도: 미확인</p>
 <p>※ 부분 중복: 제1편 CH04 Q08・Q18 / 연계: 제3편 CH01 Q56 냉장부하</p>
 <h3>1. 개요</h3>
-<p>냉방부하는 설정 온습도를 지키기 위해 시간당 제거해야 하는 현열과 잠열이다. 외피·일사·사람·조명·기기·외기의 열취득을 계산하고, 벽과 바닥에 저장된 열이 나오는 시차를 반영해 시간별 부하를 구한다. 구역별 피크와 중앙기기의 동시 피크를 구분하고, 코일을 고를 때는 공조기가 처리할 외기와 팬 발열도 따로 본다.</p>
+<p class="bullet">• 정의: 냉방부하는 실내 설정 온도와 습도를 유지하기 위해 단위시간에 제거해야 하는 현열과 잠열의 합임.</p>
+<p class="bullet">• 열취득: 외벽·창·일사·인체·조명·기기·외기로부터 실내에 들어오는 열임. 복사열은 실내 표면에 흡수되었다가 방출되므로 열취득 시각과 냉방부하 시각이 다를 수 있음.</p>
+<p class="bullet">• 목적: 실별 시간별 최대부하를 구해 말단 기기를 선정하고, 동시에 발생하는 부하로 중앙 냉동기 용량을 산정함.</p>
 <h3>2. 냉방부하 계산법</h3>
-<p class="bullet">• <mark>간이</mark> 최대부하법: 순간 외피·내부·외기부하 합산. 축열 미반영 시 과대설계 가능.</p>
-<p class="bullet">• <mark>TETD/TA:</mark> 총상당온도차와 시간평균으로 외기·일사 및 열저장 효과 반영. 평균시간 선정에 숙련 필요.</p>
-<p class="bullet">• CLTD/SCL/CLF<mark>:</mark> 외피에는 냉방부하온도차(CLTD), 창에는 면적당 일사 냉방부하(SCL), 내부발열에는 열취득을 부하로 바꾸는 계수(CLF)를 적용한다.</p>
-<p class="bullet">• <mark>TFM:</mark> 전달함수법. 과거 상태 및 전달함수 계수로 시간별 열응답 계산. 전산화에 적합.</p>
-<p class="bullet">• <mark>HB/RTS:</mark> 열평형법(HB)은 표면과 공기의 열수지를 프로그램으로 계산하고, 복사시계열법(RTS)은 24시간 계수로 복사열의 지연을 반영한다 [B].</p>
+<p class="bullet">• <mark>간이</mark> 최대부하법: 특정 설계조건에서 외피·내부·외기부하를 합산함. 축열과 시간차가 무시되면 과대 또는 과소 산정 가능함.</p>
+<p class="bullet">• <mark>TETD/TA:</mark> Total Equivalent Temperature Difference/Time Averaging, 총상당온도차법·시간평균법. 외기온도·일사·벽체 축열 효과를 상당온도차로 환산하고 복사열의 시간평균을 적용함.</p>
+<p class="bullet">• CLTD/SCL/CLF<mark>:</mark> Cooling Load Temperature Difference(냉방부하온도차), Solar Cooling Load(일사 냉방부하), Cooling Load Factor(냉방부하계수). 미리 계산된 온도차·부하계수 표로 냉방부하를 구함.</p>
+<p class="bullet">• <mark>TFM:</mark> Transfer Function Method, 전달함수법. 현재 및 과거 온도·열취득과 전달함수계수를 이용해 시간별 열응답을 계산함.</p>
+<p class="bullet">• <mark>HB/RTS:</mark> Heat Balance(열평형법) / Radiant Time Series(복사시계열법). HB는 벽·바닥·실내공기의 열수지를 프로그램으로 계산하고, RTS는 CTS 및 RTS 계수로 열의 시간지연을 반영함.</p>
 <h3>3. CLTD/SCL/CLF의 핵심 식</h3>
 <p class="equation-label"><strong>보정 CLTD를 적용하는 외피 관류 냉방부하</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p160-95"><span class="math-text">\[q_{tr}=UA\cdot CLTD\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p160-95" width="236" height="28" loading="lazy" alt="수식" style="--crop-width:117.3px"><figcaption>수식</figcaption></figure></div>
@@ -1371,12 +1400,17 @@
 
 <p class="bullet">• 불투명 외피에서는 열이 벽을 통과하는 전도지연과 실내 표면에 열이 저장되는 복사 축열을 고려한다. 창을 투과한 일사도 바닥·벽에 흡수됐다가 나와 부하가 늦어질 수 있다. 내부발열 중 대류분은 공기를 바로 데우므로 즉시 부하가 된다.</p>
 <p class="bullet">• CLTD는 외피의 방위·구조·실내외 설계온도에 맞추고, SCL은 창의 방향·시간·차양 조건에 맞춘다. 기준 SCL에 차양 효과가 이미 포함되면 보정계수를 중복 적용하지 않는다. CLF는 발열 가동시각과 축열 조건에 맞춰 적용하며 잠열 등 즉시 부하가 되는 부분은 다시 지연시키지 않는다.</p>
+<h4>계산 예 (동일 시간)</h4><div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">입력값</th><th scope="col">계산 결과</th></tr><tr><td>외벽 관류</td><td>U=0.5 W/(m²·K), A=20 m², 보정 CLTD=12 K</td><td>0.5×20×12 = 120 W</td></tr><tr><td>창 일사</td><td>A=4 m², SCL=180 W/m², F=0.7</td><td>4×180×0.7 = 504 W</td></tr><tr><td>조명 현열</td><td>Q=400 W, CLF=0.8</td><td>400×0.8 = 320 W</td></tr><tr><td>소계</td><td>위 세 가지 부하만 포함</td><td>944 W</td></tr></table></div><p class="bullet">• F는 사용하는 SCL 표의 기준에 맞춘 유리·차양 보정값임. 표에서 차양을 이미 반영했다면 추가 보정을 하지 않음.</p>
+<p class="bullet">• CLF는 적용 가능한 현열취득에 사용함. 잠열은 즉시 부하로 반영하고, CLTD/CLF로 이미 시간지연을 반영한 값에 다시 CTS/RTS를 적용하지 않음.</p>
 <h3>4. 비교 및 선정</h3>
 <p class="answer-note" style="margin:.7rem 0;padding:.4rem .7rem;border-inline-start:3px solid var(--accent);font-size:.94em"><strong>※ 답안에서</strong> 계산법 이름을 나열한 뒤 설계 자료 수준과 목적에 따라 하나를 선택하고, 축열·시간지연 반영 방법이 어떻게 다른지 덧붙인다.</p>
 <div class="table-wrap"><table><tr><th scope="col">방법</th><th scope="col">시간지연 반영</th><th scope="col">장점 / <mark>한계</mark></th></tr><tr><td>간이 최대</td><td >미반영</td><td>간편 / 축열 무시</td></tr><tr><td>TETD/TA</td><td>상당온도차·시간평균</td><td>비교적 간편 / 평균시간 영향</td></tr><tr><td>CLTD/SCL/CLF</td><td>표준 계수</td><td>수계산·전산화 / 조건 보정</td></tr><tr><td>TFM</td><td>전달함수</td><td>시간별 응답 / 입력 복잡</td></tr><tr><td>HB</td><td>열평형</td><td>정밀 / 모델링 복잡</td></tr><tr><td>RTS</td><td>24시간 계수</td><td>설계부하 추적 / 주기적 설계일 가정</td></tr></table></div>
-<p>상세설계에서는 실별 최대부하와 계통의 동시최대부하를 구분한다.</p>
+<div class="table-wrap"><table><tr><th scope="col">산정 대상</th><th scope="col">포함 내용</th><th scope="col">활용</th></tr><tr><td>실 냉방부하</td><td>외피·일사·내부발열·실로 직접 유입되는 외기 및 침기</td><td>실별 풍량·말단 장비</td></tr><tr><td>공조기 냉각코일</td><td>동일 시간에 담당하는 실부하 + 공조기로 들어오는 외기 처리열 및 팬·덕트 추가열</td><td>코일 냉방능력</td></tr><tr><td>중앙 열원</td><td>같은 시각에 각 코일이 요구하는 냉수부하 + 배관·펌프 등 계통의 냉수측 추가열</td><td>냉동기 용량</td></tr></table></div><p class="bullet">• 동일한 외기를 실부하와 코일부하에 두 번 더하지 않음. 각 설비에서 실제 처리하는 부하를 구분함.</p>
+<p class="bullet">• 해석 상세도 HB &gt; RTS &gt; CLTD, 손계산 편의성 CLTD &gt; RTS &gt; HB. 실제 정확도는 적용조건과 입력자료에 좌우됨.</p>
 <h3>5. 기술사 차별점 포인트</h3>
-<p>빠른 견적은 표준 계수법으로 시작할 수 있다. 차양과 재실시간이 크게 바뀌는 설계는 시간별 열평형법이나 복사시계열법으로 다시 계산해 중앙 장비의 피크 시각과 용량을 확인한다.</p></section><section class="source-section" data-page="161"><h3>6. 기출 빈도 및 출제 유형</h3>
+<p class="bullet">• 기본설계: 표준 계수법으로 빠르게 용량을 추정하되 표의 건물 구조·기상·운전조건과 실제 조건이 맞는지 검토함.</p>
+<p class="bullet">• 실시설계: 시간별 일사와 재실시간을 반영한 HB 또는 RTS로 실제 최대부하와 발생시각을 산정함.</p>
+<p class="bullet">• 설비 선정: 개별 실 최대부하를 단순히 합하지 않고, 중앙설비의 동시 최대부하와 계통 추가부하를 고려하여 과대선정을 방지함.</p></section><section class="source-section" data-page="161"><h3>6. 기출 빈도 및 출제 유형</h3>
 <p class="frequency">기출 빈도: 미확인 | 조사 범위 내 직접 공조기록 없음</p>
 <p>확인된 출제 문구 (교재 수록 문구 기준)</p>
 <p>교재 해당 문제의 공조냉동기계기술사 직접 기록은 확인되지 않음. 아래 연계 기출은 별도 참고.</p>
