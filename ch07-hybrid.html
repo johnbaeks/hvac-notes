@@ -221,8 +221,8 @@
 </article><article id="q05" data-frequency="하" data-source-pages="352–353" data-importance="A"><h2>Q05. 배관의 마찰손실수두에 대하여 설명하시오.</h2><p class="importance" data-level="A">학습 중요도 <strong>A · 우선 학습</strong></p><section class="source-section" data-page="352"><p class="frequency">기출 빈도: 하</p>
 <p>※ 부분 중복: 제1편 CH01 Q04 무차원수·Q05 베르누이, CH07 Q11 수력직경·Q13 Moody.</p>
 <h3>1. 개요</h3>
-<p class="bullet">• <strong>정의:</strong> 배관의 손실수두는 유체가 직관의 마찰이나 밸브·엘보 등의 국부저항을 통과하면서 잃는 단위 중량당 기계에너지를 같은 유체의 높이[m]로 나타낸 값임.</p>
-<p class="bullet">• <strong>구분:</strong> 직관 마찰손실은 관벽을 따라 누적되고 국부손실은 흐름 방향이나 단면·유속이 바뀌는 지점에서 주로 생김.</p>
+<p class="bullet">• <strong>정의:</strong> 배관의 손실수두는 유체가 직관의 마찰이나 밸브·엘보 등의 <mark>국부저항</mark>을 통과하면서 잃는 단위 중량당 기계에너지를 같은 유체의 높이[m]로 나타낸 값임.</p>
+<p class="bullet">• <strong>구분:</strong> <mark>직관 마찰손실</mark>은 관벽을 따라 누적되고 <mark>국부손실</mark>은 흐름 방향이나 단면·유속이 바뀌는 지점에서 주로 생김.</p>
 <p class="bullet">• <strong>목적:</strong> 설계유량을 공급하는 데 필요한 펌프양정을 산정하고, 배관 관경·유속·에너지 소비를 평가함.</p>
 <h3>2. 직관 및 국부저항 계산</h3>
 <figure class="study-figure original-block figure"><img class="original-figure" data-crop="diagram2-p352-10" width="1341" height="279" loading="lazy" alt="직관 손실 fL/D / 엘보 국부손실 K · Δp 합산" style="--crop-width:447px"></figure>
@@ -242,11 +242,11 @@
 <p class="symbol">\(V\) : 관내 평균유속 [m/s]</p>
 <p class="symbol">\(g\) : 중력가속도 [m/s²]</p>
 <p class="symbol">\(\rho\) : 유체 밀도 [kg/m³]</p>
-<p class="bullet">• <strong>유도:</strong> 수평 동일 관경의 완전히 발달한 정상 유동에서 양단 압력차가 관벽의 전단력과 평형을 이룸. Darcy 마찰계수의 정의를 대입함.</p>
+<p class="bullet">• <strong>유도:</strong> 수평 동일 관경의 <mark>완전히 발달한 정상 유동</mark>에서 양단 압력차가 관벽의 전단력과 평형을 이룸. <mark>Darcy 마찰계수</mark>의 정의를 대입함.</p>
 <p class="symbol">\(\Delta p\cdot\frac{\pi D^2}{4}=\tau_w\pi DL\)</p>
 <p class="symbol">\(\Delta p=\frac{4\tau_w L}{D},\quad f=\frac{8\tau_w}{\rho V^2}\)</p>
 <p class="symbol">\(\therefore\ \Delta p_f=f\frac{L}{D}\frac{\rho V^2}{2},\quad h_f=\frac{\Delta p_f}{\rho g}\)</p>
-<p class="bullet">• <strong>기호:</strong> τw: 관벽 전단응력[Pa]. Darcy 마찰계수는 Fanning 마찰계수의 4배이므로 혼용하지 않음.</p>
+<p class="bullet">• <strong>기호:</strong> τw: 관벽 전단응력[Pa]. Darcy 마찰계수는 <mark>Fanning 마찰계수의 4배</mark>이므로 혼용하지 않음.</p>
 <p class="equation-label"><strong>국부손실 계산식 (국부저항계수 기준, 수두·압력)</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p352-13"><span class="math-text">\[h_m=K\frac{V^2}{2g},\qquad\Delta p_m=K\frac{\rho V^2}{2}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p352-13" width="299" height="50" loading="lazy" alt="수식" style="--crop-width:149.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(h_m\) : 국부손실수두 [m]</p>
@@ -265,14 +265,14 @@
 <p class="symbol">\(K\) : 국부저항계수 [무차원]</p>
 <p class="symbol">\(D,f\) : 관 내경 [m], Darcy 마찰계수 [무차원]</p>
 <p class="symbol">\(K\frac{V^2}{2g}=f\frac{L_e}{D}\frac{V^2}{2g}\quad\Rightarrow\quad L_e=\frac{KD}{f}\)</p>
-<p class="bullet">• <strong>주의:</strong> 같은 관경·유속·마찰계수로 환산해야 하며 상당길이로 반영한 부속품은 K법으로 다시 더하지 않음.</p>
+<p class="bullet">• <strong>주의:</strong> 같은 관경·유속·마찰계수로 환산해야 하며 <mark>상당길이</mark>로 반영한 부속품은 K법으로 다시 더하지 않음.</p>
 <h3>3. 마찰저항계수</h3>
 <p class="equation-label"><strong>레이놀즈 수와 원형관 층류의 Darcy 마찰계수</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p352-15"><span class="math-text">\[Re=\frac{VD}{\nu},\qquad f=\frac{64}{Re}\quad(\mathrm{laminar})\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p352-15" width="387" height="39" loading="lazy" alt="수식" style="--crop-width:193.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Re\) : 레이놀즈 수 [무차원]</p>
 <p class="symbol">\(\nu\) : 유체 동점성계수 [m²/s]</p>
 <p class="bullet">• <strong>레이놀즈 수 의미:</strong> 유체의 관성력과 점성력의 비율임. 원형관에서 관성력이 작으면 층류, 크게 되면 난류가 형성됨.</p>
-<div class="table-wrap"><table><tr><th scope="col">유동 상태</th><th scope="col">Re(일반적인 구분)</th><th scope="col">Darcy 마찰계수</th></tr><tr><td>층류</td><td>약 2,300 미만(기준에 따라 2,000)</td><td>원형관 완전발달 층류 f=64/Re</td></tr><tr><td>천이영역</td><td>약 2,300~4,000</td><td>불안정하므로 단일 층류·난류식을 맹목 적용하지 않음</td></tr><tr><td>난류</td><td>약 4,000 초과</td><td>Re 및 상대조도 ε/D로 Moody 선도·Colebrook 식 등 사용</td></tr></table></div>
+<div class="table-wrap"><table><tr><th scope="col">유동 상태</th><th scope="col">Re(일반적인 구분)</th><th scope="col">Darcy 마찰계수</th></tr><tr><td>층류</td><td>약 2,300 미만(기준에 따라 2,000)</td><td>원형관 완전발달 층류 f=64/Re</td></tr><tr><td>천이영역</td><td>약 2,300~4,000</td><td>불안정하므로 단일 층류·난류식을 맹목 적용하지 않음</td></tr><tr><td>난류</td><td>약 4,000 초과</td><td>Re 및 <mark>상대조도</mark> ε/D로 Moody 선도·Colebrook 식 등 사용</td></tr></table></div>
 <p class="bullet">• <strong>층류 유도:</strong> 원형관의 완전히 발달한 층류(하겐-푸아죄유식)에서 Δp=32μLV/D²임. Darcy 압력손실식과 같게 두면 f=64μ/(ρVD)=64/Re가 됨(μ: 점성계수[Pa·s], ν=μ/ρ).</p>
 <h4>난류 마찰계수의 근사식</h4>
 
