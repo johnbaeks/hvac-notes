@@ -1016,9 +1016,9 @@
 </article><article id="q15" data-frequency="상" data-source-pages="151–153" data-importance="B"><h2>Q15. 현열(Sensible Heat)과 잠열(Latent Heat)에 대하여 설명하시오.</h2><p class="importance" data-level="B">학습 중요도 <strong>B · 다음 학습</strong></p><section class="source-section" data-page="151"><p class="frequency">기출 빈도: 상</p>
 <p>※ 부분 중복: 제1편 CH04 Q04 습공기선도 / Q08 외기부하 / Q17 엔탈피</p>
 <h3>1. 개요</h3>
-<p class="bullet">• <strong>현열(Sensible Heat):</strong> 물질의 상태(고체·액체·기체)가 바뀌지 않고 온도만 변할 때 출입하는 열량임. 비열과 온도차에 따라 결정됨.</p>
-<p class="bullet">• <strong>잠열(Latent Heat):</strong> 물질이 융해·응고·증발·응축·승화 등으로 상태가 변할 때 흡수하거나 방출하는 열량임. 일정 압력에서 순수물질의 두 상이 공존하는 동안 온도가 일정함.</p>
-<p class="bullet">• <strong>공조:</strong> 냉각코일에서 공기의 온도를 낮추는 열이 현열, 공기 중 수증기를 응축해 제거하는 열이 잠열임. 일반적인 공조 냉각부하 산정에서는 두 성분을 합쳐 전열부하를 구함.</p><div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">현열</th><th scope="col">잠열</th></tr><tr><td>상태변화</td><td>없음</td><td>있음</td></tr><tr><td>온도변화</td><td>있음</td><td>순수물질의 일정 압력 상변화 중 일정</td></tr><tr><td>대표 예</td><td>공기 가열·물 냉각</td><td>얼음 융해·수증기 응축</td></tr><tr><td>공조 적용</td><td>실내온도 조절</td><td>습도 조절·제습</td></tr><tr><td>계산</td><td>질량×비열×온도차</td><td>상변화 질량×비잠열</td></tr></table></div>
+<p class="bullet">• <strong>현열(Sensible Heat):</strong> 물질의 상태(고체·액체·기체)가 바뀌지 않고 <mark>온도만 변할 때</mark> 출입하는 열량임. 비열과 온도차에 따라 결정됨.</p>
+<p class="bullet">• <strong>잠열(Latent Heat):</strong> 물질이 융해·응고·증발·응축·승화 등으로 <mark>상태가 변할 때</mark> 흡수하거나 방출하는 열량임. 일정 압력에서 순수물질의 두 상이 공존하는 동안 온도가 일정함.</p>
+<p class="bullet">• <strong>공조:</strong> 냉각코일에서 공기의 온도를 낮추는 열이 현열, 공기 중 수증기를 응축해 제거하는 열이 잠열임. 일반적인 공조 냉각부하 산정에서는 두 성분을 합쳐 전열부하를 구함.</p><div class="table-wrap"><table><tr><th scope="col">구분</th><th scope="col">현열</th><th scope="col">잠열</th></tr><tr><td><mark>상태변화</mark></td><td>없음</td><td>있음</td></tr><tr><td><mark>온도변화</mark></td><td>있음</td><td>순수물질의 일정 압력 상변화 중 일정</td></tr><tr><td>대표 예</td><td>공기 가열·물 냉각</td><td>얼음 융해·수증기 응축</td></tr><tr><td>공조 적용</td><td>실내온도 조절</td><td>습도 조절·제습</td></tr><tr><td>계산</td><td>질량×비열×온도차</td><td>상변화 질량×비잠열</td></tr></table></div>
 <p class="equation-label"><strong>온도변화에 필요한 현열과 상변화에 필요한 잠열</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p151-75"><span class="math-text">\[Q_s=mc_p\Delta T,\qquad Q_l=mL\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p151-75" width="310" height="32" loading="lazy" alt="수식" style="--crop-width:154.3px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(Q_s\) : 현열량 [kJ]</p>
@@ -1038,8 +1038,8 @@
 
 
 
-<div class="table-wrap"><table><tr><th scope="col">구간</th><th scope="col">교재 물성치</th></tr><tr><td>얼음 가열</td><td>cp=2.093 kJ/(kg·K)</td></tr><tr><td>융해(0℃)</td><td>334 kJ/kg</td></tr><tr><td>물 가열</td><td>cp=4.186 kJ/(kg·K)</td></tr><tr><td>증발(100℃)</td><td>2,256 kJ/kg</td></tr><tr><td><mark>증기</mark> 과열</td><td>cp=2.181 kJ/(kg·K), 예시</td></tr></table></div>
-<p class="bullet">• 잠열은 온도와 압력에 따라 달라진다. 0℃ 물의 증발잠열은 약 2,501 kJ/kg이고, 1기압에서 100℃ 물의 증발잠열은 약 2,256 kJ/kg이다.</p>
+<div class="table-wrap"><table><tr><th scope="col">구간</th><th scope="col">교재 물성치</th></tr><tr><td>얼음 가열</td><td>cp=2.093 kJ/(kg·K)</td></tr><tr><td><mark>융해(0℃)</mark></td><td><mark>334 kJ/kg</mark></td></tr><tr><td>물 가열</td><td>cp=4.186 kJ/(kg·K)</td></tr><tr><td><mark>증발(100℃)</mark></td><td><mark>2,256 kJ/kg</mark></td></tr><tr><td><mark>증기</mark> 과열</td><td>cp=2.181 kJ/(kg·K), 예시</td></tr></table></div>
+<p class="bullet">• 잠열은 온도와 압력에 따라 달라진다. 0℃ 물의 증발잠열은 약 <mark>2,501 kJ/kg</mark>이고, 1기압에서 100℃ 물의 증발잠열은 약 2,256 kJ/kg이다.</p>
 <h4>1) 실제 기출 135회 1교시 9번 적용 계산</h4>
 <figure class="study-figure original-block figure compact-source"><img class="original-figure" src="study-crops/ch04-p152-80.webp" width="1032" height="124" loading="lazy" alt="그림·도식 또는 복합표" style="--crop-width:516.0px"><figcaption>교재에 수록된 참고 기출 원본. 아래 계산은 각 구간의 열량을 구하고 일정한 가열률을 가정하여 온도-시간 그래프로 변환함.</figcaption></figure><p class="bullet">• 1 kg의 −10℃ 얼음을 1기압에서 110℃의 수증기로 만들 때, 각 구간의 공급 열량을 합함. 기출에는 비열 등 수치가 제시되지 않았으므로 아래에서는 교재 물성치와 순수 물질의 일정압력 가열을 가정함.</p><div class="table-wrap"><table><tr><th scope="col">구간</th><th scope="col">계산 (1 kg 기준)</th><th scope="col">열량 (kJ)</th><th scope="col">누적열량 (kJ)</th></tr><tr><td>−10→0℃ 얼음</td><td>1×2.093×10</td><td>20.93</td><td>20.93</td></tr><tr><td>0℃ 얼음→물</td><td>1×334</td><td>334.00</td><td>354.93</td></tr><tr><td>0→100℃ 물</td><td>1×4.186×100</td><td>418.60</td><td>773.53</td></tr><tr><td>100℃ 물→수증기</td><td>1×2,256</td><td>2,256.00</td><td>3,029.53</td></tr><tr><td>100→110℃ 수증기</td><td>1×2.181×10</td><td>21.81</td><td>3,051.34</td></tr></table></div><p class="bullet">• 총 공급열량=3,051.34 kJ≒3.05 MJ임. 물의 증발 구간에 가장 많은 열량이 필요함.</p>
 <p class="bullet">• 가열시간-온도 그래프는 일정한 순가열률(열손실 무시)을 가정하면 기존 그림의 누적열량 축을 시간으로 바꿀 수 있음. 예: 가열률 1.0 kW=1 kJ/s면 누적열량[kJ]과 누적시간[s]의 수치가 같음. 전체 약 50.86분 소요됨.</p>
@@ -1066,7 +1066,7 @@
 <div class="equation original-math formula-memory" data-source-crop="p151-78"><span class="math-text">\[GSHF=\frac{q_s+q_{os}}{q_s+q_l+q_{os}+q_{ol}}\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p151-78" width="266" height="43" loading="lazy" alt="수식" style="--crop-width:133.0px"><figcaption>수식</figcaption></figure></div>
 <p class="symbol">\(GSHF\) : 총현열비 [무차원]</p>
 
-</section><section class="source-section" data-page="152"><div class="table-wrap"><table><tr><th scope="col">지표</th><th scope="col">부하의 적용 범위</th><th scope="col">선도 및 용도</th></tr><tr><td>RSHF (Room Sensible Heat Factor, 실내현열비)</td><td>실내 현열·잠열</td><td>실내 상태점 R과 급기 상태점 S를 잇는 실내 과정선, 취출상태·풍량 결정</td></tr><tr><td>ESHF (Effective Sensible Heat Factor, 유효현열비)</td><td>실내부하 + BF를 곱한 외기부하의 유효 성분</td><td>코일 ADP와 실내 상태점의 유효현열비선, 코일 설계·ADP 산정</td></tr><tr><td>GSHF (Grand Sensible Heat Factor, 총현열비)</td><td>실내 현열·잠열 + 외기 현열·잠열</td><td>혼합공기에서 냉각코일 출구까지의 전체 공조부하비(단순 혼합 냉각, 팬열·재열 등 제외)</td></tr></table></div><p class="bullet">• ESHF는 BF에 따라 코일에서 충분히 처리되지 않는 외기부하의 영향을 반영한 교재 근사식임. BF는 실제 공기의 동일한 비율이 코일을 물리적으로 건너뛰었다는 뜻이 아니라 ADP까지 가능한 상태변화 중 남은 비율임(Q05). BF=0이면 ESHF=RSHF이고, 형식적으로 BF=1이면 GSHF와 같은 값이 되나 BF=1인 코일은 공기를 냉각·감습하지 못함.</p><h4>1) 현열비 계산 예</h4><p class="bullet">• 조건(가정): 실내 현열 8 kW, 실내 잠열 2 kW, 외기 현열 4 kW, 외기 잠열 6 kW, BF=0.2.</p>
+</section><section class="source-section" data-page="152"><div class="table-wrap"><table><tr><th scope="col">지표</th><th scope="col">부하의 적용 범위</th><th scope="col">선도 및 용도</th></tr><tr><td><mark>RSHF</mark> (Room Sensible Heat Factor, 실내현열비)</td><td>실내 현열·잠열</td><td>실내 상태점 R과 급기 상태점 S를 잇는 실내 과정선, 취출상태·풍량 결정</td></tr><tr><td><mark>ESHF</mark> (Effective Sensible Heat Factor, 유효현열비)</td><td>실내부하 + BF를 곱한 외기부하의 유효 성분</td><td>코일 ADP와 실내 상태점의 유효현열비선, 코일 설계·ADP 산정</td></tr><tr><td><mark>GSHF</mark> (Grand Sensible Heat Factor, 총현열비)</td><td>실내 현열·잠열 + 외기 현열·잠열</td><td>혼합공기에서 냉각코일 출구까지의 전체 공조부하비(단순 혼합 냉각, 팬열·재열 등 제외)</td></tr></table></div><p class="bullet">• ESHF는 BF에 따라 코일에서 충분히 처리되지 않는 외기부하의 영향을 반영한 교재 근사식임. BF는 실제 공기의 동일한 비율이 코일을 물리적으로 건너뛰었다는 뜻이 아니라 ADP까지 가능한 상태변화 중 남은 비율임(Q05). BF=0이면 ESHF=RSHF이고, 형식적으로 BF=1이면 GSHF와 같은 값이 되나 BF=1인 코일은 공기를 냉각·감습하지 못함.</p><h4>1) 현열비 계산 예</h4><p class="bullet">• 조건(가정): 실내 현열 8 kW, 실내 잠열 2 kW, 외기 현열 4 kW, 외기 잠열 6 kW, BF=0.2.</p>
 <p class="bullet">• RSHF=8/(8+2)=0.80. ESHF=(8+0.2×4)/(8+2+0.2×(4+6))=0.733. GSHF=(8+4)/(8+2+4+6)=0.60.</p>
 <p class="bullet">• RSHF가 0.8이라도 습한 외기를 처리하면 총현열비가 0.6이 될 수 있음. 실내 온도 조건뿐 아니라 외기 잠열부하와 코일의 제습능력을 검토해야 함.</p>
 
@@ -1183,7 +1183,7 @@
 <p>※ 부분 중복: 제1편 CH01 Q14 엔탈피 / CH04 Q04・Q11 습공기선도・과정</p>
 <h3>1. 개요</h3>
 <p class="bullet">• 정의: 엔탈피는 물질이 가진 내부에너지와 압력을 유지하면서 유동하는 데 필요한 에너지를 합한 상태량임.</p>
-<p class="bullet">• 습공기 엔탈피: 건공기 1 kg과 그 속에 포함된 수증기가 가진 엔탈피의 합임. 따라서 단위는 kJ/kgDA(DA: Dry Air, 건공기)임.</p>
+<p class="bullet">• 습공기 엔탈피: <mark>건공기 1 kg과 그 속에 포함된 수증기가 가진 엔탈피의 합</mark>임. 따라서 단위는 <mark>kJ/kgDA</mark>(DA: Dry Air, 건공기)임.</p>
 <p class="bullet">• 목적: 공기 상태변화에 따른 가열·냉각·가습·제습 열량과 공조기 냉각코일 용량을 산정함.</p>
 <p class="equation-label"><strong>비내부에너지와 유동일로 정의한 비엔탈피</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p156-87"><span class="math-text">\[h=u+pv\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p156-87" width="136" height="29" loading="lazy" alt="수식" style="--crop-width:67.3px"><figcaption>수식</figcaption></figure></div>
@@ -1193,9 +1193,9 @@
 <p class="symbol">\(v\) : 비체적 [m³/kg]</p>
 
 <p class="bullet">• 일반적인 비엔탈피는 물질 1 kg 기준임. 압력×비체적은 kPa·m³/kg = kJ/kg로 내부에너지와 같은 단위임.</p>
-<p class="bullet">• 습공기선도에서는 건공기 1 kg을 기준으로 함. 상대습도(%)가 아니라 습도비(kg/kgDA)를 사용함.</p>
+<p class="bullet">• 습공기선도에서는 건공기 1 kg을 기준으로 함. 상대습도(%)가 아니라 <mark>습도비(kg/kgDA)</mark>를 사용함.</p>
 <h3>2. 습공기 엔탈피의 구성</h3>
-<p class="bullet">• 기준: 0℃ 건공기와 0℃ 액체 물의 엔탈피를 0으로 놓음.</p>
+<p class="bullet">• 기준: <mark>0℃ 건공기와 0℃ 액체 물</mark>의 엔탈피를 0으로 놓음.</p>
 <p class="bullet">• 건공기는 온도 상승에 따른 현열, 수증기는 물이 증발할 때 필요한 잠열과 수증기의 온도 상승에 따른 현열을 가짐.</p>
 <p class="equation-label"><strong>건공기의 비엔탈피</strong></p>
 <div class="equation original-math formula-memory" data-source-crop="p156-88"><span class="math-text">\[h_a=c_{pa}t\simeq1.01t\]</span><figure class="study-figure original-block equation-source"><img class="original-equation-source" data-crop="p156-88" width="220" height="32" loading="lazy" alt="수식" style="--crop-width:109.7px"><figcaption>수식</figcaption></figure></div>
@@ -1215,7 +1215,7 @@
 <p class="symbol">\(x\) : 습도비 [kg/kgDA]</p>
 <p class="symbol">\(h\) : 건공기 단위질량당 습공기 엔탈피 [kJ/kgDA]</p>
 
-<div class="table-wrap"><table><tr><th scope="col">구성</th><th scope="col">물리적 의미</th></tr><tr><td>1.01t</td><td>건공기의 온도에 따른 현열</td></tr><tr><td>2501x</td><td>0℃의 물을 수증기로 바꾸는 잠열</td></tr><tr><td>1.85xt</td><td>수증기의 온도에 따른 현열</td></tr></table></div><p class="bullet">• 1.01과 1.85는 교재의 건공기·수증기 정압비열, 2501은 0℃ 물의 증발잠열임. 계산값은 문제에서 제시한 상수를 우선 적용함.</p>
+<div class="table-wrap"><table><tr><th scope="col">구성</th><th scope="col">물리적 의미</th></tr><tr><td>1.01t</td><td><mark>건공기의 온도에 따른 현열</mark></td></tr><tr><td>2501x</td><td>0℃의 물을 <mark>수증기로 바꾸는 잠열</mark></td></tr><tr><td>1.85xt</td><td><mark>수증기의 온도에 따른 현열</mark></td></tr></table></div><p class="bullet">• 1.01과 1.85는 교재의 건공기·수증기 <mark>정압비열</mark>, 2501은 0℃ 물의 <mark>증발잠열</mark>임. 계산값은 문제에서 제시한 상수를 우선 적용함.</p>
 <p class="bullet">• 온도가 같아도 습도비가 높으면 엔탈피가 증가함. 같은 온도에서 수증기를 제거하는 제습에도 열 제거가 필요함.</p>
 <h3>3. 참고 기출문제 (95회)</h3>
 <p class="bullet">• 건구온도 30℃, 건공기 1 kg에 수증기 15 g이 포함된 습공기의 엔탈피를 구하시오.</p>
