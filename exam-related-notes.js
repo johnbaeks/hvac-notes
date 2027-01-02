@@ -44,8 +44,11 @@ for(const c of cards){
   const details=elem('details',null,'related-note'),summary=elem('summary'),badge=elem('span',m[1].toUpperCase()+' '+m[2].toUpperCase(),'related-id'),title=elem('span',label.replace(/CH\d{2}\s*Q\d{2}\s*/i,'').replace(/보강 본문|본문/,'').trim()||'서브노트 전체 보기','related-title');
   summary.append(badge,title);details.append(summary);
   const top=elem('div',null,'note-top'),original=elem('a','원본 페이지 열기');original.href=source;original.target='_blank';original.rel='noopener';
-  const collapse=elem('button','접기');collapse.type='button';collapse.addEventListener('click',()=>{details.open=false;summary.scrollIntoView({block:'start'});summary.focus({preventScroll:true})});top.append(original,collapse);details.append(top);
-  const host=elem('div',null,'note-content');details.append(host);section.append(details);
+  const closeNote=()=>{details.open=false;summary.scrollIntoView({block:'start'});summary.focus({preventScroll:true})};
+  const makeCollapse=()=>{const button=elem('button','접기 ↑');button.type='button';button.setAttribute('aria-label','관련 서브노트 접기');button.addEventListener('click',closeNote);return button};
+  const collapse=makeCollapse();top.append(original,collapse);details.append(top);
+  const host=elem('div',null,'note-content');details.append(host);
+  const bottom=elem('div',null,'note-top note-bottom');bottom.style.justifyContent='flex-end';bottom.style.borderTop='1px solid #b8cdd6';bottom.append(makeCollapse());details.append(bottom);section.append(details);
   const b={id:c.id+'|'+source,source,details,title,summary,host,frame:null,ro:null};blocks.push(b);
   details.addEventListener('toggle',()=>{if(details.open){for(const other of blocks)if(other!==b&&other.details.open)other.details.open=false;mount(b);save(b.id);}else{closeBlock(b);try{if(sessionStorage.getItem(stateKey)===b.id)save('')}catch{}}});
  }
