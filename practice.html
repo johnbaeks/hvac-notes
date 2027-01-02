@@ -9,14 +9,25 @@ header{margin:1rem 0}h1{margin:.4rem 0;font-size:clamp(1.55rem,4vw,2.2rem)}heade
 .controls{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1rem 0}.controls input{flex:1;min-width:150px}.controls input,.controls select,.controls button{font:inherit;padding:.44rem .7rem;border:1px solid #bacdcf;border-radius:7px;background:#fff;color:var(--ink)}.controls button{cursor:pointer}
 .chapter{border:1px solid var(--line);border-radius:10px;background:#fff;margin:1rem 0;overflow:hidden}.chapter>summary{background:#eaf2f2;padding:.75rem 1rem;cursor:pointer;font-size:1.15rem;font-weight:750}.chapter-body{padding:0 .85rem .6rem}.memo{border-top:1px solid var(--line);padding:.9rem 0;scroll-margin-top:1rem}.memo:first-child{border:0}.memo h3{margin:0 0 .2rem;font-size:1.1rem;line-height:1.5}.memo h3 mark{background:#fff0a6;color:inherit;border-radius:3px;padding:.12rem .3rem}.memo .original{font-size:.8rem;color:var(--sub);display:inline-block;margin:.15rem 0 .35rem;text-decoration:none}.memo .original:hover{text-decoration:underline}.memo h4{font-size:.93rem;margin:.5rem 0 .15rem;color:var(--accent)}.memo ul{padding-left:1.3rem;margin:.25rem 0}.memo li{margin:.29rem 0;line-height:1.7;overflow-wrap:anywhere}.formula-list{background:#f0f6f6;border-left:3px solid #27778a;border-radius:5px;padding:.42rem .75rem .42rem 1.55rem!important}.formula-list li{font-weight:500}.muted{color:var(--sub);font-size:.88rem}footer{margin:1.2rem 0;color:var(--sub)}[hidden]{display:none!important}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid #16788e;outline-offset:2px}
 @media print{.study-mode-tabs,.controls,.original,footer{display:none!important}.chapter{break-inside:auto}.memo{break-inside:avoid}body{background:#fff}}@media(max-width:600px){.chapter-body{padding:0 .65rem .6rem}.memo h3{font-size:1.02rem}}
+
+.memo-table{width:100%;border-collapse:collapse;table-layout:fixed;margin:.3rem 0 .75rem;font-size:.93rem;line-height:1.56;border:1px solid var(--line)}
+.memo-table col:first-child{width:25%}.memo-table col:last-child{width:75%}
+.memo-table th,.memo-table td{padding:.52rem .65rem;border:1px solid var(--line);vertical-align:top;text-align:left;white-space:normal;overflow-wrap:anywhere}
+.memo-table thead th{background:#e4eeee;color:#244d56;font-size:.86rem;font-weight:700}
+.memo-table tbody th{background:#f2f6f6;font-weight:700;color:#244d56}
+.memo-table tbody tr:nth-child(even) td{background:#fcfdfd}
+.memo-table.formula-table thead th{background:#def0f2}.memo-table.formula-table tbody th{background:#eaf5f6}
+.memo-table.formula-table td{background:#f5fafb}
+@media(max-width:600px){.memo-table{font-size:.88rem;line-height:1.52}.memo-table col:first-child{width:27%}.memo-table col:last-child{width:73%}.memo-table th,.memo-table td{padding:.42rem .4rem}}
+@media print{.memo-table tr{break-inside:avoid}}
 </style></head><body><main>
 <nav aria-label="학습 화면" class="study-mode-tabs"><a href="index.html">서브노트</a><span aria-current="page">핵심암기</span><a href="calculation.html">계산문제</a><a href="exam-2027.html">2027년 시험준비</a></nav>
 <header><h1>핵심암기</h1><p>시험 직전 반복 학습용. 개념·원리·판정기준과 계산에 필요한 공식·조건을 바로 읽을 수 있도록 정리함.</p><p class="progress" id="coverage">정리 현황 확인 중</p></header>
 <div class="controls"><input type="search" id="search" placeholder="키워드 검색 (예: 결로, COP)" aria-label="키워드 검색"><select id="chapter-filter" aria-label="챕터 선택"><option value="">전체 챕터</option></select><select id="mode" aria-label="내용 표시"><option value="all">개념 + 계산 핵심</option><option value="calc">계산 핵심만</option></select><button id="expand">모두 펼치기</button><button id="collapse">모두 접기</button></div>
 <div id="chapters"></div><p id="empty" hidden>해당 내용이 없음. 다른 키워드로 검색해 보세요.</p><footer>원문 설명과 그림이 필요한 경우 각 항목의 서브노트 링크에서 확인함. 실제 기출 계산 문제는 계산문제 탭에 유지함.</footer>
 </main>
-<script src="memorize/ch01.js?v=20270102"></script>
-<script src="memorize/ch02.js?v=20270102"></script>
+<script src="memorize/ch01.js?v=20270102-table"></script>
+<script src="memorize/ch02.js?v=20270102-table"></script>
 <script>
 (function(){
 const data=window.HVAC_MEMORY||{}, root=document.getElementById('chapters'), filter=document.getElementById('chapter-filter'), search=document.getElementById('search'), mode=document.getElementById('mode');
@@ -28,8 +39,8 @@ for(const [ch,chapter] of Object.entries(data).sort((a,b)=>a[0].localeCompare(b[
  box.innerHTML='<summary>CH'+ch+' '+esc(chapter.title)+' · '+chapter.items.length+'항목</summary><div class="chapter-body"></div>';
  for(const [idx,item] of chapter.items.entries()){const [title,points,calc]=item;const id='q'+String(idx+1).padStart(2,'0');
  const card=document.createElement('section');card.className='memo';card.id='ch'+ch+'-'+id;card.dataset.search=[title,...points,...calc].join(' ').toLowerCase();card.dataset.hascalc=calc.length?'1':'0';
- const list=xs=>xs.map(v=>'<li>'+esc(v)+'</li>').join('');
- card.innerHTML='<h3><mark>'+id.toUpperCase()+'. '+esc(title)+'</mark></h3><a class="original" href="ch'+ch+'-hybrid.html#'+id+'">상세 서브노트 ↗</a><div class="concept"><h4>필수 암기</h4><ul>'+list(points)+'</ul></div>'+(calc.length?'<div class="calculation-core"><h4>계산 핵심·적용조건</h4><ul class="formula-list">'+list(calc)+'</ul></div>':'');
+ const table=(rows,isFormula)=>'<table class="memo-table'+(isFormula?' formula-table':'')+'"><colgroup><col><col></colgroup><thead><tr><th scope="col">핵심 항목</th><th scope="col">'+(isFormula?'공식 · 단위 · 적용조건':'암기할 내용')+'</th></tr></thead><tbody>'+rows.map((v,j)=>{const pair=Array.isArray(v)?v:[isFormula?'계산 '+(j+1):'핵심 '+(j+1),v];return '<tr><th scope="row">'+esc(pair[0])+'</th><td>'+esc(pair[1])+'</td></tr>';}).join('')+'</tbody></table>';
+ card.innerHTML='<h3><mark>'+id.toUpperCase()+'. '+esc(title)+'</mark></h3><a class="original" href="ch'+ch+'-hybrid.html#'+id+'">상세 서브노트 ↗</a><div class="concept"><h4>필수 암기</h4>'+table(points,false)+'</div>'+(calc.length?'<div class="calculation-core"><h4>계산 핵심·적용조건</h4>'+table(calc,true)+'</div>':'');
  box.querySelector('.chapter-body').append(card);}
  root.append(box);}
  document.getElementById('coverage').textContent=Object.keys(data).length+'/11 챕터 · '+count+'/236 항목 정리 완료'+(Object.keys(data).length<11?' (나머지 순차 추가 중)':'');
