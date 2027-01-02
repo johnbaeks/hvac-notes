@@ -27,7 +27,7 @@ header{margin:1rem 0}h1{margin:.4rem 0;font-size:clamp(1.55rem,4vw,2.2rem)}heade
 <div class="controls"><input type="search" id="search" placeholder="키워드 검색 (예: 결로, COP)" aria-label="키워드 검색"><select id="chapter-filter" aria-label="챕터 선택"><option value="">전체 챕터</option></select><select id="mode" aria-label="내용 표시"><option value="all">개념 + 계산 핵심</option><option value="calc">계산 핵심만</option></select><button id="expand">모두 펼치기</button><button id="collapse">모두 접기</button></div>
 <div id="chapters"></div><p id="empty" hidden>해당 내용이 없음. 다른 키워드로 검색해 보세요.</p><footer>원문 설명과 그림이 필요한 경우 각 항목의 서브노트 링크에서 확인함. 실제 기출 계산 문제는 계산문제 탭에 유지함.</footer>
 </main>
-<script src="memorize/ch01.js?v=cb8c0ffb"></script>
+<script src="memorize/ch01.js?v=1ba04b25"></script>
 <script src="memorize/ch02.js?v=72efdda2"></script>
 <script src="memorize/ch03.js?v=4d839c4"></script>
 <script src="memorize/ch04.js?v=79f793d"></script>
@@ -42,9 +42,9 @@ header{margin:1rem 0}h1{margin:.4rem 0;font-size:clamp(1.55rem,4vw,2.2rem)}heade
 (function(){
 const data=window.HVAC_MEMORY||{}, root=document.getElementById('chapters'), filter=document.getElementById('chapter-filter'), search=document.getElementById('search'), mode=document.getElementById('mode');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let count=0;
+let count=0, reformatted=0;
 for(const [ch,chapter] of Object.entries(data).sort((a,b)=>a[0].localeCompare(b[0]))){
- count+=chapter.items.length;filter.add(new Option('CH'+ch+' '+chapter.title,ch));
+ count+=chapter.items.length;reformatted+=chapter.items.filter(i=>Array.isArray(i[3])&&i[3].length).length;filter.add(new Option('CH'+ch+' '+chapter.title,ch));
  const box=document.createElement('details');box.className='chapter';box.dataset.ch=ch;box.open=ch===Object.keys(data).sort()[0];
  box.innerHTML='<summary>CH'+ch+' '+esc(chapter.title)+' · '+chapter.items.length+'항목</summary><div class="chapter-body"></div>';
  for(const [idx,item] of chapter.items.entries()){const [title,points,calc,groups]=item;const id='q'+String(idx+1).padStart(2,'0');
@@ -58,7 +58,7 @@ for(const [ch,chapter] of Object.entries(data).sort((a,b)=>a[0].localeCompare(b[
  card.innerHTML='<h3><mark>'+id.toUpperCase()+'. '+esc(title)+'</mark>'+(groupView?'<span class="comparison-label">항목별 표</span>':'')+'</h3><a class="original" href="ch'+ch+'-hybrid.html#'+id+'">상세 서브노트 ↗</a><div class="concept">'+conceptHTML+'</div>'+(calcHTML?'<div class="calculation-core">'+calcHTML+'</div>':'');
  box.querySelector('.chapter-body').append(card);}
  root.append(box);}
- document.getElementById('coverage').textContent=Object.keys(data).length+'/11 챕터 · '+count+'/236 항목 정리 완료'+(Object.keys(data).length<11?' (나머지 순차 추가 중)':'');
+ document.getElementById('coverage').textContent=Object.keys(data).length+'/11 챕터 · '+count+'/236 항목 · 항목별 표 및 수식 개편 '+reformatted+'/236'+(Object.keys(data).length<11?' (나머지 순차 추가 중)':'');
  function apply(){const q=search.value.trim().toLowerCase();let n=0;for(const box of root.children){let visible=0;for(const card of box.querySelectorAll('.memo')){const ok=(!filter.value||box.dataset.ch===filter.value)&&(!q||card.dataset.search.includes(q))&&(mode.value!=='calc'||card.dataset.hascalc==='1');card.hidden=!ok;card.querySelector('.concept').hidden=mode.value==='calc';if(ok)visible++;}box.hidden=visible===0;if(visible&&(q||filter.value||mode.value==='calc'))box.open=true;n+=visible;}document.getElementById('empty').hidden=!!n;}
  search.addEventListener('input',apply);filter.addEventListener('change',apply);mode.addEventListener('change',apply);
  document.getElementById('expand').onclick=()=>{for(const box of root.children)if(!box.hidden)box.open=true;};document.getElementById('collapse').onclick=()=>{for(const box of root.children)box.open=false;};
