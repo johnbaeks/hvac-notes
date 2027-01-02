@@ -1,6 +1,6 @@
 window.HVAC_MEMORY = window.HVAC_MEMORY || {};
 window.HVAC_MEMORY["03"] = {
-  "title": "건축환경Ⅱ",
+  "title": "기계설비일반",
   "items": [
     [
       "건축설비 커미셔닝(Cx)",
