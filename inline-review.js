@@ -451,12 +451,28 @@
     const rect=snap.range.getBoundingClientRect();
     if(!rect.width&&!rect.height){hide();return;}
     bar.hidden=false;
-    const width=bar.offsetWidth;
-    bar.style.left=Math.max(6,Math.min(scrollX+rect.left,scrollX+innerWidth-width-6))+'px';
-    // Absolute placement also works inside the question iframe used by the 2027 exam page.
-    bar.style.top=(scrollY+rect.bottom+9)+'px';
+    const width=bar.offsetWidth,height=bar.offsetHeight,gap=6,margin=6;
+    const visibleTop=Math.max(margin,rect.top);
+    const visibleBottom=Math.min(innerHeight-margin,rect.bottom);
+    let x,y;
+    // Prefer side space so the following line stays readable. If selection spans
+    // the page, place the compact menu outside its top/bottom edge.
+    if(rect.right+gap+width<=innerWidth-margin && visibleBottom-visibleTop>0){
+      x=rect.right+gap;y=Math.min(visibleTop,innerHeight-height-margin);
+    }else if(rect.left-gap-width>=margin && visibleBottom-visibleTop>0){
+      x=rect.left-gap-width;y=Math.min(visibleTop,innerHeight-height-margin);
+    }else{
+      x=Math.max(margin,Math.min(rect.left,innerWidth-width-margin));
+      if(rect.bottom+gap+height<=innerHeight-margin)y=rect.bottom+gap;
+      else if(rect.top-gap-height>=margin)y=rect.top-gap-height;
+      else{hide();return;}
+    }
+    // Absolute positioning also works in the question iframe.
+    bar.style.left=(scrollX+x)+'px';
+    bar.style.top=(scrollY+y)+'px';
   }
-  function queueScreen(){clearTimeout(changeTimer);changeTimer=setTimeout(screen,130);}
+  let selecting=false;
+  function queueScreen(){clearTimeout(changeTimer);if(!selecting)changeTimer=setTimeout(screen,170);}
   function makeId(){return window.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);}
   function change(remove){
     const snap=selectionSnapshot||getSelectionSnapshot();
@@ -491,8 +507,9 @@
       ::highlight(hvac-red-text){text-decoration:underline solid #e11d24 2px;text-underline-offset:3px;}
       .hvac-user-underline{text-decoration:underline solid #e11d24 2px;text-underline-offset:3px;}
       .hvac-underline-ui[hidden]{display:none!important;}
-      .hvac-underline-menu{position:absolute;z-index:2147483000;display:flex;gap:5px;background:#fff;border:1px solid #d0d5dd;box-shadow:0 4px 14px #0003;border-radius:10px;padding:5px;white-space:nowrap;max-width:calc(100vw - 12px);user-select:none;}
-      .hvac-underline-menu button{appearance:none;border:0;border-radius:6px;background:#fff;color:#374151;padding:10px 12px;font:600 14px system-ui,sans-serif;cursor:pointer;min-height:40px;}
+      .hvac-underline-menu{position:absolute;z-index:2147483000;display:flex;gap:2px;background:#fff;border:1px solid #d0d5dd;box-shadow:0 2px 7px #0002;border-radius:6px;padding:2px;white-space:nowrap;max-width:calc(100vw - 12px);user-select:none;}
+      .hvac-underline-menu button{appearance:none;border:0;border-radius:4px;background:#fff;color:#374151;padding:3px 7px;font:600 11px/1.2 system-ui,sans-serif;cursor:pointer;min-height:24px;}
+      @media (pointer:coarse){.hvac-underline-menu button{font-size:12px;min-height:32px;padding:4px 8px;}}
       .hvac-underline-menu button:first-child{background:#fff1f2;color:#be123c;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;}
       .hvac-underline-menu button:hover,.hvac-underline-menu button:focus-visible{background:#e5e7eb;}
       .hvac-underline-hint{font-size:.82rem;line-height:1.45;color:inherit;opacity:.75;margin:.25rem 0 .65rem;}
@@ -509,8 +526,8 @@
       }
     }
     bar=document.createElement('div');bar.className='hvac-underline-menu hvac-underline-ui';bar.hidden=true;
-    for(const [label,remove] of [['빨간 밑줄',false],['밑줄 지우기',true]]){
-      const button=document.createElement('button');button.type='button';button.textContent=label;
+    for(const [label,remove] of [['밑줄',false],['지우기',true]]){
+      const button=document.createElement('button');button.type='button';button.textContent=label;button.setAttribute('aria-label',remove?'밑줄 지우기':'빨간 밑줄');button.title=remove?'밑줄 지우기':'빨간 밑줄';
       button.addEventListener('pointerdown',e=>e.preventDefault());
       button.addEventListener('mousedown',e=>e.preventDefault());
       button.addEventListener('click',()=>change(remove));
@@ -519,10 +536,13 @@
     document.body.append(bar);
     toast=document.createElement('div');toast.className='hvac-underline-toast hvac-underline-ui';toast.hidden=true;toast.setAttribute('role','status');document.body.append(toast);
     document.addEventListener('selectionchange',queueScreen);
-    document.addEventListener('pointerup',queueScreen);
+    document.addEventListener('pointerup',()=>{selecting=false;queueScreen();});
+    document.addEventListener('pointercancel',()=>{selecting=false;queueScreen();});
+    document.addEventListener('copy',()=>{clearTimeout(changeTimer);hide();});
     document.addEventListener('keydown',e=>{if(e.key==='Escape')hide();});
-    document.addEventListener('pointerdown',e=>{if(!bar.contains(e.target)&&!getSelectionSnapshot())hide();});
-    window.addEventListener('resize',()=>{if(!bar.hidden)queueScreen();});
+    document.addEventListener('pointerdown',e=>{if(bar.contains(e.target))return;if(e.isPrimary&&e.button===0){selecting=true;clearTimeout(changeTimer);hide();}else if(!getSelectionSnapshot())hide();});
+    window.addEventListener('resize',()=>{if(window.getSelection()?.toString())queueScreen();});
+    window.addEventListener('scroll',()=>{if(!bar.hidden)queueScreen();},{passive:true});
     window.addEventListener('storage',e=>{if(e.key===null||e.key.startsWith(PREFIX))queueRender();});
     window.addEventListener('pageshow',queueRender);
     observer=new MutationObserver(records=>{
