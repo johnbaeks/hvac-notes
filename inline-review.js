@@ -455,12 +455,21 @@
     const visibleTop=Math.max(margin,rect.top);
     const visibleBottom=Math.min(innerHeight-margin,rect.bottom);
     let x,y;
-    // Prefer side space so the following line stays readable. If selection spans
-    // the page, place the compact menu outside its top/bottom edge.
-    if(rect.right+gap+width<=innerWidth-margin && visibleBottom-visibleTop>0){
-      x=rect.right+gap;y=Math.min(visibleTop,innerHeight-height-margin);
+    // Use the empty margin next to the article when possible so no body text
+    // is obscured. On narrow screens keep the menu beside or outside selection.
+    const articleRect=snap.a.getBoundingClientRect();
+    const right= Math.max(rect.right,articleRect.right)+gap;
+    const left= Math.min(rect.left,articleRect.left)-gap-width;
+    const sideY=Math.min(visibleTop,innerHeight-height-margin);
+    const rightFits=right+width<=innerWidth-margin;
+    const leftFits=left>=margin;
+    if(visibleBottom-visibleTop>0 && (leftFits||rightFits)){
+      x=leftFits&&(!rightFits||(rect.left-left-width)<(right-rect.right))?left:right;
+      y=sideY;
+    }else if(rect.right+gap+width<=innerWidth-margin && visibleBottom-visibleTop>0){
+      x=rect.right+gap;y=sideY;
     }else if(rect.left-gap-width>=margin && visibleBottom-visibleTop>0){
-      x=rect.left-gap-width;y=Math.min(visibleTop,innerHeight-height-margin);
+      x=rect.left-gap-width;y=sideY;
     }else{
       x=Math.max(margin,Math.min(rect.left,innerWidth-width-margin));
       if(rect.bottom+gap+height<=innerHeight-margin)y=rect.bottom+gap;
@@ -521,7 +530,7 @@
       const heading=main?.querySelector('h1');
       if(heading){
         const note=document.createElement('p');note.className='hvac-underline-hint hvac-underline-ui';
-        note.textContent='빨간 밑줄: 본문 글자를 드래그(휴대폰은 길게 눌러 선택)한 뒤 ‘빨간 밑줄’ 또는 ‘밑줄 지우기’를 누르세요. 같은 문구는 다른 서브노트 화면에도 표시됩니다.';
+        note.textContent='빨간 밑줄: 본문 글자를 드래그(휴대폰은 길게 눌러 선택)한 뒤 ‘밑줄’ 또는 ‘지우기’를 누르세요. 복사하면 메뉴가 사라집니다. 같은 문구는 다른 서브노트 화면에도 표시됩니다.';
         heading.after(note);
       }
     }
