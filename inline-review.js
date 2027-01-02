@@ -223,3 +223,318 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, {once:true});
   else start();
 })();
+
+/* Shared red text annotations for original / understanding / grouped / exam-linked notes.
+   Text anchors are deliberately independent of the HTML revision and of DOM offsets. */
+(() => {
+  'use strict';
+  if (window.__hvacUnderlineV1) return;
+  window.__hvacUnderlineV1 = true;
+  const PREFIX = 'hvac-red-underline-v1:';
+  const SELECTOR = 'article[id]';
+  const BLOCK = 'p,li,h2,h3,h4,h5,h6,td,th,dt,dd,figcaption,pre,blockquote,.equation,.note';
+  const IGNORE = 'script,style,noscript,svg,mjx-container,math,button,input,textarea,select,option,[contenteditable=true],.hvac-underline-ui,.hvac-written-input';
+  const nativeHighlight = !!(window.CSS && CSS.highlights && window.Highlight);
+  const fallbackClass = 'hvac-user-underline';
+  const busy = new Set();
+  const memory = new Map();
+  let bar, selectionSnapshot, changeTimer, renderTimer, observer;
+  let rendered = new Map();
+
+  function qkey(article) {
+    if (!article || !article.id) return null;
+    let m = article.id.match(/^ch(\d{2})-q(\d{1,3})$/i);
+    if (m) return 'ch'+m[1]+'-q'+m[2].padStart(2,'0');
+    m = article.id.match(/^q(\d{1,3})$/i);
+    const ch = location.pathname.match(/\/ch(\d{2})(?:-(?:hybrid|understanding|study))?\.html$/i);
+    return m && ch ? 'ch'+ch[1]+'-q'+m[1].padStart(2,'0') : null;
+  }
+  function read(key) {
+    try {
+      const raw = localStorage.getItem(PREFIX+key);
+      const items = raw ? JSON.parse(raw) : [];
+      if (!Array.isArray(items)) return [];
+      memory.set(key,items);
+      return items;
+    } catch { return memory.get(key)||[]; }
+  }
+  function save(key, items) {
+    memory.set(key,items);
+    try { localStorage.setItem(PREFIX+key,JSON.stringify(items)); return true; }
+    catch { return false; }
+  }
+  function hasAny() {
+    try { for(let i=0;i<localStorage.length;i++) if(localStorage.key(i)?.startsWith(PREFIX)) return true; }
+    catch {}
+    return memory.size>0;
+  }
+  // Preserve Unicode and all non-whitespace characters exactly; reflow alone does not invalidate an anchor.
+  function normalized(raw) {
+    let text='', map=[];
+    for(let i=0;i<raw.length;i++){
+      const c=raw[i];
+      if(/\s/u.test(c)) {
+        if(text && text[text.length-1]===' ') map[map.length-1].end=i+1;
+        else if(text){text+=' ';map.push({start:i,end:i+1});}
+      } else { text+=c;map.push({start:i,end:i+1}); }
+    }
+    if(text.endsWith(' ')){text=text.slice(0,-1);map.pop();}
+    return {text,map};
+  }
+  function fingerprint(text) {
+    let h=2166136261;
+    for(let i=0;i<text.length;i++) h=Math.imul(h^text.charCodeAt(i),16777619);
+    return text.length+':'+(h>>>0).toString(36);
+  }
+  function blocks(article) {
+    const groups=new Map(), w=document.createTreeWalker(article,NodeFilter.SHOW_TEXT);
+    for(let node=w.nextNode();node;node=w.nextNode()){
+      const parent=node.parentElement;
+      if(!parent || parent.closest(IGNORE) || !node.data.length) continue;
+      const block=parent.closest(BLOCK)||parent;
+      if(!article.contains(block)) continue;
+      let group=groups.get(block);
+      if(!group) groups.set(block,group={el:block,raw:'',nodes:[]});
+      const start=group.raw.length;
+      group.raw+=node.data;
+      group.nodes.push({node,start,end:group.raw.length});
+    }
+    return [...groups.values()].map((g,idx)=>{
+      const norm=normalized(g.raw);
+      return {...g,idx,text:norm.text,map:norm.map,hash:fingerprint(norm.text)};
+    }).filter(g=>g.text.length);
+  }
+  function contextScore(a,b,reverse) {
+    if(!a||!b)return 0;
+    let count=0;
+    for(let i=0;i<Math.min(a.length,b.length);i++){
+      if(a[reverse?a.length-1-i:i]!==b[reverse?b.length-1-i:i])break;
+      count++;
+    }
+    return count;
+  }
+  function findAnchor(rec, groups) {
+    if(typeof rec.quote!=='string'||!rec.quote)return null;
+    const found=[];
+    for(const g of groups){
+      for(let at=g.text.indexOf(rec.quote);at>=0;at=g.text.indexOf(rec.quote,at+1)){
+        const end=at+rec.quote.length;
+        const exact=g.hash===rec.hash && at===rec.at;
+        const score=contextScore(rec.before,g.text.slice(Math.max(0,at-36),at),true)+
+          contextScore(rec.after,g.text.slice(end,end+36),false);
+        found.push({g,at,end,exact,score});
+      }
+    }
+    const exact=found.filter(v=>v.exact);
+    // Identical repeated text is not silently assigned to the wrong location.
+    if(exact.length===1)return exact[0];
+    if(exact.length>1){
+      const same=exact.filter(v=>v.g.idx===rec.blockIndex);
+      return same.length===1?same[0]:null;
+    }
+    if(found.length===1){
+      const x=found[0];
+      return rec.quote.length>=6||x.score>=3?x:null;
+    }
+    found.sort((a,b)=>b.score-a.score);
+    return found.length>1&&found[0].score>=4&&found[0].score>found[1].score?found[0]:null;
+  }
+  function rawBounds(g,at,end){
+    return {start:g.map[at]?.start,end:g.map[end-1]?.end};
+  }
+  function pieces(g,at,end){
+    const raw=rawBounds(g,at,end), out=[];
+    if(raw.start===undefined||raw.end===undefined)return out;
+    for(const n of g.nodes){
+      const a=Math.max(raw.start,n.start), b=Math.min(raw.end,n.end);
+      if(b>a) out.push({node:n.node,start:a-n.start,end:b-n.start});
+    }
+    return out;
+  }
+  function rangePieces(p){
+    const r=document.createRange();r.setStart(p.node,p.start);r.setEnd(p.node,p.end);return r;
+  }
+  function unwrap(){
+    if(nativeHighlight)return;
+    for(const el of document.querySelectorAll('span.'+fallbackClass)){
+      const p=el.parentNode;
+      el.replaceWith(...el.childNodes);
+      p?.normalize();
+    }
+  }
+  function render() {
+    if(!hasAny()&&!rendered.size)return;
+    if(observer&&!nativeHighlight)observer.disconnect();
+    unwrap();
+    const ranges=[], fallback=new Map(), next=new Map();
+    const perKey=new Map();
+    for(const a of document.querySelectorAll(SELECTOR)){
+      const key=qkey(a); if(!key)continue;
+      if(!perKey.has(key))perKey.set(key,read(key));
+      const records=perKey.get(key);
+      if(!records.length)continue;
+      const groups=blocks(a), active=[];
+      for(const rec of records){
+        const resolved=findAnchor(rec,groups);
+        if(!resolved)continue; // changed or ambiguous text is never attached to a different passage
+        const pp=pieces(resolved.g,resolved.at,resolved.end);
+        if(!pp.length)continue;
+        active.push({id:rec.id,...resolved});
+        for(const p of pp){
+          if(nativeHighlight)ranges.push(rangePieces(p));
+          else {if(!fallback.has(p.node))fallback.set(p.node,[]);fallback.get(p.node).push([p.start,p.end]);}
+        }
+      }
+      next.set(a,active);
+    }
+    if(nativeHighlight)CSS.highlights.set('hvac-red-text',new Highlight(...ranges));
+    else {
+      for(const [node, intervals] of fallback){
+        intervals.sort((a,b)=>a[0]-b[0]);
+        const merged=[];
+        for(const v of intervals){const last=merged[merged.length-1];if(last&&v[0]<=last[1])last[1]=Math.max(last[1],v[1]);else merged.push([...v]);}
+        for(const [start,end] of merged.reverse()){
+          if(end<node.length)node.splitText(end);
+          const part=start?node.splitText(start):node;
+          const span=document.createElement('span');span.className=fallbackClass;
+          part.parentNode.insertBefore(span,part);span.append(part);
+        }
+      }
+      if(observer)observer.observe(document.body,{childList:true,subtree:true,characterData:true});
+    }
+    rendered=next;
+  }
+  function queueRender(){clearTimeout(renderTimer);renderTimer=setTimeout(render,70);}
+  function articleOf(n){return (n?.nodeType===1?n:n?.parentElement)?.closest(SELECTOR);}
+  function fragments(range,article) {
+    const selections=[];
+    for(const g of blocks(article)){
+      let start=Infinity,end=-1;
+      for(const n of g.nodes){
+        if(!range.intersectsNode(n.node))continue;
+        const lo=n.node===range.startContainer?range.startOffset:0;
+        const hi=n.node===range.endContainer?range.endOffset:n.node.length;
+        if(hi<=lo)continue;
+        start=Math.min(start,n.start+lo);end=Math.max(end,n.start+hi);
+      }
+      if(end<=start)continue;
+      let at=g.map.findIndex(v=>v.end>start);
+      let last=g.map.findIndex(v=>v.start>=end);
+      if(last<0)last=g.map.length;
+      if(at<0||last<=at)continue;
+      while(at<last&&g.text[at]===' ')at++;
+      while(last>at&&g.text[last-1]===' ')last--;
+      if(last<=at)continue;
+      selections.push({g,at,end:last,quote:g.text.slice(at,last)});
+    }
+    return selections;
+  }
+  function getSelectionSnapshot(){
+    const sel=window.getSelection();
+    if(!sel||sel.isCollapsed||sel.rangeCount!==1)return null;
+    const range=sel.getRangeAt(0);
+    const a=articleOf(range.startContainer), b=articleOf(range.endContainer);
+    const key=qkey(a);
+    if(!key||a!==b)return null;
+    const startEl=range.startContainer.nodeType===1?range.startContainer:range.startContainer.parentElement;
+    const endEl=range.endContainer.nodeType===1?range.endContainer:range.endContainer.parentElement;
+    if(startEl?.closest(IGNORE)||endEl?.closest(IGNORE))return null;
+    const fs=fragments(range,a);
+    if(!fs.length)return null;
+    return {a,key,fragments:fs,range:range.cloneRange()};
+  }
+  function hide(){if(bar)bar.hidden=true;selectionSnapshot=null;}
+  function screen(){
+    const snap=getSelectionSnapshot();
+    if(!snap){hide();return;}
+    selectionSnapshot=snap;
+    const rect=snap.range.getBoundingClientRect();
+    if(!rect.width&&!rect.height){hide();return;}
+    bar.hidden=false;
+    const width=bar.offsetWidth;
+    bar.style.left=Math.max(6,Math.min(scrollX+rect.left,scrollX+innerWidth-width-6))+'px';
+    // Absolute placement also works inside the question iframe used by the 2027 exam page.
+    bar.style.top=(scrollY+rect.bottom+9)+'px';
+  }
+  function queueScreen(){clearTimeout(changeTimer);changeTimer=setTimeout(screen,130);}
+  function makeId(){return window.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);}
+  function change(remove){
+    const snap=selectionSnapshot||getSelectionSnapshot();
+    if(!snap||!snap.a.isConnected)return;
+    let records=read(snap.key);
+    if(remove){
+      const gs=blocks(snap.a);
+      const selected=fragments(snap.range,snap.a);
+      records=records.filter(rec=>{
+        const found=findAnchor(rec,gs);
+        return !found||!selected.some(s=>s.g.el===found.g.el&&s.at<found.end&&s.end>found.at);
+      });
+    }else{
+      for(const s of snap.fragments){
+        if(records.some(r=>r.hash===s.g.hash&&r.at===s.at&&r.quote===s.quote))continue;
+        records.push({id:makeId(),quote:s.quote,hash:s.g.hash,at:s.at,blockIndex:s.g.idx,
+          before:s.g.text.slice(Math.max(0,s.at-36),s.at),after:s.g.text.slice(s.end,s.end+36)});
+      }
+    }
+    const ok=save(snap.key,records);
+    window.getSelection()?.removeAllRanges();
+    hide();render();showToast(ok?(remove?'밑줄 삭제됨':'빨간 밑줄 저장됨'):'저장공간에 접근할 수 없어 이번 화면에만 표시됩니다.');
+  }
+  let toast,toastTimer;
+  function showToast(text){
+    toast.textContent=text;toast.hidden=false;clearTimeout(toastTimer);
+    toastTimer=setTimeout(()=>toast.hidden=true,2000);
+  }
+  function start(){
+    const style=document.createElement('style');
+    style.textContent=`
+      ::highlight(hvac-red-text){text-decoration:underline solid #e11d24 2px;text-underline-offset:3px;}
+      .hvac-user-underline{text-decoration:underline solid #e11d24 2px;text-underline-offset:3px;}
+      .hvac-underline-ui[hidden]{display:none!important;}
+      .hvac-underline-menu{position:absolute;z-index:2147483000;display:flex;gap:5px;background:#fff;border:1px solid #d0d5dd;box-shadow:0 4px 14px #0003;border-radius:10px;padding:5px;white-space:nowrap;max-width:calc(100vw - 12px);user-select:none;}
+      .hvac-underline-menu button{appearance:none;border:0;border-radius:6px;background:#fff;color:#374151;padding:10px 12px;font:600 14px system-ui,sans-serif;cursor:pointer;min-height:40px;}
+      .hvac-underline-menu button:first-child{background:#fff1f2;color:#be123c;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;}
+      .hvac-underline-menu button:hover,.hvac-underline-menu button:focus-visible{background:#e5e7eb;}
+      .hvac-underline-hint{font-size:.82rem;line-height:1.45;color:inherit;opacity:.75;margin:.25rem 0 .65rem;}
+      .hvac-underline-toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:2147483001;background:#20242c;color:#fff;padding:10px 14px;border-radius:8px;font:14px system-ui,sans-serif;max-width:92vw;pointer-events:none;}
+    `;
+    document.head.append(style);
+    if(window===window.top){
+      const main=document.querySelector('main');
+      const heading=main?.querySelector('h1');
+      if(heading){
+        const note=document.createElement('p');note.className='hvac-underline-hint hvac-underline-ui';
+        note.textContent='빨간 밑줄: 본문 글자를 드래그(휴대폰은 길게 눌러 선택)한 뒤 ‘빨간 밑줄’ 또는 ‘밑줄 지우기’를 누르세요. 같은 문구는 다른 서브노트 화면에도 표시됩니다.';
+        heading.after(note);
+      }
+    }
+    bar=document.createElement('div');bar.className='hvac-underline-menu hvac-underline-ui';bar.hidden=true;
+    for(const [label,remove] of [['빨간 밑줄',false],['밑줄 지우기',true]]){
+      const button=document.createElement('button');button.type='button';button.textContent=label;
+      button.addEventListener('pointerdown',e=>e.preventDefault());
+      button.addEventListener('mousedown',e=>e.preventDefault());
+      button.addEventListener('click',()=>change(remove));
+      bar.append(button);
+    }
+    document.body.append(bar);
+    toast=document.createElement('div');toast.className='hvac-underline-toast hvac-underline-ui';toast.hidden=true;toast.setAttribute('role','status');document.body.append(toast);
+    document.addEventListener('selectionchange',queueScreen);
+    document.addEventListener('pointerup',queueScreen);
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')hide();});
+    document.addEventListener('pointerdown',e=>{if(!bar.contains(e.target)&&!getSelectionSnapshot())hide();});
+    window.addEventListener('resize',()=>{if(!bar.hidden)queueScreen();});
+    window.addEventListener('storage',e=>{if(e.key===null||e.key.startsWith(PREFIX))queueRender();});
+    window.addEventListener('pageshow',queueRender);
+    observer=new MutationObserver(records=>{
+      if(records.some(r=>{
+        if(r.target.parentElement?.closest('.hvac-underline-ui'))return false;
+        if(r.type==='characterData')return !!articleOf(r.target);
+        return [...r.addedNodes,...r.removedNodes].some(n=>n.nodeType===1&&(n.matches?.(SELECTOR)||n.querySelector?.(SELECTOR)))||!!articleOf(r.target);
+      }))queueRender();
+    });
+    observer.observe(document.body,{childList:true,subtree:true,characterData:true});
+    render();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});
+  else start();
+})();
