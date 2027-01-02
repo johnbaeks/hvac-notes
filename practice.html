@@ -20,20 +20,21 @@ header{margin:1rem 0}h1{margin:.4rem 0;font-size:clamp(1.55rem,4vw,2.2rem)}heade
 .memo-table.formula-table td{background:#f5fafb}
 @media(max-width:600px){.memo-table{font-size:.88rem;line-height:1.52}.memo-table col:first-child{width:27%}.memo-table col:last-child{width:73%}.memo-table th,.memo-table td{padding:.42rem .4rem}}
 @media print{.memo-table tr{break-inside:avoid}}
-.item-table{table-layout:auto}.item-table th:first-child{width:25%}.item-table.cols-3 td:nth-child(2){width:30%}.item-table td{overflow-wrap:anywhere}.item-note{font-size:.89rem;line-height:1.5;margin:.35rem 0 .45rem;padding:.5rem .7rem;border-left:3px solid #27778a;background:#f3f8f8}.comparison-label{font-size:.75rem;color:#0b5f72;font-weight:700;padding:.16rem .35rem;background:#e8f2f2;border-radius:3px;margin-left:.3rem}.group-title{font-size:.91rem;font-weight:750;color:var(--accent);margin:.65rem 0 .15rem}.item-table td:nth-child(n+2){min-width:0}@media(max-width:600px){.item-table.cols-3 th,.item-table.cols-3 td{font-size:.83rem;padding:.36rem .32rem}.item-table.cols-3 th:first-child{width:24%}.item-table.cols-3 td:nth-child(2){width:30%}}\n</style></head><body><main>
+.item-table{table-layout:auto}.item-table th:first-child{width:25%}.item-table.cols-3 td:nth-child(2){width:30%}.item-table td{overflow-wrap:anywhere}.item-note{font-size:.89rem;line-height:1.5;margin:.35rem 0 .45rem;padding:.5rem .7rem;border-left:3px solid #27778a;background:#f3f8f8}.comparison-label{font-size:.75rem;color:#0b5f72;font-weight:700;padding:.16rem .35rem;background:#e8f2f2;border-radius:3px;margin-left:.3rem}.group-title{font-size:.91rem;font-weight:750;color:var(--accent);margin:.65rem 0 .15rem}.item-table td:nth-child(n+2){min-width:0}@media(max-width:600px){.item-table.cols-3 th,.item-table.cols-3 td{font-size:.83rem;padding:.36rem .32rem}.item-table.cols-3 th:first-child{width:24%}.item-table.cols-3 td:nth-child(2){width:30%}}\n.memo-equation{margin:.3rem 0 .45rem;padding:.7rem .5rem;text-align:center;background:#f0f6f6;border-left:3px solid #27778a;border-radius:6px;overflow:auto;font-size:1.02rem}.memo-equation mjx-container{margin:.25rem 0!important}.memo-symbols{list-style:none;padding-left:.7rem!important;margin:.35rem 0!important}.memo-symbols li{font-size:.91rem;margin:.18rem 0}.memo-symbols mjx-container{margin:0!important}.memo-condition{font-size:.89rem;margin:.4rem 0 .8rem;color:var(--sub)}
+</style><script>window.MathJax={tex:{inlineMath:[[String.raw`\(`,String.raw`\)`]],displayMath:[[String.raw`\[`,String.raw`\]`]]},svg:{fontCache:"global"}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script></head><body><main>
 <nav aria-label="학습 화면" class="study-mode-tabs"><a href="index.html">서브노트</a><span aria-current="page">핵심암기</span><a href="calculation.html">계산문제</a><a href="exam-2027.html">2027년 시험준비</a></nav>
 <header><h1>핵심암기</h1><p>시험 직전 반복 학습용. 개념·원리·판정기준과 계산에 필요한 공식·조건을 바로 읽을 수 있도록 정리함.</p><p class="progress" id="coverage">정리 현황 확인 중</p></header>
 <div class="controls"><input type="search" id="search" placeholder="키워드 검색 (예: 결로, COP)" aria-label="키워드 검색"><select id="chapter-filter" aria-label="챕터 선택"><option value="">전체 챕터</option></select><select id="mode" aria-label="내용 표시"><option value="all">개념 + 계산 핵심</option><option value="calc">계산 핵심만</option></select><button id="expand">모두 펼치기</button><button id="collapse">모두 접기</button></div>
 <div id="chapters"></div><p id="empty" hidden>해당 내용이 없음. 다른 키워드로 검색해 보세요.</p><footer>원문 설명과 그림이 필요한 경우 각 항목의 서브노트 링크에서 확인함. 실제 기출 계산 문제는 계산문제 탭에 유지함.</footer>
 </main>
-<script src="memorize/ch01.js?v=b518ae7b"></script>
+<script src="memorize/ch01.js?v=5bd42982"></script>
 <script src="memorize/ch02.js?v=72efdda2"></script>
 <script src="memorize/ch03.js?v=4d839c4"></script>
 <script src="memorize/ch04.js?v=79f793d"></script>
 <script src="memorize/ch05.js?v=e7458953"></script>
 <script src="memorize/ch06.js?v=a7568dc3"></script>
 <script src="memorize/ch07.js?v=dd68490f"></script>
-<script src="memorize/ch08.js?v=c4e8463f"></script>
+<script src="memorize/ch08.js?v=6600929c"></script>
 <script src="memorize/ch09.js?v=aa3c1f96"></script>
 <script src="memorize/ch10.js?v=e079b545"></script>
 <script src="memorize/ch11.js?v=bafd41b4"></script>
@@ -49,7 +50,8 @@ for(const [ch,chapter] of Object.entries(data).sort((a,b)=>a[0].localeCompare(b[
  for(const [idx,item] of chapter.items.entries()){const [title,points,calc,groups]=item;const id='q'+String(idx+1).padStart(2,'0');
  const card=document.createElement('section');card.className='memo';card.id='ch'+ch+'-'+id;card.dataset.search=[title,...points,...calc,JSON.stringify(groups||[])].join(' ').toLowerCase();card.dataset.hascalc=calc.length?'1':'0';
  const table=(rows,isFormula)=>'<table class="memo-table'+(isFormula?' formula-table':'')+'"><colgroup><col><col></colgroup><thead><tr><th scope="col">핵심 항목</th><th scope="col">'+(isFormula?'공식 · 단위 · 적용조건':'암기할 내용')+'</th></tr></thead><tbody>'+rows.map((v,j)=>{const pair=Array.isArray(v)?v:[isFormula?'계산 '+(j+1):'핵심 '+(j+1),v];return '<tr><th scope="row">'+esc(pair[0])+'</th><td>'+esc(pair[1])+'</td></tr>';}).join('')+'</tbody></table>';
- const groupTable=g=>g.note?'<p class="item-note">'+esc(g.note)+'</p>':'<h4 class="group-title">'+esc(g.name)+'</h4><table class="memo-table item-table cols-'+g.headers.length+(g.calc?' formula-table':'')+'"><thead><tr>'+g.headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+g.rows.map(row=>'<tr><th scope="row">'+esc(row[0])+'</th>'+row.slice(1).map(cell=>'<td>'+esc(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+ const mathDisplay=g=>{const eq=g.math.split(/,\\quad\s*/).join(String.raw`\\`);return '<h4 class="group-title">'+esc(g.name)+'</h4><div class="memo-equation">'+esc(String.raw`\[ \begin{gathered}`+eq+String.raw`\end{gathered} \]`)+'</div><ul class="memo-symbols">'+g.symbols.map(s=>'<li>'+esc(String.raw`\(`+s[0]+String.raw`\)`)+': '+esc(s[1])+' ['+esc(s[2])+']</li>').join('')+'</ul><p class="memo-condition"><strong>적용·의미:</strong> '+esc(g.condition)+'</p>';};
+ const groupTable=g=>g.math?mathDisplay(g):g.note?'<p class="item-note">'+esc(g.note)+'</p>':'<h4 class="group-title">'+esc(g.name)+'</h4><table class="memo-table item-table cols-'+g.headers.length+(g.calc?' formula-table':'')+'"><thead><tr>'+g.headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+g.rows.map(row=>'<tr><th scope="row">'+esc(row[0])+'</th>'+row.slice(1).map(cell=>'<td>'+esc(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
  const groupView=groups&&groups.length;
  const conceptHTML=groupView?groups.filter(g=>!g.calc).map(groupTable).join(''):'<h4>필수 암기</h4>'+table(points,false);
  const calcHTML=groupView?groups.filter(g=>g.calc).map(groupTable).join(''):(calc.length?'<h4>계산 핵심·적용조건</h4>'+table(calc,true):'');
